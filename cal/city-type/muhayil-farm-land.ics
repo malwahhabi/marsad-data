@@ -21,21 +21,23 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-7786f4cc-dbf2-4a1e-94a6-645a056eae9c@alwahhabi.com
-DTSTAMP:20261201T180500Z
-LAST-MODIFIED:20261201T180500Z
+DTSTAMP:20261201T205600Z
+LAST-MODIFIED:20261201T205600Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261214T173000
-SUMMARY:أرض زراعية ومزارع – حي ظهرة ابو سارح
- ة، محايل
+SUMMARY:أرض زراعية ومزارع 6\,410 م² – حي ظهرة اب
+ و سارحة، محايل
 LOCATION:محايل، حي ظهرة ابو سارحة
-DESCRIPTION:نوع العقار: مزرعة\nالموقع: محايل، ح
- ي ظهرة ابو سارحة\nالافتتاح: 2026-12-12 10:00 (توق
- يت الرياض)\nالإغلاق: 2026-12-14 17:30 (توقيت الري
- اض)\nالمنصة: إنفاذ\nالمزاد: ربيع عسير\nسعر 
- الافتتاح: 444\,000 ر.س\nصفحة المزاد: https://auctions.
- infath.gov.sa/auctions/7786f4cc-dbf2-4a1e-94a6-645a056eae9c\nمرصد ال
- مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
-  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 6\,410 م²\n
+ الموقع: محايل، حي ظهرة ابو سارحة\nالمنطقة
+ : عسير\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-14 17:30 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: مؤسسة نجوم الشمال العقاري
+ ة\nالمزاد: ربيع عسير\nسعر الافتتاح: 444\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/7786f4c
+ c-dbf2-4a1e-94a6-645a056eae9c\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/7786f4cc-dbf2-4a1e-94a6-645a056
  eae9c
 STATUS:CONFIRMED
@@ -43,7 +45,8 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – حي ظهرة ابو سارحة، محايل
+ اعية ومزارع 6\,410 م² – حي ظهرة ابو سارحة، م
+ حايل
 TRIGGER;VALUE=DATE-TIME:20261214T133000Z
 END:VALARM
 END:VEVENT

@@ -19,56 +19,89 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-27f20eeb-d480-43be-ba2a-5d4e1427473a@alwahhabi.com
+DTSTAMP:20261201T205600Z
+LAST-MODIFIED:20261201T205600Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261214T164000
+SUMMARY:عمارة 415 م² – الروشن، بيشة
+LOCATION:بيشة، الروشن
+DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 4
+ 15 م²\nالموقع: بيشة، الروشن\nالمنطقة: عسير\n
+ الافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-14 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: مؤسسة نجوم الشمال العقارية\nالمز
+ اد: ربيع عسير\nسعر الافتتاح: 770\,000 ر.س\nعدد 
+ المزايدين: 1\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/27f20eeb-d480-43be-ba2a-5d4e1427473a\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/27f20eeb-d480-43be-ba2a-5d4e142
+ 7473a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 15 م² – الروشن، بيشة
+TRIGGER;VALUE=DATE-TIME:20261214T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-55817621-fbf0-41dd-a8ee-dbbcd93f74a7@alwahhabi.com
-DTSTAMP:20261201T180500Z
-LAST-MODIFIED:20261201T180500Z
+DTSTAMP:20261201T205600Z
+LAST-MODIFIED:20261201T205600Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261214T165000
-SUMMARY:عمارة – حي الحزامي، بيشة
+SUMMARY:عمارة 510 م² – حي الحزامي، بيشة
 LOCATION:بيشة، حي الحزامي
-DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: بي
- شة، حي الحزامي\nالافتتاح: 2026-12-12 10:00 (توقيت
-  الرياض)\nالإغلاق: 2026-12-14 16:50 (توقيت الرياض)
- \nالمنصة: إنفاذ\nالمزاد: ربيع عسير\nسعر الا
- فتتاح: 770\,000 ر.س\nصفحة المزاد: https://auctions.infath
- .gov.sa/auctions/55817621-fbf0-41dd-a8ee-dbbcd93f74a7\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 510
+  م²\nالموقع: بيشة، حي الحزامي\nالمنطقة: عس
+ ير\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-14 16:50 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: مؤسسة نجوم الشمال العقارية\nا
+ لمزاد: ربيع عسير\nسعر الافتتاح: 770\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/55817621-fbf0
+ -41dd-a8ee-dbbcd93f74a7\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/55817621-fbf0-41dd-a8ee-dbbcd93
  f74a7
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
- – حي الحزامي، بيشة
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 10 م² – حي الحزامي، بيشة
 TRIGGER;VALUE=DATE-TIME:20261214T125000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-93a78bc0-3112-409a-89b6-2a0d932dca49@alwahhabi.com
-DTSTAMP:20261201T180500Z
-LAST-MODIFIED:20261201T180500Z
+DTSTAMP:20261201T205600Z
+LAST-MODIFIED:20261201T205600Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261214T172000
-SUMMARY:فيلا – حي الفيض، بيشة
+SUMMARY:فيلا 626 م² – حي الفيض، بيشة
 LOCATION:بيشة، حي الفيض
-DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: بيش
- ة، حي الفيض\nالافتتاح: 2026-12-12 10:00 (توقيت ال
- رياض)\nالإغلاق: 2026-12-14 17:20 (توقيت الرياض)\nا
- لمنصة: إنفاذ\nالمزاد: ربيع عسير\nسعر الافت
- تاح: 555\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov
- .sa/auctions/93a78bc0-3112-409a-89b6-2a0d932dca49\nمرصد المزادا
- ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
- ة. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 626 
+ م²\nالموقع: بيشة، حي الفيض\nالمنطقة: عسير\n
+ الافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-14 17:20 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: مؤسسة نجوم الشمال العقارية\nالمز
+ اد: ربيع عسير\nسعر الافتتاح: 555\,000 ر.س\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/93a78bc0-3112-409a-
+ 89b6-2a0d932dca49\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/93a78bc0-3112-409a-89b6-2a0d932
  dca49
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
-  حي الفيض، بيشة
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 626
+  م² – حي الفيض، بيشة
 TRIGGER;VALUE=DATE-TIME:20261214T132000Z
 END:VALARM
 END:VEVENT

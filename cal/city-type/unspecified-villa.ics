@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في غير محددة - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في غ
- ير محددة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-60581a21-908b-4f74-8e26-d27f43c89d55@alwahhabi.com
-DTSTAMP:20261201T180500Z
-LAST-MODIFIED:20261201T180500Z
-DTSTART;TZID=Asia/Riyadh:20261212T100000
-DTEND;TZID=Asia/Riyadh:20261214T181000
-SUMMARY:فيلا – حي سبت تنومة في تنومة
-LOCATION:حي سبت تنومة في تنومة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي س
- بت تنومة في تنومة\nالافتتاح: 2026-12-12 10:00 (تو
- قيت الرياض)\nالإغلاق: 2026-12-14 18:10 (توقيت الر
- ياض)\nالمنصة: إنفاذ\nالمزاد: ربيع عسير\nسعر
-  الافتتاح: 311\,000 ر.س\nصفحة المزاد: https://auctions
- .infath.gov.sa/auctions/60581a21-908b-4f74-8e26-d27f43c89d55\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/60581a21-908b-4f74-8e26-d27f43c
- 89d55
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
-  حي سبت تنومة في تنومة
-TRIGGER;VALUE=DATE-TIME:20261214T141000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

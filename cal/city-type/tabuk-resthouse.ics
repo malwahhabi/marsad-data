@@ -21,20 +21,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-5531bbe5-e11d-478c-9d63-47d33722dec3@alwahhabi.com
-DTSTAMP:20261201T180500Z
-LAST-MODIFIED:20261201T180500Z
+DTSTAMP:20261201T205600Z
+LAST-MODIFIED:20261201T205600Z
 DTSTART;TZID=Asia/Riyadh:20261211T100000
 DTEND;TZID=Asia/Riyadh:20261213T194000
-SUMMARY:استراحة – حي السعادة، تبوك
+SUMMARY:استراحة 220 م² – حي السعادة، تبوك
 LOCATION:تبوك، حي السعادة
-DESCRIPTION:نوع العقار: استراحة\nالموقع: تبوك، 
- حي السعادة\nالافتتاح: 2026-12-11 10:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-13 19:40 (توقيت الرياض)\nال
- منصة: إنفاذ\nالمزاد: مزاد فريد تبوك\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/5531bbe5-e11d-478c-9
- d63-47d33722dec3\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 220 م²\n
+ الموقع: تبوك، حي السعادة\nالمنطقة: تبوك\nا
+ لافتتاح: 2026-12-11 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-13 19:40 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: شركة فريد العقارية\nالمزاد: مزاد ف
+ ريد تبوك\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/5531bbe5-e11d-478c-9d63-47d33722dec3\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/5531bbe5-e11d-478c-9d63-47d3372
  2dec3
 STATUS:CONFIRMED
@@ -42,7 +43,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة – حي السعادة، تبوك
+ ة 220 م² – حي السعادة، تبوك
 TRIGGER;VALUE=DATE-TIME:20261213T154000Z
 END:VALARM
 END:VEVENT
