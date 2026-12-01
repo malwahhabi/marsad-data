@@ -1,0 +1,137 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات عنيزة - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في عنيزة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-7ac51e02-6680-4e3b-adca-9152fff879ab@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T175000
+SUMMARY:فيلا 488 م² – الملك فهد، عنيزة
+LOCATION:عنيزة، الملك فهد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 488 
+ م²\nالموقع: عنيزة، الملك فهد\nالمنطقة: الق
+ صيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-08 17:50 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة المنصة الأولى للمزادات\
+ nالمزاد: مزاد الوسم\nصفحة المزاد: https://auction
+ s.infath.gov.sa/auctions/7ac51e02-6680-4e3b-adca-9152fff879ab\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7ac51e02-6680-4e3b-adca-9152fff
+ 879ab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 488
+  م² – الملك فهد، عنيزة
+TRIGGER;VALUE=DATE-TIME:20261208T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b2f58b09-efdd-44bd-bcf6-f4d9ce38870c@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T163000
+SUMMARY:أرض زراعية ومزارع 56\,357 م² – شرق عنيزة
+ ، عنيزة
+LOCATION:عنيزة، شرق عنيزة
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 56\,3
+ 57 م²\nالموقع: عنيزة، شرق عنيزة\nالمنطقة: ا
+ لقصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-08 16:30 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة المنصة الأولى للمزاد
+ ات\nالمزاد: مزاد الوسم\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/b2f58b09-efdd-44bd-bcf6-f4d9ce38870c\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/b2f58b09-efdd-44bd-bcf6-f4d9ce3
+ 8870c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 56\,357 م² – شرق عنيزة، عنيزة
+TRIGGER;VALUE=DATE-TIME:20261208T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cf2c8a88-b1a6-4630-8239-6fe5ff9e85fe@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T184000
+SUMMARY:أرض زراعية ومزارع 1\,399\,903 م² – شرق عني
+ زة، عنيزة
+LOCATION:عنيزة، شرق عنيزة
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 1\,39
+ 9\,903 م²\nالموقع: عنيزة، شرق عنيزة\nالمنطقة:
+  القصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض
+ )\nالإغلاق: 2026-12-08 18:40 (توقيت الرياض)\nالمنص
+ ة: إنفاذ\nالشركة: شركة المنصة الأولى للمز
+ ادات\nالمزاد: مزاد الوسم\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/cf2c8a88-b1a6-4630-8239-6fe5ff9e85fe\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/cf2c8a88-b1a6-4630-8239-6fe5ff9
+ e85fe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 1\,399\,903 م² – شرق عنيزة، عنيزة
+TRIGGER;VALUE=DATE-TIME:20261208T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f35af71f-3c0d-4d8d-9784-c8f32aaf59fd@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T161000
+SUMMARY:فيلا 500 م² – الملك فهد، عنيزة
+LOCATION:عنيزة، الملك فهد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 500 
+ م²\nالموقع: عنيزة، الملك فهد\nالمنطقة: الق
+ صيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-08 16:10 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة المنصة الأولى للمزادات\
+ nالمزاد: مزاد الوسم\nصفحة المزاد: https://auction
+ s.infath.gov.sa/auctions/f35af71f-3c0d-4d8d-9784-c8f32aaf59fd\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f35af71f-3c0d-4d8d-9784-c8f32aa
+ f59fd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 500
+  م² – الملك فهد، عنيزة
+TRIGGER;VALUE=DATE-TIME:20261208T121000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

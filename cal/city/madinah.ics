@@ -1,0 +1,1325 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات المدينة المنورة - محمد الوه
+ ابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في المدينة المنورة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-f6a60d29-a28a-41ae-b939-1e418904e4dc@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T183000
+SUMMARY:أرض سكنية 873 م² – حي جزع العوالي، الم
+ دينة المنورة
+LOCATION:المدينة المنورة، حي جزع العوالي
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 873 م
+ ²\nالموقع: المدينة المنورة، حي جزع العوال
+ ي\nالمنطقة: المدينة المنورة\nالافتتاح: 2026-
+ 12-01 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 18:30 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: FZT Esta
+ blishment For Real Estate\nالمزاد: مزاد ارض العوالي\n
+ سعر الافتتاح: 1\,500\,000 ر.س\nصفحة المزاد: https:/
+ /auctions.infath.gov.sa/auctions/f6a60d29-a28a-41ae-b939-1e418904e4dc\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/f6a60d29-a28a-41ae-b939-1e41890
+ 4e4dc
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 873 م² – حي جزع العوالي، المدينة المنو
+ رة
+TRIGGER;VALUE=DATE-TIME:20261203T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2a8b2f76-e6bd-4d2f-8488-81814079a400@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T163000
+SUMMARY:أرض سكنية 331 م² – حي المجاهدين المعدل
+ ، المدينة المنورة
+LOCATION:المدينة المنورة، حي المجاهدين المعد
+ ل
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 331 م
+ ²\nالموقع: المدينة المنورة، حي المجاهدين 
+ المعدل\nالمنطقة: المدينة المنورة\nالافتت
+ اح: 2026-12-01 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 03 16:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : شركة تساند العقارية شركة شخص واحد\nالمز
+ اد: شذا المدينة\nسعر الافتتاح: 359\,000 ر.س\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/2a8b2f76-e6bd-4
+ d2f-8488-81814079a400\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2a8b2f76-e6bd-4d2f-8488-8181407
+ 9a400
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 331 م² – حي المجاهدين المعدل، المدينة 
+ المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2bdca370-bdd7-4879-88d3-ce5870e8bff7@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T180000
+SUMMARY:أرض زراعية ومزارع 11\,526 م² – حي البركة
+ ، المدينة المنورة
+LOCATION:المدينة المنورة، حي البركة
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 11\,526 م²\n
+ الموقع: المدينة المنورة، حي البركة\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-01 13:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-03 18:00 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة تساند 
+ العقارية شركة شخص واحد\nالمزاد: شذا المدي
+ نة\nسعر الافتتاح: 6\,600\,000 ر.س\nصفحة المزاد: h
+ ttps://auctions.infath.gov.sa/auctions/2bdca370-bdd7-4879-88d3-ce5870e8bff
+ 7\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2bdca370-bdd7-4879-88d3-ce5870e
+ 8bff7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 11\,526 م² – حي البركة، المدينة 
+ المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4033a13e-4469-493e-9dab-d699e90c6fdf@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T150000
+SUMMARY:أرض زراعية ومزارع 149\,388 م² – حي اليتم
+ ة، المدينة المنورة
+LOCATION:المدينة المنورة، حي اليتمة
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 149\,
+ 388 م²\nالموقع: المدينة المنورة، حي اليتمة\
+ nالمنطقة: المدينة المنورة\nالافتتاح: 2026-12-
+ 01 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 15:00 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة ت
+ ساند العقارية شركة شخص واحد\nالمزاد: شذا 
+ المدينة\nسعر الافتتاح: 4\,050\,000 ر.س\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/4033a13e-4469-493e-9dab-
+ d699e90c6fdf\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4033a13e-4469-493e-9dab-d699e90
+ c6fdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 149\,388 م² – حي اليتمة، المدينة
+  المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T110000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-419a4f91-1fb9-4988-a43d-ce64270dc166@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T151500
+SUMMARY:أرض سكنية 719 م² – حي الدفاع، المدينة 
+ المنورة
+LOCATION:المدينة المنورة، حي الدفاع
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 719 م
+ ²\nالموقع: المدينة المنورة، حي الدفاع\nال
+ منطقة: المدينة المنورة\nالافتتاح: 2026-12-01 13
+ :00 (توقيت الرياض)\nالإغلاق: 2026-12-03 15:15 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة تسا
+ ند العقارية شركة شخص واحد\nالمزاد: شذا ال
+ مدينة\nسعر الافتتاح: 1\,000\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/419a4f91-1fb9-4988-a43d-ce64
+ 270dc166\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/419a4f91-1fb9-4988-a43d-ce64270
+ dc166
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 719 م² – حي الدفاع، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T111500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-64bce095-17fd-484c-b252-aba8551031d8@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T144500
+SUMMARY:بيت 178 م² – حي الدويمة، المدينة المنو
+ رة
+LOCATION:المدينة المنورة، حي الدويمة
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 178 م²\
+ nالموقع: المدينة المنورة، حي الدويمة\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2026-12-01 13:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-03 14:45 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: شركة تساند
+  العقارية شركة شخص واحد\nالمزاد: شذا المد
+ ينة\nسعر الافتتاح: 371\,000 ر.س\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/64bce095-17fd-484c-b252-aba8551031d8
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/64bce095-17fd-484c-b252-aba8551
+ 031d8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 178 
+ م² – حي الدويمة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T104500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-64c5def1-3e7f-4489-975c-b794fe486050@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T161500
+SUMMARY:عمارة 451 م² – حي جشم، المدينة المنورة
+LOCATION:المدينة المنورة، حي جشم
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 451 م²\nالموقع: المدينة المنورة، حي ج
+ شم\nالمنطقة: المدينة المنورة\nالافتتاح: 202
+ 6-12-01 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 16:15 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
+ ة تساند العقارية شركة شخص واحد\nالمزاد: ش
+ ذا المدينة\nسعر الافتتاح: 1\,550\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/64c5def1-3e7f-4489-9
+ 75c-b794fe486050\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/64c5def1-3e7f-4489-975c-b794fe4
+ 86050
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 51 م² – حي جشم، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T121500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6c883683-6236-497d-a45e-d115aa0d9924@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T171500
+SUMMARY:أرض سكنية 396 م² – حي الصويدرة، المدين
+ ة المنورة
+LOCATION:المدينة المنورة، حي الصويدرة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 396 م
+ ²\nالموقع: المدينة المنورة، حي الصويدرة\n
+ المنطقة: المدينة المنورة\nالافتتاح: 2026-12-0
+ 1 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 17:15 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة ت
+ ساند العقارية شركة شخص واحد\nالمزاد: شذا 
+ المدينة\nسعر الافتتاح: 44\,500 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/6c883683-6236-497d-a45e-d115
+ aa0d9924\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6c883683-6236-497d-a45e-d115aa0
+ d9924
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 396 م² – حي الصويدرة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-70bd5e51-e8a3-418a-b448-f8f1b3652e40@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T173000
+SUMMARY:أرض زراعية ومزارع 89\,126 م² – حي العشير
+ ة، المدينة المنورة
+LOCATION:المدينة المنورة، حي العشيرة
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 89\,126 م²\n
+ الموقع: المدينة المنورة، حي العشيرة\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2026-12-01 13:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-03 17:30 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: شركة تساند
+  العقارية شركة شخص واحد\nالمزاد: شذا المد
+ ينة\nسعر الافتتاح: 2\,050\,000 ر.س\nصفحة المزاد:
+  https://auctions.infath.gov.sa/auctions/70bd5e51-e8a3-418a-b448-f8f1b3652
+ e40\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/70bd5e51-e8a3-418a-b448-f8f1b36
+ 52e40
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 89\,126 م² – حي العشيرة، المدين
+ ة المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-863cda50-cac9-440f-8b61-bff7d92a38a6@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T170000
+SUMMARY:أرض زراعية ومزارع 516\,996 م² – حي قريضة 
+ شرق، المدينة المنورة
+LOCATION:المدينة المنورة، حي قريضة شرق
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 516\,996 م²\
+ nالموقع: المدينة المنورة، حي قريضة شرق\nا
+ لمنطقة: المدينة المنورة\nالافتتاح: 2026-12-01 
+ 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 17:00 (توق
+ يت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة تس
+ اند العقارية شركة شخص واحد\nالمزاد: شذا ا
+ لمدينة\nسعر الافتتاح: 20\,000\,000 ر.س\nصفحة الم
+ زاد: https://auctions.infath.gov.sa/auctions/863cda50-cac9-440f-8b61-bf
+ f7d92a38a6\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/863cda50-cac9-440f-8b61-bff7d92
+ a38a6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 516\,996 م² – حي قريضة شرق، المد
+ ينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8847279c-8c5c-4eef-8876-e40e5e0d733d@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T160000
+SUMMARY:استراحة 500 م² – حي النخيل، المدينة ال
+ منورة
+LOCATION:المدينة المنورة، حي النخيل
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 500 م²\n
+ الموقع: المدينة المنورة، حي النخيل\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-01 13:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-03 16:00 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة تساند 
+ العقارية شركة شخص واحد\nالمزاد: شذا المدي
+ نة\nسعر الافتتاح: 393\,000 ر.س\nعدد المزايدين: 
+ 1\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/8847279c
+ -8c5c-4eef-8876-e40e5e0d733d\nمرصد المزادات: https://alwahhabi
+ .com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8847279c-8c5c-4eef-8876-e40e5e0
+ d733d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 500 م² – حي النخيل، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8a100b99-fa4f-40ee-8a86-c362ae6bd0c2@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T154500
+SUMMARY:استراحة 500 م² – حي النخيل، المدينة ال
+ منورة
+LOCATION:المدينة المنورة، حي النخيل
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 500 م²\n
+ الموقع: المدينة المنورة، حي النخيل\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-01 13:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-03 15:45 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة تساند 
+ العقارية شركة شخص واحد\nالمزاد: شذا المدي
+ نة\nسعر الافتتاح: 419\,000 ر.س\nعدد المزايدين: 
+ 2\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/8a100b99
+ -fa4f-40ee-8a86-c362ae6bd0c2\nمرصد المزادات: https://alwahhabi
+ .com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8a100b99-fa4f-40ee-8a86-c362ae6
+ bd0c2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 500 م² – حي النخيل، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T114500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-98ae5e09-f007-4324-a122-d4cfd81d1a2c@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T153000
+SUMMARY:أرض سكنية 418 م² – حي الحرة الغربية، ا
+ لمدينة المنورة
+LOCATION:المدينة المنورة، حي الحرة الغربية
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 418 م²\nالمو
+ قع: المدينة المنورة، حي الحرة الغربية\nال
+ منطقة: المدينة المنورة\nالافتتاح: 2026-12-01 13
+ :00 (توقيت الرياض)\nالإغلاق: 2026-12-03 15:30 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة تسا
+ ند العقارية شركة شخص واحد\nالمزاد: شذا ال
+ مدينة\nسعر الافتتاح: 2\,550\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/98ae5e09-f007-4324-a122-d4cf
+ d81d1a2c\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/98ae5e09-f007-4324-a122-d4cfd81
+ d1a2c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 418 م² – حي الحرة الغربية، المدينة الم
+ نورة
+TRIGGER;VALUE=DATE-TIME:20261203T113000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ed43163c-91c2-402c-8cfb-6054ad9a6085@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T174500
+SUMMARY:عمارة 101 م² – حي المغيسلة في قباء، ال
+ مدينة المنورة
+LOCATION:المدينة المنورة، حي المغيسلة في قبا
+ ء
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 101
+  م²\nالموقع: المدينة المنورة، حي المغيسلة
+  في قباء\nالمنطقة: المدينة المنورة\nالافت
+ تاح: 2026-12-01 13:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-03 17:45 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة تساند العقارية شركة شخص واحد\nالم
+ زاد: شذا المدينة\nسعر الافتتاح: 230\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/ed43163c-91c2
+ -402c-8cfb-6054ad9a6085\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ed43163c-91c2-402c-8cfb-6054ad9
+ a6085
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ 01 م² – حي المغيسلة في قباء، المدينة المن
+ ورة
+TRIGGER;VALUE=DATE-TIME:20261203T134500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f68c7f2a-88f9-4e4b-a931-2e107b670422@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T164500
+SUMMARY:أرض سكنية 165 م² – حي الحرة الغربية، ا
+ لمدينة المنورة
+LOCATION:المدينة المنورة، حي الحرة الغربية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 165 م
+ ²\nالموقع: المدينة المنورة، حي الحرة الغر
+ بية\nالمنطقة: المدينة المنورة\nالافتتاح: 2
+ 026-12-01 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 16:4
+ 5 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة تساند العقارية شركة شخص واحد\nالمزاد: 
+ شذا المدينة\nسعر الافتتاح: 281\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/f68c7f2a-88f9-4e4b-a
+ 931-2e107b670422\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f68c7f2a-88f9-4e4b-a931-2e107b6
+ 70422
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 165 م² – حي الحرة الغربية، المدينة الم
+ نورة
+TRIGGER;VALUE=DATE-TIME:20261203T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1889ca26-a8f2-457d-8fd5-908dbbf36fc4@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T193000
+SUMMARY:عمارة 675 م² – حي الملك فهد منطقة القن
+ اة، المدينة المنورة
+LOCATION:المدينة المنورة، حي الملك فهد منطقة 
+ القناة
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 675 م²\nالموقع: المدينة المنورة، حي ا
+ لملك فهد منطقة القناة\nالمنطقة: المدينة ا
+ لمنورة\nالافتتاح: 2026-12-05 09:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-07 19:30 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: مؤسسة مكتب بصمة الاتقان ل
+ لخدمات العقارية\nالمزاد: بصمة المدينة\nسع
+ ر الافتتاح: 1\,800\,000 ر.س\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/1889ca26-a8f2-457d-8fd5-908dbbf36fc4\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/1889ca26-a8f2-457d-8fd5-908dbbf
+ 36fc4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 75 م² – حي الملك فهد منطقة القناة، المدين
+ ة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T153000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1a46b74c-b3f9-4fd7-a70b-445daee021ce@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T164000
+SUMMARY:محل ومعرض 2\,110 م² – حي الشافية مخطط ال
+ بركة، المدينة المنورة
+LOCATION:المدينة المنورة، حي الشافية مخطط ال
+ بركة
+DESCRIPTION:نوع العقار: معرض\nالمساحة: 2\,110 م²\nا
+ لموقع: المدينة المنورة، حي الشافية مخطط 
+ البركة\nالمنطقة: المدينة المنورة\nالافتت
+ اح: 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 07 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بصمة الاتقان للخدمات العقار
+ ية\nالمزاد: بصمة المدينة\nسعر الافتتاح: 4\,2
+ 00\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/1a46b74c-b3f9-4fd7-a70b-445daee021ce\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1a46b74c-b3f9-4fd7-a70b-445daee
+ 021ce
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 2\,110 م² – حي الشافية مخطط البركة، الم
+ دينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1e83e653-4357-4aad-96a7-cc6d578652e4@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T160000
+SUMMARY:عمارة 525 م² – حي الدفاع في أبيار علي، 
+ المدينة المنورة
+LOCATION:المدينة المنورة، حي الدفاع في أبيار 
+ علي
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 525
+  م²\nالموقع: المدينة المنورة، حي الدفاع ف
+ ي أبيار علي\nالمنطقة: المدينة المنورة\nال
+ افتتاح: 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 
+ 2026-12-07 16:00 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: مؤسسة مكتب بصمة الاتقان للخدمات ال
+ عقارية\nالمزاد: بصمة المدينة\nسعر الافتتا
+ ح: 1\,050\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/1e83e653-4357-4aad-96a7-cc6d578652e4\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1e83e653-4357-4aad-96a7-cc6d578
+ 652e4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 25 م² – حي الدفاع في أبيار علي، المدينة ال
+ منورة
+TRIGGER;VALUE=DATE-TIME:20261207T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3a58f454-ea66-4c5d-a19e-75e8d2ea86c5@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T172000
+SUMMARY:فيلا 400 م² – حي العزيزية، المدينة الم
+ نورة
+LOCATION:المدينة المنورة، حي العزيزية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: المدينة المنورة، حي العزيزية\
+ nالمنطقة: المدينة المنورة\nالافتتاح: 2026-12-
+ 05 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-07 17:20 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بصمة الاتقان للخدمات العقارية\nالمز
+ اد: بصمة المدينة\nسعر الافتتاح: 560\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/3a58f454-ea66
+ -4c5d-a19e-75e8d2ea86c5\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3a58f454-ea66-4c5d-a19e-75e8d2e
+ a86c5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
+  م² – حي العزيزية، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-591e85e2-d778-443c-a2d5-3c7dfb392888@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T183000
+SUMMARY:بيت 558 م² – الدويخلة، المدينة المنور
+ ة
+LOCATION:المدينة المنورة، الدويخلة
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 558 م²\
+ nالموقع: المدينة المنورة، الدويخلة\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-05 09:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-07 18:30 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مكتب 
+ بصمة الاتقان للخدمات العقارية\nالمزاد: ب
+ صمة المدينة\nسعر الافتتاح: 446\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/591e85e2-d778-443c-a
+ 2d5-3c7dfb392888\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/591e85e2-d778-443c-a2d5-3c7dfb3
+ 92888
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 558 
+ م² – الدويخلة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6711c1b8-a7c4-4616-a986-bbfcc92c1ed0@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T184000
+SUMMARY:عمارة 987 م² – حي حرة جبل عير، المدينة 
+ المنورة
+LOCATION:المدينة المنورة، حي حرة جبل عير
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 987
+  م²\nالموقع: المدينة المنورة، حي حرة جبل ع
+ ير\nالمنطقة: المدينة المنورة\nالافتتاح: 202
+ 6-12-05 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-07 18:40 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤس
+ سة مكتب بصمة الاتقان للخدمات العقارية\nا
+ لمزاد: بصمة المدينة\nسعر الافتتاح: 2\,550\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/6711
+ c1b8-a7c4-4616-a986-bbfcc92c1ed0\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6711c1b8-a7c4-4616-a986-bbfcc92
+ c1ed0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 87 م² – حي حرة جبل عير، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6871ec40-1a2a-4a26-b681-616eafbb9eb3@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T182000
+SUMMARY:أرض تجارية 127 م² – حي الأصيفرين بمنطق
+ ة الخزرج، المدينة المنورة
+LOCATION:المدينة المنورة، حي الأصيفرين بمنطق
+ ة الخزرج
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 127 م²\nالموقع: المدينة المنورة، حي الأ
+ صيفرين بمنطقة الخزرج\nالمنطقة: المدينة ا
+ لمنورة\nالافتتاح: 2026-12-05 09:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-07 18:20 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: مؤسسة مكتب بصمة الاتقان ل
+ لخدمات العقارية\nالمزاد: بصمة المدينة\nسع
+ ر الافتتاح: 416\,000 ر.س\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/6871ec40-1a2a-4a26-b681-616eafbb9eb3\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6871ec40-1a2a-4a26-b681-616eafb
+ b9eb3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 127 م² – حي الأصيفرين بمنطقة الخزرج، 
+ المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6b739346-7fb7-4c56-ac93-479729a49aa3@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T175000
+SUMMARY:فيلا 542 م² – الشافية، المدينة المنور
+ ة
+LOCATION:المدينة المنورة، الشافية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 542 
+ م²\nالموقع: المدينة المنورة، الشافية\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2026-12-05 09:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-07 17:50 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مكتب
+  بصمة الاتقان للخدمات العقارية\nالمزاد: ب
+ صمة المدينة\nسعر الافتتاح: 499\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/6b739346-7fb7-4c56-a
+ c93-479729a49aa3\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6b739346-7fb7-4c56-ac93-479729a
+ 49aa3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 542
+  م² – الشافية، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-72e9cd0e-c1c2-4b36-9635-2549e670566e@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T162000
+SUMMARY:محل ومعرض 2\,894 م² – حي الشافية مخطط ال
+ بركة، المدينة المنورة
+LOCATION:المدينة المنورة، حي الشافية مخطط ال
+ بركة
+DESCRIPTION:نوع العقار: معرض\nالمساحة: 2\,894 م²\nا
+ لموقع: المدينة المنورة، حي الشافية مخطط 
+ البركة\nالمنطقة: المدينة المنورة\nالافتت
+ اح: 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 07 16:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بصمة الاتقان للخدمات العقار
+ ية\nالمزاد: بصمة المدينة\nسعر الافتتاح: 5\,7
+ 00\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/72e9cd0e-c1c2-4b36-9635-2549e670566e\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/72e9cd0e-c1c2-4b36-9635-2549e67
+ 0566e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 2\,894 م² – حي الشافية مخطط البركة، الم
+ دينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-85686f8a-a347-4ff0-882c-60d910c2560b@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T161000
+SUMMARY:أرض تجارية 2\,551 م² – حي الشافية مخطط ا
+ لبركة، المدينة المنورة
+LOCATION:المدينة المنورة، حي الشافية مخطط ال
+ بركة
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 2\,55
+ 1 م²\nالموقع: المدينة المنورة، حي الشافية 
+ مخطط البركة\nالمنطقة: المدينة المنورة\nال
+ افتتاح: 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 
+ 2026-12-07 16:10 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: مؤسسة مكتب بصمة الاتقان للخدمات ال
+ عقارية\nالمزاد: بصمة المدينة\nسعر الافتتا
+ ح: 4\,800\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/85686f8a-a347-4ff0-882c-60d910c2560b\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/85686f8a-a347-4ff0-882c-60d910c
+ 2560b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 2\,551 م² – حي الشافية مخطط البركة، ال
+ مدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-88ba0bdc-31d5-4dad-868c-0471ce9a0a1a@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T163000
+SUMMARY:محل ومعرض 2\,290 م² – حي الشافية مخطط ال
+ بركة، المدينة المنورة
+LOCATION:المدينة المنورة، حي الشافية مخطط ال
+ بركة
+DESCRIPTION:نوع العقار: معرض\nالمساحة: 2\,290 م²\nا
+ لموقع: المدينة المنورة، حي الشافية مخطط 
+ البركة\nالمنطقة: المدينة المنورة\nالافتت
+ اح: 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 07 16:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بصمة الاتقان للخدمات العقار
+ ية\nالمزاد: بصمة المدينة\nسعر الافتتاح: 4\,5
+ 00\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/88ba0bdc-31d5-4dad-868c-0471ce9a0a1a\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/88ba0bdc-31d5-4dad-868c-0471ce9
+ a0a1a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 2\,290 م² – حي الشافية مخطط البركة، الم
+ دينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9496851a-6e72-40d5-89c9-46f59b2e6563@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T170000
+SUMMARY:عمارة 660 م² – حي الأسكان، المدينة الم
+ نورة
+LOCATION:المدينة المنورة، حي الأسكان
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 660
+  م²\nالموقع: المدينة المنورة، حي الأسكان\n
+ المنطقة: المدينة المنورة\nالافتتاح: 2026-12-0
+ 5 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-07 17:00 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بصمة الاتقان للخدمات العقارية\nالمز
+ اد: بصمة المدينة\nسعر الافتتاح: 3\,850\,000 ر.س\
+ nصفحة المزاد: https://auctions.infath.gov.sa/auctions/9496851a-6
+ e72-40d5-89c9-46f59b2e6563\nمرصد المزادات: https://alwahhabi.c
+ om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9496851a-6e72-40d5-89c9-46f59b2
+ e6563
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 60 م² – حي الأسكان، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b1765535-51af-4552-a6a8-e374d7e96767@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T185000
+SUMMARY:عمارة 174 م² – حي بني ظفر منطقة العالي
+ ة، المدينة المنورة
+LOCATION:المدينة المنورة، حي بني ظفر منطقة ال
+ عالية
+DESCRIPTION:نوع العقار: عمارة\nالمساحة: 174 م²\nال
+ موقع: المدينة المنورة، حي بني ظفر منطقة ا
+ لعالية\nالمنطقة: المدينة المنورة\nالافتت
+ اح: 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 07 18:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بصمة الاتقان للخدمات العقار
+ ية\nالمزاد: بصمة المدينة\nسعر الافتتاح: 491\
+ ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /b1765535-51af-4552-a6a8-e374d7e96767\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b1765535-51af-4552-a6a8-e374d7e
+ 96767
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ 74 م² – حي بني ظفر منطقة العالية، المدينة 
+ المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T145000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b392ad5b-b6f7-4357-8b05-ea9a3d39d22f@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T180000
+SUMMARY:بيت 3\,240 م² – حي البريم ضواحي قرية الع
+ شيرة، المدينة المنورة
+LOCATION:المدينة المنورة، حي البريم ضواحي قر
+ ية العشيرة
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 3\,240 م
+ ²\nالموقع: المدينة المنورة، حي البريم ضوا
+ حي قرية العشيرة\nالمنطقة: المدينة المنور
+ ة\nالافتتاح: 2026-12-05 09:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-07 18:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مؤسسة مكتب بصمة الاتقان للخدما
+ ت العقارية\nالمزاد: بصمة المدينة\nسعر الا
+ فتتاح: 491\,000 ر.س\nصفحة المزاد: https://auctions.infath
+ .gov.sa/auctions/b392ad5b-b6f7-4357-8b05-ea9a3d39d22f\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b392ad5b-b6f7-4357-8b05-ea9a3d3
+ 9d22f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 3\,24
+ 0 م² – حي البريم ضواحي قرية العشيرة، المد
+ ينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b6128088-04d4-413c-982a-bf961a08f8ee@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T181000
+SUMMARY:عمارة 524 م² – الراية، المدينة المنور
+ ة
+LOCATION:المدينة المنورة، الراية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 524
+  م²\nالموقع: المدينة المنورة، الراية\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2026-12-05 09:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-07 18:10 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مكتب
+  بصمة الاتقان للخدمات العقارية\nالمزاد: ب
+ صمة المدينة\nسعر الافتتاح: 3\,100\,000 ر.س\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/b6128088-04d4-413
+ c-982a-bf961a08f8ee\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b6128088-04d4-413c-982a-bf961a0
+ 8f8ee
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 24 م² – الراية، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b9f8df87-418c-4cf0-b47a-8914f013175a@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T192000
+SUMMARY:عمارة 480 م² – حي شمال طريق المطار، ال
+ مدينة المنورة
+LOCATION:المدينة المنورة، حي شمال طريق المطا
+ ر
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 480 
+ م²\nالموقع: المدينة المنورة، حي شمال طريق
+  المطار\nالمنطقة: المدينة المنورة\nالافتت
+ اح: 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 07 19:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بصمة الاتقان للخدمات العقار
+ ية\nالمزاد: بصمة المدينة\nسعر الافتتاح: 1\,5
+ 50\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/b9f8df87-418c-4cf0-b47a-8914f013175a\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b9f8df87-418c-4cf0-b47a-8914f01
+ 3175a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 80 م² – حي شمال طريق المطار، المدينة المن
+ ورة
+TRIGGER;VALUE=DATE-TIME:20261207T152000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c6693039-c049-4278-b5ed-ce57314ee0a7@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T190000
+SUMMARY:عمارة 877 م² – حي شوران، المدينة المنو
+ رة
+LOCATION:المدينة المنورة، حي شوران
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 877 م²\nالموقع: المدينة المنورة، حي ش
+ وران\nالمنطقة: المدينة المنورة\nالافتتاح:
+  2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-07 19
+ :00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: م
+ ؤسسة مكتب بصمة الاتقان للخدمات العقارية\
+ nالمزاد: بصمة المدينة\nسعر الافتتاح: 2\,600\,0
+ 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/c
+ 6693039-c049-4278-b5ed-ce57314ee0a7\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c6693039-c049-4278-b5ed-ce57314
+ ee0a7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 8
+ 77 م² – حي شوران، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ca7a98e5-2da0-4aea-aa01-0951faaad61f@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T171000
+SUMMARY:استراحة 278 م² – حي القبلتين، المدينة 
+ المنورة
+LOCATION:المدينة المنورة، حي القبلتين
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 278 م²\n
+ الموقع: المدينة المنورة، حي القبلتين\nال
+ منطقة: المدينة المنورة\nالافتتاح: 2026-12-05 09
+ :00 (توقيت الرياض)\nالإغلاق: 2026-12-07 17:10 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مك
+ تب بصمة الاتقان للخدمات العقارية\nالمزاد
+ : بصمة المدينة\nسعر الافتتاح: 360\,000 ر.س\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/ca7a98e5-2da0-4ae
+ a-aa01-0951faaad61f\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ca7a98e5-2da0-4aea-aa01-0951faa
+ ad61f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 278 م² – حي القبلتين، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cb8bd5f8-e8b2-4c37-be0d-8e4139d7cab7@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T174000
+SUMMARY:بيت 1\,012 م² – الجماوات، المدينة المنو
+ رة
+LOCATION:المدينة المنورة، الجماوات
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 1\,012 م
+ ²\nالموقع: المدينة المنورة، الجماوات\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2026-12-05 09:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-07 17:40 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مكتب
+  بصمة الاتقان للخدمات العقارية\nالمزاد: ب
+ صمة المدينة\nسعر الافتتاح: 1\,650\,000 ر.س\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/cb8bd5f8-e8b2-4c3
+ 7-be0d-8e4139d7cab7\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cb8bd5f8-e8b2-4c37-be0d-8e4139d
+ 7cab7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 1\,01
+ 2 م² – الجماوات، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d4ff1198-43c6-41fb-866e-31f7aea9c1ad@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T165000
+SUMMARY:استراحة 625 م² – حي البيداء أبار علي، 
+ المدينة المنورة
+LOCATION:المدينة المنورة، حي البيداء أبار عل
+ ي
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 625 م²\n
+ الموقع: المدينة المنورة، حي البيداء أبار
+  علي\nالمنطقة: المدينة المنورة\nالافتتاح: 
+ 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-07 16:
+ 50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤ
+ سسة مكتب بصمة الاتقان للخدمات العقارية\n
+ المزاد: بصمة المدينة\nسعر الافتتاح: 855\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d4ff
+ 1198-43c6-41fb-866e-31f7aea9c1ad\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d4ff1198-43c6-41fb-866e-31f7aea
+ 9c1ad
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 625 م² – حي البيداء أبار علي، المدينة ال
+ منورة
+TRIGGER;VALUE=DATE-TIME:20261207T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fa67ed71-34df-4a6f-a435-d0dfe205c4d4@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T191000
+SUMMARY:عمارة 750 م² – حي العريض في حرة واقم، ا
+ لمدينة المنورة
+LOCATION:المدينة المنورة، حي العريض في حرة وا
+ قم
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 750
+  م²\nالموقع: المدينة المنورة، حي العريض ف
+ ي حرة واقم\nالمنطقة: المدينة المنورة\nالا
+ فتتاح: 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 20
+ 26-12-07 19:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: مؤسسة مكتب بصمة الاتقان للخدمات الع
+ قارية\nالمزاد: بصمة المدينة\nسعر الافتتاح
+ : 4\,700\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/fa67ed71-34df-4a6f-a435-d0dfe205c4d4\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fa67ed71-34df-4a6f-a435-d0dfe20
+ 5c4d4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 50 م² – حي العريض في حرة واقم، المدينة الم
+ نورة
+TRIGGER;VALUE=DATE-TIME:20261207T151000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fb095109-d40d-46ea-a9cb-e01934bfd2a7@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T173000
+SUMMARY:عمارة 127 م² – حي الراية بمنطقة الخندق
+ ، المدينة المنورة
+LOCATION:المدينة المنورة، حي الراية بمنطقة ا
+ لخندق
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 127
+  م²\nالموقع: المدينة المنورة، حي الراية ب
+ منطقة الخندق\nالمنطقة: المدينة المنورة\nا
+ لافتتاح: 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-07 17:30 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: مؤسسة مكتب بصمة الاتقان للخدمات ا
+ لعقارية\nالمزاد: بصمة المدينة\nسعر الافتت
+ اح: 333\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.s
+ a/auctions/fb095109-d40d-46ea-a9cb-e01934bfd2a7\nمرصد المزادات
+ : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
+  تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fb095109-d40d-46ea-a9cb-e01934b
+ fd2a7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ 27 م² – حي الراية بمنطقة الخندق، المدينة 
+ المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-65822@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T100000
+DTEND;TZID=Asia/Riyadh:20261209T201000
+SUMMARY:عمارة 750 م² – حي الملك فهد، المدينة ا
+ لمنورة
+LOCATION:المدينة المنورة، حي الملك فهد
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 750 م²\nالموقع: المدينة المنورة، حي ا
+ لملك فهد\nالمنطقة: المدينة المنورة\nالافت
+ تاح: 2026-12-05 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-09 20:10 (توقيت الرياض)\nالمنصة: مباشر\nالشرك
+ ة: الغانم للعقار والمزادات العلنية\nالمز
+ اد: مزاد طيبة\nسعر الافتتاح: 2\,000\,000 ر.س\nصف
+ حة المزاد: https://mobasher.sa/auctions/t-container-details/5606\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5606
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 50 م² – حي الملك فهد، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261209T161000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-65823@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T100000
+DTEND;TZID=Asia/Riyadh:20261209T201000
+SUMMARY:بيت 178 م² – حي الأصيفرين، المدينة الم
+ نورة
+LOCATION:المدينة المنورة، حي الأصيفرين
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 178 م²\
+ nالموقع: المدينة المنورة، حي الأصيفرين\nا
+ لمنطقة: المدينة المنورة\nالافتتاح: 2026-12-05 
+ 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-09 20:10 (توق
+ يت الرياض)\nالمنصة: مباشر\nالشركة: الغانم 
+ للعقار والمزادات العلنية\nالمزاد: مزاد ط
+ يبة\nسعر الافتتاح: 300\,000 ر.س\nصفحة المزاد: ht
+ tps://mobasher.sa/auctions/t-container-details/5606\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5606
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 178 
+ م² – حي الأصيفرين، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261209T161000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-65824@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T100000
+DTEND;TZID=Asia/Riyadh:20261209T202000
+SUMMARY:أرض سكنية 375 م² – حي المطار، المدينة 
+ المنورة
+LOCATION:المدينة المنورة، حي المطار
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 375 م
+ ²\nالموقع: المدينة المنورة، حي المطار\nال
+ منطقة: المدينة المنورة\nالافتتاح: 2026-12-05 10
+ :00 (توقيت الرياض)\nالإغلاق: 2026-12-09 20:20 (توقي
+ ت الرياض)\nالمنصة: مباشر\nالشركة: الغانم ل
+ لعقار والمزادات العلنية\nالمزاد: مزاد طي
+ بة\nسعر الافتتاح: 300\,000 ر.س\nصفحة المزاد: http
+ s://mobasher.sa/auctions/t-container-details/5606\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5606
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 375 م² – حي المطار، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261209T162000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zayid-FF534065-0FBC-4736-0D71-08DF4643E931@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261209T140000
+DTEND;TZID=Asia/Riyadh:20261216T160000
+SUMMARY:أخرى 9\,234 م² – المدينة الصناعية، المد
+ ينة المنورة
+LOCATION:المدينة المنورة، المدينة الصناعية
+DESCRIPTION:نوع العقار: مصنع\nالمساحة: 9\,234 م²\nا
+ لموقع: المدينة المنورة، المدينة الصناعي
+ ة\nالمنطقة: المدينة المنورة\nالافتتاح: 2026-
+ 12-09 14:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 16:00 (
+ توقيت الرياض)\nالمنصة: زائد\nالشركة: شركة 
+ بصمه لاداره العقارات\nالمزاد: منشأة صناع
+ ية بالمدينة بالصناعية بالمدينة المنورة\n
+ سعر الافتتاح: 1\,200\,000 ر.س\nصفحة المزاد: https:/
+ /zayid.sa/Auct/kcKU0\nمرصد المزادات: https://alwahhabi.com/maz
+ adat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://zayid.sa/Auct/kcKU0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 9\,
+ 234 م² – المدينة الصناعية، المدينة المنور
+ ة
+TRIGGER;VALUE=DATE-TIME:20261216T120000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

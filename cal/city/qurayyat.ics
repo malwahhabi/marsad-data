@@ -1,0 +1,325 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات القريات - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في القريات.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-1a0fa8f1-b4ff-4d6e-af87-35513a3b2b2c@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T110000
+DTEND;TZID=Asia/Riyadh:20261203T174000
+SUMMARY:أرض زراعية ومزارع 130\,000 م² – القريات
+LOCATION:القريات
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 130\,
+ 000 م²\nالموقع: القريات\nالمنطقة: الجوف\nالا
+ فتتاح: 2026-12-01 11:00 (توقيت الرياض)\nالإغلاق: 20
+ 26-12-03 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: VioNest Establishment\nالمزاد: مزاد فرص الجوف\n
+ سعر الافتتاح: 454\,000 ر.س\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/1a0fa8f1-b4ff-4d6e-af87-35513a3b2b2c\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/1a0fa8f1-b4ff-4d6e-af87-35513a3
+ b2b2c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 130\,000 م² – القريات
+TRIGGER;VALUE=DATE-TIME:20261203T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1d74f23d-ee8d-4bc6-9341-2f0e1930aaee@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T110000
+DTEND;TZID=Asia/Riyadh:20261203T171000
+SUMMARY:أرض زراعية ومزارع 715\,220 م² – الفيصلية
+ ، القريات
+LOCATION:القريات، الفيصلية
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 715\,
+ 220 م²\nالموقع: القريات، الفيصلية\nالمنطقة:
+  الجوف\nالافتتاح: 2026-12-01 11:00 (توقيت الرياض)\
+ nالإغلاق: 2026-12-03 17:10 (توقيت الرياض)\nالمنصة:
+  إنفاذ\nالشركة: VioNest Establishment\nالمزاد: مزاد 
+ فرص الجوف\nسعر الافتتاح: 945\,000 ر.س\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/1d74f23d-ee8d-4bc6-9341-
+ 2f0e1930aaee\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1d74f23d-ee8d-4bc6-9341-2f0e193
+ 0aaee
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 715\,220 م² – الفيصلية، القريات
+TRIGGER;VALUE=DATE-TIME:20261203T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-42501fcc-7299-4634-9802-4e9fbd75c449@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T110000
+DTEND;TZID=Asia/Riyadh:20261203T163000
+SUMMARY:فيلا 660 م² – الامير عبدالاله بن عبدال
+ عزيز، القريات
+LOCATION:القريات، الامير عبدالاله بن عبدالعز
+ يز
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 660 
+ م²\nالموقع: القريات، الامير عبدالاله بن ع
+ بدالعزيز\nالمنطقة: الجوف\nالافتتاح: 2026-12-01
+  11:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 16:30 (توق
+ يت الرياض)\nالمنصة: إنفاذ\nالشركة: VioNest Establ
+ ishment\nالمزاد: مزاد فرص الجوف\nسعر الافتتاح
+ : 443\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/au
+ ctions/42501fcc-7299-4634-9802-4e9fbd75c449\nمرصد المزادات: ht
+ tps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/42501fcc-7299-4634-9802-4e9fbd7
+ 5c449
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 660
+  م² – الامير عبدالاله بن عبدالعزيز، القر
+ يات
+TRIGGER;VALUE=DATE-TIME:20261203T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-45ba7000-1c01-4e73-b97d-911653db9245@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T110000
+DTEND;TZID=Asia/Riyadh:20261203T165000
+SUMMARY:عمارة 400 م² – العزيزية، القريات
+LOCATION:القريات، العزيزية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 400
+  م²\nالموقع: القريات، العزيزية\nالمنطقة: ا
+ لجوف\nالافتتاح: 2026-12-01 11:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-03 16:50 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: VioNest Establishment\nالمزاد: مزاد فر
+ ص الجوف\nسعر الافتتاح: 299\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/45ba7000-1c01-4e73-b97d-9116
+ 53db9245\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/45ba7000-1c01-4e73-b97d-911653d
+ b9245
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 00 م² – العزيزية، القريات
+TRIGGER;VALUE=DATE-TIME:20261203T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-92c47d93-691e-4e28-b286-aae56ba12487@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T110000
+DTEND;TZID=Asia/Riyadh:20261203T170000
+SUMMARY:فيلا 320 م² – حصيدة، القريات
+LOCATION:القريات، حصيدة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 320 
+ م²\nالموقع: القريات، حصيدة\nالمنطقة: الجو
+ ف\nالافتتاح: 2026-12-01 11:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-03 17:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: VioNest Establishment\nالمزاد: مزاد فرص ا
+ لجوف\nسعر الافتتاح: 147\,500 ر.س\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/92c47d93-691e-4e28-b286-aae56ba124
+ 87\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/92c47d93-691e-4e28-b286-aae56ba
+ 12487
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 320
+  م² – حصيدة، القريات
+TRIGGER;VALUE=DATE-TIME:20261203T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a4f96fb9-bc30-4f13-be13-6341db021cfa@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T110000
+DTEND;TZID=Asia/Riyadh:20261203T164000
+SUMMARY:بيت 1\,183 م² – حي السكنية الجديد، القر
+ يات
+LOCATION:القريات، حي السكنية الجديد
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 1\,183 م
+ ²\nالموقع: القريات، حي السكنية الجديد\nال
+ منطقة: الجوف\nالافتتاح: 2026-12-01 11:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-03 16:40 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: VioNest Establishment\nالمزا
+ د: مزاد فرص الجوف\nسعر الافتتاح: 383\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/a4f96fb9-bc
+ 30-4f13-be13-6341db021cfa\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a4f96fb9-bc30-4f13-be13-6341db0
+ 21cfa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 1\,18
+ 3 م² – حي السكنية الجديد، القريات
+TRIGGER;VALUE=DATE-TIME:20261203T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3ca4e12c-fcd2-4cb9-9f4b-b72235db99ec@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T162000
+SUMMARY:فيلا 500 م² – حي الواحه، القريات
+LOCATION:القريات، حي الواحه
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 500 
+ م²\nالموقع: القريات، حي الواحه\nالمنطقة: ا
+ لجوف\nالافتتاح: 2026-12-12 09:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-15 16:20 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مؤسسة ابراهيم عبدالله براه
+ يم القرعاوي العقارية\nالمزاد: رواسي الجو
+ ف\nسعر الافتتاح: 408\,000 ر.س\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/3ca4e12c-fcd2-4cb9-9f4b-b72235db99ec\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/3ca4e12c-fcd2-4cb9-9f4b-b72235d
+ b99ec
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 500
+  م² – حي الواحه، القريات
+TRIGGER;VALUE=DATE-TIME:20261215T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7d76664e-baf2-43eb-8adb-d502e6bf097f@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T160000
+SUMMARY:فيلا 370 م² – السكنية القديمة الشرقية
+ ، القريات
+LOCATION:القريات، السكنية القديمة الشرقية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 370 
+ م²\nالموقع: القريات، السكنية القديمة الش
+ رقية\nالمنطقة: الجوف\nالافتتاح: 2026-12-12 09:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-15 16:00 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة ابراه
+ يم عبدالله براهيم القرعاوي العقارية\nالم
+ زاد: رواسي الجوف\nسعر الافتتاح: 154\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/7d76664e-baf2
+ -43eb-8adb-d502e6bf097f\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7d76664e-baf2-43eb-8adb-d502e6b
+ f097f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 370
+  م² – السكنية القديمة الشرقية، القريات
+TRIGGER;VALUE=DATE-TIME:20261215T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-bee257d2-c28a-4ef4-9fbb-28e812f36fce@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T165000
+SUMMARY:فيلا 660 م² – الامير عبدالاله بن عبدال
+ عزيز، القريات
+LOCATION:القريات، الامير عبدالاله بن عبدالعز
+ يز
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 660 
+ م²\nالموقع: القريات، الامير عبدالاله بن ع
+ بدالعزيز\nالمنطقة: الجوف\nالافتتاح: 2026-12-12
+  09:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 16:50 (توق
+ يت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة ا
+ براهيم عبدالله براهيم القرعاوي العقارية
+ \nالمزاد: رواسي الجوف\nسعر الافتتاح: 384\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/bee2
+ 57d2-c28a-4ef4-9fbb-28e812f36fce\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/bee257d2-c28a-4ef4-9fbb-28e812f
+ 36fce
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 660
+  م² – الامير عبدالاله بن عبدالعزيز، القر
+ يات
+TRIGGER;VALUE=DATE-TIME:20261215T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-bf5dcaba-4bb0-4842-ac0d-b63e30a8bad1@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T170000
+SUMMARY:فيلا 617 م² – حي العيساوية بالجوف، الق
+ ريات
+LOCATION:القريات، حي العيساوية بالجوف
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 617 
+ م²\nالموقع: القريات، حي العيساوية بالجوف\
+ nالمنطقة: الجوف\nالافتتاح: 2026-12-12 09:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-15 17:00 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: مؤسسة ابراهيم ع
+ بدالله براهيم القرعاوي العقارية\nالمزاد:
+  رواسي الجوف\nسعر الافتتاح: 225\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/bf5dcaba-4bb0-4842-a
+ c0d-b63e30a8bad1\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/bf5dcaba-4bb0-4842-ac0d-b63e30a
+ 8bad1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 617
+  م² – حي العيساوية بالجوف، القريات
+TRIGGER;VALUE=DATE-TIME:20261215T130000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

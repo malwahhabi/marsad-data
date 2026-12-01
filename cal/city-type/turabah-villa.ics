@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فيلا في تربة - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ت
+ ربة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-e5501fdb-6213-4a30-a6d6-c7d67c34eb11@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261203T100000
+DTEND;TZID=Asia/Riyadh:20261206T173000
+SUMMARY:فيلا 551 م² – حي العلاوة الغربية، تربة
+LOCATION:تربة، حي العلاوة الغربية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 551 
+ م²\nالموقع: تربة، حي العلاوة الغربية\nالم
+ نطقة: مكة المكرمة\nالافتتاح: 2026-12-03 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-06 17:30 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالشركة: شركة عقاراتي 
+ للعقارات شركة شخص واحد\nالمزاد: شعاع الطا
+ ئف\nسعر الافتتاح: 188\,000 ر.س\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/e5501fdb-6213-4a30-a6d6-c7d67c34eb11\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/e5501fdb-6213-4a30-a6d6-c7d67c3
+ 4eb11
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 551
+  م² – حي العلاوة الغربية، تربة
+TRIGGER;VALUE=DATE-TIME:20261206T133000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

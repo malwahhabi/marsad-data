@@ -1,0 +1,604 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات عمارة في الرياض - محمد الوه
+ ابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ الرياض.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-08abddfd-fe28-4d7f-86a6-bb84be0e649c@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261126T100000
+DTEND;TZID=Asia/Riyadh:20261203T182000
+SUMMARY:عمارة 2\,112 م² – قرطبة، الرياض
+LOCATION:الرياض، قرطبة
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 2\,112 م²\nالموقع: الرياض، قرطبة\nالمنط
+ قة: الرياض\nالافتتاح: 2026-11-26 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-03 18:20 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: شركة عيان العقارية ش
+ خص واحد قابضة\nالمزاد: مستقبل الرياض\nسعر 
+ الافتتاح: 18\,000\,000 ر.س\nصفحة المزاد: https://aucti
+ ons.infath.gov.sa/auctions/08abddfd-fe28-4d7f-86a6-bb84be0e649c\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/08abddfd-fe28-4d7f-86a6-bb84be0
+ e649c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ \,112 م² – قرطبة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261203T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-13fd2006-4187-49ef-b758-5cf697326ad6@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261126T100000
+DTEND;TZID=Asia/Riyadh:20261203T172000
+SUMMARY:عمارة 600 م² – الروابي، الرياض
+LOCATION:الرياض، الروابي
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 600 م²\nالموقع: الرياض، الروابي\nالمن
+ طقة: الرياض\nالافتتاح: 2026-11-26 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-03 17:20 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: شركة عيان العقارية 
+ شخص واحد قابضة\nالمزاد: مستقبل الرياض\nسع
+ ر الافتتاح: 3\,700\,000 ر.س\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/13fd2006-4187-49ef-b758-5cf697326ad6\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/13fd2006-4187-49ef-b758-5cf6973
+ 26ad6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 00 م² – الروابي، الرياض
+TRIGGER;VALUE=DATE-TIME:20261203T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3cae61ec-ab1e-4fab-af67-9b38a97aaf8a@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261129T100000
+DTEND;TZID=Asia/Riyadh:20261201T193000
+SUMMARY:عمارة 113 م² – الوزارات، الرياض
+LOCATION:الرياض، الوزارات
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 113
+  م²\nالموقع: الرياض، الوزارات\nالمنطقة: ال
+ رياض\nالافتتاح: 2026-11-29 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-01 19:30 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة اليمني والماجد العقار
+ ية\nالمزاد: مزاد نجد\nسعر الافتتاح: 770\,000 ر.
+ س\nعدد المزايدات: 1\nعدد المزايدين: 4\nأعلى 
+ مزايدة: 775\,000 ر.س\nصفحة المزاد: https://auctions.infa
+ th.gov.sa/auctions/3cae61ec-ab1e-4fab-af67-9b38a97aaf8a\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3cae61ec-ab1e-4fab-af67-9b38a97
+ aaf8a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ 13 م² – الوزارات، الرياض
+TRIGGER;VALUE=DATE-TIME:20261201T153000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8654bd19-0564-4fec-b148-7f5bedb77ccd@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261129T100000
+DTEND;TZID=Asia/Riyadh:20261201T194000
+SUMMARY:عمارة 113 م² – الوزارات، الرياض
+LOCATION:الرياض، الوزارات
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 113
+  م²\nالموقع: الرياض، الوزارات\nالمنطقة: ال
+ رياض\nالافتتاح: 2026-11-29 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-01 19:40 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة اليمني والماجد العقار
+ ية\nالمزاد: مزاد نجد\nسعر الافتتاح: 760\,000 ر.
+ س\nعدد المزايدات: 2\nعدد المزايدين: 5\nأعلى 
+ مزايدة: 765\,000 ر.س\nصفحة المزاد: https://auctions.infa
+ th.gov.sa/auctions/8654bd19-0564-4fec-b148-7f5bedb77ccd\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8654bd19-0564-4fec-b148-7f5bedb
+ 77ccd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ 13 م² – الوزارات، الرياض
+TRIGGER;VALUE=DATE-TIME:20261201T154000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d7c8eaa2-d714-4779-aed2-40a1f0322230@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261129T100000
+DTEND;TZID=Asia/Riyadh:20261201T195000
+SUMMARY:عمارة 625 م² – الملز، الرياض
+LOCATION:الرياض، الملز
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 625
+  م²\nالموقع: الرياض، الملز\nالمنطقة: الريا
+ ض\nالافتتاح: 2026-11-29 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-01 19:50 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة اليمني والماجد العقارية\n
+ المزاد: مزاد نجد\nسعر الافتتاح: 2\,500\,000 ر.س\
+ nعدد المزايدات: 1\nعدد المزايدين: 2\nأعلى مز
+ ايدة: 2\,500\,000 ر.س\nصفحة المزاد: https://auctions.infat
+ h.gov.sa/auctions/d7c8eaa2-d714-4779-aed2-40a1f0322230\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d7c8eaa2-d714-4779-aed2-40a1f03
+ 22230
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 25 م² – الملز، الرياض
+TRIGGER;VALUE=DATE-TIME:20261201T155000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e2cdf943-e25e-4394-9064-cef91e7ea0a0@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261129T100000
+DTEND;TZID=Asia/Riyadh:20261201T200000
+SUMMARY:عمارة 120 م² – الوزارات، الرياض
+LOCATION:الرياض، الوزارات
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 120
+  م²\nالموقع: الرياض، الوزارات\nالمنطقة: ال
+ رياض\nالافتتاح: 2026-11-29 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-01 20:00 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة اليمني والماجد العقار
+ ية\nالمزاد: مزاد نجد\nسعر الافتتاح: 725\,000 ر.
+ س\nعدد المزايدات: 3\nعدد المزايدين: 5\nأعلى 
+ مزايدة: 735\,000 ر.س\nصفحة المزاد: https://auctions.infa
+ th.gov.sa/auctions/e2cdf943-e25e-4394-9064-cef91e7ea0a0\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e2cdf943-e25e-4394-9064-cef91e7
+ ea0a0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ 20 م² – الوزارات، الرياض
+TRIGGER;VALUE=DATE-TIME:20261201T160000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b964ab4e-5ae4-4461-8f62-851b55d3a1c8@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T080000
+DTEND;TZID=Asia/Riyadh:20261202T160000
+SUMMARY:عمارة 615 م² – حي الورود، الرياض
+LOCATION:الرياض، حي الورود
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 615 م²\
+ nالموقع: الرياض، حي الورود\nالمنطقة: الري
+ اض\nالافتتاح: 2026-11-30 08:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-02 16:00 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة قيم العقارية\nالمزاد: مكي
+ ن\nسعر الافتتاح: 3\,300\,000 ر.س\nصفحة المزاد: htt
+ ps://auctions.infath.gov.sa/auctions/b964ab4e-5ae4-4461-8f62-851b55d3a1c8\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b964ab4e-5ae4-4461-8f62-851b55d
+ 3a1c8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 15 م² – حي الورود، الرياض
+TRIGGER;VALUE=DATE-TIME:20261202T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wasalt-5967919@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T163000
+SUMMARY:عمارة 3\,328 م² – حي المرسلات، الرياض
+LOCATION:الرياض، حي المرسلات
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 3\,328 م²\nالموقع: الرياض، حي المرسلات\
+ nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-03 16:30 (توقيت الرياض)\nالمنصة: وصلت\n
+ الشركة: دار القياس للمزادات\nالمزاد: مزاد
+  نوادر الرياض\nسعر الافتتاح: 18\,500\,000 ر.س\nص
+ فحة المزاد: https://auction.wasalt.sa/auction-group/1158\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auction.wasalt.sa/auction-group/1158
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ \,328 م² – حي المرسلات، الرياض
+TRIGGER;VALUE=DATE-TIME:20261203T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-00b7b700-62d6-47de-9300-5ec680ed58f5@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T104500
+DTEND;TZID=Asia/Riyadh:20261203T144500
+SUMMARY:عمارة 1\,015 م² – حي السعادة، الرياض
+LOCATION:الرياض، حي السعادة
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 1\,015 م²\nالموقع: الرياض، حي السعادة\n
+ المنطقة: الرياض\nالافتتاح: 2026-12-01 10:45 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-03 14:45 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: شركة تساند العق
+ ارية شركة شخص واحد\nالمزاد: رؤى الرياض\nسع
+ ر الافتتاح: 3\,350\,000 ر.س\nعدد المزايدات: 1\nعد
+ د المزايدين: 2\nأعلى مزايدة: 3\,350\,000 ر.س\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/00b7b700-62d6-47d
+ e-9300-5ec680ed58f5\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/00b7b700-62d6-47de-9300-5ec680e
+ d58f5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,015 م² – حي السعادة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261203T104500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-53f2436b-c501-43bc-885e-7dfaddbfb8af@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T104500
+DTEND;TZID=Asia/Riyadh:20261203T140000
+SUMMARY:عمارة 1\,225 م² – حي النسيم الغربي، الر
+ ياض
+LOCATION:الرياض، حي النسيم الغربي
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 1\,225 م²\nالموقع: الرياض، حي النسيم ال
+ غربي\nالمنطقة: الرياض\nالافتتاح: 2026-12-01 10:45
+  (توقيت الرياض)\nالإغلاق: 2026-12-03 14:00 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: شركة تساند
+  العقارية شركة شخص واحد\nالمزاد: رؤى الري
+ اض\nسعر الافتتاح: 3\,850\,000 ر.س\nصفحة المزاد: h
+ ttps://auctions.infath.gov.sa/auctions/53f2436b-c501-43bc-885e-7dfaddbfb8a
+ f\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/53f2436b-c501-43bc-885e-7dfaddb
+ fb8af
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,225 م² – حي النسيم الغربي، الرياض
+TRIGGER;VALUE=DATE-TIME:20261203T100000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-59c6bf8e-4bc3-47f7-b20c-cdfa30b1a0b2@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261203T080000
+DTEND;TZID=Asia/Riyadh:20261207T200000
+SUMMARY:عمارة 1\,650 م² – حي بدر، الرياض
+LOCATION:الرياض، حي بدر
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 1\,650 م²\nالموقع: الرياض، حي بدر\nالمن
+ طقة: الرياض\nالافتتاح: 2026-12-03 08:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-07 20:00 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: مؤسسة فوارس المدن ا
+ لعقارية\nالمزاد: ثروة الرياض\nسعر الافتتا
+ ح: 5\,000\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/59c6bf8e-4bc3-47f7-b20c-cdfa30b1a0b2\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/59c6bf8e-4bc3-47f7-b20c-cdfa30b
+ 1a0b2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,650 م² – حي بدر، الرياض
+TRIGGER;VALUE=DATE-TIME:20261207T160000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1d974b06-5b56-4e9c-bc8c-58ed0769b878@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261203T130000
+DTEND;TZID=Asia/Riyadh:20261207T160000
+SUMMARY:عمارة 314 م² – الجرادية، الرياض
+LOCATION:الرياض، الجرادية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 314
+  م²\nالموقع: الرياض، الجرادية\nالمنطقة: ال
+ رياض\nالافتتاح: 2026-12-03 13:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-07 16:00 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: وكالة شرق أبها للمزادات\nال
+ مزاد: بشأئر الرياض\nسعر الافتتاح: 725\,000 ر.س
+ \nعدد المزايدين: 3\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/1d974b06-5b56-4e9c-bc8c-58ed0769b878\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1d974b06-5b56-4e9c-bc8c-58ed076
+ 9b878
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 14 م² – الجرادية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261207T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cfc7967e-6ddb-4ffd-854e-449758d46e7e@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261203T130000
+DTEND;TZID=Asia/Riyadh:20261207T161000
+SUMMARY:عمارة 460 م² – ثليم، الرياض
+LOCATION:الرياض، ثليم
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 460 م²\nالموقع: الرياض، ثليم\nالمنطقة:
+  الرياض\nالافتتاح: 2026-12-03 13:00 (توقيت الرياض
+ )\nالإغلاق: 2026-12-07 16:10 (توقيت الرياض)\nالمنص
+ ة: إنفاذ\nالشركة: وكالة شرق أبها للمزادات\
+ nالمزاد: بشأئر الرياض\nسعر الافتتاح: 3\,250\,0
+ 00 ر.س\nعدد المزايدين: 2\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/cfc7967e-6ddb-4ffd-854e-449758d46e7e\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/cfc7967e-6ddb-4ffd-854e-449758d
+ 46e7e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 60 م² – ثليم، الرياض
+TRIGGER;VALUE=DATE-TIME:20261207T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48013@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T163000
+SUMMARY:عمارة 2\,284 م² – حي بدر، الرياض
+LOCATION:الرياض، حي بدر
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 2\,284 م²\nالموقع: الرياض، حي بدر\nالاف
+ تتاح: 2026-12-12 09:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-15 16:30 (توقيت الرياض)\nالمنصة: السعودية ل
+ لمزادات\nالشركة: شركة صروح العقارية\nالمز
+ اد: مزاد صروح الثالث عشر\nسعر الافتتاح: 7\,9
+ 00\,000 ر.س\nصفحة المزاد: https://auctions.com.sa/auction_live
+ /33564\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.com.sa/auction_live/33564
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ \,284 م² – حي بدر، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66619@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T120000
+DTEND;TZID=Asia/Riyadh:20261214T160000
+SUMMARY:عمارة 1\,000 م² – حي الوادي، الرياض
+LOCATION:الرياض، حي الوادي
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 1
+ \,000 م²\nالموقع: الرياض، حي الوادي\nالمنطقة
+ : الرياض\nالافتتاح: 2026-12-12 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-14 16:00 (توقيت الرياض)\nالمن
+ صة: مباشر\nالشركة: سماية العقارية\nالمزاد:
+  مزاد عوائد العاصمة «الأول»\nسعر الافتتا
+ ح: 12\,350\,000 ر.س\nصفحة المزاد: https://mobasher.sa/auction
+ s/t-container-details/5673\nمرصد المزادات: https://alwahhabi.c
+ om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5673
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,000 م² – حي الوادي، الرياض
+TRIGGER;VALUE=DATE-TIME:20261214T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66620@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T120000
+DTEND;TZID=Asia/Riyadh:20261214T161500
+SUMMARY:عمارة 910 م² – حي الفلاح، الرياض
+LOCATION:الرياض، حي الفلاح
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 9
+ 10 م²\nالموقع: الرياض، حي الفلاح\nالمنطقة: 
+ الرياض\nالافتتاح: 2026-12-12 12:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-14 16:15 (توقيت الرياض)\nالمنصة
+ : مباشر\nالشركة: سماية العقارية\nالمزاد: م
+ زاد عوائد العاصمة «الأول»\nسعر الافتتاح: 
+ 12\,300\,000 ر.س\nصفحة المزاد: https://mobasher.sa/auctions/t-
+ container-details/5673\nمرصد المزادات: https://alwahhabi.com/m
+ azadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5673
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 10 م² – حي الفلاح، الرياض
+TRIGGER;VALUE=DATE-TIME:20261214T121500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66621@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T120000
+DTEND;TZID=Asia/Riyadh:20261214T163000
+SUMMARY:عمارة 900 م² – حي اليرموك، الرياض
+LOCATION:الرياض، حي اليرموك
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 9
+ 00 م²\nالموقع: الرياض، حي اليرموك\nالمنطقة:
+  الرياض\nالافتتاح: 2026-12-12 12:00 (توقيت الرياض
+ )\nالإغلاق: 2026-12-14 16:30 (توقيت الرياض)\nالمنص
+ ة: مباشر\nالشركة: سماية العقارية\nالمزاد: 
+ مزاد عوائد العاصمة «الأول»\nسعر الافتتاح
+ : 8\,000\,000 ر.س\nصفحة المزاد: https://mobasher.sa/auctions/t
+ -container-details/5673\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5673
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 00 م² – حي اليرموك، الرياض
+TRIGGER;VALUE=DATE-TIME:20261214T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66623@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T120000
+DTEND;TZID=Asia/Riyadh:20261214T170000
+SUMMARY:عمارة 1\,050 م² – حي اليرموك، الرياض
+LOCATION:الرياض، حي اليرموك
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 1
+ \,050 م²\nالموقع: الرياض، حي اليرموك\nالمنطق
+ ة: الرياض\nالافتتاح: 2026-12-12 12:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-14 17:00 (توقيت الرياض)\nالم
+ نصة: مباشر\nالشركة: سماية العقارية\nالمزا
+ د: مزاد عوائد العاصمة «الأول»\nسعر الافتت
+ اح: 9\,600\,000 ر.س\nصفحة المزاد: https://mobasher.sa/auctio
+ ns/t-container-details/5673\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5673
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,050 م² – حي اليرموك، الرياض
+TRIGGER;VALUE=DATE-TIME:20261214T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66624@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T120000
+DTEND;TZID=Asia/Riyadh:20261214T171500
+SUMMARY:عمارة 1\,050 م² – حي اليرموك، الرياض
+LOCATION:الرياض، حي اليرموك
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 1
+ \,050 م²\nالموقع: الرياض، حي اليرموك\nالمنطق
+ ة: الرياض\nالافتتاح: 2026-12-12 12:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-14 17:15 (توقيت الرياض)\nالم
+ نصة: مباشر\nالشركة: سماية العقارية\nالمزا
+ د: مزاد عوائد العاصمة «الأول»\nسعر الافتت
+ اح: 9\,400\,000 ر.س\nصفحة المزاد: https://mobasher.sa/auctio
+ ns/t-container-details/5673\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5673
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,050 م² – حي اليرموك، الرياض
+TRIGGER;VALUE=DATE-TIME:20261214T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66625@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T120000
+DTEND;TZID=Asia/Riyadh:20261214T173000
+SUMMARY:عمارة 1\,900 م² – حي الوادي، الرياض
+LOCATION:الرياض، حي الوادي
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 1
+ \,900 م²\nالموقع: الرياض، حي الوادي\nالمنطقة
+ : الرياض\nالافتتاح: 2026-12-12 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-14 17:30 (توقيت الرياض)\nالمن
+ صة: مباشر\nالشركة: سماية العقارية\nالمزاد:
+  مزاد عوائد العاصمة «الأول»\nسعر الافتتا
+ ح: 30\,000\,000 ر.س\nصفحة المزاد: https://mobasher.sa/auction
+ s/t-container-details/5673\nمرصد المزادات: https://alwahhabi.c
+ om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5673
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,900 م² – حي الوادي، الرياض
+TRIGGER;VALUE=DATE-TIME:20261214T133000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

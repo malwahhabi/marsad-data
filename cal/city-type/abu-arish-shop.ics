@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات محل ومعرض في أبو عريش - محمد
+  الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
+  في أبو عريش.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-f0ef4ce3-698a-41d2-88f7-c1e21cd98402@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261129T100000
+DTEND;TZID=Asia/Riyadh:20261203T184000
+SUMMARY:محل ومعرض 6\,443 م² – حي النزهة، أبو عري
+ ش
+LOCATION:أبو عريش، حي النزهة
+DESCRIPTION:نوع العقار: معرض\nالمساحة: 6\,443 م²\nا
+ لموقع: أبو عريش، حي النزهة\nالمنطقة: جيزا
+ ن\nالافتتاح: 2026-11-29 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-03 18:40 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة روى التنمية العقارية\nالم
+ زاد: ربى جازان\nسعر الافتتاح: 8\,650\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/f0ef4ce3-698a
+ -41d2-88f7-c1e21cd98402\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f0ef4ce3-698a-41d2-88f7-c1e21cd
+ 98402
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 6\,443 م² – حي النزهة، أبو عريش
+TRIGGER;VALUE=DATE-TIME:20261203T144000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

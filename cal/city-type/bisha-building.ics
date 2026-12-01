@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات عمارة في بيشة - محمد الوهاب
+ ي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ بيشة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-55817621-fbf0-41dd-a8ee-dbbcd93f74a7@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261214T165000
+SUMMARY:عمارة – حي الحزامي، بيشة
+LOCATION:بيشة، حي الحزامي
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: بي
+ شة، حي الحزامي\nالافتتاح: 2026-12-12 10:00 (توقيت
+  الرياض)\nالإغلاق: 2026-12-14 16:50 (توقيت الرياض)
+ \nالمنصة: إنفاذ\nالمزاد: ربيع عسير\nسعر الا
+ فتتاح: 770\,000 ر.س\nصفحة المزاد: https://auctions.infath
+ .gov.sa/auctions/55817621-fbf0-41dd-a8ee-dbbcd93f74a7\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/55817621-fbf0-41dd-a8ee-dbbcd93
+ f74a7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – حي الحزامي، بيشة
+TRIGGER;VALUE=DATE-TIME:20261214T125000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

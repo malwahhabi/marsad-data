@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فيلا في الحجرة - محمد الوها
+ بي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لحجرة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-0d5080d3-3928-44e5-9557-319b261e7db7@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T130000
+DTEND;TZID=Asia/Riyadh:20261202T181500
+SUMMARY:فيلا 625 م² – حي جذامة، الحجرة
+LOCATION:الحجرة، حي جذامة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 625 
+ م²\nالموقع: الحجرة، حي جذامة\nالمنطقة: الب
+ احة\nالافتتاح: 2026-11-30 13:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-02 18:15 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة عقار ون للعقار\nالمزاد: 
+ قمم الباحة\nسعر الافتتاح: 453\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/0d5080d3-3928-44e5-955
+ 7-319b261e7db7\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0d5080d3-3928-44e5-9557-319b261
+ e7db7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 625
+  م² – حي جذامة، الحجرة
+TRIGGER;VALUE=DATE-TIME:20261202T141500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,222 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فيلا في الخبر - محمد الوهاب
+ ي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لخبر.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:saudiauctions-46578@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T164500
+SUMMARY:فيلا 360 م² – حي البحيرة (العزيزية )، ا
+ لخبر
+LOCATION:الخبر، حي البحيرة (العزيزية )
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 360 
+ م²\nالموقع: الخبر، حي البحيرة (العزيزية )\n
+ المنطقة: الخبر\nالافتتاح: 2026-12-01 10:00 (توقيت
+  الرياض)\nالإغلاق: 2026-12-03 16:45 (توقيت الرياض)
+ \nالمنصة: السعودية للمزادات\nالشركة: شركة 
+ سما الشرقية\nالمزاد: فلل الخزامي\nسعر الا
+ فتتاح: 1\,000\,000 ر.س\nصفحة المزاد: https://auctions.com
+ .sa/auction_live/33477\nمرصد المزادات: https://alwahhabi.com/m
+ azadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33477
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 360
+  م² – حي البحيرة (العزيزية )، الخبر
+TRIGGER;VALUE=DATE-TIME:20261203T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-46579@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T164500
+SUMMARY:فيلا 360 م² – حي البحيرة، الخبر
+LOCATION:الخبر، حي البحيرة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 360 
+ م²\nالموقع: الخبر، حي البحيرة\nالمنطقة: ال
+ خبر\nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-03 16:45 (توقيت الرياض)\nالمنصة: ال
+ سعودية للمزادات\nالشركة: شركة سما الشرقي
+ ة\nالمزاد: فلل الخزامي\nسعر الافتتاح: 850\,000
+  ر.س\nصفحة المزاد: https://auctions.com.sa/auction_live/33477\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.com.sa/auction_live/33477
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 360
+  م² – حي البحيرة، الخبر
+TRIGGER;VALUE=DATE-TIME:20261203T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-46580@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T164500
+SUMMARY:فيلا 360 م² – حي البحيرة، الخبر
+LOCATION:الخبر، حي البحيرة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 360 
+ م²\nالموقع: الخبر، حي البحيرة\nالمنطقة: ال
+ خبر\nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-03 16:45 (توقيت الرياض)\nالمنصة: ال
+ سعودية للمزادات\nالشركة: شركة سما الشرقي
+ ة\nالمزاد: فلل الخزامي\nسعر الافتتاح: 850\,000
+  ر.س\nصفحة المزاد: https://auctions.com.sa/auction_live/33477\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.com.sa/auction_live/33477
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 360
+  م² – حي البحيرة، الخبر
+TRIGGER;VALUE=DATE-TIME:20261203T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-46582@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T164500
+SUMMARY:فيلا 360 م² – حي البحيرة، الخبر
+LOCATION:الخبر، حي البحيرة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 360 
+ م²\nالموقع: الخبر، حي البحيرة\nالمنطقة: ال
+ خبر\nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-03 16:45 (توقيت الرياض)\nالمنصة: ال
+ سعودية للمزادات\nالشركة: شركة سما الشرقي
+ ة\nالمزاد: فلل الخزامي\nسعر الافتتاح: 850\,000
+  ر.س\nصفحة المزاد: https://auctions.com.sa/auction_live/33477\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.com.sa/auction_live/33477
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 360
+  م² – حي البحيرة، الخبر
+TRIGGER;VALUE=DATE-TIME:20261203T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-23c3e683-2ea3-44fd-bea5-581cd5f4e892@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261207T100000
+DTEND;TZID=Asia/Riyadh:20261210T192000
+SUMMARY:فيلا 300 م² – اللؤلؤ، الخبر
+LOCATION:الخبر، اللؤلؤ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 300 
+ م²\nالموقع: الخبر، اللؤلؤ\nالمنطقة: المنط
+ قة الشرقية\nالافتتاح: 2026-12-07 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-10 19:20 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: مؤسسة أفق الأصول الع
+ قارية\nالمزاد: مكاسب الشرقية\nسعر الافتتا
+ ح: 670\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/23c3e683-2ea3-44fd-bea5-581cd5f4e892\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/23c3e683-2ea3-44fd-bea5-581cd5f
+ 4e892
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 300
+  م² – اللؤلؤ، الخبر
+TRIGGER;VALUE=DATE-TIME:20261210T152000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a5a1e2ea-72f7-42ed-8353-fcd9515b8ca5@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261207T100000
+DTEND;TZID=Asia/Riyadh:20261210T191500
+SUMMARY:فيلا 893 م² – العقربية، الخبر
+LOCATION:الخبر، العقربية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 893 
+ م²\nالموقع: الخبر، العقربية\nالمنطقة: الم
+ نطقة الشرقية\nالافتتاح: 2026-12-07 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-10 19:15 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: مؤسسة أفق الأصول ا
+ لعقارية\nالمزاد: مكاسب الشرقية\nسعر الافت
+ تاح: 1\,250\,000 ر.س\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/a5a1e2ea-72f7-42ed-8353-fcd9515b8ca5\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a5a1e2ea-72f7-42ed-8353-fcd9515
+ b8ca5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 893
+  م² – العقربية، الخبر
+TRIGGER;VALUE=DATE-TIME:20261210T151500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d4cb0ff3-58dd-420d-aae1-ef90cf3b3fd7@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261207T100000
+DTEND;TZID=Asia/Riyadh:20261210T190500
+SUMMARY:فيلا 303 م² – العقيق، الخبر
+LOCATION:الخبر، العقيق
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 303 
+ م²\nالموقع: الخبر، العقيق\nالمنطقة: المنط
+ قة الشرقية\nالافتتاح: 2026-12-07 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-10 19:05 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: مؤسسة أفق الأصول الع
+ قارية\nالمزاد: مكاسب الشرقية\nسعر الافتتا
+ ح: 690\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/d4cb0ff3-58dd-420d-aae1-ef90cf3b3fd7\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d4cb0ff3-58dd-420d-aae1-ef90cf3
+ b3fd7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 303
+  م² – العقيق، الخبر
+TRIGGER;VALUE=DATE-TIME:20261210T150500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

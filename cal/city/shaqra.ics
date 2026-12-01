@@ -1,0 +1,169 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات شقراء - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في شقراء.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-0c9620ea-a0cc-432a-83ba-09205cce8e28@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T164500
+SUMMARY:أرض سكنية 600 م² – حي الرحبة، شقراء
+LOCATION:شقراء، حي الرحبة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالموقع: شقراء، حي الرحبة\nالمنطقة: الري
+ اض\nالافتتاح: 2026-11-30 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-02 16:45 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة تساند العقارية شركة شخص 
+ واحد\nالمزاد: خزامي نجد\nسعر الافتتاح: 96\,50
+ 0 ر.س\nعدد المزايدات: 1\nعدد المزايدين: 1\nأع
+ لى مزايدة: 96\,500 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/0c9620ea-a0cc-432a-83ba-09205cce8e28\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0c9620ea-a0cc-432a-83ba-09205cc
+ e8e28
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م² – حي الرحبة، شقراء
+TRIGGER;VALUE=DATE-TIME:20261202T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-35ef3097-8460-4d80-aedf-9b51bb355086@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T161500
+SUMMARY:أرض زراعية ومزارع 52\,800 م² – شقراء
+LOCATION:شقراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 52\,8
+ 00 م²\nالموقع: شقراء\nالمنطقة: الرياض\nالاف
+ تتاح: 2026-11-30 10:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-02 16:15 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: شركة تساند العقارية شركة شخص واحد\nال
+ مزاد: خزامي نجد\nسعر الافتتاح: 330\,000 ر.س\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/35ef3097-8460-4
+ d80-aedf-9b51bb355086\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/35ef3097-8460-4d80-aedf-9b51bb3
+ 55086
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 52\,800 م² – شقراء
+TRIGGER;VALUE=DATE-TIME:20261202T121500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-396db290-fb40-439c-8d12-fe5617eee126@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T143000
+SUMMARY:فيلا 618 م² – شقراء
+LOCATION:شقراء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 618 
+ م²\nالموقع: شقراء\nالمنطقة: الرياض\nالافتت
+ اح: 2026-11-30 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 02 14:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : شركة تساند العقارية شركة شخص واحد\nالمز
+ اد: خزامي نجد\nسعر الافتتاح: 284\,000 ر.س\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/396db290-fb40-439c-
+ 8d12-fe5617eee126\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/396db290-fb40-439c-8d12-fe5617e
+ ee126
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 618
+  م² – شقراء
+TRIGGER;VALUE=DATE-TIME:20261202T103000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6f8fbaea-45f9-4f67-b2c0-75964ac69194@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T163000
+SUMMARY:فيلا 330 م² – حي الورود، شقراء
+LOCATION:شقراء، حي الورود
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 330 
+ م²\nالموقع: شقراء، حي الورود\nالمنطقة: الر
+ ياض\nالافتتاح: 2026-11-30 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-02 16:30 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة تساند العقارية شركة شخص
+  واحد\nالمزاد: خزامي نجد\nسعر الافتتاح: 451\,
+ 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ 6f8fbaea-45f9-4f67-b2c0-75964ac69194\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6f8fbaea-45f9-4f67-b2c0-75964ac
+ 69194
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 330
+  م² – حي الورود، شقراء
+TRIGGER;VALUE=DATE-TIME:20261202T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b7026ead-fdcf-4f3e-86e2-24690cf009ba@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T170000
+SUMMARY:أرض زراعية ومزارع 450 م² – حي البساتين
+ ، شقراء
+LOCATION:شقراء، حي البساتين
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 450 
+ م²\nالموقع: شقراء، حي البساتين\nالمنطقة: ا
+ لرياض\nالافتتاح: 2026-11-30 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-02 17:00 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة تساند العقارية شركة ش
+ خص واحد\nالمزاد: خزامي نجد\nسعر الافتتاح: 2
+ 61\,000 ر.س\nعدد المزايدين: 1\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/b7026ead-fdcf-4f3e-86e2-24690cf009ba\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/b7026ead-fdcf-4f3e-86e2-24690cf
+ 009ba
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 450 م² – حي البساتين، شقراء
+TRIGGER;VALUE=DATE-TIME:20261202T130000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

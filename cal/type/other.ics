@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أخرى - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أخرى الجارية والقادمة في ا
+ لسعودية.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:saudiauctions-48247@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261129T110000
+DTEND;TZID=Asia/Riyadh:20261210T194500
+SUMMARY:أخرى 12\,489 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: أخرى\nالمساحة: 12\,489 م²\nا
+ لموقع: الرياض\nالمنطقة: الرياض\nالافتتاح: 
+ 2026-11-29 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-10 19:
+ 45 (توقيت الرياض)\nالمنصة: السعودية للمزاد
+ ات\nالشركة: مؤسسة مشعل عبدالله الزبن للتج
+ ارة\nالمزاد: مزاد القدية\nسعر الافتتاح: 3\,1
+ 00\,000 ر.س\nصفحة المزاد: https://auctions.com.sa/auction_live
+ /33563\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.com.sa/auction_live/33563
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 12\
+ ,489 م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20261210T154500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48327@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T170000
+DTEND;TZID=Asia/Riyadh:20261202T235900
+SUMMARY:أخرى 10\,000 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: أخرى\nالمساحة: 10\,000 م²\nا
+ لموقع: الرياض\nالمنطقة: الرياض\nالافتتاح: 
+ 2026-12-01 17:00 (توقيت الرياض)\nالإغلاق: 2026-12-02 23:
+ 59 (توقيت الرياض)\nالمنصة: السعودية للمزاد
+ ات\nالشركة: شركة أطوار الأقطار\nسعر الافت
+ تاح: 16\,000\,000 ر.س\nصفحة المزاد: https://auctions.com.sa
+ /auction_live/33823\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33823
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 10\
+ ,000 م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20261202T195900Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zayid-FF534065-0FBC-4736-0D71-08DF4643E931@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261209T140000
+DTEND;TZID=Asia/Riyadh:20261216T160000
+SUMMARY:أخرى 9\,234 م² – المدينة الصناعية، المد
+ ينة المنورة
+LOCATION:المدينة المنورة، المدينة الصناعية
+DESCRIPTION:نوع العقار: مصنع\nالمساحة: 9\,234 م²\nا
+ لموقع: المدينة المنورة، المدينة الصناعي
+ ة\nالمنطقة: المدينة المنورة\nالافتتاح: 2026-
+ 12-09 14:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 16:00 (
+ توقيت الرياض)\nالمنصة: زائد\nالشركة: شركة 
+ بصمه لاداره العقارات\nالمزاد: منشأة صناع
+ ية بالمدينة بالصناعية بالمدينة المنورة\n
+ سعر الافتتاح: 1\,200\,000 ر.س\nصفحة المزاد: https:/
+ /zayid.sa/Auct/kcKU0\nمرصد المزادات: https://alwahhabi.com/maz
+ adat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://zayid.sa/Auct/kcKU0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 9\,
+ 234 م² – المدينة الصناعية، المدينة المنور
+ ة
+TRIGGER;VALUE=DATE-TIME:20261216T120000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

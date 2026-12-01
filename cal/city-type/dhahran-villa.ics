@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فيلا في الظهران - محمد الوه
+ ابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لظهران.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:saudiauctions-47176@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261129T100000
+DTEND;TZID=Asia/Riyadh:20261202T163000
+SUMMARY:فيلا 480 م² – حي الجامعة، الظهران
+LOCATION:الظهران، حي الجامعة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 480 
+ م²\nالموقع: الظهران، حي الجامعة\nالمنطقة: 
+ الظهران\nالافتتاح: 2026-11-29 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-02 16:30 (توقيت الرياض)\nالمن
+ صة: السعودية للمزادات\nالشركة: مؤسسة ديار
+  المجد العقاري\nالمزاد: فيلا الظهران\nسعر 
+ الافتتاح: 1\,500\,000 ر.س\nصفحة المزاد: https://auctio
+ ns.com.sa/auction_live/33474\nمرصد المزادات: https://alwahhabi
+ .com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33474
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 480
+  م² – حي الجامعة، الظهران
+TRIGGER;VALUE=DATE-TIME:20261202T123000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

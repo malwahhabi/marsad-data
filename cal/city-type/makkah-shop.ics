@@ -1,0 +1,140 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات محل ومعرض في مكة المكرمة - م
+ حمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
+  في مكة المكرمة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-3fe1cf71-432f-4c31-9be9-c7c20b22a405@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T162000
+SUMMARY:محل ومعرض 750 م² – الزاهر، مكة المكرمة
+LOCATION:مكة المكرمة، الزاهر
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 750 م
+ ²\nالموقع: مكة المكرمة، الزاهر\nالمنطقة: م
+ كة المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-02 16:20 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: شركة المحافظ العقاري
+ ة للعقارات\nالمزاد: أصول بكّة\nسعر الافتت
+ اح: 2\,200\,000 ر.س\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/3fe1cf71-432f-4c31-9be9-c7c20b22a405\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3fe1cf71-432f-4c31-9be9-c7c20b2
+ 2a405
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 750 م² – الزاهر، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261202T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9cfcb822-6e16-42df-9509-00d5eb1a58d7@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T144000
+SUMMARY:محل ومعرض 1\,678 م² – اليمامة، مكة المك
+ رمة
+LOCATION:مكة المكرمة، اليمامة
+DESCRIPTION:نوع العقار: معرض\nالمساحة: 1\,678 م²\nا
+ لموقع: مكة المكرمة، اليمامة\nالمنطقة: مكة
+  المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-02 14:40 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة المحافظ العقارية 
+ للعقارات\nالمزاد: أصول بكّة\nسعر الافتتاح
+ : 5\,650\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/9cfcb822-6e16-42df-9509-00d5eb1a58d7\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9cfcb822-6e16-42df-9509-00d5eb1
+ a58d7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 1\,678 م² – اليمامة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261202T104000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d77e7c9e-d2ad-4967-b6a9-0b3593317936@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T155000
+SUMMARY:محل ومعرض 300 م² – قرطبة، مكة المكرمة
+LOCATION:مكة المكرمة، قرطبة
+DESCRIPTION:نوع العقار: مستودع صناعي\nالمساحة: 3
+ 00 م²\nالموقع: مكة المكرمة، قرطبة\nالمنطقة:
+  مكة المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-02 15:50 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: شركة المحافظ العقا
+ رية للعقارات\nالمزاد: أصول بكّة\nسعر الاف
+ تتاح: 630\,000 ر.س\nصفحة المزاد: https://auctions.infath.g
+ ov.sa/auctions/d77e7c9e-d2ad-4967-b6a9-0b3593317936\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d77e7c9e-d2ad-4967-b6a9-0b35933
+ 17936
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 300 م² – قرطبة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261202T115000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1fabc502-8275-43f6-9040-31bb79fcf6d0@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T120000
+DTEND;TZID=Asia/Riyadh:20261208T183000
+SUMMARY:محل ومعرض 2\,500 م² – الخضراء، مكة المك
+ رمة
+LOCATION:مكة المكرمة، الخضراء
+DESCRIPTION:نوع العقار: معرض\nالمساحة: 2\,500 م²\nا
+ لموقع: مكة المكرمة، الخضراء\nالمنطقة: مكة
+  المكرمة\nالافتتاح: 2026-12-06 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-08 18:30 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مؤسسة موسى محمد موسى ال
+ حيدري للتجارة\nالمزاد: ثروات مكة\nسعر الا
+ فتتاح: 8\,950\,000 ر.س\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/1fabc502-8275-43f6-9040-31bb79fcf6d0\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1fabc502-8275-43f6-9040-31bb79f
+ cf6d0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 2\,500 م² – الخضراء، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261208T143000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

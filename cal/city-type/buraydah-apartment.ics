@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات شقة في بريدة - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات شقة الجارية والقادمة في بر
+ يدة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-d814e484-9232-470d-8a79-0cea192bfd6f@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T185000
+SUMMARY:شقة 174 م² – حي الأفق، بريدة
+LOCATION:بريدة، حي الأفق
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 174 م
+ ²\nالموقع: بريدة، حي الأفق\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-08 18:50 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مكتب ابراهيم عبدالعزيز ابراهي
+ م القرعاوي للتطوير والاستثمار العقاري\nا
+ لمزاد: مزاد عبق بريدة\nسعر الافتتاح: 290\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d814
+ e484-9232-470d-8a79-0cea192bfd6f\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d814e484-9232-470d-8a79-0cea192
+ bfd6f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 174 
+ م² – حي الأفق، بريدة
+TRIGGER;VALUE=DATE-TIME:20261208T145000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-eab93372-9837-4a3b-ba38-9fd086ebfa2b@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T192000
+SUMMARY:شقة 189 م² – الروابى، بريدة
+LOCATION:بريدة، الروابى
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 189 م
+ ²\nالموقع: بريدة، الروابى\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-08 19:20 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مكتب ابراهيم عبدالعزيز ابراهي
+ م القرعاوي للتطوير والاستثمار العقاري\nا
+ لمزاد: مزاد عبق بريدة\nسعر الافتتاح: 284\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/eab9
+ 3372-9837-4a3b-ba38-9fd086ebfa2b\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/eab93372-9837-4a3b-ba38-9fd086e
+ bfa2b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 189 
+ م² – الروابى، بريدة
+TRIGGER;VALUE=DATE-TIME:20261208T152000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات دور في الرياض - محمد الوهاب
+ ي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات دور الجارية والقادمة في ال
+ رياض.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:mobasher-66449@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T164000
+SUMMARY:دور 145 م² – حي سلطانة، الرياض
+LOCATION:الرياض، حي سلطانة
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 145 م²\
+ nالموقع: الرياض، حي سلطانة\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-08 16:40 (توقيت الرياض)\nالمنصة: مبا
+ شر\nالشركة: شركة سلين العقارية\nالمزاد: مز
+ اد مساكن العاصمة\nسعر الافتتاح: 560\,000 ر.س\n
+ صفحة المزاد: https://mobasher.sa/auctions/t-container-details/56
+ 62\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5662
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 145 
+ م² – حي سلطانة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261208T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66450@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T165000
+SUMMARY:دور 145 م² – حي سلطانة، الرياض
+LOCATION:الرياض، حي سلطانة
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 145 م²\
+ nالموقع: الرياض، حي سلطانة\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-08 16:50 (توقيت الرياض)\nالمنصة: مبا
+ شر\nالشركة: شركة سلين العقارية\nالمزاد: مز
+ اد مساكن العاصمة\nسعر الافتتاح: 560\,000 ر.س\n
+ صفحة المزاد: https://mobasher.sa/auctions/t-container-details/56
+ 62\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5662
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 145 
+ م² – حي سلطانة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261208T125000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

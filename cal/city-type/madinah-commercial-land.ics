@@ -1,0 +1,88 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض تجارية في المدينة المن
+ ورة - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
+ ة في المدينة المنورة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-6871ec40-1a2a-4a26-b681-616eafbb9eb3@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T182000
+SUMMARY:أرض تجارية 127 م² – حي الأصيفرين بمنطق
+ ة الخزرج، المدينة المنورة
+LOCATION:المدينة المنورة، حي الأصيفرين بمنطق
+ ة الخزرج
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 127 م²\nالموقع: المدينة المنورة، حي الأ
+ صيفرين بمنطقة الخزرج\nالمنطقة: المدينة ا
+ لمنورة\nالافتتاح: 2026-12-05 09:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-07 18:20 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: مؤسسة مكتب بصمة الاتقان ل
+ لخدمات العقارية\nالمزاد: بصمة المدينة\nسع
+ ر الافتتاح: 416\,000 ر.س\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/6871ec40-1a2a-4a26-b681-616eafbb9eb3\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6871ec40-1a2a-4a26-b681-616eafb
+ b9eb3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 127 م² – حي الأصيفرين بمنطقة الخزرج، 
+ المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-85686f8a-a347-4ff0-882c-60d910c2560b@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T161000
+SUMMARY:أرض تجارية 2\,551 م² – حي الشافية مخطط ا
+ لبركة، المدينة المنورة
+LOCATION:المدينة المنورة، حي الشافية مخطط ال
+ بركة
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 2\,55
+ 1 م²\nالموقع: المدينة المنورة، حي الشافية 
+ مخطط البركة\nالمنطقة: المدينة المنورة\nال
+ افتتاح: 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 
+ 2026-12-07 16:10 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: مؤسسة مكتب بصمة الاتقان للخدمات ال
+ عقارية\nالمزاد: بصمة المدينة\nسعر الافتتا
+ ح: 4\,800\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/85686f8a-a347-4ff0-882c-60d910c2560b\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/85686f8a-a347-4ff0-882c-60d910c
+ 2560b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 2\,551 م² – حي الشافية مخطط البركة، ال
+ مدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T121000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

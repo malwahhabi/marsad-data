@@ -1,0 +1,136 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات المذنب - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في المذنب.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-7387169c-867b-46ab-94f8-ebfbb8975530@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T191000
+SUMMARY:فيلا 688 م² – حي الطلعة، المذنب
+LOCATION:المذنب، حي الطلعة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 688 
+ م²\nالموقع: المذنب، حي الطلعة\nالمنطقة: ال
+ قصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-08 19:10 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة المنصة الأولى للمزادا
+ ت\nالمزاد: مزاد الوسم\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/7387169c-867b-46ab-94f8-ebfbb8975530\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/7387169c-867b-46ab-94f8-ebfbb89
+ 75530
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 688
+  م² – حي الطلعة، المذنب
+TRIGGER;VALUE=DATE-TIME:20261208T151000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-89af5848-cf38-4173-86d9-82ba9dd34e9c@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T185000
+SUMMARY:فيلا 308 م² – حي الأندلس، المذنب
+LOCATION:المذنب، حي الأندلس
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 308 
+ م²\nالموقع: المذنب، حي الأندلس\nالمنطقة: ا
+ لقصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-08 18:50 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة المنصة الأولى للمزاد
+ ات\nالمزاد: مزاد الوسم\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/89af5848-cf38-4173-86d9-82ba9dd34e9c\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/89af5848-cf38-4173-86d9-82ba9dd
+ 34e9c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 308
+  م² – حي الأندلس، المذنب
+TRIGGER;VALUE=DATE-TIME:20261208T145000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-944737c1-6714-4927-8c3d-6165b5bed856@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T170000
+SUMMARY:فيلا 616 م² – الروضة، المذنب
+LOCATION:المذنب، الروضة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 616 
+ م²\nالموقع: المذنب، الروضة\nالمنطقة: القص
+ يم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-08 17:00 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة المنصة الأولى للمزادات\n
+ المزاد: مزاد الوسم\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/944737c1-6714-4927-8c3d-6165b5bed856\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/944737c1-6714-4927-8c3d-6165b5b
+ ed856
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 616
+  م² – الروضة، المذنب
+TRIGGER;VALUE=DATE-TIME:20261208T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-bbf85620-3099-4ee1-bfce-93e6add3f8a2@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T160000
+SUMMARY:فيلا 266 م² – الصالحية، المذنب
+LOCATION:المذنب، الصالحية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 266 
+ م²\nالموقع: المذنب، الصالحية\nالمنطقة: ال
+ قصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-08 16:00 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة المنصة الأولى للمزادا
+ ت\nالمزاد: مزاد الوسم\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/bbf85620-3099-4ee1-bfce-93e6add3f8a2\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/bbf85620-3099-4ee1-bfce-93e6add
+ 3f8a2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 266
+  م² – الصالحية، المذنب
+TRIGGER;VALUE=DATE-TIME:20261208T120000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

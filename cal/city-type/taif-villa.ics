@@ -1,0 +1,111 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فيلا في الطائف - محمد الوها
+ بي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لطائف.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-4b967061-ed3f-479f-abd7-434cb33a817c@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261203T100000
+DTEND;TZID=Asia/Riyadh:20261206T175500
+SUMMARY:فيلا 400 م² – حي الضرم، الطائف
+LOCATION:الطائف، حي الضرم
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: الطائف، حي الضرم\nالمنطقة: مكة
+  المكرمة\nالافتتاح: 2026-12-03 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-06 17:55 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة عقاراتي للعقارات 
+ شركة شخص واحد\nالمزاد: شعاع الطائف\nسعر ال
+ افتتاح: 206\,000 ر.س\nصفحة المزاد: https://auctions.infa
+ th.gov.sa/auctions/4b967061-ed3f-479f-abd7-434cb33a817c\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4b967061-ed3f-479f-abd7-434cb33
+ a817c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
+  م² – حي الضرم، الطائف
+TRIGGER;VALUE=DATE-TIME:20261206T135500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5ec5d5ff-0731-4283-ae45-6942bf32a047@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261203T100000
+DTEND;TZID=Asia/Riyadh:20261206T181500
+SUMMARY:فيلا 400 م² – حي الجدر الشرقي، الطائف
+LOCATION:الطائف، حي الجدر الشرقي
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: الطائف، حي الجدر الشرقي\nالمن
+ طقة: مكة المكرمة\nالافتتاح: 2026-12-03 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-06 18:15 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالشركة: شركة عقاراتي ل
+ لعقارات شركة شخص واحد\nالمزاد: شعاع الطائ
+ ف\nسعر الافتتاح: 358\,000 ر.س\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/5ec5d5ff-0731-4283-ae45-6942bf32a047\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/5ec5d5ff-0731-4283-ae45-6942bf3
+ 2a047
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
+  م² – حي الجدر الشرقي، الطائف
+TRIGGER;VALUE=DATE-TIME:20261206T141500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d145626a-cefb-4f2e-8a17-f45455600590@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261203T100000
+DTEND;TZID=Asia/Riyadh:20261206T180000
+SUMMARY:فيلا 300 م² – حي الجدر الشرقي، الطائف
+LOCATION:الطائف، حي الجدر الشرقي
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 300 
+ م²\nالموقع: الطائف، حي الجدر الشرقي\nالمن
+ طقة: مكة المكرمة\nالافتتاح: 2026-12-03 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-06 18:00 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالشركة: شركة عقاراتي ل
+ لعقارات شركة شخص واحد\nالمزاد: شعاع الطائ
+ ف\nسعر الافتتاح: 215\,000 ر.س\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/d145626a-cefb-4f2e-8a17-f45455600590\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/d145626a-cefb-4f2e-8a17-f454556
+ 00590
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 300
+  م² – حي الجدر الشرقي، الطائف
+TRIGGER;VALUE=DATE-TIME:20261206T140000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

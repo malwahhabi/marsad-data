@@ -1,0 +1,171 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات المزاحمية - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في المزاحمية.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-30938ca8-74f8-4dbb-b2e6-b789ba962606@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T110000
+DTEND;TZID=Asia/Riyadh:20261203T163000
+SUMMARY:أرض زراعية ومزارع 738\,000 م² – المزاحمي
+ ة
+LOCATION:المزاحمية
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 738\,
+ 000 م²\nالموقع: المزاحمية\nالمنطقة: الرياض\n
+ الافتتاح: 2026-12-01 11:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-03 16:30 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: شركة ردين للتطوير والاستثمار الع
+ قاري\nالمزاد: أراضي المزاحمية\nسعر الافتت
+ اح: 7\,400\,000 ر.س\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/30938ca8-74f8-4dbb-b2e6-b789ba962606\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/30938ca8-74f8-4dbb-b2e6-b789ba9
+ 62606
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 738\,000 م² – المزاحمية
+TRIGGER;VALUE=DATE-TIME:20261203T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c4a05e72-59ba-4d3c-adc8-4453def1e128@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T110000
+DTEND;TZID=Asia/Riyadh:20261203T161000
+SUMMARY:أرض زراعية ومزارع 50\,000 م² – المزاحمي
+ ة
+LOCATION:المزاحمية
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 50\,0
+ 00 م²\nالموقع: المزاحمية\nالمنطقة: الرياض\n
+ الافتتاح: 2026-12-01 11:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-03 16:10 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: شركة ردين للتطوير والاستثمار الع
+ قاري\nالمزاد: أراضي المزاحمية\nسعر الافتت
+ اح: 1\,650\,000 ر.س\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/c4a05e72-59ba-4d3c-adc8-4453def1e128\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c4a05e72-59ba-4d3c-adc8-4453def
+ 1e128
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 50\,000 م² – المزاحمية
+TRIGGER;VALUE=DATE-TIME:20261203T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ee69aaf9-c319-4ddd-a599-f097f16da64e@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T230000
+DTEND;TZID=Asia/Riyadh:20261203T162000
+SUMMARY:أرض زراعية ومزارع 51\,000 م² – المزاحمي
+ ة
+LOCATION:المزاحمية
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 51\,000 م²\n
+ الموقع: المزاحمية\nالمنطقة: الرياض\nالافت
+ تاح: 2026-12-01 23:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-03 16:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة ردين للتطوير والاستثمار العقاري\n
+ المزاد: أراضي المزاحمية\nسعر الافتتاح: 9\,5
+ 50\,000 ر.س\nعدد المزايدين: 1\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/ee69aaf9-c319-4ddd-a599-f097f16da64e\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/ee69aaf9-c319-4ddd-a599-f097f16
+ da64e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 51\,000 م² – المزاحمية
+TRIGGER;VALUE=DATE-TIME:20261203T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e041403b-7f6e-421b-a4ea-1563a907bb1b@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261210T080000
+DTEND;TZID=Asia/Riyadh:20261214T184000
+SUMMARY:أرض زراعية ومزارع 2\,000 م² – المزاحمية
+LOCATION:المزاحمية
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 2\,00
+ 0 م²\nالموقع: المزاحمية\nالمنطقة: الرياض\nا
+ لافتتاح: 2026-12-10 08:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-14 18:40 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: مؤسسة مكتب مفتاحي العقاري\nالمزاد:
+  بساتين ضرما\nسعر الافتتاح: 520\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/e041403b-7f6e-421b-a
+ 4ea-1563a907bb1b\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e041403b-7f6e-421b-a4ea-1563a90
+ 7bb1b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 2\,000 م² – المزاحمية
+TRIGGER;VALUE=DATE-TIME:20261214T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f813f65b-e65a-4dad-af95-815e92426a26@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261210T080000
+DTEND;TZID=Asia/Riyadh:20261214T182000
+SUMMARY:أرض زراعية ومزارع 25\,115 م² – حي شخيب، 
+ المزاحمية
+LOCATION:المزاحمية، حي شخيب
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 25\,115 م²\n
+ الموقع: المزاحمية، حي شخيب\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-10 08:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-14 18:20 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: مؤسسة مكتب مفتاحي العقاري\nال
+ مزاد: بساتين ضرما\nسعر الافتتاح: 5\,950\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/f813f65
+ b-e65a-4dad-af95-815e92426a26\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f813f65b-e65a-4dad-af95-815e924
+ 26a26
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 25\,115 م² – حي شخيب، المزاحمية
+TRIGGER;VALUE=DATE-TIME:20261214T142000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

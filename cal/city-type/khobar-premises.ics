@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات مبنى في الخبر - محمد الوهاب
+ ي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات مبنى الجارية والقادمة في ا
+ لخبر.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:saudiauctions-47171@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T194500
+SUMMARY:مبنى 233 م² – حي الخبر الجنوبية، الخبر
+LOCATION:الخبر، حي الخبر الجنوبية
+DESCRIPTION:نوع العقار: مبنى سكني\nالمساحة: 233 م
+ ²\nالموقع: الخبر، حي الخبر الجنوبية\nالمن
+ طقة: الخبر\nالافتتاح: 2026-12-01 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-03 19:45 (توقيت الرياض)\nال
+ منصة: السعودية للمزادات\nالشركة: شركة بوا
+ بة أوان للعقارات\nالمزاد: فرص المملكة الع
+ قارية\nسعر الافتتاح: 3\,400\,000 ر.س\nصفحة المز
+ اد: https://auctions.com.sa/auction_live/33482\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33482
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 233
+  م² – حي الخبر الجنوبية، الخبر
+TRIGGER;VALUE=DATE-TIME:20261203T154500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

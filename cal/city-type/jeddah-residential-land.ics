@@ -1,0 +1,592 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض سكنية في جدة - محمد الوه
+ ابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في جدة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-d13dfe8d-d99c-4c3e-9f51-7b5faaa1eb31@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261128T100000
+DTEND;TZID=Asia/Riyadh:20261202T160000
+SUMMARY:أرض سكنية 5\,361\,392 م² – المرسى، جدة
+LOCATION:جدة، المرسى
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 5\,361\,392 م²\n
+ الموقع: جدة، المرسى\nالمنطقة: مكة المكرمة
+ \nالافتتاح: 2026-11-28 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-02 16:00 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة روى التنمية العقارية\nالمز
+ اد: الواجهة البحرية\nسعر الافتتاح: 502\,500\,00
+ 0 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d1
+ 3dfe8d-d99c-4c3e-9f51-7b5faaa1eb31\nمرصد المزادات: https://alw
+ ahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d13dfe8d-d99c-4c3e-9f51-7b5faaa
+ 1eb31
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 5\,361\,392 م² – المرسى، جدة
+TRIGGER;VALUE=DATE-TIME:20261202T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-47175@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T194500
+SUMMARY:أرض سكنية 400 م² – حي الخمرة، جدة
+LOCATION:جدة، حي الخمرة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 400 م
+ ²\nالموقع: جدة، حي الخمرة\nالمنطقة: جدة\nال
+ افتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2026-12-03 19:45 (توقيت الرياض)\nالمنصة: السعودية
+  للمزادات\nالشركة: شركة بوابة أوان للعقار
+ ات\nالمزاد: فرص المملكة العقارية\nسعر الا
+ فتتاح: 680\,000 ر.س\nصفحة المزاد: https://auctions.com.sa
+ /auction_live/33482\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33482
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 400 م² – حي الخمرة، جدة
+TRIGGER;VALUE=DATE-TIME:20261203T154500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-0f4bef8e-b6b1-470d-ae9b-645df17c86b6@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T171000
+SUMMARY:أرض سكنية 625 م² – الفلاح، جدة
+LOCATION:جدة، الفلاح
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 625 م
+ ²\nالموقع: جدة، الفلاح\nالمنطقة: مكة المكر
+ مة\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-08 17:10 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة زد للمزادات العقارية\nال
+ مزاد: دار جدة\nسعر الافتتاح: 770\,000 ر.س\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/0f4bef8e-b6b1-470d-
+ ae9b-645df17c86b6\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0f4bef8e-b6b1-470d-ae9b-645df17
+ c86b6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 625 م² – الفلاح، جدة
+TRIGGER;VALUE=DATE-TIME:20261208T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-14eaa7a2-da5b-4f19-82a6-a41271581965@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T174000
+SUMMARY:أرض سكنية 882 م² – القرينية، جدة
+LOCATION:جدة، القرينية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 882 م
+ ²\nالموقع: جدة، القرينية\nالمنطقة: مكة الم
+ كرمة\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-08 17:40 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة زد للمزادات العقارية\n
+ المزاد: دار جدة\nسعر الافتتاح: 3\,050\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/14eaa7a2-da
+ 5b-4f19-82a6-a41271581965\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/14eaa7a2-da5b-4f19-82a6-a412715
+ 81965
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 882 م² – القرينية، جدة
+TRIGGER;VALUE=DATE-TIME:20261208T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2fa4efc5-526f-4cfe-9436-17e73d0068d1@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T173000
+SUMMARY:أرض سكنية 650 م² – الفردوس، جدة
+LOCATION:جدة، الفردوس
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 650 م
+ ²\nالموقع: جدة، الفردوس\nالمنطقة: مكة المك
+ رمة\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-08 17:30 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة زد للمزادات العقارية\nا
+ لمزاد: دار جدة\nسعر الافتتاح: 1\,200\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/2fa4efc5-526f
+ -4cfe-9436-17e73d0068d1\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2fa4efc5-526f-4cfe-9436-17e73d0
+ 068d1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 650 م² – الفردوس، جدة
+TRIGGER;VALUE=DATE-TIME:20261208T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fe83ba5a-f7df-4dcf-b439-536ed3c48740@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T172000
+SUMMARY:أرض سكنية 660 م² – الصالحية، جدة
+LOCATION:جدة، الصالحية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 660 م
+ ²\nالموقع: جدة، الصالحية\nالمنطقة: مكة الم
+ كرمة\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-08 17:20 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة زد للمزادات العقارية\n
+ المزاد: دار جدة\nسعر الافتتاح: 1\,050\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/fe83ba5a-f7
+ df-4dcf-b439-536ed3c48740\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fe83ba5a-f7df-4dcf-b439-536ed3c
+ 48740
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 660 م² – الصالحية، جدة
+TRIGGER;VALUE=DATE-TIME:20261208T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3db7148c-fe7e-4db5-8884-7f593cb3a1a2@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261207T160000
+DTEND;TZID=Asia/Riyadh:20261209T220000
+SUMMARY:أرض سكنية 768\,091 م² – حي المليساء، جدة
+LOCATION:جدة، حي المليساء
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 768\,091 م²\nا
+ لموقع: جدة، حي المليساء\nالمنطقة: مكة الم
+ كرمة\nالافتتاح: 2026-12-07 16:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-09 22:00 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة طيبة الخير للتنمية الم
+ حدودة\nالمزاد: ثروات جدة\nسعر الافتتاح: 67\,
+ 500\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auct
+ ions/3db7148c-fe7e-4db5-8884-7f593cb3a1a2\nمرصد المزادات: http
+ s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3db7148c-fe7e-4db5-8884-7f593cb
+ 3a1a2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 768\,091 م² – حي المليساء، جدة
+TRIGGER;VALUE=DATE-TIME:20261209T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-95cb0401-dd3f-4a17-b25b-8b766fdd4b22@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261210T130000
+DTEND;TZID=Asia/Riyadh:20261213T175000
+SUMMARY:أرض سكنية 896 م² – حي جوهرة العروس، جد
+ ة
+LOCATION:جدة، حي جوهرة العروس
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 896 م
+ ²\nالموقع: جدة، حي جوهرة العروس\nالمنطقة: 
+ مكة المكرمة\nالافتتاح: 2026-12-10 13:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-13 17:50 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: مؤسسة عادل ابراهيم 
+ جميل العمري التجارية\nالمزاد: أصداف الغر
+ بية\nسعر الافتتاح: 680\,000 ر.س\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/95cb0401-dd3f-4a17-b25b-8b766fdd4b22
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/95cb0401-dd3f-4a17-b25b-8b766fd
+ d4b22
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 896 م² – حي جوهرة العروس، جدة
+TRIGGER;VALUE=DATE-TIME:20261213T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9e1d9f76-3220-44cd-98f3-9eee941a4e0f@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261210T130000
+DTEND;TZID=Asia/Riyadh:20261213T181000
+SUMMARY:أرض سكنية – حي جوهرة ثول مشاع، جدة
+LOCATION:جدة، حي جوهرة ثول مشاع
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: جدة، 
+ حي جوهرة ثول مشاع\nالمنطقة: مكة المكرمة\nا
+ لافتتاح: 2026-12-10 13:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-13 18:10 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: مؤسسة عادل ابراهيم جميل العمري ال
+ تجارية\nالمزاد: أصداف الغربية\nسعر الافتت
+ اح: 23\,500 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/9e1d9f76-3220-44cd-98f3-9eee941a4e0f\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9e1d9f76-3220-44cd-98f3-9eee941
+ a4e0f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – حي جوهرة ثول مشاع، جدة
+TRIGGER;VALUE=DATE-TIME:20261213T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d4d6347c-b98c-4c96-b811-007960fd0fd4@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261210T130000
+DTEND;TZID=Asia/Riyadh:20261213T162000
+SUMMARY:أرض سكنية 1\,604 م² – حي الشرفية، جدة
+LOCATION:جدة، حي الشرفية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,604 
+ م²\nالموقع: جدة، حي الشرفية\nالمنطقة: مكة 
+ المكرمة\nالافتتاح: 2026-12-10 13:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-13 16:20 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مؤسسة عادل ابراهيم جمي
+ ل العمري التجارية\nالمزاد: أصداف الغربية\
+ nسعر الافتتاح: 5\,050\,000 ر.س\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/d4d6347c-b98c-4c96-b811-007960fd0fd4\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/d4d6347c-b98c-4c96-b811-007960f
+ d0fd4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,604 م² – حي الشرفية، جدة
+TRIGGER;VALUE=DATE-TIME:20261213T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fd610e2a-0dcf-42b5-a0b2-f0de52657d86@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261210T130000
+DTEND;TZID=Asia/Riyadh:20261213T180000
+SUMMARY:أرض سكنية 900 م² – حي الوداد، جدة
+LOCATION:جدة، حي الوداد
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 900 م
+ ²\nالموقع: جدة، حي الوداد\nالمنطقة: مكة ال
+ مكرمة\nالافتتاح: 2026-12-10 13:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-13 18:00 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: مؤسسة عادل ابراهيم جميل ال
+ عمري التجارية\nالمزاد: أصداف الغربية\nسعر
+  الافتتاح: 243\,000 ر.س\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/fd610e2a-0dcf-42b5-a0b2-f0de52657d86\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fd610e2a-0dcf-42b5-a0b2-f0de526
+ 57d86
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 900 م² – حي الوداد، جدة
+TRIGGER;VALUE=DATE-TIME:20261213T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66341@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261213T000000
+DTEND;TZID=Asia/Riyadh:20261216T160000
+SUMMARY:أرض سكنية 599 م² – حي مريخ، جدة
+LOCATION:جدة، حي مريخ
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 599 م
+ ²\nالموقع: جدة، حي مريخ\nالمنطقة: مكة المك
+ رمة\nالافتتاح: 2026-12-13 00:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-16 16:00 (توقيت الرياض)\nالمنصة: مب
+ اشر\nالشركة: شركة سلين العقارية\nالمزاد: م
+ زاد موج الغربية\nسعر الافتتاح: 1\,190\,000 ر.س\n
+ صفحة المزاد: https://mobasher.sa/auctions/t-container-details/56
+ 51\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5651
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 599 م² – حي مريخ، جدة
+TRIGGER;VALUE=DATE-TIME:20261216T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66343@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261213T000000
+DTEND;TZID=Asia/Riyadh:20261216T162000
+SUMMARY:أرض سكنية 900 م² – حي البحيرات، جدة
+LOCATION:جدة، حي البحيرات
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 900 م
+ ²\nالموقع: جدة، حي البحيرات\nالمنطقة: مكة 
+ المكرمة\nالافتتاح: 2026-12-13 00:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-16 16:20 (توقيت الرياض)\nالمن
+ صة: مباشر\nالشركة: شركة سلين العقارية\nالم
+ زاد: مزاد موج الغربية\nسعر الافتتاح: 1\,150\,0
+ 00 ر.س\nصفحة المزاد: https://mobasher.sa/auctions/t-container-
+ details/5651\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5651
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 900 م² – حي البحيرات، جدة
+TRIGGER;VALUE=DATE-TIME:20261216T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66344@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261213T000000
+DTEND;TZID=Asia/Riyadh:20261216T163000
+SUMMARY:أرض سكنية 900 م² – حي البحيرات، جدة
+LOCATION:جدة، حي البحيرات
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 900 م
+ ²\nالموقع: جدة، حي البحيرات\nالمنطقة: مكة 
+ المكرمة\nالافتتاح: 2026-12-13 00:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-16 16:30 (توقيت الرياض)\nالمن
+ صة: مباشر\nالشركة: شركة سلين العقارية\nالم
+ زاد: مزاد موج الغربية\nسعر الافتتاح: 1\,200\,0
+ 00 ر.س\nصفحة المزاد: https://mobasher.sa/auctions/t-container-
+ details/5651\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5651
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 900 م² – حي البحيرات، جدة
+TRIGGER;VALUE=DATE-TIME:20261216T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66210@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261222T100000
+DTEND;TZID=Asia/Riyadh:20261224T161000
+SUMMARY:أرض سكنية 338 م² – حي الرياض، جدة
+LOCATION:جدة، حي الرياض
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 338 م²\nالمو
+ قع: جدة، حي الرياض\nالمنطقة: مكة المكرمة\n
+ الافتتاح: 2026-12-22 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-24 16:10 (توقيت الرياض)\nالمنصة: مباشر\n
+ الشركة: مؤسسة اريج العقارية\nالمزاد: مزاد
+  أريج جدة\nسعر الافتتاح: 505\,000 ر.س\nصفحة الم
+ زاد: https://mobasher.sa/auctions/t-container-details/5629\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5629
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 338 م² – حي الرياض، جدة
+TRIGGER;VALUE=DATE-TIME:20261224T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66211@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261222T100000
+DTEND;TZID=Asia/Riyadh:20261224T162000
+SUMMARY:أرض سكنية 600 م² – حي الريان، جدة
+LOCATION:جدة، حي الريان
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 600 م²\nالمو
+ قع: جدة، حي الريان\nالمنطقة: مكة المكرمة\n
+ الافتتاح: 2026-12-22 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-24 16:20 (توقيت الرياض)\nالمنصة: مباشر\n
+ الشركة: مؤسسة اريج العقارية\nالمزاد: مزاد
+  أريج جدة\nسعر الافتتاح: 2\,700\,000 ر.س\nصفحة ا
+ لمزاد: https://mobasher.sa/auctions/t-container-details/5629\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://mobasher.sa/auctions/t-container-details/5629
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م² – حي الريان، جدة
+TRIGGER;VALUE=DATE-TIME:20261224T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66212@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261222T100000
+DTEND;TZID=Asia/Riyadh:20261224T163000
+SUMMARY:أرض سكنية 555 م² – حي الرياض، جدة
+LOCATION:جدة، حي الرياض
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 555 م
+ ²\nالموقع: جدة، حي الرياض\nالمنطقة: مكة ال
+ مكرمة\nالافتتاح: 2026-12-22 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-24 16:30 (توقيت الرياض)\nالمنصة: 
+ مباشر\nالشركة: مؤسسة اريج العقارية\nالمزا
+ د: مزاد أريج جدة\nسعر الافتتاح: 886\,000 ر.س\nص
+ فحة المزاد: https://mobasher.sa/auctions/t-container-details/5629
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5629
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 555 م² – حي الرياض، جدة
+TRIGGER;VALUE=DATE-TIME:20261224T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66213@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261222T100000
+DTEND;TZID=Asia/Riyadh:20261224T164000
+SUMMARY:أرض سكنية 330 م² – حي الرياض، جدة
+LOCATION:جدة، حي الرياض
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 330 م²\nالمو
+ قع: جدة، حي الرياض\nالمنطقة: مكة المكرمة\n
+ الافتتاح: 2026-12-22 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-24 16:40 (توقيت الرياض)\nالمنصة: مباشر\n
+ الشركة: مؤسسة اريج العقارية\nالمزاد: مزاد
+  أريج جدة\nسعر الافتتاح: 510\,000 ر.س\nصفحة الم
+ زاد: https://mobasher.sa/auctions/t-container-details/5629\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5629
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 330 م² – حي الرياض، جدة
+TRIGGER;VALUE=DATE-TIME:20261224T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66214@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261222T100000
+DTEND;TZID=Asia/Riyadh:20261224T165000
+SUMMARY:أرض سكنية 330 م² – حي الرياض، جدة
+LOCATION:جدة، حي الرياض
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 330 م²\nالمو
+ قع: جدة، حي الرياض\nالمنطقة: مكة المكرمة\n
+ الافتتاح: 2026-12-22 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-24 16:50 (توقيت الرياض)\nالمنصة: مباشر\n
+ الشركة: مؤسسة اريج العقارية\nالمزاد: مزاد
+  أريج جدة\nسعر الافتتاح: 510\,000 ر.س\nصفحة الم
+ زاد: https://mobasher.sa/auctions/t-container-details/5629\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5629
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 330 م² – حي الرياض، جدة
+TRIGGER;VALUE=DATE-TIME:20261224T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66215@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261222T100000
+DTEND;TZID=Asia/Riyadh:20261224T170000
+SUMMARY:أرض سكنية 625 م² – حي الرياض، جدة
+LOCATION:جدة، حي الرياض
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 625 م
+ ²\nالموقع: جدة، حي الرياض\nالمنطقة: مكة ال
+ مكرمة\nالافتتاح: 2026-12-22 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-24 17:00 (توقيت الرياض)\nالمنصة: 
+ مباشر\nالشركة: مؤسسة اريج العقارية\nالمزا
+ د: مزاد أريج جدة\nسعر الافتتاح: 680\,000 ر.س\nص
+ فحة المزاد: https://mobasher.sa/auctions/t-container-details/5629
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5629
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 625 م² – حي الرياض، جدة
+TRIGGER;VALUE=DATE-TIME:20261224T130000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

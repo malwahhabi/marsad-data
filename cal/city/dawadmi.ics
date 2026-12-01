@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات الدوادمي - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في الدوادمي.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-279821b4-ac29-4f44-8d49-50fcba0fc3e2@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T110000
+DTEND;TZID=Asia/Riyadh:20261203T194000
+SUMMARY:فيلا 488 م² – السلام، الدوادمي
+LOCATION:الدوادمي، السلام
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 488 
+ م²\nالموقع: الدوادمي، السلام\nالمنطقة: ال
+ رياض\nالافتتاح: 2026-11-30 11:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-03 19:40 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مؤسسة كثيب نجد العقارية\nال
+ مزاد: وسط المملكة\nسعر الافتتاح: 309\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/279821b4-ac
+ 29-4f44-8d49-50fcba0fc3e2\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/279821b4-ac29-4f44-8d49-50fcba0
+ fc3e2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 488
+  م² – السلام، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261203T154000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-620010ca-cf16-4caa-9fb7-8a523033436e@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T110000
+DTEND;TZID=Asia/Riyadh:20261203T200000
+SUMMARY:فيلا 480 م² – حي نجخ، الدوادمي
+LOCATION:الدوادمي، حي نجخ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 480 
+ م²\nالموقع: الدوادمي، حي نجخ\nالمنطقة: الر
+ ياض\nالافتتاح: 2026-11-30 11:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-03 20:00 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: مؤسسة كثيب نجد العقارية\nالم
+ زاد: وسط المملكة\nسعر الافتتاح: 585\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/620010ca-cf16
+ -4caa-9fb7-8a523033436e\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/620010ca-cf16-4caa-9fb7-8a52303
+ 3436e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 480
+  م² – حي نجخ، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261203T160000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

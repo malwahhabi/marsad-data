@@ -1,0 +1,320 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض تجارية في جدة - محمد الو
+ هابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
+ ة في جدة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-0b8d822d-10b6-4572-82fa-561081b616ff@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261207T160000
+DTEND;TZID=Asia/Riyadh:20261209T210000
+SUMMARY:أرض تجارية 9\,610 م² – حي البحيرات، جدة
+LOCATION:جدة، حي البحيرات
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 9\,610 م²\nالموقع: جدة، حي البحيرات\nالمن
+ طقة: مكة المكرمة\nالافتتاح: 2026-12-07 16:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-09 21:00 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالشركة: شركة طيبة الخي
+ ر للتنمية المحدودة\nالمزاد: ثروات جدة\nسع
+ ر الافتتاح: 27\,000\,000 ر.س\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/0b8d822d-10b6-4572-82fa-561081b616ff\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/0b8d822d-10b6-4572-82fa-561081b
+ 616ff
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 9\,610 م² – حي البحيرات، جدة
+TRIGGER;VALUE=DATE-TIME:20261209T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-56c7cfed-c94d-48bc-927a-6ac602d95f75@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261207T160000
+DTEND;TZID=Asia/Riyadh:20261209T204000
+SUMMARY:أرض تجارية 2\,669 م² – حي الرويس، جدة
+LOCATION:جدة، حي الرويس
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 2\,669 م²\nالموقع: جدة، حي الرويس\nالمنطق
+ ة: مكة المكرمة\nالافتتاح: 2026-12-07 16:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-09 20:40 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: شركة طيبة الخير لل
+ تنمية المحدودة\nالمزاد: ثروات جدة\nسعر ال
+ افتتاح: 19\,500\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/56c7cfed-c94d-48bc-927a-6ac602d95f75\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/56c7cfed-c94d-48bc-927a-6ac602d
+ 95f75
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 2\,669 م² – حي الرويس، جدة
+TRIGGER;VALUE=DATE-TIME:20261209T164000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cc4c9e83-71a1-4f97-b271-223a76b3c707@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261207T160000
+DTEND;TZID=Asia/Riyadh:20261209T212000
+SUMMARY:أرض تجارية 10\,224 م² – حي الريان، جدة
+LOCATION:جدة، حي الريان
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 10\,2
+ 24 م²\nالموقع: جدة، حي الريان\nالمنطقة: مكة 
+ المكرمة\nالافتتاح: 2026-12-07 16:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-09 21:20 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة طيبة الخير للتنمي
+ ة المحدودة\nالمزاد: ثروات جدة\nسعر الافتت
+ اح: 21\,500\,000 ر.س\nصفحة المزاد: https://auctions.infath.g
+ ov.sa/auctions/cc4c9e83-71a1-4f97-b271-223a76b3c707\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cc4c9e83-71a1-4f97-b271-223a76b
+ 3c707
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 10\,224 م² – حي الريان، جدة
+TRIGGER;VALUE=DATE-TIME:20261209T172000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e29f20d9-e1cc-49ff-924d-59274bff32a5@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261207T160000
+DTEND;TZID=Asia/Riyadh:20261209T213500
+SUMMARY:أرض تجارية 29\,975 م² – حي الأمير عبد ال
+ مجيد، جدة
+LOCATION:جدة، حي الأمير عبد المجيد
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 29\,9
+ 75 م²\nالموقع: جدة، حي الأمير عبد المجيد\nا
+ لمنطقة: مكة المكرمة\nالافتتاح: 2026-12-07 16:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-09 21:35 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة طيبة ا
+ لخير للتنمية المحدودة\nالمزاد: ثروات جدة\
+ nسعر الافتتاح: 29\,000\,000 ر.س\nصفحة المزاد: https
+ ://auctions.infath.gov.sa/auctions/e29f20d9-e1cc-49ff-924d-59274bff32a5\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/e29f20d9-e1cc-49ff-924d-59274bf
+ f32a5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 29\,975 م² – حي الأمير عبد المجيد، جدة
+TRIGGER;VALUE=DATE-TIME:20261209T173500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fc8d12d0-84a4-41c7-b7ac-81fdb65f712d@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261207T160000
+DTEND;TZID=Asia/Riyadh:20261209T201000
+SUMMARY:أرض تجارية 14\,547 م² – حي الرحاب، جدة
+LOCATION:جدة، حي الرحاب
+DESCRIPTION:نوع العقار: محطة وقود\nالمساحة: 14\,547
+  م²\nالموقع: جدة، حي الرحاب\nالمنطقة: مكة ا
+ لمكرمة\nالافتتاح: 2026-12-07 16:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-09 20:10 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: شركة طيبة الخير للتنمية ا
+ لمحدودة\nالمزاد: ثروات جدة\nسعر الافتتاح: 
+ 52\,000\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/fc8d12d0-84a4-41c7-b7ac-81fdb65f712d\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fc8d12d0-84a4-41c7-b7ac-81fdb65
+ f712d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 14\,547 م² – حي الرحاب، جدة
+TRIGGER;VALUE=DATE-TIME:20261209T161000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-24ae8ba4-9b29-4dca-ad40-0adcff09746b@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261210T130000
+DTEND;TZID=Asia/Riyadh:20261213T172000
+SUMMARY:أرض تجارية 2\,500 م² – حي النور، جدة
+LOCATION:جدة، حي النور
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 2\,50
+ 0 م²\nالموقع: جدة، حي النور\nالمنطقة: مكة ا
+ لمكرمة\nالافتتاح: 2026-12-10 13:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-13 17:20 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: مؤسسة عادل ابراهيم جميل ا
+ لعمري التجارية\nالمزاد: أصداف الغربية\nسع
+ ر الافتتاح: 3\,950\,000 ر.س\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/24ae8ba4-9b29-4dca-ad40-0adcff09746b\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/24ae8ba4-9b29-4dca-ad40-0adcff0
+ 9746b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 2\,500 م² – حي النور، جدة
+TRIGGER;VALUE=DATE-TIME:20261213T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6826347d-4032-460b-ac2c-c059fec1fbf3@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261210T130000
+DTEND;TZID=Asia/Riyadh:20261213T171000
+SUMMARY:أرض تجارية 2\,500 م² – حي النور، جدة
+LOCATION:جدة، حي النور
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 2\,50
+ 0 م²\nالموقع: جدة، حي النور\nالمنطقة: مكة ا
+ لمكرمة\nالافتتاح: 2026-12-10 13:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-13 17:10 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: مؤسسة عادل ابراهيم جميل ا
+ لعمري التجارية\nالمزاد: أصداف الغربية\nسع
+ ر الافتتاح: 3\,950\,000 ر.س\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/6826347d-4032-460b-ac2c-c059fec1fbf3\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/6826347d-4032-460b-ac2c-c059fec
+ 1fbf3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 2\,500 م² – حي النور، جدة
+TRIGGER;VALUE=DATE-TIME:20261213T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7f7520c2-4e24-4c26-a1e1-a2aae4e3a2d1@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261210T130000
+DTEND;TZID=Asia/Riyadh:20261213T164000
+SUMMARY:أرض تجارية 2\,500 م² – حي النور، جدة
+LOCATION:جدة، حي النور
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 2\,50
+ 0 م²\nالموقع: جدة، حي النور\nالمنطقة: مكة ا
+ لمكرمة\nالافتتاح: 2026-12-10 13:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-13 16:40 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: مؤسسة عادل ابراهيم جميل ا
+ لعمري التجارية\nالمزاد: أصداف الغربية\nسع
+ ر الافتتاح: 3\,950\,000 ر.س\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/7f7520c2-4e24-4c26-a1e1-a2aae4e3a2d1\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/7f7520c2-4e24-4c26-a1e1-a2aae4e
+ 3a2d1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 2\,500 م² – حي النور، جدة
+TRIGGER;VALUE=DATE-TIME:20261213T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-961e22a0-c4ec-4711-99ba-0af6b66aedc5@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261210T130000
+DTEND;TZID=Asia/Riyadh:20261213T170000
+SUMMARY:أرض تجارية 2\,500 م² – حي النور، جدة
+LOCATION:جدة، حي النور
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 2\,50
+ 0 م²\nالموقع: جدة، حي النور\nالمنطقة: مكة ا
+ لمكرمة\nالافتتاح: 2026-12-10 13:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-13 17:00 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: مؤسسة عادل ابراهيم جميل ا
+ لعمري التجارية\nالمزاد: أصداف الغربية\nسع
+ ر الافتتاح: 3\,950\,000 ر.س\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/961e22a0-c4ec-4711-99ba-0af6b66aedc5\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/961e22a0-c4ec-4711-99ba-0af6b66
+ aedc5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 2\,500 م² – حي النور، جدة
+TRIGGER;VALUE=DATE-TIME:20261213T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f56e1e92-582a-4820-8679-4678e2270224@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261210T130000
+DTEND;TZID=Asia/Riyadh:20261213T165000
+SUMMARY:أرض تجارية 2\,500 م² – حي النور، جدة
+LOCATION:جدة، حي النور
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 2\,50
+ 0 م²\nالموقع: جدة، حي النور\nالمنطقة: مكة ا
+ لمكرمة\nالافتتاح: 2026-12-10 13:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-13 16:50 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: مؤسسة عادل ابراهيم جميل ا
+ لعمري التجارية\nالمزاد: أصداف الغربية\nسع
+ ر الافتتاح: 4\,000\,000 ر.س\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/f56e1e92-582a-4820-8679-4678e2270224\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/f56e1e92-582a-4820-8679-4678e22
+ 70224
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 2\,500 م² – حي النور، جدة
+TRIGGER;VALUE=DATE-TIME:20261213T125000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

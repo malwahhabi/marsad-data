@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات بيت في وادي الدواسر - محمد ا
+ لوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات بيت الجارية والقادمة في وا
+ دي الدواسر.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-00a10d4c-80e8-4b13-bc2f-6c99561745fa@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T100000
+DTEND;TZID=Asia/Riyadh:20261207T162000
+SUMMARY:بيت 400 م² – حي اللدام، وادي الدواسر
+LOCATION:وادي الدواسر، حي اللدام
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 400 م²\
+ nالموقع: وادي الدواسر، حي اللدام\nالمنطقة
+ : الرياض\nالافتتاح: 2026-12-05 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-07 16:20 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مؤسسة سين برج العقارية\
+ nالمزاد: مزاد ديار\nسعر الافتتاح: 87\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/00a10d4c-80
+ e8-4b13-bc2f-6c99561745fa\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/00a10d4c-80e8-4b13-bc2f-6c99561
+ 745fa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 400 
+ م² – حي اللدام، وادي الدواسر
+TRIGGER;VALUE=DATE-TIME:20261207T122000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,48 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فيلا في بيشة - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ب
+ يشة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-93a78bc0-3112-409a-89b6-2a0d932dca49@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261214T172000
+SUMMARY:فيلا – حي الفيض، بيشة
+LOCATION:بيشة، حي الفيض
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: بيش
+ ة، حي الفيض\nالافتتاح: 2026-12-12 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-14 17:20 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالمزاد: ربيع عسير\nسعر الافت
+ تاح: 555\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/93a78bc0-3112-409a-89b6-2a0d932dca49\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/93a78bc0-3112-409a-89b6-2a0d932
+ dca49
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الفيض، بيشة
+TRIGGER;VALUE=DATE-TIME:20261214T132000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

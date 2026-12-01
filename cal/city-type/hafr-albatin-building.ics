@@ -1,0 +1,81 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات عمارة في حفر الباطن - محمد ا
+ لوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ حفر الباطن.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-ce4794dd-0e81-486b-bcbb-8da7d72291c2@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T110000
+DTEND;TZID=Asia/Riyadh:20261208T165000
+SUMMARY:عمارة 840 م² – البلدية، حفر الباطن
+LOCATION:حفر الباطن، البلدية
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 840 م²\nالموقع: حفر الباطن، البلدية\nا
+ لمنطقة: المنطقة الشرقية\nالافتتاح: 2026-12-06 
+ 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-08 16:50 (توق
+ يت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة شب
+ كة الاصول العقارية\nالمزاد: نخب الشرق\nسع
+ ر الافتتاح: 1\,250\,000 ر.س\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/ce4794dd-0e81-486b-bcbb-8da7d72291c2\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/ce4794dd-0e81-486b-bcbb-8da7d72
+ 291c2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 8
+ 40 م² – البلدية، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20261208T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e0c18414-9c96-4ee7-8fff-2269beace583@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T152000
+DTEND;TZID=Asia/Riyadh:20261209T153500
+SUMMARY:عمارة 420 م² – التلال، حفر الباطن
+LOCATION:حفر الباطن، التلال
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 420
+  م²\nالموقع: حفر الباطن، التلال\nالمنطقة: 
+ المنطقة الشرقية\nالافتتاح: 2026-12-06 15:20 (توق
+ يت الرياض)\nالإغلاق: 2026-12-09 15:35 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالشركة: شركة العقيلات 
+ العقارية\nالمزاد: نوادر الحفر\nسعر الافتت
+ اح: 580\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.s
+ a/auctions/e0c18414-9c96-4ee7-8fff-2269beace583\nمرصد المزادات
+ : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
+  تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e0c18414-9c96-4ee7-8fff-2269bea
+ ce583
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 20 م² – التلال، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20261209T113500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

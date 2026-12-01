@@ -1,0 +1,135 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فندق - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فندق الجارية والقادمة في ا
+ لسعودية.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-25c3fbfd-c724-4e38-ad73-693aa9937947@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T180000
+SUMMARY:فندق 842 م² – المسفلة، مكة المكرمة
+LOCATION:مكة المكرمة، المسفلة
+DESCRIPTION:نوع العقار: فندق\nالمساحة: 842 م²\nالم
+ وقع: مكة المكرمة، المسفلة\nالمنطقة: مكة ا
+ لمكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-02 18:00 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: شركة المحافظ العقارية لل
+ عقارات\nالمزاد: أصول بكّة\nسعر الافتتاح: 39
+ \,500\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/au
+ ctions/25c3fbfd-c724-4e38-ad73-693aa9937947\nمرصد المزادات: ht
+ tps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/25c3fbfd-c724-4e38-ad73-693aa99
+ 37947
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 842
+  م² – المسفلة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261202T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-46651@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T175000
+SUMMARY:فندق 1\,328 م² – مكة المكرمة
+LOCATION:مكة المكرمة
+DESCRIPTION:نوع العقار: فندق\nالمساحة: 1\,328 م²\nا
+ لموقع: مكة المكرمة\nالمنطقة: مكة المكرمة -
+  العاصمة المقدسة\nالافتتاح: 2026-11-30 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-02 17:50 (توقيت الري
+ اض)\nالمنصة: السعودية للمزادات\nالشركة: شر
+ كة كانف العقارية\nالمزاد: مزاد روافد\nسعر 
+ الافتتاح: 90\,000\,000 ر.س\nصفحة المزاد: https://aucti
+ ons.com.sa/auction_live/33298\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33298
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 1\,
+ 328 م² – مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261202T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-46652@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T175000
+SUMMARY:فندق 852 م² – مكة المكرمة
+LOCATION:مكة المكرمة
+DESCRIPTION:نوع العقار: فندق\nالمساحة: 852 م²\nالم
+ وقع: مكة المكرمة\nالمنطقة: مكة المكرمة - ا
+ لعاصمة المقدسة\nالافتتاح: 2026-11-30 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-02 17:50 (توقيت الريا
+ ض)\nالمنصة: السعودية للمزادات\nالشركة: شرك
+ ة كانف العقارية\nالمزاد: مزاد روافد\nسعر ا
+ لافتتاح: 29\,000\,000 ر.س\nصفحة المزاد: https://auction
+ s.com.sa/auction_live/33298\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33298
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 852
+  م² – مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261202T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-79fb772e-2c7d-4509-91da-15a01f2003ea@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261207T160000
+DTEND;TZID=Asia/Riyadh:20261209T203000
+SUMMARY:فندق 1\,760 م² – حي الحمراء، جدة
+LOCATION:جدة، حي الحمراء
+DESCRIPTION:نوع العقار: فندق\nالمساحة: 1\,760 م²\nا
+ لموقع: جدة، حي الحمراء\nالمنطقة: مكة المك
+ رمة\nالافتتاح: 2026-12-07 16:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-09 20:30 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة طيبة الخير للتنمية المح
+ دودة\nالمزاد: ثروات جدة\nسعر الافتتاح: 16\,00
+ 0\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/79fb772e-2c7d-4509-91da-15a01f2003ea\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/79fb772e-2c7d-4509-91da-15a01f2
+ 003ea
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 1\,
+ 760 م² – حي الحمراء، جدة
+TRIGGER;VALUE=DATE-TIME:20261209T163000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

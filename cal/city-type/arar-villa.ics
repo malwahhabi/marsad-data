@@ -1,0 +1,141 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فيلا في عرعر - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ع
+ رعر.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-110d5f68-afe6-4c57-b107-6f1f9c0cdcd6@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T171500
+SUMMARY:فيلا 729 م² – حي النخيل، عرعر
+LOCATION:عرعر، حي النخيل
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 729 
+ م²\nالموقع: عرعر، حي النخيل\nالمنطقة: الحد
+ ود الشمالية\nالافتتاح: 2026-12-14 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-16 17:15 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: مؤسسة سهم التعاون ل
+ لخدمات العقارية\nالمزاد: علياء الحدود ال
+ شمالية\nسعر الافتتاح: 132\,500 ر.س\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/110d5f68-afe6-4c57-b107-6f1f9c
+ 0cdcd6\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/110d5f68-afe6-4c57-b107-6f1f9c0
+ cdcd6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 729
+  م² – حي النخيل، عرعر
+TRIGGER;VALUE=DATE-TIME:20261216T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-22767eed-cc26-4850-b66b-d9551d4f04f8@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T173000
+SUMMARY:فيلا 690 م² – حي بدنة، عرعر
+LOCATION:عرعر، حي بدنة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 690 
+ م²\nالموقع: عرعر، حي بدنة\nالمنطقة: الحدود
+  الشمالية\nالافتتاح: 2026-12-14 10:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-16 17:30 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: مؤسسة سهم التعاون للخ
+ دمات العقارية\nالمزاد: علياء الحدود الشم
+ الية\nسعر الافتتاح: 545\,000 ر.س\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/22767eed-cc26-4850-b66b-d9551d4f04
+ f8\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/22767eed-cc26-4850-b66b-d9551d4
+ f04f8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 690
+  م² – حي بدنة، عرعر
+TRIGGER;VALUE=DATE-TIME:20261216T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-82837bb3-724f-487b-8f65-5b978858669a@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T180000
+SUMMARY:فيلا 751 م² – حي الروابي، عرعر
+LOCATION:عرعر، حي الروابي
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 751 
+ م²\nالموقع: عرعر، حي الروابي\nالمنطقة: الح
+ دود الشمالية\nالافتتاح: 2026-12-14 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-16 18:00 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: مؤسسة سهم التعاون 
+ للخدمات العقارية\nالمزاد: علياء الحدود ا
+ لشمالية\nسعر الافتتاح: 615\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/82837bb3-724f-487b-8f65-5b97
+ 8858669a\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/82837bb3-724f-487b-8f65-5b97885
+ 8669a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 751
+  م² – حي الروابي، عرعر
+TRIGGER;VALUE=DATE-TIME:20261216T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-df9d1022-600e-42a5-be6c-1b3c8a2a57c4@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T174500
+SUMMARY:فيلا 315 م² – حي غرناطة الشرقي، عرعر
+LOCATION:عرعر، حي غرناطة الشرقي
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 315 
+ م²\nالموقع: عرعر، حي غرناطة الشرقي\nالمنط
+ قة: الحدود الشمالية\nالافتتاح: 2026-12-14 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-16 17:45 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة سهم ا
+ لتعاون للخدمات العقارية\nالمزاد: علياء ا
+ لحدود الشمالية\nسعر الافتتاح: 163\,000 ر.س\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/df9d1022-600e-4
+ 2a5-be6c-1b3c8a2a57c4\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/df9d1022-600e-42a5-be6c-1b3c8a2
+ a57c4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 315
+  م² – حي غرناطة الشرقي، عرعر
+TRIGGER;VALUE=DATE-TIME:20261216T134500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

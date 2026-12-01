@@ -1,0 +1,242 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض سكنية في المدينة المنو
+ رة - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في المدينة المنورة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-f6a60d29-a28a-41ae-b939-1e418904e4dc@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T183000
+SUMMARY:أرض سكنية 873 م² – حي جزع العوالي، الم
+ دينة المنورة
+LOCATION:المدينة المنورة، حي جزع العوالي
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 873 م
+ ²\nالموقع: المدينة المنورة، حي جزع العوال
+ ي\nالمنطقة: المدينة المنورة\nالافتتاح: 2026-
+ 12-01 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 18:30 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: FZT Esta
+ blishment For Real Estate\nالمزاد: مزاد ارض العوالي\n
+ سعر الافتتاح: 1\,500\,000 ر.س\nصفحة المزاد: https:/
+ /auctions.infath.gov.sa/auctions/f6a60d29-a28a-41ae-b939-1e418904e4dc\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/f6a60d29-a28a-41ae-b939-1e41890
+ 4e4dc
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 873 م² – حي جزع العوالي، المدينة المنو
+ رة
+TRIGGER;VALUE=DATE-TIME:20261203T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2a8b2f76-e6bd-4d2f-8488-81814079a400@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T163000
+SUMMARY:أرض سكنية 331 م² – حي المجاهدين المعدل
+ ، المدينة المنورة
+LOCATION:المدينة المنورة، حي المجاهدين المعد
+ ل
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 331 م
+ ²\nالموقع: المدينة المنورة، حي المجاهدين 
+ المعدل\nالمنطقة: المدينة المنورة\nالافتت
+ اح: 2026-12-01 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 03 16:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : شركة تساند العقارية شركة شخص واحد\nالمز
+ اد: شذا المدينة\nسعر الافتتاح: 359\,000 ر.س\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/2a8b2f76-e6bd-4
+ d2f-8488-81814079a400\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2a8b2f76-e6bd-4d2f-8488-8181407
+ 9a400
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 331 م² – حي المجاهدين المعدل، المدينة 
+ المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-419a4f91-1fb9-4988-a43d-ce64270dc166@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T151500
+SUMMARY:أرض سكنية 719 م² – حي الدفاع، المدينة 
+ المنورة
+LOCATION:المدينة المنورة، حي الدفاع
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 719 م
+ ²\nالموقع: المدينة المنورة، حي الدفاع\nال
+ منطقة: المدينة المنورة\nالافتتاح: 2026-12-01 13
+ :00 (توقيت الرياض)\nالإغلاق: 2026-12-03 15:15 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة تسا
+ ند العقارية شركة شخص واحد\nالمزاد: شذا ال
+ مدينة\nسعر الافتتاح: 1\,000\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/419a4f91-1fb9-4988-a43d-ce64
+ 270dc166\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/419a4f91-1fb9-4988-a43d-ce64270
+ dc166
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 719 م² – حي الدفاع، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T111500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6c883683-6236-497d-a45e-d115aa0d9924@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T171500
+SUMMARY:أرض سكنية 396 م² – حي الصويدرة، المدين
+ ة المنورة
+LOCATION:المدينة المنورة، حي الصويدرة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 396 م
+ ²\nالموقع: المدينة المنورة، حي الصويدرة\n
+ المنطقة: المدينة المنورة\nالافتتاح: 2026-12-0
+ 1 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 17:15 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة ت
+ ساند العقارية شركة شخص واحد\nالمزاد: شذا 
+ المدينة\nسعر الافتتاح: 44\,500 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/6c883683-6236-497d-a45e-d115
+ aa0d9924\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6c883683-6236-497d-a45e-d115aa0
+ d9924
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 396 م² – حي الصويدرة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-98ae5e09-f007-4324-a122-d4cfd81d1a2c@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T153000
+SUMMARY:أرض سكنية 418 م² – حي الحرة الغربية، ا
+ لمدينة المنورة
+LOCATION:المدينة المنورة، حي الحرة الغربية
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 418 م²\nالمو
+ قع: المدينة المنورة، حي الحرة الغربية\nال
+ منطقة: المدينة المنورة\nالافتتاح: 2026-12-01 13
+ :00 (توقيت الرياض)\nالإغلاق: 2026-12-03 15:30 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة تسا
+ ند العقارية شركة شخص واحد\nالمزاد: شذا ال
+ مدينة\nسعر الافتتاح: 2\,550\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/98ae5e09-f007-4324-a122-d4cf
+ d81d1a2c\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/98ae5e09-f007-4324-a122-d4cfd81
+ d1a2c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 418 م² – حي الحرة الغربية، المدينة الم
+ نورة
+TRIGGER;VALUE=DATE-TIME:20261203T113000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f68c7f2a-88f9-4e4b-a931-2e107b670422@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T164500
+SUMMARY:أرض سكنية 165 م² – حي الحرة الغربية، ا
+ لمدينة المنورة
+LOCATION:المدينة المنورة، حي الحرة الغربية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 165 م
+ ²\nالموقع: المدينة المنورة، حي الحرة الغر
+ بية\nالمنطقة: المدينة المنورة\nالافتتاح: 2
+ 026-12-01 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 16:4
+ 5 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة تساند العقارية شركة شخص واحد\nالمزاد: 
+ شذا المدينة\nسعر الافتتاح: 281\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/f68c7f2a-88f9-4e4b-a
+ 931-2e107b670422\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f68c7f2a-88f9-4e4b-a931-2e107b6
+ 70422
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 165 م² – حي الحرة الغربية، المدينة الم
+ نورة
+TRIGGER;VALUE=DATE-TIME:20261203T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-65824@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T100000
+DTEND;TZID=Asia/Riyadh:20261209T202000
+SUMMARY:أرض سكنية 375 م² – حي المطار، المدينة 
+ المنورة
+LOCATION:المدينة المنورة، حي المطار
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 375 م
+ ²\nالموقع: المدينة المنورة، حي المطار\nال
+ منطقة: المدينة المنورة\nالافتتاح: 2026-12-05 10
+ :00 (توقيت الرياض)\nالإغلاق: 2026-12-09 20:20 (توقي
+ ت الرياض)\nالمنصة: مباشر\nالشركة: الغانم ل
+ لعقار والمزادات العلنية\nالمزاد: مزاد طي
+ بة\nسعر الافتتاح: 300\,000 ر.س\nصفحة المزاد: http
+ s://mobasher.sa/auctions/t-container-details/5606\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5606
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 375 م² – حي المطار، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261209T162000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

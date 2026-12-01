@@ -1,0 +1,110 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض سكنية في حائل - محمد الو
+ هابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في حائل.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-58e635fa-810d-4a52-b3cc-809f1af50d14@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T181000
+SUMMARY:أرض سكنية 3\,338 م² – حائل
+LOCATION:حائل
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 3\,338 
+ م²\nالموقع: حائل\nالمنطقة: حائل\nالافتتاح: 
+ 2026-12-01 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 18:
+ 10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة المحافظ الذهبية العقارية شركة شخص واح
+ د\nالمزاد: كرم حائل\nسعر الافتتاح: 130\,500 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/58e635fa-
+ 810d-4a52-b3cc-809f1af50d14\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/58e635fa-810d-4a52-b3cc-809f1af
+ 50d14
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 3\,338 م² – حائل
+TRIGGER;VALUE=DATE-TIME:20261203T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a37aa5e3-4cf2-4ef0-aa29-4c4c9248b4c5@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T162000
+SUMMARY:أرض سكنية 825 م² – ضاحية الملك فهد، حا
+ ئل
+LOCATION:حائل، ضاحية الملك فهد
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 825 م
+ ²\nالموقع: حائل، ضاحية الملك فهد\nالمنطقة:
+  حائل\nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-03 16:20 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة المحافظ الذهبية العق
+ ارية شركة شخص واحد\nالمزاد: كرم حائل\nسعر 
+ الافتتاح: 267\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/a37aa5e3-4cf2-4ef0-aa29-4c4c9248b4c5\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a37aa5e3-4cf2-4ef0-aa29-4c4c924
+ 8b4c5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 825 م² – ضاحية الملك فهد، حائل
+TRIGGER;VALUE=DATE-TIME:20261203T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c4003514-ce27-479e-bedb-96f5e9b38862@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T185000
+SUMMARY:أرض سكنية 2\,594 م² – حائل
+LOCATION:حائل
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,594 
+ م²\nالموقع: حائل\nالمنطقة: حائل\nالافتتاح: 
+ 2026-12-01 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 18:
+ 50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة المحافظ الذهبية العقارية شركة شخص واح
+ د\nالمزاد: كرم حائل\nسعر الافتتاح: 129\,000 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/c4003514-
+ ce27-479e-bedb-96f5e9b38862\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c4003514-ce27-479e-bedb-96f5e9b
+ 38862
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 2\,594 م² – حائل
+TRIGGER;VALUE=DATE-TIME:20261203T145000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

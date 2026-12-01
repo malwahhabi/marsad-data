@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فيلا في عنيزة - محمد الوهاب
+ ي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ع
+ نيزة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-7ac51e02-6680-4e3b-adca-9152fff879ab@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T175000
+SUMMARY:فيلا 488 م² – الملك فهد، عنيزة
+LOCATION:عنيزة، الملك فهد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 488 
+ م²\nالموقع: عنيزة، الملك فهد\nالمنطقة: الق
+ صيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-08 17:50 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة المنصة الأولى للمزادات\
+ nالمزاد: مزاد الوسم\nصفحة المزاد: https://auction
+ s.infath.gov.sa/auctions/7ac51e02-6680-4e3b-adca-9152fff879ab\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7ac51e02-6680-4e3b-adca-9152fff
+ 879ab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 488
+  م² – الملك فهد، عنيزة
+TRIGGER;VALUE=DATE-TIME:20261208T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f35af71f-3c0d-4d8d-9784-c8f32aaf59fd@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T161000
+SUMMARY:فيلا 500 م² – الملك فهد، عنيزة
+LOCATION:عنيزة، الملك فهد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 500 
+ م²\nالموقع: عنيزة، الملك فهد\nالمنطقة: الق
+ صيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-08 16:10 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة المنصة الأولى للمزادات\
+ nالمزاد: مزاد الوسم\nصفحة المزاد: https://auction
+ s.infath.gov.sa/auctions/f35af71f-3c0d-4d8d-9784-c8f32aaf59fd\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f35af71f-3c0d-4d8d-9784-c8f32aa
+ f59fd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 500
+  م² – الملك فهد، عنيزة
+TRIGGER;VALUE=DATE-TIME:20261208T121000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

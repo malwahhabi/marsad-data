@@ -1,0 +1,703 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات محل ومعرض - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
+  في السعودية.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-f0ef4ce3-698a-41d2-88f7-c1e21cd98402@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261129T100000
+DTEND;TZID=Asia/Riyadh:20261203T184000
+SUMMARY:محل ومعرض 6\,443 م² – حي النزهة، أبو عري
+ ش
+LOCATION:أبو عريش، حي النزهة
+DESCRIPTION:نوع العقار: معرض\nالمساحة: 6\,443 م²\nا
+ لموقع: أبو عريش، حي النزهة\nالمنطقة: جيزا
+ ن\nالافتتاح: 2026-11-29 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-03 18:40 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة روى التنمية العقارية\nالم
+ زاد: ربى جازان\nسعر الافتتاح: 8\,650\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/f0ef4ce3-698a
+ -41d2-88f7-c1e21cd98402\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f0ef4ce3-698a-41d2-88f7-c1e21cd
+ 98402
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 6\,443 م² – حي النزهة، أبو عريش
+TRIGGER;VALUE=DATE-TIME:20261203T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3fe1cf71-432f-4c31-9be9-c7c20b22a405@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T162000
+SUMMARY:محل ومعرض 750 م² – الزاهر، مكة المكرمة
+LOCATION:مكة المكرمة، الزاهر
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 750 م
+ ²\nالموقع: مكة المكرمة، الزاهر\nالمنطقة: م
+ كة المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-02 16:20 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: شركة المحافظ العقاري
+ ة للعقارات\nالمزاد: أصول بكّة\nسعر الافتت
+ اح: 2\,200\,000 ر.س\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/3fe1cf71-432f-4c31-9be9-c7c20b22a405\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3fe1cf71-432f-4c31-9be9-c7c20b2
+ 2a405
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 750 م² – الزاهر، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261202T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9cfcb822-6e16-42df-9509-00d5eb1a58d7@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T144000
+SUMMARY:محل ومعرض 1\,678 م² – اليمامة، مكة المك
+ رمة
+LOCATION:مكة المكرمة، اليمامة
+DESCRIPTION:نوع العقار: معرض\nالمساحة: 1\,678 م²\nا
+ لموقع: مكة المكرمة، اليمامة\nالمنطقة: مكة
+  المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-02 14:40 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة المحافظ العقارية 
+ للعقارات\nالمزاد: أصول بكّة\nسعر الافتتاح
+ : 5\,650\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/9cfcb822-6e16-42df-9509-00d5eb1a58d7\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9cfcb822-6e16-42df-9509-00d5eb1
+ a58d7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 1\,678 م² – اليمامة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261202T104000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d77e7c9e-d2ad-4967-b6a9-0b3593317936@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T155000
+SUMMARY:محل ومعرض 300 م² – قرطبة، مكة المكرمة
+LOCATION:مكة المكرمة، قرطبة
+DESCRIPTION:نوع العقار: مستودع صناعي\nالمساحة: 3
+ 00 م²\nالموقع: مكة المكرمة، قرطبة\nالمنطقة:
+  مكة المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-02 15:50 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: شركة المحافظ العقا
+ رية للعقارات\nالمزاد: أصول بكّة\nسعر الاف
+ تتاح: 630\,000 ر.س\nصفحة المزاد: https://auctions.infath.g
+ ov.sa/auctions/d77e7c9e-d2ad-4967-b6a9-0b3593317936\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d77e7c9e-d2ad-4967-b6a9-0b35933
+ 17936
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 300 م² – قرطبة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261202T115000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wasalt-5967923@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T163000
+SUMMARY:محل ومعرض 14\,401 م² – حي المناخ، الرياض
+LOCATION:الرياض، حي المناخ
+DESCRIPTION:نوع العقار: محل ومعرض\nالمساحة: 14\,401
+  م²\nالموقع: الرياض، حي المناخ\nالافتتاح: 2
+ 026-12-01 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 16:3
+ 0 (توقيت الرياض)\nالمنصة: وصلت\nالشركة: دار 
+ القياس للمزادات\nالمزاد: مزاد نوادر الري
+ اض\nسعر الافتتاح: 14\,500\,000 ر.س\nصفحة المزاد: 
+ https://auction.wasalt.sa/auction-group/1158\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auction.wasalt.sa/auction-group/1158
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 14\,401 م² – حي المناخ، الرياض
+TRIGGER;VALUE=DATE-TIME:20261203T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-64558316-15f3-4664-b06b-c729e2edcc3a@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261203T130000
+DTEND;TZID=Asia/Riyadh:20261207T163000
+SUMMARY:محل ومعرض 945 م² – الفيصلية، الرياض
+LOCATION:الرياض، الفيصلية
+DESCRIPTION:نوع العقار: مستودع تجاري\nالمساحة: 9
+ 45 م²\nالموقع: الرياض، الفيصلية\nالمنطقة: ا
+ لرياض\nالافتتاح: 2026-12-03 13:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-07 16:30 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: وكالة شرق أبها للمزادات\nا
+ لمزاد: بشأئر الرياض\nسعر الافتتاح: 1\,450\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/6455
+ 8316-15f3-4664-b06b-c729e2edcc3a\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/64558316-15f3-4664-b06b-c729e2e
+ dcc3a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 945 م² – الفيصلية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261207T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8021e7a3-7ddb-4130-ae95-5e7ac5814252@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261203T130000
+DTEND;TZID=Asia/Riyadh:20261207T162000
+SUMMARY:محل ومعرض 593 م² – الصناعية القديمة، ا
+ لرياض
+LOCATION:الرياض، الصناعية القديمة
+DESCRIPTION:نوع العقار: ورشة تجاري\nالمساحة: 593 
+ م²\nالموقع: الرياض، الصناعية القديمة\nالم
+ نطقة: الرياض\nالافتتاح: 2026-12-03 13:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-07 16:20 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: وكالة شرق أبها للم
+ زادات\nالمزاد: بشأئر الرياض\nسعر الافتتاح
+ : 1\,800\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/8021e7a3-7ddb-4130-ae95-5e7ac5814252\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8021e7a3-7ddb-4130-ae95-5e7ac58
+ 14252
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 593 م² – الصناعية القديمة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261207T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1a46b74c-b3f9-4fd7-a70b-445daee021ce@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T164000
+SUMMARY:محل ومعرض 2\,110 م² – حي الشافية مخطط ال
+ بركة، المدينة المنورة
+LOCATION:المدينة المنورة، حي الشافية مخطط ال
+ بركة
+DESCRIPTION:نوع العقار: معرض\nالمساحة: 2\,110 م²\nا
+ لموقع: المدينة المنورة، حي الشافية مخطط 
+ البركة\nالمنطقة: المدينة المنورة\nالافتت
+ اح: 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 07 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بصمة الاتقان للخدمات العقار
+ ية\nالمزاد: بصمة المدينة\nسعر الافتتاح: 4\,2
+ 00\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/1a46b74c-b3f9-4fd7-a70b-445daee021ce\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1a46b74c-b3f9-4fd7-a70b-445daee
+ 021ce
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 2\,110 م² – حي الشافية مخطط البركة، الم
+ دينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-72e9cd0e-c1c2-4b36-9635-2549e670566e@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T162000
+SUMMARY:محل ومعرض 2\,894 م² – حي الشافية مخطط ال
+ بركة، المدينة المنورة
+LOCATION:المدينة المنورة، حي الشافية مخطط ال
+ بركة
+DESCRIPTION:نوع العقار: معرض\nالمساحة: 2\,894 م²\nا
+ لموقع: المدينة المنورة، حي الشافية مخطط 
+ البركة\nالمنطقة: المدينة المنورة\nالافتت
+ اح: 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 07 16:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بصمة الاتقان للخدمات العقار
+ ية\nالمزاد: بصمة المدينة\nسعر الافتتاح: 5\,7
+ 00\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/72e9cd0e-c1c2-4b36-9635-2549e670566e\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/72e9cd0e-c1c2-4b36-9635-2549e67
+ 0566e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 2\,894 م² – حي الشافية مخطط البركة، الم
+ دينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-88ba0bdc-31d5-4dad-868c-0471ce9a0a1a@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T163000
+SUMMARY:محل ومعرض 2\,290 م² – حي الشافية مخطط ال
+ بركة، المدينة المنورة
+LOCATION:المدينة المنورة، حي الشافية مخطط ال
+ بركة
+DESCRIPTION:نوع العقار: معرض\nالمساحة: 2\,290 م²\nا
+ لموقع: المدينة المنورة، حي الشافية مخطط 
+ البركة\nالمنطقة: المدينة المنورة\nالافتت
+ اح: 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 07 16:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بصمة الاتقان للخدمات العقار
+ ية\nالمزاد: بصمة المدينة\nسعر الافتتاح: 4\,5
+ 00\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/88ba0bdc-31d5-4dad-868c-0471ce9a0a1a\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/88ba0bdc-31d5-4dad-868c-0471ce9
+ a0a1a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 2\,290 م² – حي الشافية مخطط البركة، الم
+ دينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-78b7cb87-f69b-4d16-a454-c78eddbd1a92@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T164500
+SUMMARY:محل ومعرض 2\,550 م² – الرصراص، خميس مشي
+ ط
+LOCATION:خميس مشيط، الرصراص
+DESCRIPTION:نوع العقار: مستودع سكني\nالمساحة: 2\,
+ 550 م²\nالموقع: خميس مشيط، الرصراص\nالمنطقة
+ : عسير\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-08 16:45 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة تحالف نمو\nالمزاد: مزا
+ د صفوة الخميس\nسعر الافتتاح: 1\,550\,000 ر.س\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/78b7cb87-f69b-4
+ d16-a454-c78eddbd1a92\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/78b7cb87-f69b-4d16-a454-c78eddb
+ d1a92
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 2\,550 م² – الرصراص، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20261208T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d9d1fe63-2f3b-45f5-9966-460eaada796e@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T163000
+SUMMARY:محل ومعرض 726 م² – حي الناصفة، الخرج
+LOCATION:الخرج، حي الناصفة
+DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 7
+ 26 م²\nالموقع: الخرج، حي الناصفة\nالمنطقة: 
+ الرياض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-08 16:30 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: شركة المحافظ الذهبية الع
+ قارية شركة شخص واحد\nالمزاد: صفوة الخرج\nس
+ عر الافتتاح: 1\,600\,000 ر.س\nعدد المزايدين: 1\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/d9d1fe63-2f3b
+ -45f5-9966-460eaada796e\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d9d1fe63-2f3b-45f5-9966-460eaad
+ a796e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 726 م² – حي الناصفة، الخرج
+TRIGGER;VALUE=DATE-TIME:20261208T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f22b44d2-130f-43ef-b6dc-210c2744a7fd@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T160000
+SUMMARY:محل ومعرض 800 م² – الروضة، خميس مشيط
+LOCATION:خميس مشيط، الروضة
+DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 8
+ 00 م²\nالموقع: خميس مشيط، الروضة\nالمنطقة: 
+ عسير\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-08 16:00 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة تحالف نمو\nالمزاد: مزاد
+  صفوة الخميس\nسعر الافتتاح: 3\,200\,000 ر.س\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/f22b44d2-130f-43e
+ f-b6dc-210c2744a7fd\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f22b44d2-130f-43ef-b6dc-210c274
+ 4a7fd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 800 م² – الروضة، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20261208T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1fabc502-8275-43f6-9040-31bb79fcf6d0@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T120000
+DTEND;TZID=Asia/Riyadh:20261208T183000
+SUMMARY:محل ومعرض 2\,500 م² – الخضراء، مكة المك
+ رمة
+LOCATION:مكة المكرمة، الخضراء
+DESCRIPTION:نوع العقار: معرض\nالمساحة: 2\,500 م²\nا
+ لموقع: مكة المكرمة، الخضراء\nالمنطقة: مكة
+  المكرمة\nالافتتاح: 2026-12-06 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-08 18:30 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مؤسسة موسى محمد موسى ال
+ حيدري للتجارة\nالمزاد: ثروات مكة\nسعر الا
+ فتتاح: 8\,950\,000 ر.س\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/1fabc502-8275-43f6-9040-31bb79fcf6d0\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1fabc502-8275-43f6-9040-31bb79f
+ cf6d0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 2\,500 م² – الخضراء، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261208T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2011a4a8-7e46-42c5-b7f5-1f6f4c0494f9@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261207T100000
+DTEND;TZID=Asia/Riyadh:20261210T161000
+SUMMARY:محل ومعرض 800 م² – الخماشيه، حائل
+LOCATION:حائل، الخماشيه
+DESCRIPTION:نوع العقار: مستودع سكني\nالمساحة: 800
+  م²\nالموقع: حائل، الخماشيه\nالمنطقة: حائل
+ \nالافتتاح: 2026-12-07 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-10 16:10 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة فلوات للاستثمارات\nالمزاد: 
+ جانين حائل\nسعر الافتتاح: 326\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/2011a4a8-7e46-42c5-b7f
+ 5-1f6f4c0494f9\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2011a4a8-7e46-42c5-b7f5-1f6f4c0
+ 494f9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 800 م² – الخماشيه، حائل
+TRIGGER;VALUE=DATE-TIME:20261210T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-65f079b9-b229-4726-8feb-cbf98bde8a14@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261207T100000
+DTEND;TZID=Asia/Riyadh:20261210T184500
+SUMMARY:محل ومعرض 988 م² – صناعية العريفي، الج
+ بيل
+LOCATION:الجبيل، صناعية العريفي
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 988 م²\nالمو
+ قع: الجبيل، صناعية العريفي\nالمنطقة: المن
+ طقة الشرقية\nالافتتاح: 2026-12-07 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-10 18:45 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: مؤسسة أفق الأصول ال
+ عقارية\nالمزاد: مكاسب الشرقية\nسعر الافتت
+ اح: 840\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.s
+ a/auctions/65f079b9-b229-4726-8feb-cbf98bde8a14\nمرصد المزادات
+ : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
+  تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/65f079b9-b229-4726-8feb-cbf98bd
+ e8a14
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 988 م² – صناعية العريفي، الجبيل
+TRIGGER;VALUE=DATE-TIME:20261210T144500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-239e0ec1-6c9b-49bf-a109-4a3dc0053d28@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261207T160000
+DTEND;TZID=Asia/Riyadh:20261209T215000
+SUMMARY:محل ومعرض 8\,400 م² – حي الجوهرة، جدة
+LOCATION:جدة، حي الجوهرة
+DESCRIPTION:نوع العقار: معرض\nالمساحة: 8\,400 م²\nا
+ لموقع: جدة، حي الجوهرة\nالمنطقة: مكة المك
+ رمة\nالافتتاح: 2026-12-07 16:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-09 21:50 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة طيبة الخير للتنمية المح
+ دودة\nالمزاد: ثروات جدة\nسعر الافتتاح: 6\,850
+ \,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
+ s/239e0ec1-6c9b-49bf-a109-4a3dc0053d28\nمرصد المزادات: https:/
+ /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
+  من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/239e0ec1-6c9b-49bf-a109-4a3dc00
+ 53d28
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 8\,400 م² – حي الجوهرة، جدة
+TRIGGER;VALUE=DATE-TIME:20261209T175000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wasalt-5982815@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261210T110000
+DTEND;TZID=Asia/Riyadh:20261213T191000
+SUMMARY:محل ومعرض 2\,071 م² – حي المشاعل، الريا
+ ض
+LOCATION:الرياض، حي المشاعل
+DESCRIPTION:نوع العقار: محل ومعرض\nالمساحة: 2\,071 
+ م²\nالموقع: الرياض، حي المشاعل\nالافتتاح: 
+ 2026-12-10 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-13 19:
+ 10 (توقيت الرياض)\nالمنصة: وصلت\nالشركة: شرك
+ ة جوهرة المكان للتطوير العقاري\nالمزاد: م
+ زاد كنوز الرياض\nصفحة المزاد: https://auction.wasal
+ t.sa/auction-group/1175\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auction.wasalt.sa/auction-group/1175
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 2\,071 م² – حي المشاعل، الرياض
+TRIGGER;VALUE=DATE-TIME:20261213T151000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2853396f-df08-4084-a956-42444cf47527@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261210T130000
+DTEND;TZID=Asia/Riyadh:20261213T161000
+SUMMARY:محل ومعرض 2\,070 م² – حي الجوهرة، جدة
+LOCATION:جدة، حي الجوهرة
+DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 2
+ \,070 م²\nالموقع: جدة، حي الجوهرة\nالمنطقة: م
+ كة المكرمة\nالافتتاح: 2026-12-10 13:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-13 16:10 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: مؤسسة عادل ابراهيم ج
+ ميل العمري التجارية\nالمزاد: أصداف الغرب
+ ية\nسعر الافتتاح: 5\,650\,000 ر.س\nصفحة المزاد: h
+ ttps://auctions.infath.gov.sa/auctions/2853396f-df08-4084-a956-42444cf4752
+ 7\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2853396f-df08-4084-a956-42444cf
+ 47527
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 2\,070 م² – حي الجوهرة، جدة
+TRIGGER;VALUE=DATE-TIME:20261213T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b29ee270-f085-44a2-92a1-732a4a8697b9@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T164000
+SUMMARY:محل ومعرض 77 م² – التحكيم، دومة الجند
+ ل
+LOCATION:دومة الجندل، التحكيم
+DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 7
+ 7 م²\nالموقع: دومة الجندل، التحكيم\nالمنطق
+ ة: الجوف\nالافتتاح: 2026-12-12 09:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-15 16:40 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مؤسسة ابراهيم عبدالله 
+ براهيم القرعاوي العقارية\nالمزاد: رواسي 
+ الجوف\nسعر الافتتاح: 69\,000 ر.س\nصفحة المزاد:
+  https://auctions.infath.gov.sa/auctions/b29ee270-f085-44a2-92a1-732a4a869
+ 7b9\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b29ee270-f085-44a2-92a1-732a4a8
+ 697b9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 77 م² – التحكيم، دومة الجندل
+TRIGGER;VALUE=DATE-TIME:20261215T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48011@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T163000
+SUMMARY:محل ومعرض 600 م² – حي بدر، الرياض
+LOCATION:الرياض، حي بدر
+DESCRIPTION:نوع العقار: محل ومعرض\nالمساحة: 600 م
+ ²\nالموقع: الرياض، حي بدر\nالافتتاح: 2026-12-12
+  09:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 16:30 (توق
+ يت الرياض)\nالمنصة: السعودية للمزادات\nال
+ شركة: شركة صروح العقارية\nالمزاد: مزاد صر
+ وح الثالث عشر\nسعر الافتتاح: 1\,600\,000 ر.س\nصف
+ حة المزاد: https://auctions.com.sa/auction_live/33564\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33564
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 600 م² – حي بدر، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48012@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T163000
+SUMMARY:محل ومعرض 600 م² – حي بدر، الرياض
+LOCATION:الرياض، حي بدر
+DESCRIPTION:نوع العقار: محل ومعرض\nالمساحة: 600 م
+ ²\nالموقع: الرياض، حي بدر\nالافتتاح: 2026-12-12
+  09:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 16:30 (توق
+ يت الرياض)\nالمنصة: السعودية للمزادات\nال
+ شركة: شركة صروح العقارية\nالمزاد: مزاد صر
+ وح الثالث عشر\nسعر الافتتاح: 1\,400\,000 ر.س\nصف
+ حة المزاد: https://auctions.com.sa/auction_live/33564\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33564
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 600 م² – حي بدر، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66622@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T120000
+DTEND;TZID=Asia/Riyadh:20261214T164500
+SUMMARY:محل ومعرض 1\,174 م² – حي الصناعية، الري
+ اض
+LOCATION:الرياض، حي الصناعية
+DESCRIPTION:نوع العقار: ورشة\nالمساحة: 1\,174 م²\nا
+ لموقع: الرياض، حي الصناعية\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-12 12:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-14 16:45 (توقيت الرياض)\nالمنصة: مبا
+ شر\nالشركة: سماية العقارية\nالمزاد: مزاد ع
+ وائد العاصمة «الأول»\nسعر الافتتاح: 5\,000\,0
+ 00 ر.س\nصفحة المزاد: https://mobasher.sa/auctions/t-container-
+ details/5673\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5673
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 1\,174 م² – حي الصناعية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261214T124500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

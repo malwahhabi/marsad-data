@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات محل ومعرض في حائل - محمد الو
+ هابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
+  في حائل.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-2011a4a8-7e46-42c5-b7f5-1f6f4c0494f9@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261207T100000
+DTEND;TZID=Asia/Riyadh:20261210T161000
+SUMMARY:محل ومعرض 800 م² – الخماشيه، حائل
+LOCATION:حائل، الخماشيه
+DESCRIPTION:نوع العقار: مستودع سكني\nالمساحة: 800
+  م²\nالموقع: حائل، الخماشيه\nالمنطقة: حائل
+ \nالافتتاح: 2026-12-07 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-10 16:10 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة فلوات للاستثمارات\nالمزاد: 
+ جانين حائل\nسعر الافتتاح: 326\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/2011a4a8-7e46-42c5-b7f
+ 5-1f6f4c0494f9\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2011a4a8-7e46-42c5-b7f5-1f6f4c0
+ 494f9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 800 م² – الخماشيه، حائل
+TRIGGER;VALUE=DATE-TIME:20261210T121000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

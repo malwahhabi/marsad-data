@@ -1,0 +1,148 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات استراحة في المدينة المنورة
+  - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات استراحة الجارية والقادمة ف
+ ي المدينة المنورة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-8847279c-8c5c-4eef-8876-e40e5e0d733d@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T160000
+SUMMARY:استراحة 500 م² – حي النخيل، المدينة ال
+ منورة
+LOCATION:المدينة المنورة، حي النخيل
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 500 م²\n
+ الموقع: المدينة المنورة، حي النخيل\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-01 13:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-03 16:00 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة تساند 
+ العقارية شركة شخص واحد\nالمزاد: شذا المدي
+ نة\nسعر الافتتاح: 393\,000 ر.س\nعدد المزايدين: 
+ 1\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/8847279c
+ -8c5c-4eef-8876-e40e5e0d733d\nمرصد المزادات: https://alwahhabi
+ .com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8847279c-8c5c-4eef-8876-e40e5e0
+ d733d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 500 م² – حي النخيل، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8a100b99-fa4f-40ee-8a86-c362ae6bd0c2@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T154500
+SUMMARY:استراحة 500 م² – حي النخيل، المدينة ال
+ منورة
+LOCATION:المدينة المنورة، حي النخيل
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 500 م²\n
+ الموقع: المدينة المنورة، حي النخيل\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-01 13:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-03 15:45 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة تساند 
+ العقارية شركة شخص واحد\nالمزاد: شذا المدي
+ نة\nسعر الافتتاح: 419\,000 ر.س\nعدد المزايدين: 
+ 2\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/8a100b99
+ -fa4f-40ee-8a86-c362ae6bd0c2\nمرصد المزادات: https://alwahhabi
+ .com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8a100b99-fa4f-40ee-8a86-c362ae6
+ bd0c2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 500 م² – حي النخيل، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T114500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ca7a98e5-2da0-4aea-aa01-0951faaad61f@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T171000
+SUMMARY:استراحة 278 م² – حي القبلتين، المدينة 
+ المنورة
+LOCATION:المدينة المنورة، حي القبلتين
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 278 م²\n
+ الموقع: المدينة المنورة، حي القبلتين\nال
+ منطقة: المدينة المنورة\nالافتتاح: 2026-12-05 09
+ :00 (توقيت الرياض)\nالإغلاق: 2026-12-07 17:10 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مك
+ تب بصمة الاتقان للخدمات العقارية\nالمزاد
+ : بصمة المدينة\nسعر الافتتاح: 360\,000 ر.س\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/ca7a98e5-2da0-4ae
+ a-aa01-0951faaad61f\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ca7a98e5-2da0-4aea-aa01-0951faa
+ ad61f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 278 م² – حي القبلتين، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d4ff1198-43c6-41fb-866e-31f7aea9c1ad@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T165000
+SUMMARY:استراحة 625 م² – حي البيداء أبار علي، 
+ المدينة المنورة
+LOCATION:المدينة المنورة، حي البيداء أبار عل
+ ي
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 625 م²\n
+ الموقع: المدينة المنورة، حي البيداء أبار
+  علي\nالمنطقة: المدينة المنورة\nالافتتاح: 
+ 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-07 16:
+ 50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤ
+ سسة مكتب بصمة الاتقان للخدمات العقارية\n
+ المزاد: بصمة المدينة\nسعر الافتتاح: 855\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d4ff
+ 1198-43c6-41fb-866e-31f7aea9c1ad\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d4ff1198-43c6-41fb-866e-31f7aea
+ 9c1ad
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 625 م² – حي البيداء أبار علي، المدينة ال
+ منورة
+TRIGGER;VALUE=DATE-TIME:20261207T125000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

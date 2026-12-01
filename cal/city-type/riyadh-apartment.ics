@@ -1,0 +1,107 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات شقة في الرياض - محمد الوهاب
+ ي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات شقة الجارية والقادمة في ال
+ رياض.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-ecd4ce90-58a7-4d6f-b68b-bca9071b592c@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261129T100000
+DTEND;TZID=Asia/Riyadh:20261201T165000
+SUMMARY:شقة 163 م² – بدر، الرياض
+LOCATION:الرياض، بدر
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 163 م
+ ²\nالموقع: الرياض، بدر\nالمنطقة: الرياض\nا
+ لافتتاح: 2026-11-29 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-01 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: مؤسسة الوساطه السريعه العقارية\nا
+ لمزاد: درر العاصمة\nسعر الافتتاح: 386\,000 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/ecd4ce90-
+ 58a7-4d6f-b68b-bca9071b592c\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ecd4ce90-58a7-4d6f-b68b-bca9071
+ b592c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 163 
+ م² – بدر، الرياض
+TRIGGER;VALUE=DATE-TIME:20261201T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-47168@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T194500
+SUMMARY:شقة 127 م² – حي العارض، الرياض
+LOCATION:الرياض، حي العارض
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 127 م
+ ²\nالموقع: الرياض، حي العارض\nالمنطقة: الر
+ ياض\nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-03 19:45 (توقيت الرياض)\nالمنصة: ال
+ سعودية للمزادات\nالشركة: شركة بوابة أوان 
+ للعقارات\nالمزاد: فرص المملكة العقارية\nس
+ عر الافتتاح: 1\,450\,000 ر.س\nصفحة المزاد: https://a
+ uctions.com.sa/auction_live/33482\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33482
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 127 
+ م² – حي العارض، الرياض
+TRIGGER;VALUE=DATE-TIME:20261203T154500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-47170@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T194500
+SUMMARY:شقة 167 م² – حي حطين، الرياض
+LOCATION:الرياض، حي حطين
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 167 م
+ ²\nالموقع: الرياض، حي حطين\nالمنطقة: الريا
+ ض\nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-03 19:45 (توقيت الرياض)\nالمنصة: السع
+ ودية للمزادات\nالشركة: شركة بوابة أوان لل
+ عقارات\nالمزاد: فرص المملكة العقارية\nسعر
+  الافتتاح: 1\,800\,000 ر.س\nصفحة المزاد: https://aucti
+ ons.com.sa/auction_live/33482\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33482
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 167 
+ م² – حي حطين، الرياض
+TRIGGER;VALUE=DATE-TIME:20261203T154500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

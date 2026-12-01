@@ -1,0 +1,257 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات الباحة - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في الباحة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-10ae3aea-a76f-4d5c-9b33-cbfd5c1d065e@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T130000
+DTEND;TZID=Asia/Riyadh:20261202T190500
+SUMMARY:أرض تجارية 2\,500 م² – حي النزهة، الباح
+ ة
+LOCATION:الباحة، حي النزهة
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 2\,500 م²\nالموقع: الباحة، حي النزهة\nالم
+ نطقة: الباحة\nالافتتاح: 2026-11-30 13:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-02 19:05 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: شركة عقار ون للعقا
+ ر\nالمزاد: قمم الباحة\nسعر الافتتاح: 4\,450\,00
+ 0 ر.س\nعدد المزايدين: 3\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/10ae3aea-a76f-4d5c-9b33-cbfd5c1d065e\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/10ae3aea-a76f-4d5c-9b33-cbfd5c1
+ d065e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 2\,500 م² – حي النزهة، الباحة
+TRIGGER;VALUE=DATE-TIME:20261202T150500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-14a7492f-6fc4-4c80-9779-f7dcada875e8@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T130000
+DTEND;TZID=Asia/Riyadh:20261202T185000
+SUMMARY:أرض تجارية 2\,980 م² – حي الحاوية، البا
+ حة
+LOCATION:الباحة، حي الحاوية
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 2\,980 م²\nالموقع: الباحة، حي الحاوية\nال
+ منطقة: الباحة\nالافتتاح: 2026-11-30 13:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-02 18:50 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: شركة عقار ون للعقا
+ ر\nالمزاد: قمم الباحة\nسعر الافتتاح: 2\,750\,00
+ 0 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/14
+ a7492f-6fc4-4c80-9779-f7dcada875e8\nمرصد المزادات: https://alw
+ ahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/14a7492f-6fc4-4c80-9779-f7dcada
+ 875e8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 2\,980 م² – حي الحاوية، الباحة
+TRIGGER;VALUE=DATE-TIME:20261202T145000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4bbf2335-f9e6-4888-bcf8-e91c2c6f04f3@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T130000
+DTEND;TZID=Asia/Riyadh:20261202T184000
+SUMMARY:عمارة 535 م² – الربيع، الباحة
+LOCATION:الباحة، الربيع
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 535
+  م²\nالموقع: الباحة، الربيع\nالمنطقة: البا
+ حة\nالافتتاح: 2026-11-30 13:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-02 18:40 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة عقار ون للعقار\nالمزاد: ق
+ مم الباحة\nسعر الافتتاح: 995\,000 ر.س\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/4bbf2335-f9e6-4888-bcf8-
+ e91c2c6f04f3\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4bbf2335-f9e6-4888-bcf8-e91c2c6
+ f04f3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 35 م² – الربيع، الباحة
+TRIGGER;VALUE=DATE-TIME:20261202T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8599eefc-cf91-4778-b7a3-cb7342b395ef@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T130000
+DTEND;TZID=Asia/Riyadh:20261202T190000
+SUMMARY:أرض تجارية 678 م² – حي النزهة، الباحة
+LOCATION:الباحة، حي النزهة
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 678 م²\nالموقع: الباحة، حي النزهة\nالمنط
+ قة: الباحة\nالافتتاح: 2026-11-30 13:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-02 19:00 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: شركة عقار ون للعقار\n
+ المزاد: قمم الباحة\nسعر الافتتاح: 1\,200\,000 ر
+ .س\nعدد المزايدين: 3\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/8599eefc-cf91-4778-b7a3-cb7342b395ef\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8599eefc-cf91-4778-b7a3-cb7342b
+ 395ef
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 678 م² – حي النزهة، الباحة
+TRIGGER;VALUE=DATE-TIME:20261202T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-90ee1c51-0125-4369-b5d2-db2135262f7d@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T130000
+DTEND;TZID=Asia/Riyadh:20261202T180500
+SUMMARY:أرض سكنية 410 م² – حي المنار، الباحة
+LOCATION:الباحة، حي المنار
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 410 م
+ ²\nالموقع: الباحة، حي المنار\nالمنطقة: الب
+ احة\nالافتتاح: 2026-11-30 13:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-02 18:05 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة عقار ون للعقار\nالمزاد: 
+ قمم الباحة\nسعر الافتتاح: 189\,500 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/90ee1c51-0125-4369-b5d
+ 2-db2135262f7d\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/90ee1c51-0125-4369-b5d2-db21352
+ 62f7d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 410 م² – حي المنار، الباحة
+TRIGGER;VALUE=DATE-TIME:20261202T140500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fb75100b-4844-4f0d-8afc-0b422ecbbed8@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T130000
+DTEND;TZID=Asia/Riyadh:20261202T185500
+SUMMARY:أرض سكنية 594 م² – حي النزهة، الباحة
+LOCATION:الباحة، حي النزهة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 594 م
+ ²\nالموقع: الباحة، حي النزهة\nالمنطقة: الب
+ احة\nالافتتاح: 2026-11-30 13:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-02 18:55 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة عقار ون للعقار\nالمزاد: 
+ قمم الباحة\nسعر الافتتاح: 520\,000 ر.س\nعدد ال
+ مزايدين: 6\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/fb75100b-4844-4f0d-8afc-0b422ecbbed8\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fb75100b-4844-4f0d-8afc-0b422ec
+ bbed8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 594 م² – حي النزهة، الباحة
+TRIGGER;VALUE=DATE-TIME:20261202T145500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7073abc7-3ce5-4951-83f1-2b2ade47af24@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T093000
+DTEND;TZID=Asia/Riyadh:20261208T170000
+SUMMARY:أرض سكنية 4\,143 م² – حي بني مشهور، البا
+ حة
+LOCATION:الباحة، حي بني مشهور
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 4\,143 
+ م²\nالموقع: الباحة، حي بني مشهور\nالمنطقة:
+  الباحة\nالافتتاح: 2026-12-06 09:30 (توقيت الرياض
+ )\nالإغلاق: 2026-12-08 17:00 (توقيت الرياض)\nالمنص
+ ة: إنفاذ\nالشركة: شركة ختم العقارية\nالمزا
+ د: ضواحي الباحة\nسعر الافتتاح: 1\,150\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/7073abc7-3c
+ e5-4951-83f1-2b2ade47af24\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7073abc7-3ce5-4951-83f1-2b2ade4
+ 7af24
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 4\,143 م² – حي بني مشهور، الباحة
+TRIGGER;VALUE=DATE-TIME:20261208T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d6621b76-716c-4d5f-ba57-60a3c4dfc674@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T093000
+DTEND;TZID=Asia/Riyadh:20261208T161000
+SUMMARY:عمارة 600 م² – حي السوق، الباحة
+LOCATION:الباحة، حي السوق
+DESCRIPTION:نوع العقار: عمارة\nالمساحة: 600 م²\nال
+ موقع: الباحة، حي السوق\nالمنطقة: الباحة\nا
+ لافتتاح: 2026-12-06 09:30 (توقيت الرياض)\nالإغلاق
+ : 2026-12-08 16:10 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: شركة ختم العقارية\nالمزاد: ضواحي ا
+ لباحة\nسعر الافتتاح: 2\,650\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/d6621b76-716c-4d5f-ba57-60a3
+ c4dfc674\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d6621b76-716c-4d5f-ba57-60a3c4d
+ fc674
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 00 م² – حي السوق، الباحة
+TRIGGER;VALUE=DATE-TIME:20261208T121000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

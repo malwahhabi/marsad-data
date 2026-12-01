@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات استراحة في السليل - محمد ال
+ وهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات استراحة الجارية والقادمة ف
+ ي السليل.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-aa528600-8b4b-4d78-bdee-c86bd6374ce9@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T100000
+DTEND;TZID=Asia/Riyadh:20261207T170000
+SUMMARY:استراحة 660 م² – حي ال حنيش، السليل
+LOCATION:السليل، حي ال حنيش
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 660 م²\n
+ الموقع: السليل، حي ال حنيش\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-05 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-07 17:00 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: مؤسسة سين برج العقارية\nالمزا
+ د: مزاد ديار\nسعر الافتتاح: 98\,500 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/aa528600-8b4b-4d78-bde
+ e-c86bd6374ce9\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/aa528600-8b4b-4d78-bdee-c86bd63
+ 74ce9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 660 م² – حي ال حنيش، السليل
+TRIGGER;VALUE=DATE-TIME:20261207T130000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

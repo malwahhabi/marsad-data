@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض سكنية في الأرطاوية - مح
+ مد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في الأرطاوية.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-615281bd-9a5f-41d1-a8cc-b57431f0f503@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T144500
+SUMMARY:أرض سكنية 1\,483 م² – الأرطاوية
+LOCATION:الأرطاوية
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 1\,483 م²\nال
+ موقع: الأرطاوية\nالمنطقة: الرياض\nالافتتا
+ ح: 2026-11-30 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-02
+  14:45 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ شركة تساند العقارية شركة شخص واحد\nالمزا
+ د: خزامي نجد\nسعر الافتتاح: 112\,500 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/615281bd-9a5f-41d1-a
+ 8cc-b57431f0f503\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/615281bd-9a5f-41d1-a8cc-b57431f
+ 0f503
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,483 م² – الأرطاوية
+TRIGGER;VALUE=DATE-TIME:20261202T104500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

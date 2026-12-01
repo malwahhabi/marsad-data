@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات بيت في صامطة - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات بيت الجارية والقادمة في صا
+ مطة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-bf08812f-09bc-49be-9ca6-061c96afa282@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261129T100000
+DTEND;TZID=Asia/Riyadh:20261203T183000
+SUMMARY:بيت 917 م² – حي أبوحجر الأسفل، صامطة
+LOCATION:صامطة، حي أبوحجر الأسفل
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 917 م²\
+ nالموقع: صامطة، حي أبوحجر الأسفل\nالمنطقة
+ : جيزان\nالافتتاح: 2026-11-29 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-03 18:30 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: شركة روى التنمية العقاري
+ ة\nالمزاد: ربى جازان\nسعر الافتتاح: 357\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/bf08812
+ f-09bc-49be-9ca6-061c96afa282\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/bf08812f-09bc-49be-9ca6-061c96a
+ fa282
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 917 
+ م² – حي أبوحجر الأسفل، صامطة
+TRIGGER;VALUE=DATE-TIME:20261203T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ecc3ac29-6ce5-4f24-9550-805a68e95ee0@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T172000
+SUMMARY:بيت 1\,123 م² – صامطة
+LOCATION:صامطة
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 1\,123 م
+ ²\nالموقع: صامطة\nالمنطقة: جيزان\nالافتتاح
+ : 2026-11-30 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-02 1
+ 7:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: م
+ ؤسسة بندر عبدالله الحمود لأقامة المزادا
+ ت العلنية\nالمزاد: خيرات جيزان\nسعر الافت
+ تاح: 203\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/ecc3ac29-6ce5-4f24-9550-805a68e95ee0\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ecc3ac29-6ce5-4f24-9550-805a68e
+ 95ee0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 1\,12
+ 3 م² – صامطة
+TRIGGER;VALUE=DATE-TIME:20261202T132000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

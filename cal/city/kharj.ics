@@ -1,0 +1,615 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات الخرج - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في الخرج.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-1dbc309c-8ec0-416f-91bd-937a271af851@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T175000
+SUMMARY:أرض زراعية ومزارع 418\,001 م² – السهباء،
+  الخرج
+LOCATION:الخرج، السهباء
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 418\,001 م²\
+ nالموقع: الخرج، السهباء\nالمنطقة: الرياض\n
+ الافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-03 17:50 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: اريز للاستثمار\nالمزاد: مزاد بسات
+ ين الخرج\nسعر الافتتاح: 3\,500\,000 ر.س\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/1dbc309c-8ec0-416f-91bd-
+ 937a271af851\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1dbc309c-8ec0-416f-91bd-937a271
+ af851
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 418\,001 م² – السهباء، الخرج
+TRIGGER;VALUE=DATE-TIME:20261203T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2f9b83ef-a185-46aa-8b7f-b30f2ba88b24@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T173000
+SUMMARY:فيلا 360 م² – النهضة، الخرج
+LOCATION:الخرج، النهضة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 360 
+ م²\nالموقع: الخرج، النهضة\nالمنطقة: الريا
+ ض\nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-03 17:30 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: اريز للاستثمار\nالمزاد: مزاد بس
+ اتين الخرج\nسعر الافتتاح: 418\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/2f9b83ef-a185-46aa-8b7
+ f-b30f2ba88b24\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2f9b83ef-a185-46aa-8b7f-b30f2ba
+ 88b24
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 360
+  م² – النهضة، الخرج
+TRIGGER;VALUE=DATE-TIME:20261203T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5a417191-ea3f-4edd-809b-6c3bec536967@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T174500
+SUMMARY:أرض زراعية ومزارع 17\,923 م² – الخرج
+LOCATION:الخرج
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 17\,9
+ 23 م²\nالموقع: الخرج\nالمنطقة: الرياض\nالاف
+ تتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-03 17:45 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: اريز للاستثمار\nالمزاد: مزاد بساتين ا
+ لخرج\nسعر الافتتاح: 1\,450\,000 ر.س\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/5a417191-ea3f-4edd-809b-6c3bec
+ 536967\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5a417191-ea3f-4edd-809b-6c3bec5
+ 36967
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 17\,923 م² – الخرج
+TRIGGER;VALUE=DATE-TIME:20261203T134500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-831c102c-ad25-4159-8db1-fac421197dea@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T180000
+SUMMARY:أرض زراعية ومزارع 1\,053\,120 م² – ام الشع
+ ال، الخرج
+LOCATION:الخرج، ام الشعال
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 1\,053\,120 م
+ ²\nالموقع: الخرج، ام الشعال\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-03 18:00 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: اريز للاستثمار\nالمزاد: مزاد ب
+ ساتين الخرج\nسعر الافتتاح: 19\,000\,000 ر.س\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/831c102c-ad25-415
+ 9-8db1-fac421197dea\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/831c102c-ad25-4159-8db1-fac4211
+ 97dea
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 1\,053\,120 م² – ام الشعال، الخرج
+TRIGGER;VALUE=DATE-TIME:20261203T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-91c8e96f-0bc6-4171-8d4c-891b08d029de@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T175500
+SUMMARY:أرض زراعية ومزارع 1\,000\,000 م² – حي شمال
+  القاعدة العسكرية بالخرح، الخرج
+LOCATION:الخرج، حي شمال القاعدة العسكرية بال
+ خرح
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 1\,00
+ 0\,000 م²\nالموقع: الخرج، حي شمال القاعدة ال
+ عسكرية بالخرح\nالمنطقة: الرياض\nالافتتاح:
+  2026-12-01 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 17
+ :55 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ا
+ ريز للاستثمار\nالمزاد: مزاد بساتين الخرج\
+ nسعر الافتتاح: 13\,500\,000 ر.س\nصفحة المزاد: https
+ ://auctions.infath.gov.sa/auctions/91c8e96f-0bc6-4171-8d4c-891b08d029de\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/91c8e96f-0bc6-4171-8d4c-891b08d
+ 029de
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 1\,000\,000 م² – حي شمال القاعدة ا
+ لعسكرية بالخرح، الخرج
+TRIGGER;VALUE=DATE-TIME:20261203T135500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-bf102538-f15c-4df3-8020-aaaceb337801@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T172500
+SUMMARY:أرض سكنية 360 م² – النزهة، الخرج
+LOCATION:الخرج، النزهة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 360 م
+ ²\nالموقع: الخرج، النزهة\nالمنطقة: الرياض\
+ nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-03 17:25 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: اريز للاستثمار\nالمزاد: مزاد بسا
+ تين الخرج\nسعر الافتتاح: 263\,000 ر.س\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/bf102538-f15c-4df3-8020-
+ aaaceb337801\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/bf102538-f15c-4df3-8020-aaaceb3
+ 37801
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 360 م² – النزهة، الخرج
+TRIGGER;VALUE=DATE-TIME:20261203T132500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c9ffdb3e-157a-4284-9b2e-400a50b085ac@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T173500
+SUMMARY:فيلا 526 م² – حي طويق، الخرج
+LOCATION:الخرج، حي طويق
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 526 
+ م²\nالموقع: الخرج، حي طويق\nالمنطقة: الريا
+ ض\nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-03 17:35 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: اريز للاستثمار\nالمزاد: مزاد بس
+ اتين الخرج\nسعر الافتتاح: 455\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/c9ffdb3e-157a-4284-9b2
+ e-400a50b085ac\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c9ffdb3e-157a-4284-9b2e-400a50b
+ 085ac
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 526
+  م² – حي طويق، الخرج
+TRIGGER;VALUE=DATE-TIME:20261203T133500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ec75e49f-ecf7-411b-bf24-a747c163e59f@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T172000
+SUMMARY:أرض سكنية 13\,388 م² – حي اليمامة، الخرج
+LOCATION:الخرج، حي اليمامة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 13\,388
+  م²\nالموقع: الخرج، حي اليمامة\nالمنطقة: ا
+ لرياض\nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-03 17:20 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: اريز للاستثمار\nالمزاد: مز
+ اد بساتين الخرج\nسعر الافتتاح: 3\,000\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/ec75e49f-ec
+ f7-411b-bf24-a747c163e59f\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ec75e49f-ecf7-411b-bf24-a747c16
+ 3e59f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 13\,388 م² – حي اليمامة، الخرج
+TRIGGER;VALUE=DATE-TIME:20261203T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fbd21347-41ae-4536-85ea-7ab777dd3631@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T170500
+SUMMARY:بيت 85 م² – حي العزيزية، الخرج
+LOCATION:الخرج، حي العزيزية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 85 م²\n
+ الموقع: الخرج، حي العزيزية\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-03 17:05 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: اريز للاستثمار\nالمزاد: مزاد ب
+ ساتين الخرج\nسعر الافتتاح: 70\,000 ر.س\nعدد ال
+ مزايدات: 23\nعدد المزايدين: 7\nأعلى مزايدة: 1
+ 39\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/fbd21347-41ae-4536-85ea-7ab777dd3631\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fbd21347-41ae-4536-85ea-7ab777d
+ d3631
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 85 م
+ ² – حي العزيزية، الخرج
+TRIGGER;VALUE=DATE-TIME:20261203T130500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-10cfd961-bec4-4be9-a5d3-b65eea7b2cca@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T173000
+SUMMARY:فيلا 359 م² – حي النهضة، الخرج
+LOCATION:الخرج، حي النهضة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 359 
+ م²\nالموقع: الخرج، حي النهضة\nالمنطقة: الر
+ ياض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-08 17:30 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة المحافظ الذهبية العقار
+ ية شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر 
+ الافتتاح: 259\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/10cfd961-bec4-4be9-a5d3-b65eea7b2cca\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/10cfd961-bec4-4be9-a5d3-b65eea7
+ b2cca
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 359
+  م² – حي النهضة، الخرج
+TRIGGER;VALUE=DATE-TIME:20261208T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-13bcee0b-1545-44fb-86c4-d3ba9d5af796@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T165000
+SUMMARY:فيلا 309 م² – حي السلام، الخرج
+LOCATION:الخرج، حي السلام
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 309 
+ م²\nالموقع: الخرج، حي السلام\nالمنطقة: الر
+ ياض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-08 16:50 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة المحافظ الذهبية العقار
+ ية شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر 
+ الافتتاح: 176\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/13bcee0b-1545-44fb-86c4-d3ba9d5af796\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/13bcee0b-1545-44fb-86c4-d3ba9d5
+ af796
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 309
+  م² – حي السلام، الخرج
+TRIGGER;VALUE=DATE-TIME:20261208T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5850a02a-c83c-4659-aa29-be2437dcd974@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T180000
+SUMMARY:أرض زراعية ومزارع 11\,066 م² – حي الرحما
+ نية غرب الهياثم، الخرج
+LOCATION:الخرج، حي الرحمانية غرب الهياثم
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 11\,0
+ 66 م²\nالموقع: الخرج، حي الرحمانية غرب اله
+ ياثم\nالمنطقة: الرياض\nالافتتاح: 2026-12-06 10:00
+  (توقيت الرياض)\nالإغلاق: 2026-12-08 18:00 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: شركة المحا
+ فظ الذهبية العقارية شركة شخص واحد\nالمزا
+ د: صفوة الخرج\nسعر الافتتاح: 1\,100\,000 ر.س\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/5850a02a-c83c-4
+ 659-aa29-be2437dcd974\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5850a02a-c83c-4659-aa29-be2437d
+ cd974
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 11\,066 م² – حي الرحمانية غرب ال
+ هياثم، الخرج
+TRIGGER;VALUE=DATE-TIME:20261208T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-72def765-ed94-4d65-907a-a6f84f37bb67@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T172000
+SUMMARY:بيت 340 م² – حي النهضة، الخرج
+LOCATION:الخرج، حي النهضة
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 340 م²\
+ nالموقع: الخرج، حي النهضة\nالمنطقة: الريا
+ ض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-08 17:20 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة المحافظ الذهبية العقارية 
+ شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر الا
+ فتتاح: 164\,000 ر.س\nعدد المزايدين: 2\nصفحة الم
+ زاد: https://auctions.infath.gov.sa/auctions/72def765-ed94-4d65-907a-a6
+ f84f37bb67\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/72def765-ed94-4d65-907a-a6f84f3
+ 7bb67
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 340 
+ م² – حي النهضة، الخرج
+TRIGGER;VALUE=DATE-TIME:20261208T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a203a49a-53c9-4d78-844b-b998b8baa6f5@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T174000
+SUMMARY:فيلا 387 م² – حي النهضة، الخرج
+LOCATION:الخرج، حي النهضة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 387 
+ م²\nالموقع: الخرج، حي النهضة\nالمنطقة: الر
+ ياض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-08 17:40 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة المحافظ الذهبية العقار
+ ية شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر 
+ الافتتاح: 199\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/a203a49a-53c9-4d78-844b-b998b8baa6f5\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a203a49a-53c9-4d78-844b-b998b8b
+ aa6f5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 387
+  م² – حي النهضة، الخرج
+TRIGGER;VALUE=DATE-TIME:20261208T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cac85951-4b67-4b8e-8ac8-5d171d57f600@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T171000
+SUMMARY:بيت 398 م² – حي النهضة، الخرج
+LOCATION:الخرج، حي النهضة
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 398 م²\
+ nالموقع: الخرج، حي النهضة\nالمنطقة: الريا
+ ض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-08 17:10 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة المحافظ الذهبية العقارية 
+ شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر الا
+ فتتاح: 190\,000 ر.س\nصفحة المزاد: https://auctions.infath
+ .gov.sa/auctions/cac85951-4b67-4b8e-8ac8-5d171d57f600\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cac85951-4b67-4b8e-8ac8-5d171d5
+ 7f600
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 398 
+ م² – حي النهضة، الخرج
+TRIGGER;VALUE=DATE-TIME:20261208T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d9d1fe63-2f3b-45f5-9966-460eaada796e@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T163000
+SUMMARY:محل ومعرض 726 م² – حي الناصفة، الخرج
+LOCATION:الخرج، حي الناصفة
+DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 7
+ 26 م²\nالموقع: الخرج، حي الناصفة\nالمنطقة: 
+ الرياض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-08 16:30 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: شركة المحافظ الذهبية الع
+ قارية شركة شخص واحد\nالمزاد: صفوة الخرج\nس
+ عر الافتتاح: 1\,600\,000 ر.س\nعدد المزايدين: 1\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/d9d1fe63-2f3b
+ -45f5-9966-460eaada796e\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d9d1fe63-2f3b-45f5-9966-460eaad
+ a796e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 726 م² – حي الناصفة، الخرج
+TRIGGER;VALUE=DATE-TIME:20261208T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ea72636b-0117-47b2-9986-d5d845689254@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T161000
+SUMMARY:أرض سكنية 630 م² – حي الواحة، الخرج
+LOCATION:الخرج، حي الواحة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 630 م
+ ²\nالموقع: الخرج، حي الواحة\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-08 16:10 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة المحافظ الذهبية العقاري
+ ة شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر ا
+ لافتتاح: 82\,500 ر.س\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/ea72636b-0117-47b2-9986-d5d845689254\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ea72636b-0117-47b2-9986-d5d8456
+ 89254
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 630 م² – حي الواحة، الخرج
+TRIGGER;VALUE=DATE-TIME:20261208T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f1efbc49-2d26-4da2-8ba6-9070229fba9c@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T175000
+SUMMARY:أرض سكنية 731 م² – حي السهباء، الخرج
+LOCATION:الخرج، حي السهباء
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 731 م
+ ²\nالموقع: الخرج، حي السهباء\nالمنطقة: الر
+ ياض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-08 17:50 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة المحافظ الذهبية العقار
+ ية شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر 
+ الافتتاح: 255\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/f1efbc49-2d26-4da2-8ba6-9070229fba9c\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f1efbc49-2d26-4da2-8ba6-9070229
+ fba9c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 731 م² – حي السهباء، الخرج
+TRIGGER;VALUE=DATE-TIME:20261208T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f6c9bb77-3358-4236-87f8-158fb7858d93@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T160000
+SUMMARY:أرض زراعية ومزارع 350\,450 م² – حي السهب
+ اء، الخرج
+LOCATION:الخرج، حي السهباء
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 350\,450 م²\
+ nالموقع: الخرج، حي السهباء\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-08 16:00 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة المحافظ الذهبية العقاري
+ ة شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر ا
+ لافتتاح: 2\,900\,000 ر.س\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/f6c9bb77-3358-4236-87f8-158fb7858d93\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f6c9bb77-3358-4236-87f8-158fb78
+ 58d93
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 350\,450 م² – حي السهباء، الخرج
+TRIGGER;VALUE=DATE-TIME:20261208T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fb4770bb-ac5f-488a-8cc8-08d8baa9ca70@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T170000
+SUMMARY:فيلا 340 م² – حي النهضة، الخرج
+LOCATION:الخرج، حي النهضة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 340 
+ م²\nالموقع: الخرج، حي النهضة\nالمنطقة: الر
+ ياض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-08 17:00 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة المحافظ الذهبية العقار
+ ية شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر 
+ الافتتاح: 262\,000 ر.س\nعدد المزايدين: 1\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/fb4770bb-ac5f-488a-8
+ cc8-08d8baa9ca70\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fb4770bb-ac5f-488a-8cc8-08d8baa
+ 9ca70
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 340
+  م² – حي النهضة، الخرج
+TRIGGER;VALUE=DATE-TIME:20261208T130000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

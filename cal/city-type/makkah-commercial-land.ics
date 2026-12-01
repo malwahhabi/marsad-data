@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض تجارية في مكة المكرمة - 
+ محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
+ ة في مكة المكرمة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:saudiauctions-47152@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261129T100000
+DTEND;TZID=Asia/Riyadh:20261203T182000
+SUMMARY:أرض تجارية 770 م² – مكة المكرمة
+LOCATION:مكة المكرمة
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 770 م²\nالموقع: مكة المكرمة\nالمنطقة: مك
+ ة المكرمة - العاصمة المقدسة\nالافتتاح: 2026-
+ 11-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 18:20 (
+ توقيت الرياض)\nالمنصة: السعودية للمزادات\
+ nالشركة: شركة ائتلاف الخبرات للمزادات\nال
+ مزاد: درر مكة\nسعر الافتتاح: 4\,193\,000 ر.س\nصف
+ حة المزاد: https://auctions.com.sa/auction_live/33433\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33433
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 770 م² – مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261203T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-47153@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261129T100000
+DTEND;TZID=Asia/Riyadh:20261203T182000
+SUMMARY:أرض تجارية 805 م² – مكة المكرمة
+LOCATION:مكة المكرمة
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 805 م²\nالموقع: مكة المكرمة\nالمنطقة: مك
+ ة المكرمة - العاصمة المقدسة\nالافتتاح: 2026-
+ 11-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 18:20 (
+ توقيت الرياض)\nالمنصة: السعودية للمزادات\
+ nالشركة: شركة ائتلاف الخبرات للمزادات\nال
+ مزاد: درر مكة\nسعر الافتتاح: 4\,383\,000 ر.س\nصف
+ حة المزاد: https://auctions.com.sa/auction_live/33433\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33433
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 805 م² – مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261203T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-47154@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261129T100000
+DTEND;TZID=Asia/Riyadh:20261203T182000
+SUMMARY:أرض تجارية 735 م² – مكة المكرمة
+LOCATION:مكة المكرمة
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 735 م²\nالموقع: مكة المكرمة\nالمنطقة: مك
+ ة المكرمة - العاصمة المقدسة\nالافتتاح: 2026-
+ 11-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 18:20 (
+ توقيت الرياض)\nالمنصة: السعودية للمزادات\
+ nالشركة: شركة ائتلاف الخبرات للمزادات\nال
+ مزاد: درر مكة\nسعر الافتتاح: 4\,002\,000 ر.س\nصف
+ حة المزاد: https://auctions.com.sa/auction_live/33433\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33433
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 735 م² – مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261203T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-46654@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T175000
+SUMMARY:أرض تجارية 710 م² – مكة المكرمة
+LOCATION:مكة المكرمة
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 710 
+ م²\nالموقع: مكة المكرمة\nالمنطقة: مكة المك
+ رمة - العاصمة المقدسة\nالافتتاح: 2026-11-30 10:00
+  (توقيت الرياض)\nالإغلاق: 2026-12-02 17:50 (توقيت 
+ الرياض)\nالمنصة: السعودية للمزادات\nالشرك
+ ة: شركة كانف العقارية\nالمزاد: مزاد روافد\
+ nسعر الافتتاح: 3\,500\,000 ر.س\nصفحة المزاد: https:
+ //auctions.com.sa/auction_live/33298\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33298
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 710 م² – مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261202T135000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

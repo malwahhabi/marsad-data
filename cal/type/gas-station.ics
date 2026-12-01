@@ -1,0 +1,141 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات محطة وقود - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات محطة وقود الجارية والقادمة
+  في السعودية.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-42a43648-f526-46c5-91cd-dcaeaa804e69@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261126T100000
+DTEND;TZID=Asia/Riyadh:20261203T174000
+SUMMARY:محطة وقود 2\,125 م² – النور، الرياض
+LOCATION:الرياض، النور
+DESCRIPTION:نوع العقار: محطة\nالمساحة: 2\,125 م²\nا
+ لموقع: الرياض، النور\nالمنطقة: الرياض\nال
+ افتتاح: 2026-11-26 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2026-12-03 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة عيان العقارية شخص واحد قابضة\n
+ المزاد: مستقبل الرياض\nسعر الافتتاح: 3\,900\,
+ 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ 42a43648-f526-46c5-91cd-dcaeaa804e69\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/42a43648-f526-46c5-91cd-dcaeaa8
+ 04e69
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
+ قود 2\,125 م² – النور، الرياض
+TRIGGER;VALUE=DATE-TIME:20261203T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-076127ae-dcb2-43ab-a77f-39cc1b2b20a1@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T110000
+DTEND;TZID=Asia/Riyadh:20261203T193000
+SUMMARY:محطة وقود 6\,175 م² – حي مركز أرطاوى الر
+ قاص، ساجر
+LOCATION:ساجر، حي مركز أرطاوى الرقاص
+DESCRIPTION:نوع العقار: محطة\nالمساحة: 6\,175 م²\nا
+ لموقع: ساجر، حي مركز أرطاوى الرقاص\nالمنط
+ قة: الرياض\nالافتتاح: 2026-11-30 11:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-03 19:30 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: مؤسسة كثيب نجد العقا
+ رية\nالمزاد: وسط المملكة\nسعر الافتتاح: 1\,0
+ 50\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/076127ae-dcb2-43ab-a77f-39cc1b2b20a1\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/076127ae-dcb2-43ab-a77f-39cc1b2
+ b20a1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
+ قود 6\,175 م² – حي مركز أرطاوى الرقاص، ساجر
+TRIGGER;VALUE=DATE-TIME:20261203T153000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cae74371-dded-4d26-9d64-4943792d9d33@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T130000
+DTEND;TZID=Asia/Riyadh:20261202T184500
+SUMMARY:محطة وقود 1\,159 م² – حي الجائزة بمحافظ
+ ة أضم، الطائف
+LOCATION:الطائف، حي الجائزة بمحافظة أضم
+DESCRIPTION:نوع العقار: محطة وقود\nالمساحة: 1\,159 
+ م²\nالموقع: الطائف، حي الجائزة بمحافظة أض
+ م\nالمنطقة: مكة المكرمة\nالافتتاح: 2026-11-30 13
+ :00 (توقيت الرياض)\nالإغلاق: 2026-12-02 18:45 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة عقا
+ ر ون للعقار\nالمزاد: قمم الباحة\nسعر الافت
+ تاح: 1\,050\,000 ر.س\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/cae74371-dded-4d26-9d64-4943792d9d33\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cae74371-dded-4d26-9d64-4943792
+ d9d33
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
+ قود 1\,159 م² – حي الجائزة بمحافظة أضم، الط
+ ائف
+TRIGGER;VALUE=DATE-TIME:20261202T144500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-72597f74-344f-42b8-9e4b-63817ae0b63e@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T130000
+DTEND;TZID=Asia/Riyadh:20261208T193000
+SUMMARY:محطة وقود 4\,896 م² – أم الحمام الغربية
+ ، الرياض
+LOCATION:الرياض، أم الحمام الغربية
+DESCRIPTION:نوع العقار: محطة\nالمساحة: 4\,896 م²\nا
+ لموقع: الرياض، أم الحمام الغربية\nالمنطق
+ ة: الرياض\nالافتتاح: 2026-12-06 13:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-08 19:30 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: شركة السعدون العقارية
+ \nالمزاد: مزاد منبع الاستثمار\nسعر الافتت
+ اح: 20\,000\,000 ر.س\nصفحة المزاد: https://auctions.infath.g
+ ov.sa/auctions/72597f74-344f-42b8-9e4b-63817ae0b63e\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/72597f74-344f-42b8-9e4b-63817ae
+ 0b63e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
+ قود 4\,896 م² – أم الحمام الغربية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261208T153000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

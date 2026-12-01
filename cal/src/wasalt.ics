@@ -1,0 +1,185 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات وصلت - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة على منصة وصلت.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:wasalt-5967919@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T163000
+SUMMARY:عمارة 3\,328 م² – حي المرسلات، الرياض
+LOCATION:الرياض، حي المرسلات
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 3\,328 م²\nالموقع: الرياض، حي المرسلات\
+ nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-03 16:30 (توقيت الرياض)\nالمنصة: وصلت\n
+ الشركة: دار القياس للمزادات\nالمزاد: مزاد
+  نوادر الرياض\nسعر الافتتاح: 18\,500\,000 ر.س\nص
+ فحة المزاد: https://auction.wasalt.sa/auction-group/1158\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auction.wasalt.sa/auction-group/1158
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ \,328 م² – حي المرسلات، الرياض
+TRIGGER;VALUE=DATE-TIME:20261203T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wasalt-5967923@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T163000
+SUMMARY:محل ومعرض 14\,401 م² – حي المناخ، الرياض
+LOCATION:الرياض، حي المناخ
+DESCRIPTION:نوع العقار: محل ومعرض\nالمساحة: 14\,401
+  م²\nالموقع: الرياض، حي المناخ\nالافتتاح: 2
+ 026-12-01 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 16:3
+ 0 (توقيت الرياض)\nالمنصة: وصلت\nالشركة: دار 
+ القياس للمزادات\nالمزاد: مزاد نوادر الري
+ اض\nسعر الافتتاح: 14\,500\,000 ر.س\nصفحة المزاد: 
+ https://auction.wasalt.sa/auction-group/1158\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auction.wasalt.sa/auction-group/1158
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 14\,401 م² – حي المناخ، الرياض
+TRIGGER;VALUE=DATE-TIME:20261203T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wasalt-6028756@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T100000
+DTEND;TZID=Asia/Riyadh:20261208T163000
+SUMMARY:فيلا 734 م² – الجبيل
+LOCATION:الجبيل
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 734 
+ م²\nالموقع: الجبيل\nالافتتاح: 2026-12-05 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-08 16:30 (توقيت الر
+ ياض)\nالمنصة: وصلت\nالشركة: شركة الثروة ال
+ اولى العقارية\nالمزاد: مزاد فيلا الجبيل\n
+ سعر الافتتاح: 1\,480\,000 ر.س\nصفحة المزاد: https:/
+ /auction.wasalt.sa/auction-group/1199\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auction.wasalt.sa/auction-group/1199
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 734
+  م² – الجبيل
+TRIGGER;VALUE=DATE-TIME:20261208T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wasalt-5982815@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261210T110000
+DTEND;TZID=Asia/Riyadh:20261213T191000
+SUMMARY:محل ومعرض 2\,071 م² – حي المشاعل، الريا
+ ض
+LOCATION:الرياض، حي المشاعل
+DESCRIPTION:نوع العقار: محل ومعرض\nالمساحة: 2\,071 
+ م²\nالموقع: الرياض، حي المشاعل\nالافتتاح: 
+ 2026-12-10 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-13 19:
+ 10 (توقيت الرياض)\nالمنصة: وصلت\nالشركة: شرك
+ ة جوهرة المكان للتطوير العقاري\nالمزاد: م
+ زاد كنوز الرياض\nصفحة المزاد: https://auction.wasal
+ t.sa/auction-group/1175\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auction.wasalt.sa/auction-group/1175
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 2\,071 م² – حي المشاعل، الرياض
+TRIGGER;VALUE=DATE-TIME:20261213T151000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wasalt-5983850@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261210T110000
+DTEND;TZID=Asia/Riyadh:20261213T191000
+SUMMARY:فيلا 830 م² – حي الملز، الرياض
+LOCATION:الرياض، حي الملز
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 830 
+ م²\nالموقع: الرياض، حي الملز\nالافتتاح: 2026
+ -12-10 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-13 19:10 (
+ توقيت الرياض)\nالمنصة: وصلت\nالشركة: شركة 
+ جوهرة المكان للتطوير العقاري\nالمزاد: مز
+ اد كنوز الرياض\nصفحة المزاد: https://auction.wasalt.
+ sa/auction-group/1175\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auction.wasalt.sa/auction-group/1175
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 830
+  م² – حي الملز، الرياض
+TRIGGER;VALUE=DATE-TIME:20261213T151000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wasalt-5984290@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261210T110000
+DTEND;TZID=Asia/Riyadh:20261213T191000
+SUMMARY:استراحة 3\,570 م² – حي الرمال، الرياض
+LOCATION:الرياض، حي الرمال
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 3\,570 م
+ ²\nالموقع: الرياض، حي الرمال\nالافتتاح: 2026
+ -12-10 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-13 19:10 (
+ توقيت الرياض)\nالمنصة: وصلت\nالشركة: شركة 
+ جوهرة المكان للتطوير العقاري\nالمزاد: مز
+ اد كنوز الرياض\nصفحة المزاد: https://auction.wasalt.
+ sa/auction-group/1175\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auction.wasalt.sa/auction-group/1175
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 3\,570 م² – حي الرمال، الرياض
+TRIGGER;VALUE=DATE-TIME:20261213T151000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

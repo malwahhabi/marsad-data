@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فيلا في تبوك - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ت
+ بوك.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-15f34d29-af61-4423-af47-f1c03ed117c5@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261208T100000
+DTEND;TZID=Asia/Riyadh:20261210T171000
+SUMMARY:فيلا 742 م² – حي القادسية الثاني، تبوك
+LOCATION:تبوك، حي القادسية الثاني
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 742 
+ م²\nالموقع: تبوك، حي القادسية الثاني\nالم
+ نطقة: تبوك\nالافتتاح: 2026-12-08 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-10 17:10 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: شركة اعمال الحجازية 
+ التجارية\nالمزاد: تبوك وتيما\nسعر الافتتا
+ ح: 760\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/15f34d29-af61-4423-af47-f1c03ed117c5\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/15f34d29-af61-4423-af47-f1c03ed
+ 117c5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 742
+  م² – حي القادسية الثاني، تبوك
+TRIGGER;VALUE=DATE-TIME:20261210T131000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,143 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات عمارة في عرعر - محمد الوهاب
+ ي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ عرعر.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-46cddf78-5343-4eb0-8b8c-b78ceb5bf640@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T154500
+SUMMARY:عمارة 400 م² – حي الفيصلية، عرعر
+LOCATION:عرعر، حي الفيصلية
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 400 م²\nالموقع: عرعر، حي الفيصلية\nالم
+ نطقة: الحدود الشمالية\nالافتتاح: 2026-12-14 10:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-16 15:45 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة سهم 
+ التعاون للخدمات العقارية\nالمزاد: علياء 
+ الحدود الشمالية\nسعر الافتتاح: 199\,500 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/46cddf78-5343
+ -4eb0-8b8c-b78ceb5bf640\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/46cddf78-5343-4eb0-8b8c-b78ceb5
+ bf640
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 00 م² – حي الفيصلية، عرعر
+TRIGGER;VALUE=DATE-TIME:20261216T114500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7a66d2e7-280f-4f01-a6f0-0f8dc0420f39@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T163000
+SUMMARY:عمارة 356 م² – حي العزيزية، عرعر
+LOCATION:عرعر، حي العزيزية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 356
+  م²\nالموقع: عرعر، حي العزيزية\nالمنطقة: ا
+ لحدود الشمالية\nالافتتاح: 2026-12-14 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-16 16:30 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: مؤسسة سهم التعا
+ ون للخدمات العقارية\nالمزاد: علياء الحدو
+ د الشمالية\nسعر الافتتاح: 293\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/7a66d2e7-280f-4f01-a6f
+ 0-0f8dc0420f39\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7a66d2e7-280f-4f01-a6f0-0f8dc04
+ 20f39
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 56 م² – حي العزيزية، عرعر
+TRIGGER;VALUE=DATE-TIME:20261216T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-982b2814-9464-4114-bc4f-b9a2effe5bfb@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T153000
+SUMMARY:عمارة 712 م² – حي ضاحية الملك فهد، عرع
+ ر
+LOCATION:عرعر، حي ضاحية الملك فهد
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 712 م²\nالموقع: عرعر، حي ضاحية الملك ف
+ هد\nالمنطقة: الحدود الشمالية\nالافتتاح: 202
+ 6-12-14 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 15:30 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤس
+ سة سهم التعاون للخدمات العقارية\nالمزاد: 
+ علياء الحدود الشمالية\nسعر الافتتاح: 570\,00
+ 0 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/98
+ 2b2814-9464-4114-bc4f-b9a2effe5bfb\nمرصد المزادات: https://alw
+ ahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/982b2814-9464-4114-bc4f-b9a2eff
+ e5bfb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 12 م² – حي ضاحية الملك فهد، عرعر
+TRIGGER;VALUE=DATE-TIME:20261216T113000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ff07ac7c-4b44-46ed-b640-5ffc653a89ea@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T160000
+SUMMARY:عمارة 1\,177 م² – حي المساعدية، عرعر
+LOCATION:عرعر، حي المساعدية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 1\,
+ 177 م²\nالموقع: عرعر، حي المساعدية\nالمنطقة
+ : الحدود الشمالية\nالافتتاح: 2026-12-14 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-16 16:00 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة سهم الت
+ عاون للخدمات العقارية\nالمزاد: علياء الح
+ دود الشمالية\nسعر الافتتاح: 635\,000 ر.س\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/ff07ac7c-4b44-46ed-
+ b640-5ffc653a89ea\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ff07ac7c-4b44-46ed-b640-5ffc653
+ a89ea
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,177 م² – حي المساعدية، عرعر
+TRIGGER;VALUE=DATE-TIME:20261216T120000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

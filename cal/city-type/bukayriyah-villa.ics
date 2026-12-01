@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فيلا في البكيرية - محمد الو
+ هابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لبكيرية.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-8e6dc5a5-0c25-4cfb-b789-4e9b2ea1109b@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T180000
+SUMMARY:فيلا 1\,260 م² – حي الربوة، البكيرية
+LOCATION:البكيرية، حي الربوة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,26
+ 0 م²\nالموقع: البكيرية، حي الربوة\nالمنطقة
+ : القصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-08 18:00 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة المنصة الأولى للم
+ زادات\nالمزاد: مزاد الوسم\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/8e6dc5a5-0c25-4cfb-b789-4e9b2ea1109b\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/8e6dc5a5-0c25-4cfb-b789-4e9b2ea
+ 1109b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 260 م² – حي الربوة، البكيرية
+TRIGGER;VALUE=DATE-TIME:20261208T140000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

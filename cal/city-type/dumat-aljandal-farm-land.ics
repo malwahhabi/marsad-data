@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض زراعية ومزارع في دومة ا
+ لجندل - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في دومة الجندل.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-5eeed534-2d5e-4743-aefe-c3e613c09cb9@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T175000
+SUMMARY:أرض زراعية ومزارع 480\,150 م² – الصناعي،
+  دومة الجندل
+LOCATION:دومة الجندل، الصناعي
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 480\,
+ 150 م²\nالموقع: دومة الجندل، الصناعي\nالمنط
+ قة: الجوف\nالافتتاح: 2026-12-12 09:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-15 17:50 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: مؤسسة ابراهيم عبدالله
+  براهيم القرعاوي العقارية\nالمزاد: رواسي 
+ الجوف\nسعر الافتتاح: 1\,750\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/5eeed534-2d5e-4743-aefe-c3e6
+ 13c09cb9\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5eeed534-2d5e-4743-aefe-c3e613c
+ 09cb9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 480\,150 م² – الصناعي، دومة الجن
+ دل
+TRIGGER;VALUE=DATE-TIME:20261215T135000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

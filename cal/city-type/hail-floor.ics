@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات دور في حائل - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات دور الجارية والقادمة في حا
+ ئل.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-9430dfee-ac11-46d2-85fe-823e741dc8d3@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261207T100000
+DTEND;TZID=Asia/Riyadh:20261210T164000
+SUMMARY:دور 696 م² – حي الخزامى، حائل
+LOCATION:حائل، حي الخزامى
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 696 م²\
+ nالموقع: حائل، حي الخزامى\nالافتتاح: 2026-12-0
+ 7 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-10 16:40 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالمزاد: جانين 
+ حائل\nسعر الافتتاح: 383\,000 ر.س\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/9430dfee-ac11-46d2-85fe-823e741dc8
+ d3\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9430dfee-ac11-46d2-85fe-823e741
+ dc8d3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 696 
+ م² – حي الخزامى، حائل
+TRIGGER;VALUE=DATE-TIME:20261210T124000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

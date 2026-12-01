@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض زراعية ومزارع في محايل 
+ - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في محايل.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-7786f4cc-dbf2-4a1e-94a6-645a056eae9c@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261214T173000
+SUMMARY:أرض زراعية ومزارع – حي ظهرة ابو سارح
+ ة، محايل
+LOCATION:محايل، حي ظهرة ابو سارحة
+DESCRIPTION:نوع العقار: مزرعة\nالموقع: محايل، ح
+ ي ظهرة ابو سارحة\nالافتتاح: 2026-12-12 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-14 17:30 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: ربيع عسير\nسعر 
+ الافتتاح: 444\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/7786f4cc-dbf2-4a1e-94a6-645a056eae9c\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7786f4cc-dbf2-4a1e-94a6-645a056
+ eae9c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – حي ظهرة ابو سارحة، محايل
+TRIGGER;VALUE=DATE-TIME:20261214T133000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

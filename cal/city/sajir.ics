@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات ساجر - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في ساجر.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-076127ae-dcb2-43ab-a77f-39cc1b2b20a1@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T110000
+DTEND;TZID=Asia/Riyadh:20261203T193000
+SUMMARY:محطة وقود 6\,175 م² – حي مركز أرطاوى الر
+ قاص، ساجر
+LOCATION:ساجر، حي مركز أرطاوى الرقاص
+DESCRIPTION:نوع العقار: محطة\nالمساحة: 6\,175 م²\nا
+ لموقع: ساجر، حي مركز أرطاوى الرقاص\nالمنط
+ قة: الرياض\nالافتتاح: 2026-11-30 11:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-03 19:30 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: مؤسسة كثيب نجد العقا
+ رية\nالمزاد: وسط المملكة\nسعر الافتتاح: 1\,0
+ 50\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/076127ae-dcb2-43ab-a77f-39cc1b2b20a1\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/076127ae-dcb2-43ab-a77f-39cc1b2
+ b20a1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
+ قود 6\,175 م² – حي مركز أرطاوى الرقاص، ساجر
+TRIGGER;VALUE=DATE-TIME:20261203T153000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

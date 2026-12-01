@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات دومة الجندل - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في دومة الجندل.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-13b20343-a0c4-4ec4-83c7-5b08de52de10@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T110000
+DTEND;TZID=Asia/Riyadh:20261203T162000
+SUMMARY:أرض سكنية 628 م² – حي أبو عجرم، دومة ال
+ جندل
+LOCATION:دومة الجندل، حي أبو عجرم
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 628 م
+ ²\nالموقع: دومة الجندل، حي أبو عجرم\nالمنط
+ قة: الجوف\nالافتتاح: 2026-12-01 11:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-03 16:20 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: VioNest Establishment\nالمزاد: م
+ زاد فرص الجوف\nسعر الافتتاح: 72\,000 ر.س\nعدد 
+ المزايدين: 1\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/13b20343-a0c4-4ec4-83c7-5b08de52de10\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/13b20343-a0c4-4ec4-83c7-5b08de5
+ 2de10
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 628 م² – حي أبو عجرم، دومة الجندل
+TRIGGER;VALUE=DATE-TIME:20261203T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4cbba43b-7d10-4464-b798-56c5c5054da2@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T110000
+DTEND;TZID=Asia/Riyadh:20261203T161000
+SUMMARY:أرض سكنية 617 م² – حي أبو عجرم، دومة ال
+ جندل
+LOCATION:دومة الجندل، حي أبو عجرم
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 617 م
+ ²\nالموقع: دومة الجندل، حي أبو عجرم\nالمنط
+ قة: الجوف\nالافتتاح: 2026-12-01 11:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-03 16:10 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: VioNest Establishment\nالمزاد: م
+ زاد فرص الجوف\nسعر الافتتاح: 93\,500 ر.س\nعدد 
+ المزايدين: 1\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/4cbba43b-7d10-4464-b798-56c5c5054da2\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4cbba43b-7d10-4464-b798-56c5c50
+ 54da2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 617 م² – حي أبو عجرم، دومة الجندل
+TRIGGER;VALUE=DATE-TIME:20261203T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5eeed534-2d5e-4743-aefe-c3e613c09cb9@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T175000
+SUMMARY:أرض زراعية ومزارع 480\,150 م² – الصناعي،
+  دومة الجندل
+LOCATION:دومة الجندل، الصناعي
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 480\,
+ 150 م²\nالموقع: دومة الجندل، الصناعي\nالمنط
+ قة: الجوف\nالافتتاح: 2026-12-12 09:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-15 17:50 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: مؤسسة ابراهيم عبدالله
+  براهيم القرعاوي العقارية\nالمزاد: رواسي 
+ الجوف\nسعر الافتتاح: 1\,750\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/5eeed534-2d5e-4743-aefe-c3e6
+ 13c09cb9\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5eeed534-2d5e-4743-aefe-c3e613c
+ 09cb9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 480\,150 م² – الصناعي، دومة الجن
+ دل
+TRIGGER;VALUE=DATE-TIME:20261215T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b29ee270-f085-44a2-92a1-732a4a8697b9@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T164000
+SUMMARY:محل ومعرض 77 م² – التحكيم، دومة الجند
+ ل
+LOCATION:دومة الجندل، التحكيم
+DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 7
+ 7 م²\nالموقع: دومة الجندل، التحكيم\nالمنطق
+ ة: الجوف\nالافتتاح: 2026-12-12 09:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-15 16:40 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مؤسسة ابراهيم عبدالله 
+ براهيم القرعاوي العقارية\nالمزاد: رواسي 
+ الجوف\nسعر الافتتاح: 69\,000 ر.س\nصفحة المزاد:
+  https://auctions.infath.gov.sa/auctions/b29ee270-f085-44a2-92a1-732a4a869
+ 7b9\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b29ee270-f085-44a2-92a1-732a4a8
+ 697b9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 77 م² – التحكيم، دومة الجندل
+TRIGGER;VALUE=DATE-TIME:20261215T124000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

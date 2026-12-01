@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فيلا في الموية - محمد الوها
+ بي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لموية.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-8fdf5b56-f9cb-45f5-84c1-84d0e3ff4f56@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261203T100000
+DTEND;TZID=Asia/Riyadh:20261206T184500
+SUMMARY:فيلا 1\,103 م² – حي رضوان، الموية
+LOCATION:الموية، حي رضوان
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,10
+ 3 م²\nالموقع: الموية، حي رضوان\nالمنطقة: مك
+ ة المكرمة\nالافتتاح: 2026-12-03 10:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-06 18:45 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: شركة عقاراتي للعقارات
+  شركة شخص واحد\nالمزاد: شعاع الطائف\nسعر ا
+ لافتتاح: 166\,000 ر.س\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/8fdf5b56-f9cb-45f5-84c1-84d0e3ff4f56\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8fdf5b56-f9cb-45f5-84c1-84d0e3f
+ f4f56
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 103 م² – حي رضوان، الموية
+TRIGGER;VALUE=DATE-TIME:20261206T144500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,171 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فيلا في بريدة - محمد الوهاب
+ ي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ب
+ ريدة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-103033b8-5001-4c63-aa54-2ddc9901ae06@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T191000
+SUMMARY:فيلا 600 م² – حي المليداء، بريدة
+LOCATION:بريدة، حي المليداء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالموقع: بريدة، حي المليداء\nالمنطقة: ا
+ لقصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-08 19:10 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: مكتب ابراهيم عبدالعزيز اب
+ راهيم القرعاوي للتطوير والاستثمار العقا
+ ري\nالمزاد: مزاد عبق بريدة\nسعر الافتتاح: 3
+ 21\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/103033b8-5001-4c63-aa54-2ddc9901ae06\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/103033b8-5001-4c63-aa54-2ddc990
+ 1ae06
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م² – حي المليداء، بريدة
+TRIGGER;VALUE=DATE-TIME:20261208T151000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-41bf7e5d-8f44-45ca-b3cb-3d377678127c@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T184000
+SUMMARY:فيلا 277 م² – حي السالمية، بريدة
+LOCATION:بريدة، حي السالمية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 277 
+ م²\nالموقع: بريدة، حي السالمية\nالمنطقة: ا
+ لقصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-08 18:40 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: مكتب ابراهيم عبدالعزيز اب
+ راهيم القرعاوي للتطوير والاستثمار العقا
+ ري\nالمزاد: مزاد عبق بريدة\nسعر الافتتاح: 3
+ 99\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/41bf7e5d-8f44-45ca-b3cb-3d377678127c\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/41bf7e5d-8f44-45ca-b3cb-3d37767
+ 8127c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 277
+  م² – حي السالمية، بريدة
+TRIGGER;VALUE=DATE-TIME:20261208T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-acc565f4-5dc6-45f4-8aae-fa7e4f0c9464@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T190000
+SUMMARY:فيلا 500 م² – حي السليمانية، بريدة
+LOCATION:بريدة، حي السليمانية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 500 
+ م²\nالموقع: بريدة، حي السليمانية\nالمنطقة
+ : القصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-08 19:00 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مكتب ابراهيم عبدالعزيز
+  ابراهيم القرعاوي للتطوير والاستثمار ال
+ عقاري\nالمزاد: مزاد عبق بريدة\nسعر الافتت
+ اح: 515\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.s
+ a/auctions/acc565f4-5dc6-45f4-8aae-fa7e4f0c9464\nمرصد المزادات
+ : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
+  تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/acc565f4-5dc6-45f4-8aae-fa7e4f0
+ c9464
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 500
+  م² – حي السليمانية، بريدة
+TRIGGER;VALUE=DATE-TIME:20261208T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-db7ca316-e5a8-43c6-8d4a-c953917d3635@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T175500
+SUMMARY:فيلا 399 م² – حي التغيرة، بريدة
+LOCATION:بريدة، حي التغيرة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 399 
+ م²\nالموقع: بريدة، حي التغيرة\nالمنطقة: ال
+ قصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-08 17:55 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مكتب ابراهيم عبدالعزيز ابر
+ اهيم القرعاوي للتطوير والاستثمار العقار
+ ي\nالمزاد: مزاد عبق بريدة\nسعر الافتتاح: 550
+ \,000 ر.س\nعدد المزايدين: 2\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/db7ca316-e5a8-43c6-8d4a-c953917d3635\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/db7ca316-e5a8-43c6-8d4a-c953917
+ d3635
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 399
+  م² – حي التغيرة، بريدة
+TRIGGER;VALUE=DATE-TIME:20261208T135500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66474@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261208T000000
+DTEND;TZID=Asia/Riyadh:20261210T161000
+SUMMARY:فيلا 600 م² – حي الشروق، بريدة
+LOCATION:بريدة، حي الشروق
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالموقع: بريدة، حي الشروق\nالمنطقة: الق
+ صيم\nالافتتاح: 2026-12-08 00:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-10 16:10 (توقيت الرياض)\nالمنصة: مب
+ اشر\nالشركة: شركة سلين العقارية\nالمزاد: م
+ زاد أرياف القصيم\nسعر الافتتاح: 950\,000 ر.س\n
+ صفحة المزاد: https://mobasher.sa/auctions/t-container-details/56
+ 64\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5664
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م² – حي الشروق، بريدة
+TRIGGER;VALUE=DATE-TIME:20261210T121000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

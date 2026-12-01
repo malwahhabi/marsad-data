@@ -1,0 +1,587 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات بيت - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات بيت الجارية والقادمة في ال
+ سعودية.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-bf08812f-09bc-49be-9ca6-061c96afa282@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261129T100000
+DTEND;TZID=Asia/Riyadh:20261203T183000
+SUMMARY:بيت 917 م² – حي أبوحجر الأسفل، صامطة
+LOCATION:صامطة، حي أبوحجر الأسفل
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 917 م²\
+ nالموقع: صامطة، حي أبوحجر الأسفل\nالمنطقة
+ : جيزان\nالافتتاح: 2026-11-29 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-03 18:30 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: شركة روى التنمية العقاري
+ ة\nالمزاد: ربى جازان\nسعر الافتتاح: 357\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/bf08812
+ f-09bc-49be-9ca6-061c96afa282\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/bf08812f-09bc-49be-9ca6-061c96a
+ fa282
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 917 
+ م² – حي أبوحجر الأسفل، صامطة
+TRIGGER;VALUE=DATE-TIME:20261203T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ecc3ac29-6ce5-4f24-9550-805a68e95ee0@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261130T100000
+DTEND;TZID=Asia/Riyadh:20261202T172000
+SUMMARY:بيت 1\,123 م² – صامطة
+LOCATION:صامطة
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 1\,123 م
+ ²\nالموقع: صامطة\nالمنطقة: جيزان\nالافتتاح
+ : 2026-11-30 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-02 1
+ 7:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: م
+ ؤسسة بندر عبدالله الحمود لأقامة المزادا
+ ت العلنية\nالمزاد: خيرات جيزان\nسعر الافت
+ تاح: 203\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/ecc3ac29-6ce5-4f24-9550-805a68e95ee0\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ecc3ac29-6ce5-4f24-9550-805a68e
+ 95ee0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 1\,12
+ 3 م² – صامطة
+TRIGGER;VALUE=DATE-TIME:20261202T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ec2bcace-aced-4af3-9101-6716acce897b@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T183000
+SUMMARY:بيت 710 م² – الغزالة
+LOCATION:الغزالة
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 710 م²\
+ nالموقع: الغزالة\nالمنطقة: حائل\nالافتتاح:
+  2026-12-01 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 18
+ :30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
+ ركة المحافظ الذهبية العقارية شركة شخص وا
+ حد\nالمزاد: كرم حائل\nسعر الافتتاح: 72\,500 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/ec2bcac
+ e-aced-4af3-9101-6716acce897b\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ec2bcace-aced-4af3-9101-6716acc
+ e897b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 710 
+ م² – الغزالة
+TRIGGER;VALUE=DATE-TIME:20261203T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fbd21347-41ae-4536-85ea-7ab777dd3631@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T100000
+DTEND;TZID=Asia/Riyadh:20261203T170500
+SUMMARY:بيت 85 م² – حي العزيزية، الخرج
+LOCATION:الخرج، حي العزيزية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 85 م²\n
+ الموقع: الخرج، حي العزيزية\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-03 17:05 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: اريز للاستثمار\nالمزاد: مزاد ب
+ ساتين الخرج\nسعر الافتتاح: 70\,000 ر.س\nعدد ال
+ مزايدات: 23\nعدد المزايدين: 7\nأعلى مزايدة: 1
+ 39\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/fbd21347-41ae-4536-85ea-7ab777dd3631\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fbd21347-41ae-4536-85ea-7ab777d
+ d3631
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 85 م
+ ² – حي العزيزية، الخرج
+TRIGGER;VALUE=DATE-TIME:20261203T130500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a4f96fb9-bc30-4f13-be13-6341db021cfa@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T110000
+DTEND;TZID=Asia/Riyadh:20261203T164000
+SUMMARY:بيت 1\,183 م² – حي السكنية الجديد، القر
+ يات
+LOCATION:القريات، حي السكنية الجديد
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 1\,183 م
+ ²\nالموقع: القريات، حي السكنية الجديد\nال
+ منطقة: الجوف\nالافتتاح: 2026-12-01 11:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-03 16:40 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: VioNest Establishment\nالمزا
+ د: مزاد فرص الجوف\nسعر الافتتاح: 383\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/a4f96fb9-bc
+ 30-4f13-be13-6341db021cfa\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a4f96fb9-bc30-4f13-be13-6341db0
+ 21cfa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 1\,18
+ 3 م² – حي السكنية الجديد، القريات
+TRIGGER;VALUE=DATE-TIME:20261203T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-64bce095-17fd-484c-b252-aba8551031d8@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261201T130000
+DTEND;TZID=Asia/Riyadh:20261203T144500
+SUMMARY:بيت 178 م² – حي الدويمة، المدينة المنو
+ رة
+LOCATION:المدينة المنورة، حي الدويمة
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 178 م²\
+ nالموقع: المدينة المنورة، حي الدويمة\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2026-12-01 13:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-03 14:45 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: شركة تساند
+  العقارية شركة شخص واحد\nالمزاد: شذا المد
+ ينة\nسعر الافتتاح: 371\,000 ر.س\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/64bce095-17fd-484c-b252-aba8551031d8
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/64bce095-17fd-484c-b252-aba8551
+ 031d8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 178 
+ م² – حي الدويمة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261203T104500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b0ca55f1-10a7-40cf-98d5-62c9acfd7561@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261203T100000
+DTEND;TZID=Asia/Riyadh:20261206T180500
+SUMMARY:بيت 495 م² – الطائف
+LOCATION:الطائف
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 495 م²\
+ nالموقع: الطائف\nالمنطقة: مكة المكرمة\nالا
+ فتتاح: 2026-12-03 10:00 (توقيت الرياض)\nالإغلاق: 20
+ 26-12-06 18:05 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: شركة عقاراتي للعقارات شركة شخص واحد\
+ nالمزاد: شعاع الطائف\nسعر الافتتاح: 70\,500 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b0ca55f
+ 1-10a7-40cf-98d5-62c9acfd7561\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b0ca55f1-10a7-40cf-98d5-62c9acf
+ d7561
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 495 
+ م² – الطائف
+TRIGGER;VALUE=DATE-TIME:20261206T140500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-591e85e2-d778-443c-a2d5-3c7dfb392888@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T183000
+SUMMARY:بيت 558 م² – الدويخلة، المدينة المنور
+ ة
+LOCATION:المدينة المنورة، الدويخلة
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 558 م²\
+ nالموقع: المدينة المنورة، الدويخلة\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-05 09:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-07 18:30 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مكتب 
+ بصمة الاتقان للخدمات العقارية\nالمزاد: ب
+ صمة المدينة\nسعر الافتتاح: 446\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/591e85e2-d778-443c-a
+ 2d5-3c7dfb392888\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/591e85e2-d778-443c-a2d5-3c7dfb3
+ 92888
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 558 
+ م² – الدويخلة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b392ad5b-b6f7-4357-8b05-ea9a3d39d22f@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T180000
+SUMMARY:بيت 3\,240 م² – حي البريم ضواحي قرية الع
+ شيرة، المدينة المنورة
+LOCATION:المدينة المنورة، حي البريم ضواحي قر
+ ية العشيرة
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 3\,240 م
+ ²\nالموقع: المدينة المنورة، حي البريم ضوا
+ حي قرية العشيرة\nالمنطقة: المدينة المنور
+ ة\nالافتتاح: 2026-12-05 09:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-07 18:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مؤسسة مكتب بصمة الاتقان للخدما
+ ت العقارية\nالمزاد: بصمة المدينة\nسعر الا
+ فتتاح: 491\,000 ر.س\nصفحة المزاد: https://auctions.infath
+ .gov.sa/auctions/b392ad5b-b6f7-4357-8b05-ea9a3d39d22f\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b392ad5b-b6f7-4357-8b05-ea9a3d3
+ 9d22f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 3\,24
+ 0 م² – حي البريم ضواحي قرية العشيرة، المد
+ ينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cb8bd5f8-e8b2-4c37-be0d-8e4139d7cab7@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T090000
+DTEND;TZID=Asia/Riyadh:20261207T174000
+SUMMARY:بيت 1\,012 م² – الجماوات، المدينة المنو
+ رة
+LOCATION:المدينة المنورة، الجماوات
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 1\,012 م
+ ²\nالموقع: المدينة المنورة، الجماوات\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2026-12-05 09:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-07 17:40 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مكتب
+  بصمة الاتقان للخدمات العقارية\nالمزاد: ب
+ صمة المدينة\nسعر الافتتاح: 1\,650\,000 ر.س\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/cb8bd5f8-e8b2-4c3
+ 7-be0d-8e4139d7cab7\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cb8bd5f8-e8b2-4c37-be0d-8e4139d
+ 7cab7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 1\,01
+ 2 م² – الجماوات، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261207T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-00a10d4c-80e8-4b13-bc2f-6c99561745fa@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T100000
+DTEND;TZID=Asia/Riyadh:20261207T162000
+SUMMARY:بيت 400 م² – حي اللدام، وادي الدواسر
+LOCATION:وادي الدواسر، حي اللدام
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 400 م²\
+ nالموقع: وادي الدواسر، حي اللدام\nالمنطقة
+ : الرياض\nالافتتاح: 2026-12-05 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-07 16:20 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مؤسسة سين برج العقارية\
+ nالمزاد: مزاد ديار\nسعر الافتتاح: 87\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/00a10d4c-80
+ e8-4b13-bc2f-6c99561745fa\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/00a10d4c-80e8-4b13-bc2f-6c99561
+ 745fa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 400 
+ م² – حي اللدام، وادي الدواسر
+TRIGGER;VALUE=DATE-TIME:20261207T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-65823@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261205T100000
+DTEND;TZID=Asia/Riyadh:20261209T201000
+SUMMARY:بيت 178 م² – حي الأصيفرين، المدينة الم
+ نورة
+LOCATION:المدينة المنورة، حي الأصيفرين
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 178 م²\
+ nالموقع: المدينة المنورة، حي الأصيفرين\nا
+ لمنطقة: المدينة المنورة\nالافتتاح: 2026-12-05 
+ 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-09 20:10 (توق
+ يت الرياض)\nالمنصة: مباشر\nالشركة: الغانم 
+ للعقار والمزادات العلنية\nالمزاد: مزاد ط
+ يبة\nسعر الافتتاح: 300\,000 ر.س\nصفحة المزاد: ht
+ tps://mobasher.sa/auctions/t-container-details/5606\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5606
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 178 
+ م² – حي الأصيفرين، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261209T161000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c930e0ba-f9fc-4680-abbb-adab4fae4a39@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T093000
+DTEND;TZID=Asia/Riyadh:20261208T165000
+SUMMARY:بيت 3\,256 م² – حي المروة بالبلجرشي، بل
+ جرشي
+LOCATION:بلجرشي، حي المروة بالبلجرشي
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 3\,256 م
+ ²\nالموقع: بلجرشي، حي المروة بالبلجرشي\nا
+ لمنطقة: الباحة\nالافتتاح: 2026-12-06 09:30 (توقيت
+  الرياض)\nالإغلاق: 2026-12-08 16:50 (توقيت الرياض)
+ \nالمنصة: إنفاذ\nالشركة: شركة ختم العقارية
+ \nالمزاد: ضواحي الباحة\nسعر الافتتاح: 830\,000
+  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/c93
+ 0e0ba-f9fc-4680-abbb-adab4fae4a39\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c930e0ba-f9fc-4680-abbb-adab4fa
+ e4a39
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 3\,25
+ 6 م² – حي المروة بالبلجرشي، بلجرشي
+TRIGGER;VALUE=DATE-TIME:20261208T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-427e551a-623b-4b06-96a2-1a6131abec30@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T162000
+SUMMARY:بيت 107 م² – حوطة بني تميم
+LOCATION:حوطة بني تميم
+DESCRIPTION:نوع العقار: بيت\nالمساحة: 107 م²\nالمو
+ قع: حوطة بني تميم\nالمنطقة: الرياض\nالافتت
+ اح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 08 16:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : شركة المحافظ الذهبية العقارية شركة شخص 
+ واحد\nالمزاد: صفوة الخرج\nسعر الافتتاح: 56\,
+ 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ 427e551a-623b-4b06-96a2-1a6131abec30\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/427e551a-623b-4b06-96a2-1a6131a
+ bec30
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 107 
+ م² – حوطة بني تميم
+TRIGGER;VALUE=DATE-TIME:20261208T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4cadf291-86b0-44a5-8d4f-2aedcc0d0baa@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T190500
+SUMMARY:بيت 1\,600 م² – خب القبر، بريدة
+LOCATION:بريدة، خب القبر
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 1\,600 م
+ ²\nالموقع: بريدة، خب القبر\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-08 19:05 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مكتب ابراهيم عبدالعزيز ابراهي
+ م القرعاوي للتطوير والاستثمار العقاري\nا
+ لمزاد: مزاد عبق بريدة\nسعر الافتتاح: 416\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/4cad
+ f291-86b0-44a5-8d4f-2aedcc0d0baa\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4cadf291-86b0-44a5-8d4f-2aedcc0
+ d0baa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 1\,60
+ 0 م² – خب القبر، بريدة
+TRIGGER;VALUE=DATE-TIME:20261208T150500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6435bf35-dd72-45ad-b133-f20a0e1b8684@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T170000
+SUMMARY:بيت 892 م² – الصالحية، جدة
+LOCATION:جدة، الصالحية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 892 م²\
+ nالموقع: جدة، الصالحية\nالمنطقة: مكة المك
+ رمة\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-08 17:00 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة زد للمزادات العقارية\nا
+ لمزاد: دار جدة\nسعر الافتتاح: 1\,300\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/6435bf35-dd72
+ -45ad-b133-f20a0e1b8684\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6435bf35-dd72-45ad-b133-f20a0e1
+ b8684
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 892 
+ م² – الصالحية، جدة
+TRIGGER;VALUE=DATE-TIME:20261208T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-72def765-ed94-4d65-907a-a6f84f37bb67@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T172000
+SUMMARY:بيت 340 م² – حي النهضة، الخرج
+LOCATION:الخرج، حي النهضة
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 340 م²\
+ nالموقع: الخرج، حي النهضة\nالمنطقة: الريا
+ ض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-08 17:20 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة المحافظ الذهبية العقارية 
+ شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر الا
+ فتتاح: 164\,000 ر.س\nعدد المزايدين: 2\nصفحة الم
+ زاد: https://auctions.infath.gov.sa/auctions/72def765-ed94-4d65-907a-a6
+ f84f37bb67\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/72def765-ed94-4d65-907a-a6f84f3
+ 7bb67
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 340 
+ م² – حي النهضة، الخرج
+TRIGGER;VALUE=DATE-TIME:20261208T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cac85951-4b67-4b8e-8ac8-5d171d57f600@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T171000
+SUMMARY:بيت 398 م² – حي النهضة، الخرج
+LOCATION:الخرج، حي النهضة
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 398 م²\
+ nالموقع: الخرج، حي النهضة\nالمنطقة: الريا
+ ض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-08 17:10 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة المحافظ الذهبية العقارية 
+ شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر الا
+ فتتاح: 190\,000 ر.س\nصفحة المزاد: https://auctions.infath
+ .gov.sa/auctions/cac85951-4b67-4b8e-8ac8-5d171d57f600\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cac85951-4b67-4b8e-8ac8-5d171d5
+ 7f600
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 398 
+ م² – حي النهضة، الخرج
+TRIGGER;VALUE=DATE-TIME:20261208T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-19d7c0be-caca-41e7-ab6b-cea00fbc6f69@alwahhabi.com
+DTSTAMP:20261201T101000Z
+LAST-MODIFIED:20261201T101000Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T190500
+SUMMARY:بيت 966 م² – الكلابية، الأحساء
+LOCATION:الأحساء، الكلابية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 966 م²\
+ nالموقع: الأحساء، الكلابية\nالمنطقة: المن
+ طقة الشرقية\nالافتتاح: 2026-12-14 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-16 19:05 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: مؤسسة رسملة العقاري
+ ة\nالمزاد: فرص الأحساء\nسعر الافتتاح: 885\,000
+  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/19d
+ 7c0be-caca-41e7-ab6b-cea00fbc6f69\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/19d7c0be-caca-41e7-ab6b-cea00fb
+ c6f69
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 966 
+ م² – الكلابية، الأحساء
+TRIGGER;VALUE=DATE-TIME:20261216T150500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR
