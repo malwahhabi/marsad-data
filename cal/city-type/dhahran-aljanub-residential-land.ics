@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في ظهران الجنوب - 
  محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في ظهران الجنوب.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-85ae5ead-8fe6-4d36-bb59-0dc688e8aff3@alwahhabi.com
-DTSTAMP:20261201T135200Z
-LAST-MODIFIED:20261201T135200Z
-DTSTART;TZID=Asia/Riyadh:20261129T100000
-DTEND;TZID=Asia/Riyadh:20261201T170000
-SUMMARY:أرض سكنية 620 م² – ظهران الجنوب
-LOCATION:ظهران الجنوب
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 620 م
- ²\nالموقع: ظهران الجنوب\nالمنطقة: عسير\nال
- افتتاح: 2026-11-29 10:00 (توقيت الرياض)\nالإغلاق: 
- 2026-12-01 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\nال
- شركة: مؤسسة مبدعون الاتجاه للعقارات\nالم
- زاد: صدى نجران\nسعر الافتتاح: 45\,500 ر.س\nصفح
- ة المزاد: https://auctions.infath.gov.sa/auctions/85ae5ead-8fe6-4d3
- 6-bb59-0dc688e8aff3\nمرصد المزادات: https://alwahhabi.com/maza
- dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
- مزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/85ae5ead-8fe6-4d36-bb59-0dc688e
- 8aff3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
