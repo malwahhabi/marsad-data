@@ -1,0 +1,76 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض زراعية ومزارع في تبوك - 
+ محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في تبوك.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-5f2da7c2-b33d-4a47-8af6-a99626332812@alwahhabi.com
+DTSTAMP:20261201T135200Z
+LAST-MODIFIED:20261201T135200Z
+DTSTART;TZID=Asia/Riyadh:20261211T100000
+DTEND;TZID=Asia/Riyadh:20261213T210000
+SUMMARY:أرض زراعية ومزارع – شمال طريق، تبوك
+LOCATION:تبوك، شمال طريق
+DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمو
+ قع: تبوك، شمال طريق\nالافتتاح: 2026-12-11 10:00 (ت
+ وقيت الرياض)\nالإغلاق: 2026-12-13 21:00 (توقيت ال
+ رياض)\nالمنصة: إنفاذ\nالمزاد: مزاد فريد تب
+ وك\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/5f2da
+ 7c2-b33d-4a47-8af6-a99626332812\nمرصد المزادات: https://alwahh
+ abi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5f2da7c2-b33d-4a47-8af6-a996263
+ 32812
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – شمال طريق، تبوك
+TRIGGER;VALUE=DATE-TIME:20261213T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cb9e7211-082a-4dfe-abc4-9e7bdde5067e@alwahhabi.com
+DTSTAMP:20261201T135200Z
+LAST-MODIFIED:20261201T135200Z
+DTSTART;TZID=Asia/Riyadh:20261211T100000
+DTEND;TZID=Asia/Riyadh:20261213T200000
+SUMMARY:أرض زراعية ومزارع – الفنار، تبوك
+LOCATION:تبوك، الفنار
+DESCRIPTION:نوع العقار: مزرعة\nالموقع: تبوك، ال
+ فنار\nالافتتاح: 2026-12-11 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-13 20:00 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالمزاد: مزاد فريد تبوك\nصفحة المزاد:
+  https://auctions.infath.gov.sa/auctions/cb9e7211-082a-4dfe-abc4-9e7bdde50
+ 67e\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cb9e7211-082a-4dfe-abc4-9e7bdde
+ 5067e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – الفنار، تبوك
+TRIGGER;VALUE=DATE-TIME:20261213T160000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

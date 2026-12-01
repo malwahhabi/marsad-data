@@ -20,38 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-699ac6bb-5d26-4e13-a6de-c27c969c98a9@alwahhabi.com
-DTSTAMP:20261201T113300Z
-LAST-MODIFIED:20261201T113300Z
-DTSTART;TZID=Asia/Riyadh:20261129T100000
-DTEND;TZID=Asia/Riyadh:20261201T163000
-SUMMARY:أرض سكنية 726 م² – الحصينية، نجران
-LOCATION:نجران، الحصينية
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 726 م
- ²\nالموقع: نجران، الحصينية\nالمنطقة: نجرا
- ن\nالافتتاح: 2026-11-29 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-01 16:30 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مبدعون الاتجاه للعقارات\
- nالمزاد: صدى نجران\nسعر الافتتاح: 178\,000 ر.س\
- nعدد المزايدين: 1\nصفحة المزاد: https://auctions.inf
- ath.gov.sa/auctions/699ac6bb-5d26-4e13-a6de-c27c969c98a9\nمرصد الم
- زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
- لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/699ac6bb-5d26-4e13-a6de-c27c969
- c98a9
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 726 م² – الحصينية، نجران
-TRIGGER;VALUE=DATE-TIME:20261201T123000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:mobasher-66226@alwahhabi.com
-DTSTAMP:20261201T113300Z
-LAST-MODIFIED:20261201T113300Z
+DTSTAMP:20261201T135200Z
+LAST-MODIFIED:20261201T135200Z
 DTSTART;TZID=Asia/Riyadh:20261207T130000
 DTEND;TZID=Asia/Riyadh:20261209T190500
 SUMMARY:أرض سكنية 640 م² – حي خباش، نجران
@@ -61,10 +32,10 @@ DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 640 م
  الافتتاح: 2026-12-07 13:00 (توقيت الرياض)\nالإغلا
  ق: 2026-12-09 19:05 (توقيت الرياض)\nالمنصة: مباشر\n
  الشركة: شركة عقار واحد\nالمزاد: ابعاد الم
- ملكة\nصفحة المزاد: https://mobasher.sa/auctions/t-container-
- details/5634\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
- e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
- د قبل أي قرار.
+ ملكة\nسعر الافتتاح: 110\,000 ر.س\nصفحة المزاد: 
+ https://mobasher.sa/auctions/t-container-details/5634\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://mobasher.sa/auctions/t-container-details/5634
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -77,8 +48,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66228@alwahhabi.com
-DTSTAMP:20261201T113300Z
-LAST-MODIFIED:20261201T113300Z
+DTSTAMP:20261201T135200Z
+LAST-MODIFIED:20261201T135200Z
 DTSTART;TZID=Asia/Riyadh:20261207T130000
 DTEND;TZID=Asia/Riyadh:20261209T191000
 SUMMARY:أرض سكنية 1\,120 م² – حي شرق المطار، نجر
@@ -89,10 +60,11 @@ DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,120
   نجران\nالافتتاح: 2026-12-07 13:00 (توقيت الرياض)\
  nالإغلاق: 2026-12-09 19:10 (توقيت الرياض)\nالمنصة:
   مباشر\nالشركة: شركة عقار واحد\nالمزاد: اب
- عاد المملكة\nصفحة المزاد: https://mobasher.sa/auctions
- /t-container-details/5634\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
+ عاد المملكة\nسعر الافتتاح: 250\,000 ر.س\nصفحة 
+ المزاد: https://mobasher.sa/auctions/t-container-details/5634\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
 URL:https://mobasher.sa/auctions/t-container-details/5634
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -105,8 +77,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3042493e-7f17-4417-9e8d-3497ab76f8a4@alwahhabi.com
-DTSTAMP:20261201T113300Z
-LAST-MODIFIED:20261201T113300Z
+DTSTAMP:20261201T135200Z
+LAST-MODIFIED:20261201T135200Z
 DTSTART;TZID=Asia/Riyadh:20261208T100000
 DTEND;TZID=Asia/Riyadh:20261210T174000
 SUMMARY:أرض سكنية 380 م² – الفهد، نجران

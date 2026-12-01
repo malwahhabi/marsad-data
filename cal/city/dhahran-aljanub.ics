@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-85ae5ead-8fe6-4d36-bb59-0dc688e8aff3@alwahhabi.com
-DTSTAMP:20261201T113300Z
-LAST-MODIFIED:20261201T113300Z
+DTSTAMP:20261201T135200Z
+LAST-MODIFIED:20261201T135200Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261201T170000
 SUMMARY:أرض سكنية 620 م² – ظهران الجنوب
@@ -40,41 +40,5 @@ URL:https://auctions.infath.gov.sa/auctions/85ae5ead-8fe6-4d36-bb59-0dc688e
  8aff3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 620 م² – ظهران الجنوب
-TRIGGER;VALUE=DATE-TIME:20261201T130000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-f29ecd5d-0fd4-47c9-82b1-6ab41c54a4d3@alwahhabi.com
-DTSTAMP:20261201T113300Z
-LAST-MODIFIED:20261201T113300Z
-DTSTART;TZID=Asia/Riyadh:20261129T100000
-DTEND;TZID=Asia/Riyadh:20261201T165000
-SUMMARY:أرض سكنية 800 م² – مخطط الحمرة، ظهران 
- الجنوب
-LOCATION:ظهران الجنوب، مخطط الحمرة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 800 م
- ²\nالموقع: ظهران الجنوب، مخطط الحمرة\nالم
- نطقة: عسير\nالافتتاح: 2026-11-29 10:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-01 16:50 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: مؤسسة مبدعون الاتجاه
-  للعقارات\nالمزاد: صدى نجران\nسعر الافتتا
- ح: 96\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/a
- uctions/f29ecd5d-0fd4-47c9-82b1-6ab41c54a4d3\nمرصد المزادات: h
- ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f29ecd5d-0fd4-47c9-82b1-6ab41c5
- 4a4d3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 800 م² – مخطط الحمرة، ظهران الجنوب
-TRIGGER;VALUE=DATE-TIME:20261201T125000Z
-END:VALARM
 END:VEVENT
 END:VCALENDAR

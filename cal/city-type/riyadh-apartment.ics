@@ -20,38 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-ecd4ce90-58a7-4d6f-b68b-bca9071b592c@alwahhabi.com
-DTSTAMP:20261201T113300Z
-LAST-MODIFIED:20261201T113300Z
-DTSTART;TZID=Asia/Riyadh:20261129T100000
-DTEND;TZID=Asia/Riyadh:20261201T165000
-SUMMARY:شقة 163 م² – بدر، الرياض
-LOCATION:الرياض، بدر
-DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 163 م
- ²\nالموقع: الرياض، بدر\nالمنطقة: الرياض\nا
- لافتتاح: 2026-11-29 10:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-01 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: مؤسسة الوساطه السريعه العقارية\nا
- لمزاد: درر العاصمة\nسعر الافتتاح: 386\,000 ر.س
- \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/ecd4ce90-
- 58a7-4d6f-b68b-bca9071b592c\nمرصد المزادات: https://alwahhabi.
- com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
- حة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/ecd4ce90-58a7-4d6f-b68b-bca9071
- b592c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 163 
- م² – بدر، الرياض
-TRIGGER;VALUE=DATE-TIME:20261201T125000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:saudiauctions-47168@alwahhabi.com
-DTSTAMP:20261201T113300Z
-LAST-MODIFIED:20261201T113300Z
+DTSTAMP:20261201T135200Z
+LAST-MODIFIED:20261201T135200Z
 DTSTART;TZID=Asia/Riyadh:20261201T100000
 DTEND;TZID=Asia/Riyadh:20261203T194500
 SUMMARY:شقة 127 م² – حي العارض، الرياض
@@ -78,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-47170@alwahhabi.com
-DTSTAMP:20261201T113300Z
-LAST-MODIFIED:20261201T113300Z
+DTSTAMP:20261201T135200Z
+LAST-MODIFIED:20261201T135200Z
 DTSTART;TZID=Asia/Riyadh:20261201T100000
 DTEND;TZID=Asia/Riyadh:20261203T194500
 SUMMARY:شقة 167 م² – حي حطين، الرياض

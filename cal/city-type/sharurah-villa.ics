@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في شرورة - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ش
- رورة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,62 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-24b581ad-88d9-4275-b1ee-53fcb35ab043@alwahhabi.com
-DTSTAMP:20261201T113300Z
-LAST-MODIFIED:20261201T113300Z
-DTSTART;TZID=Asia/Riyadh:20261129T100000
-DTEND;TZID=Asia/Riyadh:20261201T164000
-SUMMARY:فيلا 600 م² – شرورة
-LOCATION:شرورة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
- م²\nالموقع: شرورة\nالمنطقة: نجران\nالافتتا
- ح: 2026-11-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-01
-  16:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
- مؤسسة مبدعون الاتجاه للعقارات\nالمزاد: ص
- دى نجران\nسعر الافتتاح: 177\,500 ر.س\nصفحة الم
- زاد: https://auctions.infath.gov.sa/auctions/24b581ad-88d9-4275-b1ee-53
- fcb35ab043\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/24b581ad-88d9-4275-b1ee-53fcb35
- ab043
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
-  م² – شرورة
-TRIGGER;VALUE=DATE-TIME:20261201T124000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-d541ad6d-87ca-4ff1-b9e3-eae9f5c52b80@alwahhabi.com
-DTSTAMP:20261201T113300Z
-LAST-MODIFIED:20261201T113300Z
-DTSTART;TZID=Asia/Riyadh:20261129T100000
-DTEND;TZID=Asia/Riyadh:20261201T160000
-SUMMARY:فيلا 440 م² – حي سلطانة، شرورة
-LOCATION:شرورة، حي سلطانة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 440 
- م²\nالموقع: شرورة، حي سلطانة\nالمنطقة: نجر
- ان\nالافتتاح: 2026-11-29 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-01 16:00 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: مؤسسة مبدعون الاتجاه للعقارا
- ت\nالمزاد: صدى نجران\nسعر الافتتاح: 452\,000 ر.
- س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d541ad6
- d-87ca-4ff1-b9e3-eae9f5c52b80\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d541ad6d-87ca-4ff1-b9e3-eae9f5c
- 52b80
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 440
-  م² – حي سلطانة، شرورة
-TRIGGER;VALUE=DATE-TIME:20261201T120000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR
