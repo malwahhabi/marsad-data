@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في المجمعة - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
- المجمعة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,35 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-486a9be3-6da7-4ec8-98a4-8a9219048379@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T141500
-SUMMARY:عمارة 625 م² – حي المطار، المجمعة
-LOCATION:المجمعة، حي المطار
-DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
- ساحة: 625 م²\nالموقع: المجمعة، حي المطار\nال
- منطقة: الرياض\nالافتتاح: 2026-11-30 10:00 (توقيت 
- الرياض)\nالإغلاق: 2026-12-02 14:15 (توقيت الرياض)\
- nالمنصة: إنفاذ\nالشركة: شركة تساند العقار
- ية شركة شخص واحد\nالمزاد: خزامي نجد\nسعر ا
- لافتتاح: 1\,400\,000 ر.س\nعدد المزايدات: 1\nعدد ا
- لمزايدين: 1\nأعلى مزايدة: 1\,400\,000 ر.س\nصفحة ا
- لمزاد: https://auctions.infath.gov.sa/auctions/486a9be3-6da7-4ec8-98a
- 4-8a9219048379\nمرصد المزادات: https://alwahhabi.com/mazadat-l
- ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
- اد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/486a9be3-6da7-4ec8-98a4-8a92190
- 48379
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
- 25 م² – حي المطار، المجمعة
-TRIGGER;VALUE=DATE-TIME:20261202T101500Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

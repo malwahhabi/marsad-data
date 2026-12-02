@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-dc46203e-eeb4-41c0-815e-66caa8a18370@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261203T172000
 SUMMARY:أرض سكنية 11\,726 م² – حي الخضراء، بيش
@@ -45,36 +45,6 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
  نية 11\,726 م² – حي الخضراء، بيش
 TRIGGER;VALUE=DATE-TIME:20261203T132000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-e6830673-fc03-4199-a206-267cba644715@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T170000
-SUMMARY:فيلا 1\,236 م² – حي السلامه العليا، بيش
-LOCATION:بيش، حي السلامه العليا
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,23
- 6 م²\nالموقع: بيش، حي السلامه العليا\nالمن
- طقة: جيزان\nالافتتاح: 2026-11-30 10:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-02 17:00 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: مؤسسة بندر عبدالله ا
- لحمود لأقامة المزادات العلنية\nالمزاد: خ
- يرات جيزان\nسعر الافتتاح: 950\,000 ر.س\nصفحة ا
- لمزاد: https://auctions.infath.gov.sa/auctions/e6830673-fc03-4199-a20
- 6-267cba644715\nمرصد المزادات: https://alwahhabi.com/mazadat-l
- ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
- اد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e6830673-fc03-4199-a206-267cba6
- 44715
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
- 236 م² – حي السلامه العليا، بيش
-TRIGGER;VALUE=DATE-TIME:20261202T130000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

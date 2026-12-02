@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات الغاط - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في الغاط.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,33 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-4973abf6-0ecc-4033-8e7a-c6ac882b2730@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T150000
-SUMMARY:أرض سكنية 1\,290 م² – حي المنتزه، الغاط
-LOCATION:الغاط، حي المنتزه
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,290 
- م²\nالموقع: الغاط، حي المنتزه\nالمنطقة: ال
- رياض\nالافتتاح: 2026-11-30 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-02 15:00 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة تساند العقارية شركة شخ
- ص واحد\nالمزاد: خزامي نجد\nسعر الافتتاح: 140
- \,500 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
- s/4973abf6-0ecc-4033-8e7a-c6ac882b2730\nمرصد المزادات: https:/
- /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
-  من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/4973abf6-0ecc-4033-8e7a-c6ac882
- b2730
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 1\,290 م² – حي المنتزه، الغاط
-TRIGGER;VALUE=DATE-TIME:20261202T110000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -19,67 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-669177a0-44e7-4c8f-9882-ab5be6f92305@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T080000
-DTEND;TZID=Asia/Riyadh:20261202T163000
-SUMMARY:أرض سكنية 900 م² – حريملاء
-LOCATION:حريملاء
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 900 م
- ²\nالموقع: حريملاء\nالمنطقة: الرياض\nالافت
- تاح: 2026-11-30 08:00 (توقيت الرياض)\nالإغلاق: 2026-1
- 2-02 16:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
- ة: شركة قيم العقارية\nالمزاد: مكين\nسعر ال
- افتتاح: 580\,000 ر.س\nعدد المزايدين: 1\nصفحة ال
- مزاد: https://auctions.infath.gov.sa/auctions/669177a0-44e7-4c8f-9882-
- ab5be6f92305\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
- e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
- د قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/669177a0-44e7-4c8f-9882-ab5be6f
- 92305
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 900 م² – حريملاء
-TRIGGER;VALUE=DATE-TIME:20261202T123000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-8eaaf23b-512f-41aa-8fb6-dfc70171dbb9@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T080000
-DTEND;TZID=Asia/Riyadh:20261202T162000
-SUMMARY:فيلا 620 م² – السد، حريملاء
-LOCATION:حريملاء، السد
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 620 
- م²\nالموقع: حريملاء، السد\nالمنطقة: الريا
- ض\nالافتتاح: 2026-11-30 08:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-02 16:20 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: شركة قيم العقارية\nالمزاد: مكين
- \nسعر الافتتاح: 1\,050\,000 ر.س\nصفحة المزاد: https
- ://auctions.infath.gov.sa/auctions/8eaaf23b-512f-41aa-8fb6-dfc70171dbb9\n
- مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
- ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
- قرار.
-URL:https://auctions.infath.gov.sa/auctions/8eaaf23b-512f-41aa-8fb6-dfc7017
- 1dbb9
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 620
-  م² – السد، حريملاء
-TRIGGER;VALUE=DATE-TIME:20261202T122000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-df0bf259-0a8e-45c7-a311-4aa2dd2bd83b@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261210T113000
 DTEND;TZID=Asia/Riyadh:20261213T175000
 SUMMARY:عمارة 625 م² – ملهم، حريملاء

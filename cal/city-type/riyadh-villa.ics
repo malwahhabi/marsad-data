@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-3abb3ca2-92b5-4b3d-830a-1403a7fa7b5e@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261129T130000
 DTEND;TZID=Asia/Riyadh:20261202T204000
 SUMMARY:فيلا 470 م² – حي السويدي، الرياض
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7f994a67-26dd-4c78-be40-6e05032fa9d4@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261129T130000
 DTEND;TZID=Asia/Riyadh:20261202T210000
 SUMMARY:فيلا 525 م² – حي حطين، الرياض
@@ -79,8 +79,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-dcd3c008-e7e6-4a1d-bd8d-af1f205e01c9@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261129T130000
 DTEND;TZID=Asia/Riyadh:20261202T203000
 SUMMARY:فيلا 750 م² – حي الحزم، الرياض
@@ -107,184 +107,9 @@ TRIGGER;VALUE=DATE-TIME:20261202T163000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-298c2dc5-ed47-4e91-8770-01dd4b0e48b3@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T080000
-DTEND;TZID=Asia/Riyadh:20261202T170000
-SUMMARY:فيلا 480 م² – حي المرسلات، الرياض
-LOCATION:الرياض، حي المرسلات
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 480 
- م²\nالموقع: الرياض، حي المرسلات\nالمنطقة: 
- الرياض\nالافتتاح: 2026-11-30 08:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-02 17:00 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: شركة قيم العقارية\nالمزاد
- : مكين\nسعر الافتتاح: 2\,800\,000 ر.س\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/298c2dc5-ed47-4e91-8770-01dd
- 4b0e48b3\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/298c2dc5-ed47-4e91-8770-01dd4b0
- e48b3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 480
-  م² – حي المرسلات، الرياض
-TRIGGER;VALUE=DATE-TIME:20261202T130000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-6f1db044-c6b7-42d2-add0-df64b176dfcd@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T080000
-DTEND;TZID=Asia/Riyadh:20261202T160500
-SUMMARY:فيلا 780 م² – حي ملك سلمان، الرياض
-LOCATION:الرياض، حي ملك سلمان
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 780 
- م²\nالموقع: الرياض، حي ملك سلمان\nالمنطقة:
-  الرياض\nالافتتاح: 2026-11-30 08:00 (توقيت الرياض
- )\nالإغلاق: 2026-12-02 16:05 (توقيت الرياض)\nالمنص
- ة: إنفاذ\nالشركة: شركة قيم العقارية\nالمزا
- د: مكين\nسعر الافتتاح: 4\,800\,000 ر.س\nصفحة الم
- زاد: https://auctions.infath.gov.sa/auctions/6f1db044-c6b7-42d2-add0-df
- 64b176dfcd\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/6f1db044-c6b7-42d2-add0-df64b17
- 6dfcd
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 780
-  م² – حي ملك سلمان، الرياض
-TRIGGER;VALUE=DATE-TIME:20261202T120500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-7685ae07-1a1e-48d1-be77-737c5dc5c9a5@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T080000
-DTEND;TZID=Asia/Riyadh:20261202T164000
-SUMMARY:فيلا 580 م² – حي الربيع، الرياض
-LOCATION:الرياض، حي الربيع
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 580 
- م²\nالموقع: الرياض، حي الربيع\nالمنطقة: ال
- رياض\nالافتتاح: 2026-11-30 08:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-02 16:40 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة قيم العقارية\nالمزاد: م
- كين\nسعر الافتتاح: 4\,000\,000 ر.س\nصفحة المزاد:
-  https://auctions.infath.gov.sa/auctions/7685ae07-1a1e-48d1-be77-737c5dc5c
- 9a5\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
- أسعار ليست لحظية. تأكد من صفحة المزاد قبل
-  أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/7685ae07-1a1e-48d1-be77-737c5dc
- 5c9a5
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 580
-  م² – حي الربيع، الرياض
-TRIGGER;VALUE=DATE-TIME:20261202T124000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-b924e0c9-cc1b-4c16-ab90-41ac7cbce429@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T080000
-DTEND;TZID=Asia/Riyadh:20261202T165000
-SUMMARY:فيلا 500 م² – حي الصحافة، الرياض
-LOCATION:الرياض، حي الصحافة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 500 
- م²\nالموقع: الرياض، حي الصحافة\nالمنطقة: ا
- لرياض\nالافتتاح: 2026-11-30 08:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-02 16:50 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: شركة قيم العقارية\nالمزاد: 
- مكين\nسعر الافتتاح: 3\,200\,000 ر.س\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/b924e0c9-cc1b-4c16-ab90-41ac7c
- bce429\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/b924e0c9-cc1b-4c16-ab90-41ac7cb
- ce429
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 500
-  م² – حي الصحافة، الرياض
-TRIGGER;VALUE=DATE-TIME:20261202T125000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-ef043596-dfad-4861-9593-eb1d45a49572@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T080000
-DTEND;TZID=Asia/Riyadh:20261202T162500
-SUMMARY:فيلا 363 م² – حي الصحافة، الرياض
-LOCATION:الرياض، حي الصحافة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 363 
- م²\nالموقع: الرياض، حي الصحافة\nالمنطقة: ا
- لرياض\nالافتتاح: 2026-11-30 08:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-02 16:25 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: شركة قيم العقارية\nالمزاد: 
- مكين\nسعر الافتتاح: 2\,750\,000 ر.س\nعدد المزاي
- دات: 1\nعدد المزايدين: 1\nأعلى مزايدة: 2\,760\,00
- 0 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/ef
- 043596-dfad-4861-9593-eb1d45a49572\nمرصد المزادات: https://alw
- ahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/ef043596-dfad-4861-9593-eb1d45a
- 49572
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 363
-  م² – حي الصحافة، الرياض
-TRIGGER;VALUE=DATE-TIME:20261202T122500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-f170a502-2de9-484e-9b91-822ed8de4d2b@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T080000
-DTEND;TZID=Asia/Riyadh:20261202T164500
-SUMMARY:فيلا 260 م² – حي النرجس، الرياض
-LOCATION:الرياض، حي النرجس
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 260 
- م²\nالموقع: الرياض، حي النرجس\nالمنطقة: ال
- رياض\nالافتتاح: 2026-11-30 08:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-02 16:45 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة قيم العقارية\nالمزاد: م
- كين\nسعر الافتتاح: 1\,500\,000 ر.س\nعدد المزايد
- ين: 1\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/f1
- 70a502-2de9-484e-9b91-822ed8de4d2b\nمرصد المزادات: https://alw
- ahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f170a502-2de9-484e-9b91-822ed8d
- e4d2b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 260
-  م² – حي النرجس، الرياض
-TRIGGER;VALUE=DATE-TIME:20261202T124500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-183d880a-7402-4548-8ee5-b6f19f4f5289@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261201T104500
 DTEND;TZID=Asia/Riyadh:20261203T141500
 SUMMARY:فيلا 750 م² – حي النسيم الغربي، الرياض
@@ -312,8 +137,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ba8d3771-204a-43ce-b85c-85df0aede41f@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261201T104500
 DTEND;TZID=Asia/Riyadh:20261203T143000
 SUMMARY:فيلا 482 م² – حي الفيحاء، الرياض
@@ -342,8 +167,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-cc60f067-75f5-4b22-8220-84342380b8f5@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261201T104500
 DTEND;TZID=Asia/Riyadh:20261203T150000
 SUMMARY:فيلا 572 م² – حي الجنادرية، الرياض
@@ -371,8 +196,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-fd02a478-c2b3-4a27-9d08-454c45b74ec0@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261203T080000
 DTEND;TZID=Asia/Riyadh:20261207T194000
 SUMMARY:فيلا 500 م² – حي الشفا، الرياض
@@ -400,8 +225,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ad8df078-2723-44d1-a6c6-2625a6ac9cd1@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261203T130000
 DTEND;TZID=Asia/Riyadh:20261207T164000
 SUMMARY:فيلا 550 م² – المصيف، الرياض
@@ -429,8 +254,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66448@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T163000
 SUMMARY:فيلا 257 م² – حي الجنادرية، الرياض
@@ -457,8 +282,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-4dbd8d0f-b9c1-4f4d-a5b7-09fda4c04670@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T130000
 DTEND;TZID=Asia/Riyadh:20261208T173000
 SUMMARY:فيلا 440 م² – حي أم الحمام الغربي، الر
@@ -487,8 +312,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7a400e17-9fe2-4185-a18c-8a3ea49b310d@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T130000
 DTEND;TZID=Asia/Riyadh:20261208T180000
 SUMMARY:فيلا 625 م² – حي السويدي، الرياض
@@ -516,8 +341,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a80f9fd2-0d15-424d-b085-1c8a783b105b@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T130000
 DTEND;TZID=Asia/Riyadh:20261208T190000
 SUMMARY:فيلا 423 م² – حي طويق، الرياض
@@ -545,8 +370,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f562d584-4713-418a-a0e9-dab36c87e3ac@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T130000
 DTEND;TZID=Asia/Riyadh:20261208T183000
 SUMMARY:فيلا 400 م² – حي العريجاء الغربي، الري
@@ -576,8 +401,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-5983850@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:فيلا 830 م² – حي الملز، الرياض
@@ -602,9 +427,198 @@ TRIGGER;VALUE=DATE-TIME:20261213T151000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-1b770036-4ac0-4ea7-8cc4-453b6e2ad5af@alwahhabi.com
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T171000
+SUMMARY:فيلا – السالمية، الرياض
+LOCATION:الرياض، السالمية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض، السالمية\nالمنطقة: الرياض\nالافتتاح:
+  2026-12-12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 17
+ :10 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: ف
+ رص القصيم\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/1b770036-4ac0-4ea7-8cc4-453b6e2ad5af\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1b770036-4ac0-4ea7-8cc4-453b6e2
+ ad5af
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  السالمية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-33c1c384-cdd2-4b2e-8b37-fb012cf75c56@alwahhabi.com
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T175000
+SUMMARY:فيلا – السالمية، الرياض
+LOCATION:الرياض، السالمية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض، السالمية\nالمنطقة: الرياض\nالافتتاح:
+  2026-12-12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 17
+ :50 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: ف
+ رص القصيم\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/33c1c384-cdd2-4b2e-8b37-fb012cf75c56\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/33c1c384-cdd2-4b2e-8b37-fb012cf
+ 75c56
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  السالمية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-34317472-d7c0-42dd-9d7a-197307459620@alwahhabi.com
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T165000
+SUMMARY:فيلا – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض\nالمنطقة: الرياض\nالافتتاح: 2026-12-12 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-15 16:50 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: فرص القصيم\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/34317472-d7
+ c0-42dd-9d7a-197307459620\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/34317472-d7c0-42dd-9d7a-1973074
+ 59620
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4a84a10f-7379-45c5-8422-4a42d08030d8@alwahhabi.com
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T163000
+SUMMARY:فيلا – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض\nالمنطقة: الرياض\nالافتتاح: 2026-12-12 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-15 16:30 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: فرص القصيم\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/4a84a10f-73
+ 79-45c5-8422-4a42d08030d8\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4a84a10f-7379-45c5-8422-4a42d08
+ 030d8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5acd32e9-6526-4353-953c-0c53a6f1c726@alwahhabi.com
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T180000
+SUMMARY:فيلا – الخليج، الرياض
+LOCATION:الرياض، الخليج
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض، الخليج\nالمنطقة: الرياض\nالافتتاح: 202
+ 6-12-12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 18:00 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: فرص 
+ القصيم\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/5acd32e9-6526-4353-953c-0c53a6f1c726\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5acd32e9-6526-4353-953c-0c53a6f
+ 1c726
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الخليج، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-87ce30a6-ac76-42c2-9a98-b4f0c683d0c2@alwahhabi.com
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T170000
+SUMMARY:فيلا – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض\nالمنطقة: الرياض\nالافتتاح: 2026-12-12 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-15 17:00 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: فرص القصيم\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/87ce30a6-ac
+ 76-42c2-9a98-b4f0c683d0c2\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/87ce30a6-ac76-42c2-9a98-b4f0c68
+ 3d0c2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d22fb27e-a024-490e-b2d4-fc507231f797@alwahhabi.com
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T174000
+SUMMARY:فيلا – الصفراء، الرياض
+LOCATION:الرياض، الصفراء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض، الصفراء\nالمنطقة: الرياض\nالافتتاح: 2
+ 026-12-12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 17:4
+ 0 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: فر
+ ص القصيم\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/d22fb27e-a024-490e-b2d4-fc507231f797\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d22fb27e-a024-490e-b2d4-fc50723
+ 1f797
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الصفراء، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-3da66ce1-6056-4818-9b7a-92475ad46b18@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T162000
 SUMMARY:فيلا 750 م² – حي المغرزات، الرياض
@@ -632,8 +646,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-46e376ab-87cc-46eb-8449-478b2ba5d071@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T164000
 SUMMARY:فيلا 420 م² – حي الياسمين، الرياض
@@ -661,8 +675,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-59cf76fa-9d3e-46d8-a006-2091b188d0b6@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T170000
 SUMMARY:فيلا 625 م² – حي الازدهار، الرياض
@@ -690,8 +704,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-db75336a-ae41-4ee1-9110-89a8526c2691@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T160000
 SUMMARY:فيلا 800 م² – حي الغدير، الرياض

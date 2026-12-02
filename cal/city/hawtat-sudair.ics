@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات حوطة سدير - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في حوطة سدير.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,30 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-d570ea6b-36c1-4469-a2fe-23b16669882f@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T140000
-SUMMARY:أرض سكنية 630 م² – حي العطار بسدير، حو
- طة سدير
-LOCATION:حوطة سدير، حي العطار بسدير
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 630 م
- ²\nالموقع: حوطة سدير، حي العطار بسدير\nالم
- نطقة: الرياض\nالافتتاح: 2026-11-30 10:00 (توقيت ا
- لرياض)\nالإغلاق: 2026-12-02 14:00 (توقيت الرياض)\n
- المنصة: إنفاذ\nالشركة: شركة تساند العقاري
- ة شركة شخص واحد\nالمزاد: خزامي نجد\nسعر ال
- افتتاح: 177\,500 ر.س\nعدد المزايدات: 1\nعدد الم
- زايدين: 1\nأعلى مزايدة: 177\,500 ر.س\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/d570ea6b-36c1-4469-a2fe-23b1
- 6669882f\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d570ea6b-36c1-4469-a2fe-23b1666
- 9882f
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

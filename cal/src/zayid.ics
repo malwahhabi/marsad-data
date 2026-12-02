@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:zayid-FF534065-0FBC-4736-0D71-08DF4643E931@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261209T140000
 DTEND;TZID=Asia/Riyadh:20261216T160000
 SUMMARY:أخرى 9\,234 م² – المدينة الصناعية، المد
@@ -47,6 +47,34 @@ DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 9\,
  234 م² – المدينة الصناعية، المدينة المنور
  ة
 TRIGGER;VALUE=DATE-TIME:20261216T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zayid-B889B90E-B7B6-440F-F5F4-08DF506325FF@alwahhabi.com
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
+DTSTART;TZID=Asia/Riyadh:20270104T140000
+DTEND;TZID=Asia/Riyadh:20270110T160000
+SUMMARY:أرض سكنية 35\,730 م² – واحة مدن، ينبع
+LOCATION:ينبع، واحة مدن
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 35\,730 م²\nال
+ موقع: ينبع، واحة مدن\nالمنطقة: المدينة ال
+ منورة\nالافتتاح: 2027-01-04 14:00 (توقيت الرياض)\n
+ الإغلاق: 2027-01-10 16:00 (توقيت الرياض)\nالمنصة: 
+ زائد\nالشركة: شركة بصمه لاداره العقارات\n
+ المزاد: فرصة استثمارية للإيجار بواحة ينب
+ ع\nسعر الافتتاح: 737\,485 ر.س\nصفحة المزاد: https:
+ //zayid.sa/Auct/0tCSM\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://zayid.sa/Auct/0tCSM
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 35\,730 م² – واحة مدن، ينبع
+TRIGGER;VALUE=DATE-TIME:20270110T120000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في بيش - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ب
- يش.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,34 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-e6830673-fc03-4199-a206-267cba644715@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T170000
-SUMMARY:فيلا 1\,236 م² – حي السلامه العليا، بيش
-LOCATION:بيش، حي السلامه العليا
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,23
- 6 م²\nالموقع: بيش، حي السلامه العليا\nالمن
- طقة: جيزان\nالافتتاح: 2026-11-30 10:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-02 17:00 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: مؤسسة بندر عبدالله ا
- لحمود لأقامة المزادات العلنية\nالمزاد: خ
- يرات جيزان\nسعر الافتتاح: 950\,000 ر.س\nصفحة ا
- لمزاد: https://auctions.infath.gov.sa/auctions/e6830673-fc03-4199-a20
- 6-267cba644715\nمرصد المزادات: https://alwahhabi.com/mazadat-l
- ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
- اد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e6830673-fc03-4199-a206-267cba6
- 44715
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
- 236 م² – حي السلامه العليا، بيش
-TRIGGER;VALUE=DATE-TIME:20261202T130000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

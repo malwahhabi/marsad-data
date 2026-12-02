@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-1e3956c0-5609-40a4-8f6d-c1f149e2d958@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261203T163000
 SUMMARY:أرض زراعية ومزارع 370\,613 م² – حي خبت ال
@@ -51,8 +51,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3da888fb-0efa-4b56-ac0e-8cd8beac3676@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261203T190000
 SUMMARY:أرض زراعية ومزارع 23\,770 م² – التربه، ص
@@ -64,10 +64,11 @@ DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 23\,7
  لاق: 2026-12-03 19:00 (توقيت الرياض)\nالمنصة: إنفا
  ذ\nالشركة: شركة روى التنمية العقارية\nالم
  زاد: ربى جازان\nسعر الافتتاح: 311\,000 ر.س\nعدد
-  المزايدين: 1\nصفحة المزاد: https://auctions.infath.gov
- .sa/auctions/3da888fb-0efa-4b56-ac0e-8cd8beac3676\nمرصد المزادا
- ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
- ة. تأكد من صفحة المزاد قبل أي قرار.
+  المزايدات: 1\nعدد المزايدين: 1\nأعلى مزايد
+ ة: 311\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/3da888fb-0efa-4b56-ac0e-8cd8beac3676\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/3da888fb-0efa-4b56-ac0e-8cd8bea
  c3676
 STATUS:CONFIRMED
@@ -81,8 +82,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-4ead049b-11e3-4c44-a318-039792195b9b@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261203T174000
 SUMMARY:فيلا 408 م² – صبياء
@@ -110,8 +111,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-5199f164-15cb-4531-8c15-86128c48b093@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261203T182000
 SUMMARY:شقة 151 م² – النهضة، صبياء
@@ -139,8 +140,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b53cf83a-f716-4ddf-84d3-e4a208220e77@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261203T192000
 SUMMARY:أرض زراعية ومزارع 160\,472 م² – التربه، 
@@ -165,36 +166,6 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
  اعية ومزارع 160\,472 م² – التربه، صبياء
 TRIGGER;VALUE=DATE-TIME:20261203T152000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-07ab6778-a29a-46cc-ba4a-9aacbf1e27ad@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T160000
-SUMMARY:مبنى 43\,260 م² – حي شمال صبياء، صبياء
-LOCATION:صبياء، حي شمال صبياء
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 43\,260
-  م²\nالموقع: صبياء، حي شمال صبياء\nالمنطقة
- : جيزان\nالافتتاح: 2026-11-30 10:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-02 16:00 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: مؤسسة بندر عبدالله الحمو
- د لأقامة المزادات العلنية\nالمزاد: خيرات 
- جيزان\nسعر الافتتاح: 13\,000\,000 ر.س\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/07ab6778-a29a-46cc-ba4a-9aac
- bf1e27ad\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/07ab6778-a29a-46cc-ba4a-9aacbf1
- e27ad
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 43\
- ,260 م² – حي شمال صبياء، صبياء
-TRIGGER;VALUE=DATE-TIME:20261202T120000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

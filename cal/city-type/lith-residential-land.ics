@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في الليث - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في الليث.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,34 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-38d42cc7-0fd4-4819-844a-a8b7868d08dc@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T130000
-DTEND;TZID=Asia/Riyadh:20261202T160000
-SUMMARY:أرض سكنية 600 م² – الليث
-LOCATION:الليث
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
- ²\nالموقع: الليث\nالمنطقة: مكة المكرمة\nال
- افتتاح: 2026-11-30 13:00 (توقيت الرياض)\nالإغلاق: 
- 2026-12-02 16:00 (توقيت الرياض)\nالمنصة: إنفاذ\nال
- شركة: شركة منصة سوم العقاري\nالمزاد: جوهر
- ة الليث\nسعر الافتتاح: 87\,500 ر.س\nعدد المزاي
- دات: 2\nعدد المزايدين: 2\nأعلى مزايدة: 89\,500 ر
- .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/38d42c
- c7-0fd4-4819-844a-a8b7868d08dc\nمرصد المزادات: https://alwahha
- bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/38d42cc7-0fd4-4819-844a-a8b7868
- d08dc
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 600 م² – الليث
-TRIGGER;VALUE=DATE-TIME:20261202T120000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

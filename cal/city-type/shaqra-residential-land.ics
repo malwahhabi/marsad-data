@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في شقراء - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في شقراء.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,34 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-0c9620ea-a0cc-432a-83ba-09205cce8e28@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T164500
-SUMMARY:أرض سكنية 600 م² – حي الرحبة، شقراء
-LOCATION:شقراء، حي الرحبة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
- ²\nالموقع: شقراء، حي الرحبة\nالمنطقة: الري
- اض\nالافتتاح: 2026-11-30 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-02 16:45 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة تساند العقارية شركة شخص 
- واحد\nالمزاد: خزامي نجد\nسعر الافتتاح: 96\,50
- 0 ر.س\nعدد المزايدات: 1\nعدد المزايدين: 1\nأع
- لى مزايدة: 96\,500 ر.س\nصفحة المزاد: https://auctions.
- infath.gov.sa/auctions/0c9620ea-a0cc-432a-83ba-09205cce8e28\nمرصد ال
- مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
-  لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/0c9620ea-a0cc-432a-83ba-09205cc
- e8e28
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 600 م² – حي الرحبة، شقراء
-TRIGGER;VALUE=DATE-TIME:20261202T124500Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

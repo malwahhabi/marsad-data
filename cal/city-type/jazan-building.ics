@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في جازان - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
- جازان.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,64 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-1f5f25f4-db13-4001-b4e5-4509812143ea@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T164000
-SUMMARY:عمارة 792 م² – الروضة، جازان
-LOCATION:جازان، الروضة
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 792
-  م²\nالموقع: جازان، الروضة\nالمنطقة: جيزان
- \nالافتتاح: 2026-11-30 10:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-02 16:40 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالشركة: مؤسسة بندر عبدالله الحمود لأقام
- ة المزادات العلنية\nالمزاد: خيرات جيزان\n
- سعر الافتتاح: 2\,250\,000 ر.س\nصفحة المزاد: https:/
- /auctions.infath.gov.sa/auctions/1f5f25f4-db13-4001-b4e5-4509812143ea\nم
- رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
- ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
- رار.
-URL:https://auctions.infath.gov.sa/auctions/1f5f25f4-db13-4001-b4e5-4509812
- 143ea
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
- 92 م² – الروضة، جازان
-TRIGGER;VALUE=DATE-TIME:20261202T124000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-714ea31c-fa29-40e5-8738-ec8e820be5e5@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T163000
-SUMMARY:عمارة 792 م² – الروضة، جازان
-LOCATION:جازان، الروضة
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 792
-  م²\nالموقع: جازان، الروضة\nالمنطقة: جيزان
- \nالافتتاح: 2026-11-30 10:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-02 16:30 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالشركة: مؤسسة بندر عبدالله الحمود لأقام
- ة المزادات العلنية\nالمزاد: خيرات جيزان\n
- سعر الافتتاح: 2\,250\,000 ر.س\nصفحة المزاد: https:/
- /auctions.infath.gov.sa/auctions/714ea31c-fa29-40e5-8738-ec8e820be5e5\nم
- رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
- ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
- رار.
-URL:https://auctions.infath.gov.sa/auctions/714ea31c-fa29-40e5-8738-ec8e820
- be5e5
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
- 92 م² – الروضة، جازان
-TRIGGER;VALUE=DATE-TIME:20261202T123000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

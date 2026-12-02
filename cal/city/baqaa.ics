@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-6d126c25-0435-4c94-b505-fdfb96c7c1ba@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261201T100000
 DTEND;TZID=Asia/Riyadh:20261203T163000
 SUMMARY:أرض سكنية 792 م² – بقعاء
@@ -45,6 +45,36 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
  نية 792 م² – بقعاء
 TRIGGER;VALUE=DATE-TIME:20261203T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5fd28bd4-e3ef-4636-8a57-e5629439fdf1@alwahhabi.com
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
+DTSTART;TZID=Asia/Riyadh:20261210T100000
+DTEND;TZID=Asia/Riyadh:20261214T170000
+SUMMARY:أرض زراعية ومزارع 1\,219\,942 م² – طريق بق
+ عاء الشرقية، بقعاء
+LOCATION:بقعاء، طريق بقعاء الشرقية
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 1\,219\,942 م
+ ²\nالموقع: بقعاء، طريق بقعاء الشرقية\nالا
+ فتتاح: 2026-12-10 10:00 (توقيت الرياض)\nالإغلاق: 20
+ 26-12-14 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالم
+ زاد: مزاد مدى\nسعر الافتتاح: 2\,900\,000 ر.س\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/5fd28bd4-e3ef-4
+ 636-8a57-e5629439fdf1\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5fd28bd4-e3ef-4636-8a57-e562943
+ 9fdf1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 1\,219\,942 م² – طريق بقعاء الشرق
+ ية، بقعاء
+TRIGGER;VALUE=DATE-TIME:20261214T130000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

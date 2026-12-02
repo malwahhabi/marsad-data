@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-47152@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261203T182000
 SUMMARY:أرض تجارية 770 م² – مكة المكرمة
@@ -48,8 +48,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-47153@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261203T182000
 SUMMARY:أرض تجارية 805 م² – مكة المكرمة
@@ -76,8 +76,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-47154@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261203T182000
 SUMMARY:أرض تجارية 735 م² – مكة المكرمة
@@ -103,39 +103,9 @@ TRIGGER;VALUE=DATE-TIME:20261203T142000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-161e6a83-49eb-459f-ac17-17d7893ca4d4@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T163000
-SUMMARY:أرض سكنية 948 م² – الجامعة، مكة المكرم
- ة
-LOCATION:مكة المكرمة، الجامعة
-DESCRIPTION:نوع العقار: أرض\nالمساحة: 948 م²\nالمو
- قع: مكة المكرمة، الجامعة\nالمنطقة: مكة ال
- مكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-02 16:30 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: شركة المحافظ العقارية للع
- قارات\nالمزاد: أصول بكّة\nسعر الافتتاح: 5\,9
- 50\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
- ons/161e6a83-49eb-459f-ac17-17d7893ca4d4\nمرصد المزادات: https
- ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
- د من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/161e6a83-49eb-459f-ac17-17d7893
- ca4d4
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 948 م² – الجامعة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T123000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-25c3fbfd-c724-4e38-ad73-693aa9937947@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261130T100000
 DTEND;TZID=Asia/Riyadh:20261202T180000
 SUMMARY:فندق 842 م² – المسفلة، مكة المكرمة
@@ -154,77 +124,11 @@ URL:https://auctions.infath.gov.sa/auctions/25c3fbfd-c724-4e38-ad73-693aa99
  37947
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 842
-  م² – المسفلة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T140000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-3ab2e87d-4414-4149-b5ba-687a61608c8a@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T154000
-SUMMARY:عمارة 385 م² – الجميزة، مكة المكرمة
-LOCATION:مكة المكرمة، الجميزة
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 385
-  م²\nالموقع: مكة المكرمة، الجميزة\nالمنطق
- ة: مكة المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت 
- الرياض)\nالإغلاق: 2026-12-02 15:40 (توقيت الرياض)\
- nالمنصة: إنفاذ\nالشركة: شركة المحافظ العق
- ارية للعقارات\nالمزاد: أصول بكّة\nسعر الا
- فتتاح: 3\,350\,000 ر.س\nصفحة المزاد: https://auctions.inf
- ath.gov.sa/auctions/3ab2e87d-4414-4149-b5ba-687a61608c8a\nمرصد الم
- زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
- لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/3ab2e87d-4414-4149-b5ba-687a616
- 08c8a
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
- 85 م² – الجميزة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T114000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-3fe1cf71-432f-4c31-9be9-c7c20b22a405@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T162000
-SUMMARY:محل ومعرض 750 م² – الزاهر، مكة المكرمة
-LOCATION:مكة المكرمة، الزاهر
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 750 م
- ²\nالموقع: مكة المكرمة، الزاهر\nالمنطقة: م
- كة المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-02 16:20 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: شركة المحافظ العقاري
- ة للعقارات\nالمزاد: أصول بكّة\nسعر الافتت
- اح: 2\,200\,000 ر.س\nعدد المزايدات: 1\nعدد المزاي
- دين: 1\nأعلى مزايدة: 2\,210\,000 ر.س\nصفحة المزاد
- : https://auctions.infath.gov.sa/auctions/3fe1cf71-432f-4c31-9be9-c7c20b22
- a405\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
- أسعار ليست لحظية. تأكد من صفحة المزاد قبل
-  أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/3fe1cf71-432f-4c31-9be9-c7c20b2
- 2a405
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
- عرض 750 م² – الزاهر، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T122000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-58c79263-a2de-49d8-b523-3284328aeff0@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261130T100000
 DTEND;TZID=Asia/Riyadh:20261202T173000
 SUMMARY:عمارة 686 م² – الجامعة، مكة المكرمة
@@ -243,76 +147,11 @@ URL:https://auctions.infath.gov.sa/auctions/58c79263-a2de-49d8-b523-3284328
  aeff0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
- 86 م² – الجامعة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T133000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-58e1879d-73b2-417e-8f11-65a0db29a20c@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T151000
-SUMMARY:عمارة 447 م² – العمرة، مكة المكرمة
-LOCATION:مكة المكرمة، العمرة
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 447
-  م²\nالموقع: مكة المكرمة، العمرة\nالمنطقة:
-  مكة المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت ا
- لرياض)\nالإغلاق: 2026-12-02 15:10 (توقيت الرياض)\n
- المنصة: إنفاذ\nالشركة: شركة المحافظ العقا
- رية للعقارات\nالمزاد: أصول بكّة\nسعر الاف
- تتاح: 1\,050\,000 ر.س\nصفحة المزاد: https://auctions.infat
- h.gov.sa/auctions/58e1879d-73b2-417e-8f11-65a0db29a20c\nمرصد المز
- ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
- حظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/58e1879d-73b2-417e-8f11-65a0db2
- 9a20c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
- 47 م² – العمرة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T111000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-60b6f44d-1f8a-4eaf-a1d1-2c10fb21579c@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T145000
-SUMMARY:عمارة 392 م² – السلام، مكة المكرمة
-LOCATION:مكة المكرمة، السلام
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 392
-  م²\nالموقع: مكة المكرمة، السلام\nالمنطقة:
-  مكة المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت ا
- لرياض)\nالإغلاق: 2026-12-02 14:50 (توقيت الرياض)\n
- المنصة: إنفاذ\nالشركة: شركة المحافظ العقا
- رية للعقارات\nالمزاد: أصول بكّة\nسعر الاف
- تتاح: 915\,000 ر.س\nعدد المزايدين: 1\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/60b6f44d-1f8a-4eaf-a1d1-2c10
- fb21579c\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/60b6f44d-1f8a-4eaf-a1d1-2c10fb2
- 1579c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
- 92 م² – السلام، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T105000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-70a4375d-04ae-4f7e-a4d9-1035f952c3ef@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261130T100000
 DTEND;TZID=Asia/Riyadh:20261202T174000
 SUMMARY:عمارة 750 م² – الرصيفة، مكة المكرمة
@@ -333,75 +172,11 @@ URL:https://auctions.infath.gov.sa/auctions/70a4375d-04ae-4f7e-a4d9-1035f95
  2c3ef
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
- 50 م² – الرصيفة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T134000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-7e20c5f7-f062-4b22-ae3c-09acb2575f43@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T161000
-SUMMARY:عمارة 614 م² – الشهداء، مكة المكرمة
-LOCATION:مكة المكرمة، الشهداء
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 614 م
- ²\nالموقع: مكة المكرمة، الشهداء\nالمنطقة: 
- مكة المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت ال
- رياض)\nالإغلاق: 2026-12-02 16:10 (توقيت الرياض)\nا
- لمنصة: إنفاذ\nالشركة: شركة المحافظ العقار
- ية للعقارات\nالمزاد: أصول بكّة\nسعر الافت
- تاح: 805\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov
- .sa/auctions/7e20c5f7-f062-4b22-ae3c-09acb2575f43\nمرصد المزادا
- ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
- ة. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/7e20c5f7-f062-4b22-ae3c-09acb25
- 75f43
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
- 14 م² – الشهداء، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T121000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-83160137-d216-478a-a53a-68542283a62b@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T153000
-SUMMARY:عمارة 346 م² – وادي جليل، مكة المكرمة
-LOCATION:مكة المكرمة، وادي جليل
-DESCRIPTION:نوع العقار: عمارة\nالمساحة: 346 م²\nال
- موقع: مكة المكرمة، وادي جليل\nالمنطقة: مك
- ة المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-02 15:30 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: شركة المحافظ العقارية
-  للعقارات\nالمزاد: أصول بكّة\nسعر الافتتا
- ح: 510\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
- auctions/83160137-d216-478a-a53a-68542283a62b\nمرصد المزادات: 
- https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
- تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/83160137-d216-478a-a53a-6854228
- 3a62b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
- 46 م² – وادي جليل، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T113000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-99517bc7-d922-4841-995b-c95b040b1e67@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261130T100000
 DTEND;TZID=Asia/Riyadh:20261202T171000
 SUMMARY:عمارة 613 م² – الجامعة، مكة المكرمة
@@ -420,165 +195,11 @@ URL:https://auctions.infath.gov.sa/auctions/99517bc7-d922-4841-995b-c95b040
  b1e67
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
- 13 م² – الجامعة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T131000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-9cfcb822-6e16-42df-9509-00d5eb1a58d7@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T144000
-SUMMARY:محل ومعرض 1\,678 م² – اليمامة، مكة المك
- رمة
-LOCATION:مكة المكرمة، اليمامة
-DESCRIPTION:نوع العقار: معرض\nالمساحة: 1\,678 م²\nا
- لموقع: مكة المكرمة، اليمامة\nالمنطقة: مكة
-  المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-02 14:40 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالشركة: شركة المحافظ العقارية 
- للعقارات\nالمزاد: أصول بكّة\nسعر الافتتاح
- : 5\,650\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa
- /auctions/9cfcb822-6e16-42df-9509-00d5eb1a58d7\nمرصد المزادات:
-  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
- تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/9cfcb822-6e16-42df-9509-00d5eb1
- a58d7
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
- عرض 1\,678 م² – اليمامة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T104000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-a4fe98b0-f0f1-41a9-a458-64a99a69eeea@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T170000
-SUMMARY:عمارة 361 م² – الجامعة، مكة المكرمة
-LOCATION:مكة المكرمة، الجامعة
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 361
-  م²\nالموقع: مكة المكرمة، الجامعة\nالمنطق
- ة: مكة المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت 
- الرياض)\nالإغلاق: 2026-12-02 17:00 (توقيت الرياض)\
- nالمنصة: إنفاذ\nالشركة: شركة المحافظ العق
- ارية للعقارات\nالمزاد: أصول بكّة\nسعر الا
- فتتاح: 2\,150\,000 ر.س\nصفحة المزاد: https://auctions.inf
- ath.gov.sa/auctions/a4fe98b0-f0f1-41a9-a458-64a99a69eeea\nمرصد الم
- زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
- لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/a4fe98b0-f0f1-41a9-a458-64a99a6
- 9eeea
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
- 61 م² – الجامعة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T130000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-acdf14a8-346a-451d-8467-9ec2b3bd9ef9@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T143000
-SUMMARY:أرض زراعية ومزارع 10\,036 م² – زمزم، مكة
-  المكرمة
-LOCATION:مكة المكرمة، زمزم
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 10\,0
- 36 م²\nالموقع: مكة المكرمة، زمزم\nالمنطقة: 
- مكة المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت ال
- رياض)\nالإغلاق: 2026-12-02 14:30 (توقيت الرياض)\nا
- لمنصة: إنفاذ\nالشركة: شركة المحافظ العقار
- ية للعقارات\nالمزاد: أصول بكّة\nسعر الافت
- تاح: 1\,750\,000 ر.س\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/acdf14a8-346a-451d-8467-9ec2b3bd9ef9\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/acdf14a8-346a-451d-8467-9ec2b3b
- d9ef9
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 10\,036 م² – زمزم، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T103000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-b83f4814-050a-4426-a899-10a5416080f0@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T165000
-SUMMARY:عمارة 400 م² – الجامعة، مكة المكرمة
-LOCATION:مكة المكرمة، الجامعة
-DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
- ساحة: 400 م²\nالموقع: مكة المكرمة، الجامعة\n
- المنطقة: مكة المكرمة\nالافتتاح: 2026-11-30 10:00 
- (توقيت الرياض)\nالإغلاق: 2026-12-02 16:50 (توقيت ا
- لرياض)\nالمنصة: إنفاذ\nالشركة: شركة المحاف
- ظ العقارية للعقارات\nالمزاد: أصول بكّة\nس
- عر الافتتاح: 11\,000\,000 ر.س\nصفحة المزاد: https://
- auctions.infath.gov.sa/auctions/b83f4814-050a-4426-a899-10a5416080f0\nمر
- صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
-  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
-URL:https://auctions.infath.gov.sa/auctions/b83f4814-050a-4426-a899-10a5416
- 080f0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
- 00 م² – الجامعة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T125000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-d77e7c9e-d2ad-4967-b6a9-0b3593317936@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T155000
-SUMMARY:محل ومعرض 300 م² – قرطبة، مكة المكرمة
-LOCATION:مكة المكرمة، قرطبة
-DESCRIPTION:نوع العقار: مستودع صناعي\nالمساحة: 3
- 00 م²\nالموقع: مكة المكرمة، قرطبة\nالمنطقة:
-  مكة المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت ا
- لرياض)\nالإغلاق: 2026-12-02 15:50 (توقيت الرياض)\n
- المنصة: إنفاذ\nالشركة: شركة المحافظ العقا
- رية للعقارات\nالمزاد: أصول بكّة\nسعر الاف
- تتاح: 630\,000 ر.س\nصفحة المزاد: https://auctions.infath.g
- ov.sa/auctions/d77e7c9e-d2ad-4967-b6a9-0b3593317936\nمرصد المزاد
- ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
- ية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d77e7c9e-d2ad-4967-b6a9-0b35933
- 17936
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
- عرض 300 م² – قرطبة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T115000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d976824b-a8ca-4be6-b38a-5a71e7888e0d@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261130T100000
 DTEND;TZID=Asia/Riyadh:20261202T172000
 SUMMARY:عمارة 764 م² – الجامعة، مكة المكرمة
@@ -597,78 +218,11 @@ URL:https://auctions.infath.gov.sa/auctions/d976824b-a8ca-4be6-b38a-5a71e78
  88e0d
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
- 64 م² – الجامعة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T132000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-e940d7e0-2ac4-465d-afd7-9751c177af7e@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T142000
-SUMMARY:عمارة 828 م² – الفلق الجديد، مكة المكر
- مة
-LOCATION:مكة المكرمة، الفلق الجديد
-DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 8
- 28 م²\nالموقع: مكة المكرمة، الفلق الجديد\nا
- لمنطقة: مكة المكرمة\nالافتتاح: 2026-11-30 10:00 (
- توقيت الرياض)\nالإغلاق: 2026-12-02 14:20 (توقيت ا
- لرياض)\nالمنصة: إنفاذ\nالشركة: شركة المحاف
- ظ العقارية للعقارات\nالمزاد: أصول بكّة\nس
- عر الافتتاح: 1\,150\,000 ر.س\nعدد المزايدات: 2\nع
- دد المزايدين: 2\nأعلى مزايدة: 1\,160\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/e940d7e0-2ac4-4
- 65d-afd7-9751c177af7e\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e940d7e0-2ac4-465d-afd7-9751c17
- 7af7e
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 8
- 28 م² – الفلق الجديد، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T102000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-fd0c452f-7bb3-4fd5-9673-df04394bb687@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T164000
-SUMMARY:عمارة 567 م² – الجامعة، مكة المكرمة
-LOCATION:مكة المكرمة، الجامعة
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 567
-  م²\nالموقع: مكة المكرمة، الجامعة\nالمنطق
- ة: مكة المكرمة\nالافتتاح: 2026-11-30 10:00 (توقيت 
- الرياض)\nالإغلاق: 2026-12-02 16:40 (توقيت الرياض)\
- nالمنصة: إنفاذ\nالشركة: شركة المحافظ العق
- ارية للعقارات\nالمزاد: أصول بكّة\nسعر الا
- فتتاح: 4\,550\,000 ر.س\nصفحة المزاد: https://auctions.inf
- ath.gov.sa/auctions/fd0c452f-7bb3-4fd5-9673-df04394bb687\nمرصد الم
- زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
- لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/fd0c452f-7bb3-4fd5-9673-df04394
- bb687
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
- 67 م² – الجامعة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T124000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-fd4abb90-b73e-4872-83c1-8bb40ad96018@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261130T100000
 DTEND;TZID=Asia/Riyadh:20261202T175000
 SUMMARY:عمارة 513 م² – الشوقية، مكة المكرمة
@@ -687,17 +241,11 @@ URL:https://auctions.infath.gov.sa/auctions/fd4abb90-b73e-4872-83c1-8bb40ad
  96018
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
- 13 م² – الشوقية، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T135000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-46651@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261130T100000
 DTEND;TZID=Asia/Riyadh:20261202T175000
 SUMMARY:فندق 1\,328 م² – مكة المكرمة
@@ -715,17 +263,11 @@ DESCRIPTION:نوع العقار: فندق\nالمساحة: 1\,328 م²\nا
 URL:https://auctions.com.sa/auction_live/33298
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 1\,
- 328 م² – مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T135000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-46652@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261130T100000
 DTEND;TZID=Asia/Riyadh:20261202T175000
 SUMMARY:فندق 852 م² – مكة المكرمة
@@ -743,17 +285,11 @@ DESCRIPTION:نوع العقار: فندق\nالمساحة: 852 م²\nالم
 URL:https://auctions.com.sa/auction_live/33298
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 852
-  م² – مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T135000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-46653@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261130T100000
 DTEND;TZID=Asia/Riyadh:20261202T175000
 SUMMARY:عمارة 331 م² – مكة المكرمة
@@ -771,17 +307,11 @@ DESCRIPTION:نوع العقار: عمارة\nالمساحة: 331 م²\nال
 URL:https://auctions.com.sa/auction_live/33298
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
- 31 م² – مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T135000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-46654@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261130T100000
 DTEND;TZID=Asia/Riyadh:20261202T175000
 SUMMARY:أرض تجارية 710 م² – مكة المكرمة
@@ -799,17 +329,11 @@ DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 710
 URL:https://auctions.com.sa/auction_live/33298
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 710 م² – مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T135000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-46655@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261130T100000
 DTEND;TZID=Asia/Riyadh:20261202T175000
 SUMMARY:أرض سكنية 1\,920 م² – مكة المكرمة
@@ -827,17 +351,11 @@ DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,920
 URL:https://auctions.com.sa/auction_live/33298
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 1\,920 م² – مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T135000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-46656@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261130T100000
 DTEND;TZID=Asia/Riyadh:20261202T175000
 SUMMARY:أرض سكنية 872 م² – مكة المكرمة
@@ -855,17 +373,11 @@ DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 872 م
 URL:https://auctions.com.sa/auction_live/33298
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 872 م² – مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T135000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-46657@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261130T100000
 DTEND;TZID=Asia/Riyadh:20261202T175000
 SUMMARY:أرض سكنية 675 م² – مكة المكرمة
@@ -883,17 +395,11 @@ DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 675 م
 URL:https://auctions.com.sa/auction_live/33298
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 675 م² – مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T135000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-46659@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261130T100000
 DTEND;TZID=Asia/Riyadh:20261202T175000
 SUMMARY:أرض سكنية 706 م² – مكة المكرمة
@@ -911,17 +417,11 @@ DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 706 م
 URL:https://auctions.com.sa/auction_live/33298
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 706 م² – مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T135000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-46660@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261130T100000
 DTEND;TZID=Asia/Riyadh:20261202T175000
 SUMMARY:أرض سكنية 726 م² – مكة المكرمة
@@ -939,17 +439,11 @@ DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 726 م
 URL:https://auctions.com.sa/auction_live/33298
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 726 م² – مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261202T135000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-65059@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261203T140000
 DTEND;TZID=Asia/Riyadh:20261206T220000
 SUMMARY:عمارة 660 م² – حي الشوقية، مكة المكرمة
@@ -976,8 +470,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-08e2eb69-e835-4448-b654-8441a7c7fd2d@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T203000
 SUMMARY:أرض سكنية 282 م² – وادي جليل، مكة المك
@@ -1006,8 +500,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-0cb8bb39-6dd5-45e9-bad1-e44590718175@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T182000
 SUMMARY:عمارة 504 م² – العمرة، مكة المكرمة
@@ -1036,8 +530,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-1a16b56d-7caf-4d5e-a02a-0f3e2b5c2983@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T211000
 SUMMARY:أرض سكنية 279 م² – وادي جليل، مكة المك
@@ -1066,8 +560,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-1cbf1973-2844-4afc-97d7-454779d08c60@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T185000
 SUMMARY:عمارة 757 م² – الكعكية، مكة المكرمة
@@ -1096,8 +590,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-1fabc502-8275-43f6-9040-31bb79fcf6d0@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T183000
 SUMMARY:محل ومعرض 2\,500 م² – الخضراء، مكة المك
@@ -1126,8 +620,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2044db4b-202e-4d2a-8340-d3eb824dec0a@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T205000
 SUMMARY:أرض سكنية 300 م² – وادي جليل، مكة المك
@@ -1156,8 +650,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-397a7041-4ff2-4aba-8283-410b48bade10@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T202000
 SUMMARY:أرض سكنية 301 م² – وادي جليل، مكة المك
@@ -1186,8 +680,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-39fd3ed3-9665-4b77-8df0-cb50b6d4b76c@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T194000
 SUMMARY:أرض سكنية 296 م² – وادي جليل، مكة المك
@@ -1216,8 +710,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3e86b1c8-f294-45ac-9761-ed797373ed87@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T210000
 SUMMARY:أرض سكنية 300 م² – وادي جليل، مكة المك
@@ -1246,8 +740,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-441f1994-dfcc-40dc-95ff-d6dca722915b@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T200000
 SUMMARY:أرض سكنية 271 م² – وادي جليل، مكة المك
@@ -1276,8 +770,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-60c28c85-0ea2-4026-8f04-fba31982ae7f@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T212000
 SUMMARY:أرض سكنية 302 م² – وادي جليل، مكة المك
@@ -1306,8 +800,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-686d56ee-8623-43b2-9f90-ed4f8ecb72e9@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T192000
 SUMMARY:أرض سكنية 321 م² – وادي جليل، مكة المك
@@ -1336,8 +830,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-6b301e9f-aa0f-4666-a9a4-a8e2cad1d18a@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T190000
 SUMMARY:عمارة 787 م² – الهجرة، مكة المكرمة
@@ -1366,8 +860,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-79013dcc-f7b2-4dd9-bade-62860e8d07ec@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T204000
 SUMMARY:أرض سكنية 904 م² – وادي جليل، مكة المك
@@ -1396,8 +890,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7ccff448-21bf-484a-8570-cf163c19000c@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T181000
 SUMMARY:أرض زراعية ومزارع 147\,431 م² – مكة المك
@@ -1426,8 +920,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-922dc1a9-2845-4304-9fc6-4befa2675d5f@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T213000
 SUMMARY:أرض سكنية 668 م² – وادي جليل، مكة المك
@@ -1456,8 +950,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ae729b9f-04fe-46c6-b0bd-7546d8051dea@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T184000
 SUMMARY:عمارة 254 م² – وادي جليل، مكة المكرمة
@@ -1486,8 +980,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-bbfedaba-6950-47eb-b69d-6e9e15965ee8@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T191000
 SUMMARY:عمارة 324 م² – المرسلات، مكة المكرمة
@@ -1516,8 +1010,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c28b433f-1030-4465-a6dd-1fed6dc1e80c@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T193000
 SUMMARY:أرض سكنية 299 م² – وادي جليل، مكة المك
@@ -1546,8 +1040,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d6df4957-4e5b-4aca-85a6-cc9b1e544642@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T195000
 SUMMARY:أرض سكنية 296 م² – وادي جليل، مكة المك
@@ -1576,8 +1070,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f2ab816a-c072-43f3-9f79-203c8970a7cc@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T201000
 SUMMARY:أرض سكنية 308 م² – وادي جليل، مكة المك
@@ -1606,8 +1100,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2236186b-ea8f-44df-bd8f-f9fb6f044c68@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T202000
 SUMMARY:أرض سكنية 7\,602 م² – التنعيم، مكة المك
@@ -1634,8 +1128,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2bfef850-8d70-4169-ba34-e9e44ae4046f@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T194000
 SUMMARY:عمارة 805 م² – حي الشهداء شارع الحج، م
@@ -1662,9 +1156,38 @@ TRIGGER;VALUE=DATE-TIME:20261216T154000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-2c847ff7-4960-4e2e-b05f-1675d3b637e2@alwahhabi.com
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
+DTSTART;TZID=Asia/Riyadh:20261213T130000
+DTEND;TZID=Asia/Riyadh:20261216T190000
+SUMMARY:أرض تجارية 625 م² – حي التنعيم، مكة ال
+ مكرمة
+LOCATION:مكة المكرمة، حي التنعيم
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 625 م²\nالموقع: مكة المكرمة، حي التنعيم\
+ nالافتتاح: 2026-12-13 13:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-16 19:00 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: مزاد بروج مكة\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/2c847ff7-4960-4e2e-b05f-1675d3b637e2\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/2c847ff7-4960-4e2e-b05f-1675d3b
+ 637e2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 625 م² – حي التنعيم، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261216T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-3cf09bdb-2480-4ae4-ba7a-000b888431a6@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T204000
 SUMMARY:فندق 484 م² – مكة المكرمة
@@ -1690,8 +1213,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3f0a34cd-3a24-4d5b-b3b1-86de0066e931@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T201000
 SUMMARY:عمارة 613 م² – حي الحمراء، مكة المكرمة
@@ -1717,8 +1240,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-63b42bab-1434-48ac-9e41-c07047c4e66e@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T200000
 SUMMARY:أرض سكنية 973\,235 م² – الثنية، مكة المك
@@ -1744,9 +1267,63 @@ TRIGGER;VALUE=DATE-TIME:20261216T160000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-8296608a-9f1d-41c8-b7f9-8962912cf25e@alwahhabi.com
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
+DTSTART;TZID=Asia/Riyadh:20261213T130000
+DTEND;TZID=Asia/Riyadh:20261216T195000
+SUMMARY:عمارة 209 م² – حي كدي، مكة المكرمة
+LOCATION:مكة المكرمة، حي كدي
+DESCRIPTION:نوع العقار: عمارة\nالمساحة: 209 م²\nال
+ موقع: مكة المكرمة، حي كدي\nالافتتاح: 2026-12-1
+ 3 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 19:50 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالمزاد: مزاد ب
+ روج مكة\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/8296608a-9f1d-41c8-b7f9-8962912cf25e\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8296608a-9f1d-41c8-b7f9-8962912
+ cf25e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ 09 م² – حي كدي، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261216T155000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a435e67c-5a85-49f5-8464-29799ce3a2d8@alwahhabi.com
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
+DTSTART;TZID=Asia/Riyadh:20261213T130000
+DTEND;TZID=Asia/Riyadh:20261216T184000
+SUMMARY:فندق 1\,648 م² – حي الششه، مكة المكرمة
+LOCATION:مكة المكرمة، حي الششه
+DESCRIPTION:نوع العقار: فندق\nالمساحة: 1\,648 م²\nا
+ لموقع: مكة المكرمة، حي الششه\nالافتتاح: 202
+ 6-12-13 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 18:40 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: مزا
+ د بروج مكة\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/a435e67c-5a85-49f5-8464-29799ce3a2d8\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a435e67c-5a85-49f5-8464-29799ce
+ 3a2d8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 1\,
+ 648 م² – حي الششه، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261216T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-cfecf9f9-a02a-4c1d-8d70-b5525b3fb573@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T181000
 SUMMARY:عمارة 192 م² – حي الأندلس، مكة المكرمة
@@ -1772,8 +1349,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-df488e3d-aae5-49c7-901f-a3356749f38e@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T193000
 SUMMARY:أرض سكنية 4\,721 م² – التنعيم، مكة المك
@@ -1799,9 +1376,68 @@ TRIGGER;VALUE=DATE-TIME:20261216T153000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-e2d4179a-7e85-4f5b-af4b-eb4fa09ebdb0@alwahhabi.com
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
+DTSTART;TZID=Asia/Riyadh:20261213T130000
+DTEND;TZID=Asia/Riyadh:20261216T192000
+SUMMARY:فندق 1\,801 م² – حي محلة المسفلة كدى، مك
+ ة المكرمة
+LOCATION:مكة المكرمة، حي محلة المسفلة كدى
+DESCRIPTION:نوع العقار: فندق\nالمساحة: 1\,801 م²\nا
+ لموقع: مكة المكرمة، حي محلة المسفلة كدى\n
+ الافتتاح: 2026-12-13 13:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-16 19:20 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ المزاد: مزاد بروج مكة\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/e2d4179a-7e85-4f5b-af4b-eb4fa09ebdb0\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/e2d4179a-7e85-4f5b-af4b-eb4fa09
+ ebdb0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 1\,
+ 801 م² – حي محلة المسفلة كدى، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261216T152000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ff22bc5e-1152-4937-ace1-20c52d499813@alwahhabi.com
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
+DTSTART;TZID=Asia/Riyadh:20261213T130000
+DTEND;TZID=Asia/Riyadh:20261216T203000
+SUMMARY:عمارة 732 م² – حي الشهداء طريق العشر، 
+ مكة المكرمة
+LOCATION:مكة المكرمة، حي الشهداء طريق العشر
+DESCRIPTION:نوع العقار: عمارة\nالمساحة: 732 م²\nال
+ موقع: مكة المكرمة، حي الشهداء طريق العشر\
+ nالافتتاح: 2026-12-13 13:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-16 20:30 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: مزاد بروج مكة\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/ff22bc5e-1152-4937-ace1-20c52d499813\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/ff22bc5e-1152-4937-ace1-20c52d4
+ 99813
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 32 م² – حي الشهداء طريق العشر، مكة المكرم
+ ة
+TRIGGER;VALUE=DATE-TIME:20261216T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dar-1390@alwahhabi.com
-DTSTAMP:20261202T100200Z
-LAST-MODIFIED:20261202T100200Z
+DTSTAMP:20261202T140300Z
+LAST-MODIFIED:20261202T140300Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270114T180000
 SUMMARY:عمارة 567 م² – حي العمرة، مكة المكرمة
