@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-7ac51e02-6680-4e3b-adca-9152fff879ab@alwahhabi.com
-DTSTAMP:20261202T171500Z
-LAST-MODIFIED:20261202T171500Z
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T175000
 SUMMARY:فيلا 488 م² – الملك فهد، عنيزة
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f35af71f-3c0d-4d8d-9784-c8f32aaf59fd@alwahhabi.com
-DTSTAMP:20261202T171500Z
-LAST-MODIFIED:20261202T171500Z
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T161000
 SUMMARY:فيلا 500 م² – الملك فهد، عنيزة
@@ -75,6 +75,34 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 500
   م² – الملك فهد، عنيزة
 TRIGGER;VALUE=DATE-TIME:20261208T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4a84a10f-7379-45c5-8422-4a42d08030d8@alwahhabi.com
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T163000
+SUMMARY:فيلا 120 م² – الشفاء، عنيزة
+LOCATION:عنيزة، الشفاء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 120 
+ م²\nالموقع: عنيزة، الشفاء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-15 16:30 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة صفقة الأولى للمزادات\nالم
+ زاد: فرص القصيم\nصفحة المزاد: https://auctions.infat
+ h.gov.sa/auctions/4a84a10f-7379-45c5-8422-4a42d08030d8\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4a84a10f-7379-45c5-8422-4a42d08
+ 030d8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 120
+  م² – الشفاء، عنيزة
+TRIGGER;VALUE=DATE-TIME:20261215T123000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

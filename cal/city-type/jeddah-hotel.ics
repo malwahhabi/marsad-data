@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-79fb772e-2c7d-4509-91da-15a01f2003ea@alwahhabi.com
-DTSTAMP:20261202T171500Z
-LAST-MODIFIED:20261202T171500Z
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
 DTSTART;TZID=Asia/Riyadh:20261207T160000
 DTEND;TZID=Asia/Riyadh:20261209T203000
 SUMMARY:فندق 1\,760 م² – حي الحمراء، جدة
@@ -45,6 +45,36 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 1\,
  760 م² – حي الحمراء، جدة
 TRIGGER;VALUE=DATE-TIME:20261209T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e2d4179a-7e85-4f5b-af4b-eb4fa09ebdb0@alwahhabi.com
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
+DTSTART;TZID=Asia/Riyadh:20261213T130000
+DTEND;TZID=Asia/Riyadh:20261216T192000
+SUMMARY:فندق 1\,801 م² – حي محلة المسفلة كدى، جد
+ ة
+LOCATION:جدة، حي محلة المسفلة كدى
+DESCRIPTION:نوع العقار: فندق\nالمساحة: 1\,801 م²\nا
+ لموقع: جدة، حي محلة المسفلة كدى\nالمنطقة: 
+ مكة المكرمة\nالافتتاح: 2026-12-13 13:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-16 19:20 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: شركة السعدون العقار
+ ية\nالمزاد: مزاد بروج مكة\nصفحة المزاد: https
+ ://auctions.infath.gov.sa/auctions/e2d4179a-7e85-4f5b-af4b-eb4fa09ebdb0\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/e2d4179a-7e85-4f5b-af4b-eb4fa09
+ ebdb0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 1\,
+ 801 م² – حي محلة المسفلة كدى، جدة
+TRIGGER;VALUE=DATE-TIME:20261216T152000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

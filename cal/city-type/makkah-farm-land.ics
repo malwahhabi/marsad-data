@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-7ccff448-21bf-484a-8570-cf163c19000c@alwahhabi.com
-DTSTAMP:20261202T171500Z
-LAST-MODIFIED:20261202T171500Z
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T181000
 SUMMARY:أرض زراعية ومزارع 147\,431 م² – مكة المك
@@ -47,6 +47,37 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
  اعية ومزارع 147\,431 م² – مكة المكرمة
 TRIGGER;VALUE=DATE-TIME:20261208T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-63b42bab-1434-48ac-9e41-c07047c4e66e@alwahhabi.com
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
+DTSTART;TZID=Asia/Riyadh:20261213T130000
+DTEND;TZID=Asia/Riyadh:20261216T200000
+SUMMARY:أرض زراعية ومزارع 973\,235 م² – الثنية، 
+ مكة المكرمة
+LOCATION:مكة المكرمة، الثنية
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 973\,
+ 235 م²\nالموقع: مكة المكرمة، الثنية\nالمنطق
+ ة: مكة المكرمة\nالافتتاح: 2026-12-13 13:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-16 20:00 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: شركة السعدون العق
+ ارية\nالمزاد: مزاد بروج مكة\nصفحة المزاد: h
+ ttps://auctions.infath.gov.sa/auctions/63b42bab-1434-48ac-9e41-c07047c4e66
+ e\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/63b42bab-1434-48ac-9e41-c07047c
+ 4e66e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 973\,235 م² – الثنية، مكة المكرم
+ ة
+TRIGGER;VALUE=DATE-TIME:20261216T160000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

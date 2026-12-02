@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-47152@alwahhabi.com
-DTSTAMP:20261202T171500Z
-LAST-MODIFIED:20261202T171500Z
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261203T182000
 SUMMARY:أرض تجارية 770 م² – مكة المكرمة
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-47153@alwahhabi.com
-DTSTAMP:20261202T171500Z
-LAST-MODIFIED:20261202T171500Z
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261203T182000
 SUMMARY:أرض تجارية 805 م² – مكة المكرمة
@@ -77,8 +77,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-47154@alwahhabi.com
-DTSTAMP:20261202T171500Z
-LAST-MODIFIED:20261202T171500Z
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261203T182000
 SUMMARY:أرض تجارية 735 م² – مكة المكرمة
@@ -104,9 +104,39 @@ TRIGGER;VALUE=DATE-TIME:20261203T142000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:saudiauctions-48338@alwahhabi.com
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
+DTSTART;TZID=Asia/Riyadh:20261213T110000
+DTEND;TZID=Asia/Riyadh:20261217T210000
+SUMMARY:أرض تجارية 3\,133 م² – حي التنعيم، مكة ا
+ لمكرمة
+LOCATION:مكة المكرمة، حي التنعيم
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 3\,13
+ 3 م²\nالموقع: مكة المكرمة، حي التنعيم\nالم
+ نطقة: مكة المكرمة - العاصمة المقدسة\nالاف
+ تتاح: 2026-12-13 11:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-17 21:00 (توقيت الرياض)\nالمنصة: السعودية ل
+ لمزادات\nالشركة: شركة حمد غالب حمد السعدو
+ ن العقارية\nالمزاد: محطة مكة\nسعر الافتتا
+ ح: 8\,000\,000 ر.س\nصفحة المزاد: https://auctions.com.sa/auct
+ ion_live/33840\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33840
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 3\,133 م² – حي التنعيم، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261217T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-2c847ff7-4960-4e2e-b05f-1675d3b637e2@alwahhabi.com
-DTSTAMP:20261202T171500Z
-LAST-MODIFIED:20261202T171500Z
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T190000
 SUMMARY:أرض تجارية 625 م² – حي التنعيم، مكة ال
@@ -114,13 +144,14 @@ SUMMARY:أرض تجارية 625 م² – حي التنعيم، مكة ال
 LOCATION:مكة المكرمة، حي التنعيم
 DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
  حة: 625 م²\nالموقع: مكة المكرمة، حي التنعيم\
- nالافتتاح: 2026-12-13 13:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-16 19:00 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالمزاد: مزاد بروج مكة\nصفحة المزاد: https://a
- uctions.infath.gov.sa/auctions/2c847ff7-4960-4e2e-b05f-1675d3b637e2\nمر
- صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
-  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
+ nالمنطقة: مكة المكرمة\nالافتتاح: 2026-12-13 13:00
+  (توقيت الرياض)\nالإغلاق: 2026-12-16 19:00 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: شركة السعد
+ ون العقارية\nالمزاد: مزاد بروج مكة\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/2c847ff7-4960-4e2e-b05
+ f-1675d3b637e2\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/2c847ff7-4960-4e2e-b05f-1675d3b
  637e2
 STATUS:CONFIRMED

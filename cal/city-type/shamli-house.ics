@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات بيت في الشملي - محمد الوهاب
+ ي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات بيت الجارية والقادمة في ال
+ شملي.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-020f8565-318c-4d63-a990-d617b6c0c6a4@alwahhabi.com
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
+DTSTART;TZID=Asia/Riyadh:20261210T100000
+DTEND;TZID=Asia/Riyadh:20261214T173000
+SUMMARY:بيت 1\,796 م² – الشملي
+LOCATION:الشملي
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 1\,796 م
+ ²\nالموقع: الشملي\nالمنطقة: حائل\nالافتتاح
+ : 2026-12-10 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-14 1
+ 7:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: م
+ ؤسسة امداد الانجاز التجارية\nالمزاد: مزا
+ د مدى\nسعر الافتتاح: 90\,500 ر.س\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/020f8565-318c-4d63-a990-d617b6c0c6
+ a4\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/020f8565-318c-4d63-a990-d617b6c
+ 0c6a4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 1\,79
+ 6 م² – الشملي
+TRIGGER;VALUE=DATE-TIME:20261214T133000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

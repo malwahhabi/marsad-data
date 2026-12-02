@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-279821b4-ac29-4f44-8d49-50fcba0fc3e2@alwahhabi.com
-DTSTAMP:20261202T171500Z
-LAST-MODIFIED:20261202T171500Z
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
 DTSTART;TZID=Asia/Riyadh:20261130T110000
 DTEND;TZID=Asia/Riyadh:20261203T194000
 SUMMARY:فيلا 488 م² – السلام، الدوادمي
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-620010ca-cf16-4caa-9fb7-8a523033436e@alwahhabi.com
-DTSTAMP:20261202T171500Z
-LAST-MODIFIED:20261202T171500Z
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
 DTSTART;TZID=Asia/Riyadh:20261130T110000
 DTEND;TZID=Asia/Riyadh:20261203T200000
 SUMMARY:فيلا 480 م² – حي نجخ، الدوادمي
@@ -74,6 +74,122 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 480
   م² – حي نجخ، الدوادمي
 TRIGGER;VALUE=DATE-TIME:20261203T160000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-12c2c720-41ce-45b3-8a37-824f1659cb8b@alwahhabi.com
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T173000
+SUMMARY:فيلا 420 م² – الدوادمي
+LOCATION:الدوادمي
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 420 
+ م²\nالموقع: الدوادمي\nالمنطقة: الرياض\nالا
+ فتتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإغلاق: 20
+ 26-12-16 17:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: شركة فرصة كاش العقارية\nالمزاد: ديار 
+ نجد\nسعر الافتتاح: 284\,000 ر.س\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/12c2c720-41ce-45b3-8a37-824f1659cb8b
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/12c2c720-41ce-45b3-8a37-824f165
+ 9cb8b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 420
+  م² – الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261216T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-73ce5b60-dc34-40b2-8d19-96fde1ab4815@alwahhabi.com
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T162000
+SUMMARY:فيلا 537 م² – الدوادمي
+LOCATION:الدوادمي
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 537 
+ م²\nالموقع: الدوادمي\nالمنطقة: الرياض\nالا
+ فتتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإغلاق: 20
+ 26-12-16 16:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: شركة فرصة كاش العقارية\nالمزاد: ديار 
+ نجد\nسعر الافتتاح: 339\,000 ر.س\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/73ce5b60-dc34-40b2-8d19-96fde1ab4815
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/73ce5b60-dc34-40b2-8d19-96fde1a
+ b4815
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 537
+  م² – الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261216T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-856d43e2-d575-4cde-ba87-62bf5881aeaf@alwahhabi.com
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T180000
+SUMMARY:فيلا 430 م² – النهضة، الدوادمي
+LOCATION:الدوادمي، النهضة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 430 
+ م²\nالموقع: الدوادمي، النهضة\nالمنطقة: ال
+ رياض\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-16 18:00 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة فرصة كاش العقارية\nالم
+ زاد: ديار نجد\nسعر الافتتاح: 248\,000 ر.س\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/856d43e2-d575-4cde-
+ ba87-62bf5881aeaf\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/856d43e2-d575-4cde-ba87-62bf588
+ 1aeaf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 430
+  م² – النهضة، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261216T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d9a660e7-1a4b-4025-9578-611f132c6671@alwahhabi.com
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T172000
+SUMMARY:فيلا 920 م² – الملك فهد، الدوادمي
+LOCATION:الدوادمي، الملك فهد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 920 
+ م²\nالموقع: الدوادمي، الملك فهد\nالمنطقة: 
+ الرياض\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-16 17:20 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: شركة فرصة كاش العقارية\nا
+ لمزاد: ديار نجد\nسعر الافتتاح: 443\,000 ر.س\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/d9a660e7-1a4b-4
+ 025-9578-611f132c6671\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d9a660e7-1a4b-4025-9578-611f132
+ c6671
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 920
+  م² – الملك فهد، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261216T132000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

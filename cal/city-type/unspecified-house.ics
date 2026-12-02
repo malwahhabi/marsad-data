@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في غير محددة - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات بيت الجارية والقادمة في غي
- ر محددة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-020f8565-318c-4d63-a990-d617b6c0c6a4@alwahhabi.com
-DTSTAMP:20261202T171500Z
-LAST-MODIFIED:20261202T171500Z
-DTSTART;TZID=Asia/Riyadh:20261210T100000
-DTEND;TZID=Asia/Riyadh:20261214T173000
-SUMMARY:بيت 1\,796 م²
-LOCATION:إنفاذ
-DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 1\,796 م
- ²\nالافتتاح: 2026-12-10 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-14 17:30 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالمزاد: مزاد مدى\nسعر الافتتاح: 90\,500 ر.س\
- nصفحة المزاد: https://auctions.infath.gov.sa/auctions/020f8565-3
- 18c-4d63-a990-d617b6c0c6a4\nمرصد المزادات: https://alwahhabi.c
- om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/020f8565-318c-4d63-a990-d617b6c
- 0c6a4
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 1\,79
- 6 م²
-TRIGGER;VALUE=DATE-TIME:20261214T133000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

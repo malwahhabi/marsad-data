@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات دور في غير محددة - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات دور الجارية والقادمة في غي
- ر محددة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-73ce5b60-dc34-40b2-8d19-96fde1ab4815@alwahhabi.com
-DTSTAMP:20261202T171500Z
-LAST-MODIFIED:20261202T171500Z
-DTSTART;TZID=Asia/Riyadh:20261214T100000
-DTEND;TZID=Asia/Riyadh:20261216T162000
-SUMMARY:دور 537 م²
-LOCATION:إنفاذ
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 537 م²\
- nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-16 16:20 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالمزاد: ديار نجد\nسعر الافتتاح: 339\,000 ر.س\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/73ce5b60-dc
- 34-40b2-8d19-96fde1ab4815\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/73ce5b60-dc34-40b2-8d19-96fde1a
- b4815
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 537 
- م²
-TRIGGER;VALUE=DATE-TIME:20261216T122000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

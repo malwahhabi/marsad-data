@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-d267d51c-277c-499a-a47c-72e3a411ac39@alwahhabi.com
-DTSTAMP:20261202T171500Z
-LAST-MODIFIED:20261202T171500Z
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T185500
 SUMMARY:استراحة 7\,409 م² – شرق الهدية، بريدة
@@ -47,6 +47,64 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
  ة 7\,409 م² – شرق الهدية، بريدة
 TRIGGER;VALUE=DATE-TIME:20261208T145500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-58d303c5-fd5b-4b37-aec3-de079828afb0@alwahhabi.com
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T161000
+SUMMARY:استراحة 528 م² – الحي الأخضر، بريدة
+LOCATION:بريدة، الحي الأخضر
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 528 م²\n
+ الموقع: بريدة، الحي الأخضر\nالمنطقة: القص
+ يم\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-15 16:10 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة صفقة الأولى للمزادات\nال
+ مزاد: فرص القصيم\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/58d303c5-fd5b-4b37-aec3-de079828afb0\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/58d303c5-fd5b-4b37-aec3-de07982
+ 8afb0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 528 م² – الحي الأخضر، بريدة
+TRIGGER;VALUE=DATE-TIME:20261215T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b322c33e-456e-498b-b634-f4c9be173a0f@alwahhabi.com
+DTSTAMP:20261202T191800Z
+LAST-MODIFIED:20261202T191800Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T173000
+SUMMARY:استراحة 1\,420 م² – المنتزه الغربى، بري
+ دة
+LOCATION:بريدة، المنتزه الغربى
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 1\,420 م
+ ²\nالموقع: بريدة، المنتزه الغربى\nالمنطقة
+ : القصيم\nالافتتاح: 2026-12-12 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-15 17:30 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة صفقة الأولى للمزا
+ دات\nالمزاد: فرص القصيم\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/b322c33e-456e-498b-b634-f4c9be173a0f\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/b322c33e-456e-498b-b634-f4c9be1
+ 73a0f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 1\,420 م² – المنتزه الغربى، بريدة
+TRIGGER;VALUE=DATE-TIME:20261215T133000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
