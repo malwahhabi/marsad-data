@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-6e4cc5f2-b3b1-4400-ac59-86d5da92c9b5@alwahhabi.com
-DTSTAMP:20261202T140300Z
-LAST-MODIFIED:20261202T140300Z
+DTSTAMP:20261202T171500Z
+LAST-MODIFIED:20261202T171500Z
 DTSTART;TZID=Asia/Riyadh:20261206T110000
 DTEND;TZID=Asia/Riyadh:20261208T170000
 SUMMARY:أرض سكنية 560 م² – المروج، حفر الباطن
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f3408bb8-f251-4a9e-bfd6-3f267017fc96@alwahhabi.com
-DTSTAMP:20261202T140300Z
-LAST-MODIFIED:20261202T140300Z
+DTSTAMP:20261202T171500Z
+LAST-MODIFIED:20261202T171500Z
 DTSTART;TZID=Asia/Riyadh:20261206T152000
 DTEND;TZID=Asia/Riyadh:20261209T160000
 SUMMARY:أرض سكنية 465 م² – السليمانية، حفر الب
@@ -79,9 +79,125 @@ TRIGGER;VALUE=DATE-TIME:20261209T120000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:mobasher-66691@alwahhabi.com
+DTSTAMP:20261202T171500Z
+LAST-MODIFIED:20261202T171500Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261217T164000
+SUMMARY:أرض سكنية 530 م² – حي الربوة، حفر البا
+ طن
+LOCATION:حفر الباطن، حي الربوة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 530 م
+ ²\nالموقع: حفر الباطن، حي الربوة\nالمنطقة:
+  المنطقة الشرقية\nالافتتاح: 2026-12-13 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-17 16:40 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: مسك التنمية ال
+ عقارية\nالمزاد: مزاد نوادر الربوة\nسعر ال
+ افتتاح: 235\,000 ر.س\nصفحة المزاد: https://mobasher.sa/a
+ uctions/t-container-details/5686\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5686
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 530 م² – حي الربوة، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20261217T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66692@alwahhabi.com
+DTSTAMP:20261202T171500Z
+LAST-MODIFIED:20261202T171500Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261217T165000
+SUMMARY:أرض سكنية 530 م² – حي النزهة، حفر البا
+ طن
+LOCATION:حفر الباطن، حي النزهة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 530 م
+ ²\nالموقع: حفر الباطن، حي النزهة\nالمنطقة:
+  المنطقة الشرقية\nالافتتاح: 2026-12-13 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-17 16:50 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: مسك التنمية ال
+ عقارية\nالمزاد: مزاد نوادر الربوة\nسعر ال
+ افتتاح: 235\,000 ر.س\nصفحة المزاد: https://mobasher.sa/a
+ uctions/t-container-details/5686\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5686
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 530 م² – حي النزهة، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20261217T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66693@alwahhabi.com
+DTSTAMP:20261202T171500Z
+LAST-MODIFIED:20261202T171500Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261217T170000
+SUMMARY:أرض سكنية 531 م² – حي الربوة، حفر البا
+ طن
+LOCATION:حفر الباطن، حي الربوة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 531 م
+ ²\nالموقع: حفر الباطن، حي الربوة\nالمنطقة:
+  المنطقة الشرقية\nالافتتاح: 2026-12-13 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-17 17:00 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: مسك التنمية ال
+ عقارية\nالمزاد: مزاد نوادر الربوة\nسعر ال
+ افتتاح: 235\,350 ر.س\nصفحة المزاد: https://mobasher.sa/a
+ uctions/t-container-details/5686\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5686
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 531 م² – حي الربوة، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20261217T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66694@alwahhabi.com
+DTSTAMP:20261202T171500Z
+LAST-MODIFIED:20261202T171500Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261217T171000
+SUMMARY:أرض سكنية 532 م² – حي الربوة، حفر البا
+ طن
+LOCATION:حفر الباطن، حي الربوة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 532 م
+ ²\nالموقع: حفر الباطن، حي الربوة\nالمنطقة:
+  المنطقة الشرقية\nالافتتاح: 2026-12-13 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-17 17:10 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: مسك التنمية ال
+ عقارية\nالمزاد: مزاد نوادر الربوة\nسعر ال
+ افتتاح: 235\,460 ر.س\nصفحة المزاد: https://mobasher.sa/a
+ uctions/t-container-details/5686\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5686
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 532 م² – حي الربوة، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20261217T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-65f0650a-fada-4243-aa98-8e177a9dd4f9@alwahhabi.com
-DTSTAMP:20261202T140300Z
-LAST-MODIFIED:20261202T140300Z
+DTSTAMP:20261202T171500Z
+LAST-MODIFIED:20261202T171500Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T163000
 SUMMARY:أرض سكنية 440 م² – التلال، حفر الباطن
@@ -109,8 +225,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7a3ed9b4-99a4-47ad-b2bb-ee535a5b7bfd@alwahhabi.com
-DTSTAMP:20261202T140300Z
-LAST-MODIFIED:20261202T140300Z
+DTSTAMP:20261202T171500Z
+LAST-MODIFIED:20261202T171500Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T171000
 SUMMARY:أرض سكنية 380 م² – الباطن، حفر الباطن
@@ -138,8 +254,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d5360cf2-9481-42b4-b42b-89bb2efe5be3@alwahhabi.com
-DTSTAMP:20261202T140300Z
-LAST-MODIFIED:20261202T140300Z
+DTSTAMP:20261202T171500Z
+LAST-MODIFIED:20261202T171500Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T173000
 SUMMARY:أرض سكنية 500 م² – الباطن، حفر الباطن

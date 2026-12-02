@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-bf08812f-09bc-49be-9ca6-061c96afa282@alwahhabi.com
-DTSTAMP:20261202T140300Z
-LAST-MODIFIED:20261202T140300Z
+DTSTAMP:20261202T171500Z
+LAST-MODIFIED:20261202T171500Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261203T183000
 SUMMARY:بيت 917 م² – حي أبوحجر الأسفل، صامطة
@@ -46,28 +46,5 @@ DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 917
  م² – حي أبوحجر الأسفل، صامطة
 TRIGGER;VALUE=DATE-TIME:20261203T143000Z
 END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-ecc3ac29-6ce5-4f24-9550-805a68e95ee0@alwahhabi.com
-DTSTAMP:20261202T140300Z
-LAST-MODIFIED:20261202T140300Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T172000
-SUMMARY:بيت 1\,123 م² – صامطة
-LOCATION:صامطة
-DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 1\,123 م
- ²\nالموقع: صامطة\nالمنطقة: جيزان\nالافتتاح
- : 2026-11-30 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-02 1
- 7:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: م
- ؤسسة بندر عبدالله الحمود لأقامة المزادا
- ت العلنية\nالمزاد: خيرات جيزان\nسعر الافت
- تاح: 203\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov
- .sa/auctions/ecc3ac29-6ce5-4f24-9550-805a68e95ee0\nمرصد المزادا
- ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
- ة. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/ecc3ac29-6ce5-4f24-9550-805a68e
- 95ee0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
 END:VEVENT
 END:VCALENDAR

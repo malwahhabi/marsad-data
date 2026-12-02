@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات الزلفي - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في الزلفي.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,27 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-2bf7f28c-7476-404b-87a0-63dc6d4c3e47@alwahhabi.com
-DTSTAMP:20261202T140300Z
-LAST-MODIFIED:20261202T140300Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T180000
-SUMMARY:فيلا 704 م² – حي الصديق، الزلفي
-LOCATION:الزلفي، حي الصديق
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 704 
- م²\nالموقع: الزلفي، حي الصديق\nالمنطقة: ال
- رياض\nالافتتاح: 2026-11-30 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-02 18:00 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة تساند العقارية شركة شخ
- ص واحد\nالمزاد: خزامي نجد\nسعر الافتتاح: 346
- \,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
- s/2bf7f28c-7476-404b-87a0-63dc6d4c3e47\nمرصد المزادات: https:/
- /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
-  من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/2bf7f28c-7476-404b-87a0-63dc6d4
- c3e47
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

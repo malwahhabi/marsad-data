@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في المخواة - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
- لمخواة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-4a4929d4-a259-4be9-a2b6-5abf4fe05a3a@alwahhabi.com
-DTSTAMP:20261202T140300Z
-LAST-MODIFIED:20261202T140300Z
-DTSTART;TZID=Asia/Riyadh:20261130T130000
-DTEND;TZID=Asia/Riyadh:20261202T174500
-SUMMARY:فيلا 570 م² – حي ناوان، المخواة
-LOCATION:المخواة، حي ناوان
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 570 
- م²\nالموقع: المخواة، حي ناوان\nالمنطقة: ال
- باحة\nالافتتاح: 2026-11-30 13:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-02 17:45 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة عقار ون للعقار\nالمزاد:
-  قمم الباحة\nسعر الافتتاح: 106\,000 ر.س\nعدد ال
- مزايدين: 1\nصفحة المزاد: https://auctions.infath.gov.sa/a
- uctions/4a4929d4-a259-4be9-a2b6-5abf4fe05a3a\nمرصد المزادات: h
- ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/4a4929d4-a259-4be9-a2b6-5abf4fe
- 05a3a
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

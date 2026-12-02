@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في العرضيات - محم
  د الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في العرضيات.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,50 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-62f737d4-4413-4b3b-b0b4-7fc174729afd@alwahhabi.com
-DTSTAMP:20261202T140300Z
-LAST-MODIFIED:20261202T140300Z
-DTSTART;TZID=Asia/Riyadh:20261130T130000
-DTEND;TZID=Asia/Riyadh:20261202T175500
-SUMMARY:أرض سكنية 625 م² – السلام، العرضيات
-LOCATION:العرضيات، السلام
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 625 م
- ²\nالموقع: العرضيات، السلام\nالمنطقة: مكة 
- المكرمة\nالافتتاح: 2026-11-30 13:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-02 17:55 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالشركة: شركة عقار ون للعقار\nال
- مزاد: قمم الباحة\nسعر الافتتاح: 103\,500 ر.س\nص
- فحة المزاد: https://auctions.infath.gov.sa/auctions/62f737d4-4413
- -4b3b-b0b4-7fc174729afd\nمرصد المزادات: https://alwahhabi.com/
- mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/62f737d4-4413-4b3b-b0b4-7fc1747
- 29afd
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-fade232b-dd28-4136-8014-989fcfbb1ad3@alwahhabi.com
-DTSTAMP:20261202T140300Z
-LAST-MODIFIED:20261202T140300Z
-DTSTART;TZID=Asia/Riyadh:20261130T130000
-DTEND;TZID=Asia/Riyadh:20261202T175000
-SUMMARY:أرض سكنية 592 م² – غرناطة، العرضيات
-LOCATION:العرضيات، غرناطة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 592 م
- ²\nالموقع: العرضيات، غرناطة\nالمنطقة: مكة 
- المكرمة\nالافتتاح: 2026-11-30 13:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-02 17:50 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالشركة: شركة عقار ون للعقار\nال
- مزاد: قمم الباحة\nسعر الافتتاح: 112\,500 ر.س\nص
- فحة المزاد: https://auctions.infath.gov.sa/auctions/fade232b-dd28
- -4136-8014-989fcfbb1ad3\nمرصد المزادات: https://alwahhabi.com/
- mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/fade232b-dd28-4136-8014-989fcfb
- b1ad3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

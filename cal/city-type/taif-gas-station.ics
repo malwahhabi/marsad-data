@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محطة وقود في الطائف - محمد ا
  لوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات محطة وقود الجارية والقادمة
-  في الطائف.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,35 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-cae74371-dded-4d26-9d64-4943792d9d33@alwahhabi.com
-DTSTAMP:20261202T140300Z
-LAST-MODIFIED:20261202T140300Z
-DTSTART;TZID=Asia/Riyadh:20261130T130000
-DTEND;TZID=Asia/Riyadh:20261202T184500
-SUMMARY:محطة وقود 1\,159 م² – حي الجائزة بمحافظ
- ة أضم، الطائف
-LOCATION:الطائف، حي الجائزة بمحافظة أضم
-DESCRIPTION:نوع العقار: محطة وقود\nالمساحة: 1\,159 
- م²\nالموقع: الطائف، حي الجائزة بمحافظة أض
- م\nالمنطقة: مكة المكرمة\nالافتتاح: 2026-11-30 13
- :00 (توقيت الرياض)\nالإغلاق: 2026-12-02 18:45 (توقي
- ت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة عقا
- ر ون للعقار\nالمزاد: قمم الباحة\nسعر الافت
- تاح: 1\,050\,000 ر.س\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/cae74371-dded-4d26-9d64-4943792d9d33\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/cae74371-dded-4d26-9d64-4943792
- d9d33
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
- قود 1\,159 م² – حي الجائزة بمحافظة أضم، الط
- ائف
-TRIGGER;VALUE=DATE-TIME:20261202T144500Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

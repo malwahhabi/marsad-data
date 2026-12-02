@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات استراحة في الشقيق - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات استراحة الجارية والقادمة ف
- ي الشقيق.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,29 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-1ef513b7-422a-4767-82ed-ee7d020fe3ce@alwahhabi.com
-DTSTAMP:20261202T140300Z
-LAST-MODIFIED:20261202T140300Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T171000
-SUMMARY:استراحة 1\,465 م² – حي ساحل ابو علوط، ال
- شقيق
-LOCATION:الشقيق، حي ساحل ابو علوط
-DESCRIPTION:نوع العقار: استراحة\nالمساحة: 1\,465 م
- ²\nالموقع: الشقيق، حي ساحل ابو علوط\nالمنط
- قة: جيزان\nالافتتاح: 2026-11-30 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-02 17:10 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة بندر عبدالله ال
- حمود لأقامة المزادات العلنية\nالمزاد: خي
- رات جيزان\nسعر الافتتاح: 261\,000 ر.س\nصفحة ال
- مزاد: https://auctions.infath.gov.sa/auctions/1ef513b7-422a-4767-82ed-
- ee7d020fe3ce\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
- e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
- د قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/1ef513b7-422a-4767-82ed-ee7d020
- fe3ce
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

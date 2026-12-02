@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات مرات - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في مرات.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,73 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-0f395041-1136-4181-a7d4-38575b23d397@alwahhabi.com
-DTSTAMP:20261202T140300Z
-LAST-MODIFIED:20261202T140300Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T171500
-SUMMARY:أرض سكنية 409 م² – حي كميت، مرات
-LOCATION:مرات، حي كميت
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 409 م
- ²\nالموقع: مرات، حي كميت\nالمنطقة: الرياض\n
- الافتتاح: 2026-11-30 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-02 17:15 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: شركة تساند العقارية شركة شخص واح
- د\nالمزاد: خزامي نجد\nسعر الافتتاح: 98\,000 ر.
- س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/0f39504
- 1-1136-4181-a7d4-38575b23d397\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/0f395041-1136-4181-a7d4-38575b2
- 3d397
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-2f3b84b7-fa03-4b01-bbf6-b5af1b4924fe@alwahhabi.com
-DTSTAMP:20261202T140300Z
-LAST-MODIFIED:20261202T140300Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T173000
-SUMMARY:فيلا 346 م² – حي كميت، مرات
-LOCATION:مرات، حي كميت
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 346 
- م²\nالموقع: مرات، حي كميت\nالمنطقة: الرياض
- \nالافتتاح: 2026-11-30 10:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-02 17:30 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالشركة: شركة تساند العقارية شركة شخص وا
- حد\nالمزاد: خزامي نجد\nسعر الافتتاح: 158\,000 
- ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/2f3b
- 84b7-fa03-4b01-bbf6-b5af1b4924fe\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/2f3b84b7-fa03-4b01-bbf6-b5af1b4
- 924fe
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-460d2bff-2fc7-4dec-ac33-ca066984cce7@alwahhabi.com
-DTSTAMP:20261202T140300Z
-LAST-MODIFIED:20261202T140300Z
-DTSTART;TZID=Asia/Riyadh:20261130T100000
-DTEND;TZID=Asia/Riyadh:20261202T174500
-SUMMARY:فيلا 688 م² – حي مانح، مرات
-LOCATION:مرات، حي مانح
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 688 
- م²\nالموقع: مرات، حي مانح\nالمنطقة: الرياض
- \nالافتتاح: 2026-11-30 10:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-02 17:45 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالشركة: شركة تساند العقارية شركة شخص وا
- حد\nالمزاد: خزامي نجد\nسعر الافتتاح: 765\,000 
- ر.س\nعدد المزايدين: 1\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/460d2bff-2fc7-4dec-ac33-ca066984cce7\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/460d2bff-2fc7-4dec-ac33-ca06698
- 4cce7
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
