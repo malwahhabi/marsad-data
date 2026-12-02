@@ -1,0 +1,205 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض زراعية ومزارع في القصي
+ م - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في القصيم.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-4623018b-5274-4a82-9ff8-bf7c05553236@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T165000
+SUMMARY:أرض زراعية ومزارع 70\,414 م² – شمال أبلق
+ ، القصيم
+LOCATION:القصيم، شمال أبلق
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 70\,4
+ 14 م²\nالموقع: القصيم، شمال أبلق\nالمنطقة: 
+ القصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-08 16:50 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: شركة المنصة الأولى للمزا
+ دات\nالمزاد: مزاد الوسم\nسعر الافتتاح: 705\,0
+ 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/4
+ 623018b-5274-4a82-9ff8-bf7c05553236\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4623018b-5274-4a82-9ff8-bf7c055
+ 53236
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 70\,414 م² – شمال أبلق، القصيم
+TRIGGER;VALUE=DATE-TIME:20261208T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5e4a6cba-a250-452f-a51a-b83188012011@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T181000
+SUMMARY:أرض زراعية ومزارع 660\,685 م² – غرب الفو
+ يلق، القصيم
+LOCATION:القصيم، غرب الفويلق
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 660\,685 م²\
+ nالموقع: القصيم، غرب الفويلق\nالمنطقة: ال
+ قصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-08 18:10 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة المنصة الأولى للمزادا
+ ت\nالمزاد: مزاد الوسم\nسعر الافتتاح: 1\,450\,00
+ 0 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/5e
+ 4a6cba-a250-452f-a51a-b83188012011\nمرصد المزادات: https://alw
+ ahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5e4a6cba-a250-452f-a51a-b831880
+ 12011
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 660\,685 م² – غرب الفويلق، القصي
+ م
+TRIGGER;VALUE=DATE-TIME:20261208T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a8488b47-9be7-46cc-a16f-fddba10cee78@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T183000
+SUMMARY:أرض زراعية ومزارع 250\,000 م² – شمال شرق 
+ الضلفعة، القصيم
+LOCATION:القصيم، شمال شرق الضلفعة
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 250\,
+ 000 م²\nالموقع: القصيم، شمال شرق الضلفعة\nا
+ لمنطقة: القصيم\nالافتتاح: 2026-12-06 10:00 (توقيت
+  الرياض)\nالإغلاق: 2026-12-08 18:30 (توقيت الرياض)
+ \nالمنصة: إنفاذ\nالشركة: شركة المنصة الأول
+ ى للمزادات\nالمزاد: مزاد الوسم\nسعر الافت
+ تاح: 2\,450\,000 ر.س\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/a8488b47-9be7-46cc-a16f-fddba10cee78\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a8488b47-9be7-46cc-a16f-fddba10
+ cee78
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 250\,000 م² – شمال شرق الضلفعة، 
+ القصيم
+TRIGGER;VALUE=DATE-TIME:20261208T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b2f58b09-efdd-44bd-bcf6-f4d9ce38870c@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T163000
+SUMMARY:أرض زراعية ومزارع 56\,357 م² – شرق عنيزة
+ ، القصيم
+LOCATION:القصيم، شرق عنيزة
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 56\,3
+ 57 م²\nالموقع: القصيم، شرق عنيزة\nالمنطقة: 
+ القصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-08 16:30 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: شركة المنصة الأولى للمزا
+ دات\nالمزاد: مزاد الوسم\nسعر الافتتاح: 1\,150
+ \,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
+ s/b2f58b09-efdd-44bd-bcf6-f4d9ce38870c\nمرصد المزادات: https:/
+ /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
+  من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b2f58b09-efdd-44bd-bcf6-f4d9ce3
+ 8870c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 56\,357 م² – شرق عنيزة، القصيم
+TRIGGER;VALUE=DATE-TIME:20261208T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cf2c8a88-b1a6-4630-8239-6fe5ff9e85fe@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T184000
+SUMMARY:أرض زراعية ومزارع 1\,399\,903 م² – شرق عني
+ زة، القصيم
+LOCATION:القصيم، شرق عنيزة
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 1\,39
+ 9\,903 م²\nالموقع: القصيم، شرق عنيزة\nالمنطق
+ ة: القصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-08 18:40 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: شركة المنصة الأولى لل
+ مزادات\nالمزاد: مزاد الوسم\nسعر الافتتاح: 
+ 17\,000\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/cf2c8a88-b1a6-4630-8239-6fe5ff9e85fe\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cf2c8a88-b1a6-4630-8239-6fe5ff9
+ e85fe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 1\,399\,903 م² – شرق عنيزة، القصي
+ م
+TRIGGER;VALUE=DATE-TIME:20261208T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d7b1b521-d5a9-4cea-852b-b99605f08837@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T182000
+SUMMARY:أرض زراعية ومزارع 161\,700 م² – العبدلية
+ ، القصيم
+LOCATION:القصيم، العبدلية
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 161\,
+ 700 م²\nالموقع: القصيم، العبدلية\nالمنطقة: 
+ القصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-08 18:20 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: شركة المنصة الأولى للمزا
+ دات\nالمزاد: مزاد الوسم\nسعر الافتتاح: 1\,150
+ \,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
+ s/d7b1b521-d5a9-4cea-852b-b99605f08837\nمرصد المزادات: https:/
+ /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
+  من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d7b1b521-d5a9-4cea-852b-b99605f
+ 08837
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 161\,700 م² – العبدلية، القصيم
+TRIGGER;VALUE=DATE-TIME:20261208T142000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

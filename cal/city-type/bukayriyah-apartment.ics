@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في البكيرية - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات شقة الجارية والقادمة في ال
- بكيرية.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-1b8b0d1b-02b3-4c22-9578-dbd8f44222a0@alwahhabi.com
-DTSTAMP:20261202T191800Z
-LAST-MODIFIED:20261202T191800Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T171000
-SUMMARY:شقة 131 م² – حي الزهرة، البكيرية
-LOCATION:البكيرية، حي الزهرة
-DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 131 م
- ²\nالموقع: البكيرية، حي الزهرة\nالمنطقة: ا
- لقصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-08 17:10 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: شركة المنصة الأولى للمزاد
- ات\nالمزاد: مزاد الوسم\nسعر الافتتاح: 168\,500
-  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/1b8
- b0d1b-02b3-4c22-9578-dbd8f44222a0\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/1b8b0d1b-02b3-4c22-9578-dbd8f44
- 222a0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 131 
- م² – حي الزهرة، البكيرية
-TRIGGER;VALUE=DATE-TIME:20261208T131000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

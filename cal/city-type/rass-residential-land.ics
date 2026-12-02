@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في الرس - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في الرس.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-e6e33b8e-e110-42c7-9b2f-b11669a6c1bc@alwahhabi.com
-DTSTAMP:20261202T191800Z
-LAST-MODIFIED:20261202T191800Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T164000
-SUMMARY:أرض سكنية 399 م² – وادى الرمة، الرس
-LOCATION:الرس، وادى الرمة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 399 م
- ²\nالموقع: الرس، وادى الرمة\nالمنطقة: القص
- يم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-08 16:40 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة المنصة الأولى للمزادات\n
- المزاد: مزاد الوسم\nسعر الافتتاح: 120\,500 ر.س
- \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/e6e33b8e-
- e110-42c7-9b2f-b11669a6c1bc\nمرصد المزادات: https://alwahhabi.
- com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
- حة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e6e33b8e-e110-42c7-9b2f-b11669a
- 6c1bc
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 399 م² – وادى الرمة، الرس
-TRIGGER;VALUE=DATE-TIME:20261208T124000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

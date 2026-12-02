@@ -1,0 +1,292 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فيلا في مكة المكرمة - محمد ا
+ لوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في م
+ كة المكرمة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-003935de-af68-49e3-96ce-9857c42470b4@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T172000
+SUMMARY:فيلا – حي الصالحية، مكة المكرمة
+LOCATION:مكة المكرمة، حي الصالحية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: مكة 
+ المكرمة، حي الصالحية\nالمنطقة: مكة المكر
+ مة\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-15 17:20 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: مهاد جدة\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/003935de-af68-49e3-96ce-9857c42470b4\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/003935de-af68-49e3-96ce-9857c42
+ 470b4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الصالحية، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3ec4e8c7-cb1a-449b-b4f1-46f9f1e02b48@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T160500
+SUMMARY:فيلا – حي الفروسية، مكة المكرمة
+LOCATION:مكة المكرمة، حي الفروسية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: مكة 
+ المكرمة، حي الفروسية\nالمنطقة: مكة المكر
+ مة\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-15 16:05 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: مهاد جدة\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/3ec4e8c7-cb1a-449b-b4f1-46f9f1e02b48\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3ec4e8c7-cb1a-449b-b4f1-46f9f1e
+ 02b48
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الفروسية، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T120500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-699955fb-1277-47c5-a281-203e5980836a@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T160000
+SUMMARY:فيلا – حي الفيحاء، مكة المكرمة
+LOCATION:مكة المكرمة، حي الفيحاء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: مكة 
+ المكرمة، حي الفيحاء\nالمنطقة: مكة المكرم
+ ة\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-15 16:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مهاد جدة\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/699955fb-1277-47c5-a281-203e5980836a\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/699955fb-1277-47c5-a281-203e598
+ 0836a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الفيحاء، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-756eadb8-7739-44e3-9f4d-90c94f14a13d@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T163000
+SUMMARY:فيلا – حي النهضة، مكة المكرمة
+LOCATION:مكة المكرمة، حي النهضة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: مكة 
+ المكرمة، حي النهضة\nالمنطقة: مكة المكرمة\
+ nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-15 16:30 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: مهاد جدة\nصفحة المزاد: https://auctions.i
+ nfath.gov.sa/auctions/756eadb8-7739-44e3-9f4d-90c94f14a13d\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/756eadb8-7739-44e3-9f4d-90c94f1
+ 4a13d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي النهضة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7f66d64f-8032-4829-ab9e-c1ca38132525@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T162000
+SUMMARY:فيلا – حي الفلاح، مكة المكرمة
+LOCATION:مكة المكرمة، حي الفلاح
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: مكة 
+ المكرمة، حي الفلاح\nالمنطقة: مكة المكرمة\
+ nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-15 16:20 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: مهاد جدة\nصفحة المزاد: https://auctions.i
+ nfath.gov.sa/auctions/7f66d64f-8032-4829-ab9e-c1ca38132525\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7f66d64f-8032-4829-ab9e-c1ca381
+ 32525
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الفلاح، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-887c1e17-11c0-4a9c-9d47-8640890806f2@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T161500
+SUMMARY:فيلا – حي السامر، مكة المكرمة
+LOCATION:مكة المكرمة، حي السامر
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: مكة 
+ المكرمة، حي السامر\nالمنطقة: مكة المكرمة\
+ nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-15 16:15 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: مهاد جدة\nصفحة المزاد: https://auctions.i
+ nfath.gov.sa/auctions/887c1e17-11c0-4a9c-9d47-8640890806f2\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/887c1e17-11c0-4a9c-9d47-8640890
+ 806f2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي السامر، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T121500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a3928cff-cd60-4990-97bb-e2fe8beafad1@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T171000
+SUMMARY:فيلا – حي الصالحية، مكة المكرمة
+LOCATION:مكة المكرمة، حي الصالحية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: مكة 
+ المكرمة، حي الصالحية\nالمنطقة: مكة المكر
+ مة\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-15 17:10 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: مهاد جدة\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/a3928cff-cd60-4990-97bb-e2fe8beafad1\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a3928cff-cd60-4990-97bb-e2fe8be
+ afad1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الصالحية، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-aa360be6-8954-4b80-8410-54a004820117@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T162000
+SUMMARY:فيلا – حي الفلاح، مكة المكرمة
+LOCATION:مكة المكرمة، حي الفلاح
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: مكة 
+ المكرمة، حي الفلاح\nالمنطقة: مكة المكرمة\
+ nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-15 16:20 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: مهاد جدة\nصفحة المزاد: https://auctions.i
+ nfath.gov.sa/auctions/aa360be6-8954-4b80-8410-54a004820117\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/aa360be6-8954-4b80-8410-54a0048
+ 20117
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الفلاح، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e3ddbdf7-9fa0-4e86-ab86-e19e51340dda@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T162000
+SUMMARY:فيلا – حي الفلاح، مكة المكرمة
+LOCATION:مكة المكرمة، حي الفلاح
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: مكة 
+ المكرمة، حي الفلاح\nالمنطقة: مكة المكرمة\
+ nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-15 16:20 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: مهاد جدة\nصفحة المزاد: https://auctions.i
+ nfath.gov.sa/auctions/e3ddbdf7-9fa0-4e86-ab86-e19e51340dda\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e3ddbdf7-9fa0-4e86-ab86-e19e513
+ 40dda
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الفلاح، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f7fd5278-2333-46d6-b4ef-1954013dca6c@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T162500
+SUMMARY:فيلا – العزيزية، مكة المكرمة
+LOCATION:مكة المكرمة، العزيزية
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: مكة ا
+ لمكرمة، العزيزية\nالمنطقة: مكة المكرمة\nا
+ لافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-15 16:25 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: مهاد جدة\nصفحة المزاد: https://auctions.infat
+ h.gov.sa/auctions/f7fd5278-2333-46d6-b4ef-1954013dca6c\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f7fd5278-2333-46d6-b4ef-1954013
+ dca6c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  العزيزية، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T122500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

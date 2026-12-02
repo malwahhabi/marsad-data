@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في النبهانية - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
- لنبهانية.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-245970b6-6529-404e-9cb9-6fbabca0b907@alwahhabi.com
-DTSTAMP:20261202T191800Z
-LAST-MODIFIED:20261202T191800Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T174000
-SUMMARY:فيلا 461 م² – النبهانية
-LOCATION:النبهانية
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 461 
- م²\nالموقع: النبهانية\nالمنطقة: القصيم\nال
- افتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق: 
- 2026-12-08 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nال
- شركة: شركة المنصة الأولى للمزادات\nالمزا
- د: مزاد الوسم\nسعر الافتتاح: 268\,000 ر.س\nصفحة
-  المزاد: https://auctions.infath.gov.sa/auctions/245970b6-6529-404e-
- 9cb9-6fbabca0b907\nمرصد المزادات: https://alwahhabi.com/mazada
- t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/245970b6-6529-404e-9cb9-6fbabca
- 0b907
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 461
-  م² – النبهانية
-TRIGGER;VALUE=DATE-TIME:20261208T134000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

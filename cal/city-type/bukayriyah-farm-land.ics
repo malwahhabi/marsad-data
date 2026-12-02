@@ -20,71 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-5e4a6cba-a250-452f-a51a-b83188012011@alwahhabi.com
-DTSTAMP:20261202T191800Z
-LAST-MODIFIED:20261202T191800Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T181000
-SUMMARY:أرض زراعية ومزارع 660\,685 م² – غرب الفو
- يلق، البكيرية
-LOCATION:البكيرية، غرب الفويلق
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 660\,685 م²\
- nالموقع: البكيرية، غرب الفويلق\nالمنطقة: 
- القصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-08 18:10 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: شركة المنصة الأولى للمزا
- دات\nالمزاد: مزاد الوسم\nسعر الافتتاح: 1\,450
- \,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
- s/5e4a6cba-a250-452f-a51a-b83188012011\nمرصد المزادات: https:/
- /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
-  من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/5e4a6cba-a250-452f-a51a-b831880
- 12011
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 660\,685 م² – غرب الفويلق، البكي
- رية
-TRIGGER;VALUE=DATE-TIME:20261208T141000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-a8488b47-9be7-46cc-a16f-fddba10cee78@alwahhabi.com
-DTSTAMP:20261202T191800Z
-LAST-MODIFIED:20261202T191800Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T183000
-SUMMARY:أرض زراعية ومزارع 250\,000 م² – شمال شرق 
- الضلفعة، البكيرية
-LOCATION:البكيرية، شمال شرق الضلفعة
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 250\,
- 000 م²\nالموقع: البكيرية، شمال شرق الضلفعة\
- nالمنطقة: القصيم\nالافتتاح: 2026-12-06 10:00 (توق
- يت الرياض)\nالإغلاق: 2026-12-08 18:30 (توقيت الري
- اض)\nالمنصة: إنفاذ\nالشركة: شركة المنصة ال
- أولى للمزادات\nالمزاد: مزاد الوسم\nسعر ال
- افتتاح: 2\,450\,000 ر.س\nصفحة المزاد: https://auctions.i
- nfath.gov.sa/auctions/a8488b47-9be7-46cc-a16f-fddba10cee78\nمرصد ال
- مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
-  لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/a8488b47-9be7-46cc-a16f-fddba10
- cee78
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 250\,000 م² – شمال شرق الضلفعة، 
- البكيرية
-TRIGGER;VALUE=DATE-TIME:20261208T143000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-c818af82-5302-4cd8-be8c-f4fd8b8571e7@alwahhabi.com
-DTSTAMP:20261202T191800Z
-LAST-MODIFIED:20261202T191800Z
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T162000
 SUMMARY:أرض زراعية ومزارع 342\,250 م² – البكيرية
@@ -111,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d5240b41-e866-491d-bb19-05bb70318f9c@alwahhabi.com
-DTSTAMP:20261202T191800Z
-LAST-MODIFIED:20261202T191800Z
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T164000
 SUMMARY:أرض زراعية ومزارع 28\,935 م² – شرق الهلا

@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات عمارة في رنية - محمد الوهاب
+ ي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ رنية.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-1502f6a7-33ca-45a6-ad56-707385c0cb5e@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261203T100000
+DTEND;TZID=Asia/Riyadh:20261206T175000
+SUMMARY:عمارة 620 م² – حي أستاد الأملح، رنية
+LOCATION:رنية، حي أستاد الأملح
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 620 م²\nالموقع: رنية، حي أستاد الأملح\
+ nالمنطقة: مكة المكرمة\nالافتتاح: 2026-12-03 10:00
+  (توقيت الرياض)\nالإغلاق: 2026-12-06 17:50 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: شركة عقارا
+ تي للعقارات شركة شخص واحد\nالمزاد: شعاع ا
+ لطائف\nسعر الافتتاح: 400\,000 ر.س\nصفحة المزاد
+ : https://auctions.infath.gov.sa/auctions/1502f6a7-33ca-45a6-ad56-707385c0
+ cb5e\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1502f6a7-33ca-45a6-ad56-707385c
+ 0cb5e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 20 م² – حي أستاد الأملح، رنية
+TRIGGER;VALUE=DATE-TIME:20261206T135000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

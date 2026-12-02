@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات ظلم - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في ظلم.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-fee1ce70-87cd-4c64-b495-a496b426da89@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261203T100000
+DTEND;TZID=Asia/Riyadh:20261206T181000
+SUMMARY:أرض سكنية 500 م² – ظلم
+LOCATION:ظلم
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 500 م
+ ²\nالموقع: ظلم\nالمنطقة: مكة المكرمة\nالاف
+ تتاح: 2026-12-03 10:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-06 18:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: شركة عقاراتي للعقارات شركة شخص واحد\n
+ المزاد: شعاع الطائف\nسعر الافتتاح: 60\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/fee1ce7
+ 0-87cd-4c64-b495-a496b426da89\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fee1ce70-87cd-4c64-b495-a496b42
+ 6da89
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 500 م² – ظلم
+TRIGGER;VALUE=DATE-TIME:20261206T141000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

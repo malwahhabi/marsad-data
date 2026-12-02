@@ -1,0 +1,265 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات شقة في مكة المكرمة - محمد ال
+ وهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات شقة الجارية والقادمة في مك
+ ة المكرمة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-05da14e7-d042-4c0c-a39c-abf2b34b372a@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T163500
+SUMMARY:شقة – حي التيسير )، مكة المكرمة
+LOCATION:مكة المكرمة، حي التيسير )
+DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: مكة ا
+ لمكرمة، حي التيسير )\nالمنطقة: مكة المكرم
+ ة\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-15 16:35 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مهاد جدة\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/05da14e7-d042-4c0c-a39c-abf2b34b372a\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/05da14e7-d042-4c0c-a39c-abf2b34
+ b372a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
+ حي التيسير )، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T123500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1a38ea0b-8400-40af-a1fc-9bff0ac27052@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T164000
+SUMMARY:شقة – حي الريان، مكة المكرمة
+LOCATION:مكة المكرمة، حي الريان
+DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: مكة ا
+ لمكرمة، حي الريان\nالمنطقة: مكة المكرمة\n
+ الافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-15 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ المزاد: مهاد جدة\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/1a38ea0b-8400-40af-a1fc-9bff0ac27052\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1a38ea0b-8400-40af-a1fc-9bff0ac
+ 27052
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
+ حي الريان، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3c57aeec-df47-4199-be3c-4d03acad205c@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T172500
+SUMMARY:شقة – مريخ، مكة المكرمة
+LOCATION:مكة المكرمة، مريخ
+DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: مكة ا
+ لمكرمة، مريخ\nالمنطقة: مكة المكرمة\nالافت
+ تاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-15 17:25 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزا
+ د: مهاد جدة\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/3c57aeec-df47-4199-be3c-4d03acad205c\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3c57aeec-df47-4199-be3c-4d03aca
+ d205c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
+ مريخ، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T132500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-50c5dfc7-f979-4fab-8205-3312ff1ac179@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T165000
+SUMMARY:شقة – حي الصفا، مكة المكرمة
+LOCATION:مكة المكرمة، حي الصفا
+DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: مكة ا
+ لمكرمة، حي الصفا\nالمنطقة: مكة المكرمة\nا
+ لافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-15 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: مهاد جدة\nصفحة المزاد: https://auctions.infat
+ h.gov.sa/auctions/50c5dfc7-f979-4fab-8205-3312ff1ac179\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/50c5dfc7-f979-4fab-8205-3312ff1
+ ac179
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
+ حي الصفا، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-68de53e1-ad9a-4d34-9ea5-0d8f7d92b153@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T165500
+SUMMARY:شقة – حي الصفا، مكة المكرمة
+LOCATION:مكة المكرمة، حي الصفا
+DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: مكة ا
+ لمكرمة، حي الصفا\nالمنطقة: مكة المكرمة\nا
+ لافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-15 16:55 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: مهاد جدة\nصفحة المزاد: https://auctions.infat
+ h.gov.sa/auctions/68de53e1-ad9a-4d34-9ea5-0d8f7d92b153\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/68de53e1-ad9a-4d34-9ea5-0d8f7d9
+ 2b153
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
+ حي الصفا، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T125500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6eacf5ac-4772-4c44-b670-017bb26417e2@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T171500
+SUMMARY:شقة – حي التيسير )، مكة المكرمة
+LOCATION:مكة المكرمة، حي التيسير )
+DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: مكة ا
+ لمكرمة، حي التيسير )\nالمنطقة: مكة المكرم
+ ة\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-15 17:15 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مهاد جدة\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/6eacf5ac-4772-4c44-b670-017bb26417e2\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6eacf5ac-4772-4c44-b670-017bb26
+ 417e2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
+ حي التيسير )، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9c6357e6-b7e4-4afe-96d1-ac9a610bf322@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T161000
+SUMMARY:شقة – حي الريان، مكة المكرمة
+LOCATION:مكة المكرمة، حي الريان
+DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: مكة ا
+ لمكرمة، حي الريان\nالمنطقة: مكة المكرمة\n
+ الافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-15 16:10 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ المزاد: مهاد جدة\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/9c6357e6-b7e4-4afe-96d1-ac9a610bf322\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9c6357e6-b7e4-4afe-96d1-ac9a610
+ bf322
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
+ حي الريان، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9fdd8915-af04-4fb1-a97a-86933a89d927@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T170000
+SUMMARY:شقة – حي الصفا، مكة المكرمة
+LOCATION:مكة المكرمة، حي الصفا
+DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: مكة ا
+ لمكرمة، حي الصفا\nالمنطقة: مكة المكرمة\nا
+ لافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-15 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: مهاد جدة\nصفحة المزاد: https://auctions.infat
+ h.gov.sa/auctions/9fdd8915-af04-4fb1-a97a-86933a89d927\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9fdd8915-af04-4fb1-a97a-86933a8
+ 9d927
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
+ حي الصفا، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-af12c507-0914-4f89-9c6d-09f03bb8080c@alwahhabi.com
+DTSTAMP:20261202T212100Z
+LAST-MODIFIED:20261202T212100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T164500
+SUMMARY:شقة – حي الصفا، مكة المكرمة
+LOCATION:مكة المكرمة، حي الصفا
+DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: مكة ا
+ لمكرمة، حي الصفا\nالمنطقة: مكة المكرمة\nا
+ لافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-15 16:45 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: مهاد جدة\nصفحة المزاد: https://auctions.infat
+ h.gov.sa/auctions/af12c507-0914-4f89-9c6d-09f03bb8080c\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/af12c507-0914-4f89-9c6d-09f03bb
+ 8080c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
+ حي الصفا، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T124500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات غير محددة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في غير محددة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,31 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:mobasher-66473@alwahhabi.com
-DTSTAMP:20261202T191800Z
-LAST-MODIFIED:20261202T191800Z
-DTSTART;TZID=Asia/Riyadh:20261208T000000
-DTEND;TZID=Asia/Riyadh:20261210T160000
-SUMMARY:أرض سكنية 470 م² – حي دخنه
-LOCATION:حي دخنه
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 470 م
- ²\nالموقع: حي دخنه\nالافتتاح: 2026-12-08 00:00 (تو
- قيت الرياض)\nالإغلاق: 2026-12-10 16:00 (توقيت الر
- ياض)\nالمنصة: مباشر\nالشركة: شركة سلين الع
- قارية\nالمزاد: مزاد أرياف القصيم\nسعر الا
- فتتاح: 49\,000 ر.س\nصفحة المزاد: https://mobasher.sa/auct
- ions/t-container-details/5664\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5664
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 470 م² – حي دخنه
-TRIGGER;VALUE=DATE-TIME:20261210T120000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR
