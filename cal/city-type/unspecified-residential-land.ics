@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-66473@alwahhabi.com
-DTSTAMP:20261202T075900Z
-LAST-MODIFIED:20261202T075900Z
+DTSTAMP:20261202T100200Z
+LAST-MODIFIED:20261202T100200Z
 DTSTART;TZID=Asia/Riyadh:20261208T000000
 DTEND;TZID=Asia/Riyadh:20261210T160000
 SUMMARY:أرض سكنية 470 م² – حي دخنه
@@ -44,6 +44,33 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
  نية 470 م² – حي دخنه
 TRIGGER;VALUE=DATE-TIME:20261210T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-764a60ac-cd4c-48d6-9151-85803b77fdf2@alwahhabi.com
+DTSTAMP:20261202T100200Z
+LAST-MODIFIED:20261202T100200Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T174000
+SUMMARY:أرض سكنية 460 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 460 م
+ ²\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-16 17:40 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ديار نجد\nسعر الافتتاح: 50\,500 ر.س\
+ nصفحة المزاد: https://auctions.infath.gov.sa/auctions/764a60ac-c
+ d4c-48d6-9151-85803b77fdf2\nمرصد المزادات: https://alwahhabi.c
+ om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/764a60ac-cd4c-48d6-9151-85803b7
+ 7fdf2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 460 م²
+TRIGGER;VALUE=DATE-TIME:20261216T134000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

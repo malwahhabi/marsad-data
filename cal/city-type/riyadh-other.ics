@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48247@alwahhabi.com
-DTSTAMP:20261202T075900Z
-LAST-MODIFIED:20261202T075900Z
+DTSTAMP:20261202T100200Z
+LAST-MODIFIED:20261202T100200Z
 DTSTART;TZID=Asia/Riyadh:20261129T110000
 DTEND;TZID=Asia/Riyadh:20261210T194500
 SUMMARY:أخرى 12\,489 م² – الرياض
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48327@alwahhabi.com
-DTSTAMP:20261202T075900Z
-LAST-MODIFIED:20261202T075900Z
+DTSTAMP:20261202T100200Z
+LAST-MODIFIED:20261202T100200Z
 DTSTART;TZID=Asia/Riyadh:20261201T170000
 DTEND;TZID=Asia/Riyadh:20261202T235900
 SUMMARY:أخرى 10\,000 م² – الرياض
@@ -72,6 +72,33 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 10\
  ,000 م² – الرياض
 TRIGGER;VALUE=DATE-TIME:20261202T195900Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b322c33e-456e-498b-b634-f4c9be173a0f@alwahhabi.com
+DTSTAMP:20261202T100200Z
+LAST-MODIFIED:20261202T100200Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T173000
+SUMMARY:أخرى – المنتزه الغربى، الرياض
+LOCATION:الرياض، المنتزه الغربى
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ا
+ لمنتزه الغربى\nالمنطقة: الرياض\nالافتتاح:
+  2026-12-12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 17
+ :30 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: ف
+ رص القصيم\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/b322c33e-456e-498b-b634-f4c9be173a0f\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b322c33e-456e-498b-b634-f4c9be1
+ 73a0f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  المنتزه الغربى، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T133000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
