@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-ddb45615-a7f2-4bbe-b56f-db136be18c9d@alwahhabi.com
-DTSTAMP:20261202T055600Z
-LAST-MODIFIED:20261202T055600Z
+DTSTAMP:20261202T075900Z
+LAST-MODIFIED:20261202T075900Z
 DTSTART;TZID=Asia/Riyadh:20261210T130000
 DTEND;TZID=Asia/Riyadh:20261213T160000
 SUMMARY:أرض زراعية ومزارع 249\,173 م² – الشرقية،
@@ -48,6 +48,35 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
  اعية ومزارع 249\,173 م² – الشرقية، جدة
 TRIGGER;VALUE=DATE-TIME:20261213T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8a7c541f-8d1a-4ae9-b964-f2e735fecd52@alwahhabi.com
+DTSTAMP:20261202T075900Z
+LAST-MODIFIED:20261202T075900Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T164500
+SUMMARY:أرض زراعية ومزارع 235\,800 م² – حي ذهبان
+ ، جدة
+LOCATION:جدة، حي ذهبان
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 235\,
+ 800 م²\nالموقع: جدة، حي ذهبان\nالمنطقة: مكة 
+ المكرمة\nالافتتاح: 2026-12-13 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-15 16:45 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالمزاد: نسمات جدة\nسعر الافتتاح
+ : 46\,500\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.s
+ a/auctions/8a7c541f-8d1a-4ae9-b964-f2e735fecd52\nمرصد المزادات
+ : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
+  تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8a7c541f-8d1a-4ae9-b964-f2e735f
+ ecd52
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 235\,800 م² – حي ذهبان، جدة
+TRIGGER;VALUE=DATE-TIME:20261215T124500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
