@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض زراعية ومزارع في تربة - 
+ محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في تربة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-d8ab1488-5759-482c-97ec-179e92e0ef98@alwahhabi.com
+DTSTAMP:20261203T040200Z
+LAST-MODIFIED:20261203T040200Z
+DTSTART;TZID=Asia/Riyadh:20261215T130000
+DTEND;TZID=Asia/Riyadh:20261217T161000
+SUMMARY:أرض زراعية ومزارع 30\,900 م² – حي الغراب
+ ة، تربة
+LOCATION:تربة، حي الغرابة
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 30\,900 م²\n
+ الموقع: تربة، حي الغرابة\nالافتتاح: 2026-12-15
+  13:00 (توقيت الرياض)\nالإغلاق: 2026-12-17 16:10 (توق
+ يت الرياض)\nالمنصة: إنفاذ\nالمزاد: نسيم ال
+ طائف\nسعر الافتتاح: 180\,500 ر.س\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/d8ab1488-5759-482c-97ec-179e92e0ef
+ 98\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d8ab1488-5759-482c-97ec-179e92e
+ 0ef98
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 30\,900 م² – حي الغرابة، تربة
+TRIGGER;VALUE=DATE-TIME:20261217T121000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

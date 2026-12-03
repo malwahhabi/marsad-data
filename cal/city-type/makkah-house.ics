@@ -1,0 +1,79 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات بيت في مكة المكرمة - محمد ال
+ وهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات بيت الجارية والقادمة في مك
+ ة المكرمة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-676d8424-76a2-48f4-b285-8f0e107f93d9@alwahhabi.com
+DTSTAMP:20261203T040200Z
+LAST-MODIFIED:20261203T040200Z
+DTSTART;TZID=Asia/Riyadh:20261205T130000
+DTEND;TZID=Asia/Riyadh:20261209T172000
+SUMMARY:بيت 691 م² – حي السيل الكبير، مكة المك
+ رمة
+LOCATION:مكة المكرمة، حي السيل الكبير
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 691 م²\
+ nالموقع: مكة المكرمة، حي السيل الكبير\nال
+ افتتاح: 2026-12-05 13:00 (توقيت الرياض)\nالإغلاق: 
+ 2026-12-09 17:20 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ مزاد: وجهات مكة\nسعر الافتتاح: 174\,500 ر.س\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/676d8424-76a2-4
+ 8f4-b285-8f0e107f93d9\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/676d8424-76a2-48f4-b285-8f0e107
+ f93d9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 691 
+ م² – حي السيل الكبير، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261209T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b1a2c986-0802-45b4-b4bf-f1352a8fd9e5@alwahhabi.com
+DTSTAMP:20261203T040200Z
+LAST-MODIFIED:20261203T040200Z
+DTSTART;TZID=Asia/Riyadh:20261205T130000
+DTEND;TZID=Asia/Riyadh:20261209T170500
+SUMMARY:بيت 163 م² – حي المعابدة، مكة المكرمة
+LOCATION:مكة المكرمة، حي المعابدة
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 163 م²\
+ nالموقع: مكة المكرمة، حي المعابدة\nالافتت
+ اح: 2026-12-05 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 09 17:05 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
+ : وجهات مكة\nسعر الافتتاح: 283\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/b1a2c986-0802-45b4-b4b
+ f-f1352a8fd9e5\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b1a2c986-0802-45b4-b4bf-f1352a8
+ fd9e5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 163 
+ م² – حي المعابدة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261209T130500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR
