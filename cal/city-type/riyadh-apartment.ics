@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في الرياض - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات شقة الجارية والقادمة في ال
- رياض.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,48 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:saudiauctions-47168@alwahhabi.com
-DTSTAMP:20261203T161000Z
-LAST-MODIFIED:20261203T161000Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T194500
-SUMMARY:شقة 127 م² – حي العارض، الرياض
-LOCATION:الرياض، حي العارض
-DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 127 م
- ²\nالموقع: الرياض، حي العارض\nالمنطقة: الر
- ياض\nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-03 19:45 (توقيت الرياض)\nالمنصة: ال
- سعودية للمزادات\nالشركة: شركة بوابة أوان 
- للعقارات\nالمزاد: فرص المملكة العقارية\nس
- عر الافتتاح: 1\,450\,000 ر.س\nصفحة المزاد: https://a
- uctions.com.sa/auction_live/33482\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
-URL:https://auctions.com.sa/auction_live/33482
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:saudiauctions-47170@alwahhabi.com
-DTSTAMP:20261203T161000Z
-LAST-MODIFIED:20261203T161000Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T194500
-SUMMARY:شقة 167 م² – حي حطين، الرياض
-LOCATION:الرياض، حي حطين
-DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 167 م
- ²\nالموقع: الرياض، حي حطين\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-03 19:45 (توقيت الرياض)\nالمنصة: السع
- ودية للمزادات\nالشركة: شركة بوابة أوان لل
- عقارات\nالمزاد: فرص المملكة العقارية\nسعر
-  الافتتاح: 1\,800\,000 ر.س\nصفحة المزاد: https://aucti
- ons.com.sa/auction_live/33482\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.com.sa/auction_live/33482
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

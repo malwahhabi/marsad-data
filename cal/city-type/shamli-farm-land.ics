@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في الشمل
  ي - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في الشملي.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,28 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-0cbf701f-dc61-4dac-b6ba-b405bfe9e14f@alwahhabi.com
-DTSTAMP:20261203T161000Z
-LAST-MODIFIED:20261203T161000Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T192000
-SUMMARY:أرض زراعية ومزارع 88\,000 م² – الشملي
-LOCATION:الشملي
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 88\,000 م²\n
- الموقع: الشملي\nالمنطقة: حائل\nالافتتاح: 20
- 26-12-01 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 19:20
-  (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
- ة المحافظ الذهبية العقارية شركة شخص واحد
- \nالمزاد: كرم حائل\nسعر الافتتاح: 225\,000 ر.س\n
- عدد المزايدات: 1\nعدد المزايدين: 1\nأعلى مز
- ايدة: 225\,000 ر.س\nصفحة المزاد: https://auctions.infath.g
- ov.sa/auctions/0cbf701f-dc61-4dac-b6ba-b405bfe9e14f\nمرصد المزاد
- ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
- ية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/0cbf701f-dc61-4dac-b6ba-b405bfe
- 9e14f
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات صبياء - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في صبياء.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,28 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-b53cf83a-f716-4ddf-84d3-e4a208220e77@alwahhabi.com
-DTSTAMP:20261203T161000Z
-LAST-MODIFIED:20261203T161000Z
-DTSTART;TZID=Asia/Riyadh:20261129T100000
-DTEND;TZID=Asia/Riyadh:20261203T192000
-SUMMARY:أرض زراعية ومزارع 160\,472 م² – التربه، 
- صبياء
-LOCATION:صبياء، التربه
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 160\,472 م²\
- nالموقع: صبياء، التربه\nالمنطقة: جيزان\nال
- افتتاح: 2026-11-29 10:00 (توقيت الرياض)\nالإغلاق: 
- 2026-12-03 19:20 (توقيت الرياض)\nالمنصة: إنفاذ\nال
- شركة: شركة روى التنمية العقارية\nالمزاد: 
- ربى جازان\nسعر الافتتاح: 1\,850\,000 ر.س\nصفحة ا
- لمزاد: https://auctions.infath.gov.sa/auctions/b53cf83a-f716-4ddf-84d
- 3-e4a208220e77\nمرصد المزادات: https://alwahhabi.com/mazadat-l
- ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
- اد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/b53cf83a-f716-4ddf-84d3-e4a2082
- 20e77
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
