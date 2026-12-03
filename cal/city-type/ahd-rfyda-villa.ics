@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فيلا في احد رفيدة - محمد الو
+ هابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ حد رفيدة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-92801c6e-9f09-416c-a3d3-fd0ec407d049@alwahhabi.com
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T170000
+SUMMARY:فيلا 900 م² – احد رفيدة
+LOCATION:احد رفيدة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 900 
+ م²\nالموقع: احد رفيدة\nالمنطقة: عسير\nالاف
+ تتاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-22 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: شركة تارا للتطوير والاستثمار العقاري
+  شخص واحد قابضة\nالمزاد: ثروات الجنوب\nسعر
+  الافتتاح: 1\,150\,000 ر.س\nصفحة المزاد: https://aucti
+ ons.infath.gov.sa/auctions/92801c6e-9f09-416c-a3d3-fd0ec407d049\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/92801c6e-9f09-416c-a3d3-fd0ec40
+ 7d049
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 900
+  م² – احد رفيدة
+TRIGGER;VALUE=DATE-TIME:20261222T130000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-00e9f353-2c3d-45ba-a8ae-453ac99d1c6f@alwahhabi.com
-DTSTAMP:20261203T181300Z
-LAST-MODIFIED:20261203T181300Z
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261214T180000
 SUMMARY:فيلا 1\,010 م² – حي المعشور، محايل
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-109522eb-e485-4fc2-8b69-e6c659fa6b7e@alwahhabi.com
-DTSTAMP:20261203T181300Z
-LAST-MODIFIED:20261203T181300Z
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261214T170000
 SUMMARY:فيلا 1\,788 م² – حي سبجة، محايل
@@ -75,6 +75,65 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
  788 م² – حي سبجة، محايل
 TRIGGER;VALUE=DATE-TIME:20261214T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-18d483ab-170e-4eab-a2fd-4f2d8cd3b1ad@alwahhabi.com
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T161000
+SUMMARY:فيلا 400 م² – الياسمين، محايل
+LOCATION:محايل، الياسمين
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: محايل، الياسمين\nالمنطقة: عسي
+ ر\nالافتتاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-22 16:10 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة تارا للتطوير والاستثمار ا
+ لعقاري شخص واحد قابضة\nالمزاد: ثروات الجن
+ وب\nسعر الافتتاح: 153\,500 ر.س\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/18d483ab-170e-4eab-a2fd-4f2d8cd3b1ad\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/18d483ab-170e-4eab-a2fd-4f2d8cd
+ 3b1ad
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
+  م² – الياسمين، محايل
+TRIGGER;VALUE=DATE-TIME:20261222T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9b4175e1-cfdc-4725-80d1-ae2d7853653b@alwahhabi.com
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T164000
+SUMMARY:فيلا 765 م² – محايل
+LOCATION:محايل
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 765 
+ م²\nالموقع: محايل\nالمنطقة: عسير\nالافتتاح
+ : 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-22 1
+ 6:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
+ ركة تارا للتطوير والاستثمار العقاري شخص 
+ واحد قابضة\nالمزاد: ثروات الجنوب\nسعر الا
+ فتتاح: 291\,000 ر.س\nصفحة المزاد: https://auctions.infath
+ .gov.sa/auctions/9b4175e1-cfdc-4725-80d1-ae2d7853653b\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9b4175e1-cfdc-4725-80d1-ae2d785
+ 3653b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 765
+  م² – محايل
+TRIGGER;VALUE=DATE-TIME:20261222T124000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

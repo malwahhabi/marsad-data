@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-00197579-61fa-439b-a68e-0437dbdd4940@alwahhabi.com
-DTSTAMP:20261203T181300Z
-LAST-MODIFIED:20261203T181300Z
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T183000
 SUMMARY:شقة 105 م² – مريخ، جدة
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3597c3c8-7434-4dcd-9125-4e9e102d068c@alwahhabi.com
-DTSTAMP:20261203T181300Z
-LAST-MODIFIED:20261203T181300Z
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T180000
 SUMMARY:شقة 219 م² – أم السلم، جدة
@@ -78,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-5a4e50b7-c6f8-476f-ac79-11507be62e83@alwahhabi.com
-DTSTAMP:20261203T181300Z
-LAST-MODIFIED:20261203T181300Z
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T181000
 SUMMARY:شقة 138 م² – مريخ، جدة
@@ -107,8 +107,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7d0b4144-94d3-44c5-9192-304cf0eafcdd@alwahhabi.com
-DTSTAMP:20261203T181300Z
-LAST-MODIFIED:20261203T181300Z
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T182000
 SUMMARY:شقة 136 م² – مريخ، جدة
@@ -136,8 +136,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e476037c-1623-41a5-8387-ca7fbea76152@alwahhabi.com
-DTSTAMP:20261203T181300Z
-LAST-MODIFIED:20261203T181300Z
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T175000
 SUMMARY:شقة 129 م² – الواحة، جدة
@@ -161,6 +161,266 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 129 
  م² – الواحة، جدة
 TRIGGER;VALUE=DATE-TIME:20261208T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-05da14e7-d042-4c0c-a39c-abf2b34b372a@alwahhabi.com
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T163500
+SUMMARY:شقة 223 م² – حي التيسير )، جدة
+LOCATION:جدة، حي التيسير )
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 223 م
+ ²\nالموقع: جدة، حي التيسير )\nالمنطقة: مكة 
+ المكرمة\nالافتتاح: 2026-12-13 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-15 16:35 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مؤسسة ثبات القمة للخدم
+ ات العقارية\nالمزاد: مهاد جدة\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/05da14e7-d042-4c0c-a39c-abf2b3
+ 4b372a\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/05da14e7-d042-4c0c-a39c-abf2b34
+ b372a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 223 
+ م² – حي التيسير )، جدة
+TRIGGER;VALUE=DATE-TIME:20261215T123500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1a38ea0b-8400-40af-a1fc-9bff0ac27052@alwahhabi.com
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T164000
+SUMMARY:شقة 143 م² – حي الريان، جدة
+LOCATION:جدة، حي الريان
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 143 م
+ ²\nالموقع: جدة، حي الريان\nالمنطقة: مكة ال
+ مكرمة\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-15 16:40 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: مؤسسة ثبات القمة للخدمات ا
+ لعقارية\nالمزاد: مهاد جدة\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/1a38ea0b-8400-40af-a1fc-9bff0ac27052\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/1a38ea0b-8400-40af-a1fc-9bff0ac
+ 27052
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 143 
+ م² – حي الريان، جدة
+TRIGGER;VALUE=DATE-TIME:20261215T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3c57aeec-df47-4199-be3c-4d03acad205c@alwahhabi.com
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T172500
+SUMMARY:شقة 155 م² – مريخ، جدة
+LOCATION:جدة، مريخ
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 155 م
+ ²\nالموقع: جدة، مريخ\nالمنطقة: مكة المكرمة
+ \nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-15 17:25 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: مؤسسة ثبات القمة للخدمات العقار
+ ية\nالمزاد: مهاد جدة\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/3c57aeec-df47-4199-be3c-4d03acad205c\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3c57aeec-df47-4199-be3c-4d03aca
+ d205c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 155 
+ م² – مريخ، جدة
+TRIGGER;VALUE=DATE-TIME:20261215T132500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-50c5dfc7-f979-4fab-8205-3312ff1ac179@alwahhabi.com
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T165000
+SUMMARY:شقة 113 م² – حي الصفا، جدة
+LOCATION:جدة، حي الصفا
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 113 م
+ ²\nالموقع: جدة، حي الصفا\nالمنطقة: مكة الم
+ كرمة\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-15 16:50 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مؤسسة ثبات القمة للخدمات ال
+ عقارية\nالمزاد: مهاد جدة\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/50c5dfc7-f979-4fab-8205-3312ff1ac179\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/50c5dfc7-f979-4fab-8205-3312ff1
+ ac179
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 113 
+ م² – حي الصفا، جدة
+TRIGGER;VALUE=DATE-TIME:20261215T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-68de53e1-ad9a-4d34-9ea5-0d8f7d92b153@alwahhabi.com
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T165500
+SUMMARY:شقة 128 م² – حي الصفا، جدة
+LOCATION:جدة، حي الصفا
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 128 م
+ ²\nالموقع: جدة، حي الصفا\nالمنطقة: مكة الم
+ كرمة\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-15 16:55 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مؤسسة ثبات القمة للخدمات ال
+ عقارية\nالمزاد: مهاد جدة\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/68de53e1-ad9a-4d34-9ea5-0d8f7d92b153\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/68de53e1-ad9a-4d34-9ea5-0d8f7d9
+ 2b153
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 128 
+ م² – حي الصفا، جدة
+TRIGGER;VALUE=DATE-TIME:20261215T125500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6eacf5ac-4772-4c44-b670-017bb26417e2@alwahhabi.com
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T171500
+SUMMARY:شقة 92 م² – حي التيسير )، جدة
+LOCATION:جدة، حي التيسير )
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 92 م²
+ \nالموقع: جدة، حي التيسير )\nالمنطقة: مكة ا
+ لمكرمة\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-15 17:15 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: مؤسسة ثبات القمة للخدمات 
+ العقارية\nالمزاد: مهاد جدة\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/6eacf5ac-4772-4c44-b670-017bb26417e2
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6eacf5ac-4772-4c44-b670-017bb26
+ 417e2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 92 م
+ ² – حي التيسير )، جدة
+TRIGGER;VALUE=DATE-TIME:20261215T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9c6357e6-b7e4-4afe-96d1-ac9a610bf322@alwahhabi.com
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T161000
+SUMMARY:شقة 215 م² – حي الريان، جدة
+LOCATION:جدة، حي الريان
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 215 م
+ ²\nالموقع: جدة، حي الريان\nالمنطقة: مكة ال
+ مكرمة\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-15 16:10 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: مؤسسة ثبات القمة للخدمات ا
+ لعقارية\nالمزاد: مهاد جدة\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/9c6357e6-b7e4-4afe-96d1-ac9a610bf322\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/9c6357e6-b7e4-4afe-96d1-ac9a610
+ bf322
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 215 
+ م² – حي الريان، جدة
+TRIGGER;VALUE=DATE-TIME:20261215T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9fdd8915-af04-4fb1-a97a-86933a89d927@alwahhabi.com
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T170000
+SUMMARY:شقة 236 م² – حي الصفا، جدة
+LOCATION:جدة، حي الصفا
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 236 م
+ ²\nالموقع: جدة، حي الصفا\nالمنطقة: مكة الم
+ كرمة\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-15 17:00 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مؤسسة ثبات القمة للخدمات ال
+ عقارية\nالمزاد: مهاد جدة\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/9fdd8915-af04-4fb1-a97a-86933a89d927\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/9fdd8915-af04-4fb1-a97a-86933a8
+ 9d927
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 236 
+ م² – حي الصفا، جدة
+TRIGGER;VALUE=DATE-TIME:20261215T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-af12c507-0914-4f89-9c6d-09f03bb8080c@alwahhabi.com
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T164500
+SUMMARY:شقة 113 م² – حي الصفا، جدة
+LOCATION:جدة، حي الصفا
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 113 م
+ ²\nالموقع: جدة، حي الصفا\nالمنطقة: مكة الم
+ كرمة\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-15 16:45 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مؤسسة ثبات القمة للخدمات ال
+ عقارية\nالمزاد: مهاد جدة\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/af12c507-0914-4f89-9c6d-09f03bb8080c\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/af12c507-0914-4f89-9c6d-09f03bb
+ 8080c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 113 
+ م² – حي الصفا، جدة
+TRIGGER;VALUE=DATE-TIME:20261215T124500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

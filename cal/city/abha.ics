@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-54765ffe-5089-47f4-8d1c-707d2b205483@alwahhabi.com
-DTSTAMP:20261203T181300Z
-LAST-MODIFIED:20261203T181300Z
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261214T174000
 SUMMARY:فيلا 373 م² – حي سر لعصان، أبها
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f07d98f4-02cf-4a59-a2e9-26e2d2d142fe@alwahhabi.com
-DTSTAMP:20261203T181300Z
-LAST-MODIFIED:20261203T181300Z
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261214T163000
 SUMMARY:عمارة 524 م² – حي سر ثبته، أبها
@@ -78,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ff78fb6f-2174-4d1a-8147-f7af332a0672@alwahhabi.com
-DTSTAMP:20261203T181300Z
-LAST-MODIFIED:20261203T181300Z
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261214T171000
 SUMMARY:فيلا 578 م² – حي الضباب، أبها
@@ -103,6 +103,64 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 578
   م² – حي الضباب، أبها
 TRIGGER;VALUE=DATE-TIME:20261214T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1dc82746-9a25-4be4-b9ea-87d3231f0e7f@alwahhabi.com
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T173000
+SUMMARY:أرض سكنية 721 م² – أبها
+LOCATION:أبها
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 721 م
+ ²\nالموقع: أبها\nالمنطقة: عسير\nالافتتاح: 20
+ 26-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-22 17:30
+  (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
+ ة تارا للتطوير والاستثمار العقاري شخص وا
+ حد قابضة\nالمزاد: ثروات الجنوب\nسعر الافت
+ تاح: 555\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/1dc82746-9a25-4be4-b9ea-87d3231f0e7f\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1dc82746-9a25-4be4-b9ea-87d3231
+ f0e7f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 721 م² – أبها
+TRIGGER;VALUE=DATE-TIME:20261222T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6b15ec79-844c-49e7-920c-1867ee4ab554@alwahhabi.com
+DTSTAMP:20261203T202000Z
+LAST-MODIFIED:20261203T202000Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T171000
+SUMMARY:شقة 267 م² – أبها
+LOCATION:أبها
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 267 م
+ ²\nالموقع: أبها\nالمنطقة: عسير\nالافتتاح: 20
+ 26-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-22 17:10
+  (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
+ ة تارا للتطوير والاستثمار العقاري شخص وا
+ حد قابضة\nالمزاد: ثروات الجنوب\nسعر الافت
+ تاح: 438\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/6b15ec79-844c-49e7-920c-1867ee4ab554\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6b15ec79-844c-49e7-920c-1867ee4
+ ab554
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 267 
+ م² – أبها
+TRIGGER;VALUE=DATE-TIME:20261222T131000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
