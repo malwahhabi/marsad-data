@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات رماح - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في رماح.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,33 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-60f7d531-730b-4c7d-8101-8a4a5a91e37c@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
-DTSTART;TZID=Asia/Riyadh:20261201T104500
-DTEND;TZID=Asia/Riyadh:20261203T151500
-SUMMARY:أرض سكنية 690 م² – حي السلام، رماح
-LOCATION:رماح، حي السلام
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 690 م
- ²\nالموقع: رماح، حي السلام\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-01 10:45 (توقيت الرياض)\nالإغ
- لاق: 2026-12-03 15:15 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: شركة تساند العقارية شركة شخص و
- احد\nالمزاد: رؤى الرياض\nسعر الافتتاح: 134\,0
- 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/6
- 0f7d531-730b-4c7d-8101-8a4a5a91e37c\nمرصد المزادات: https://al
- wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/60f7d531-730b-4c7d-8101-8a4a5a9
- 1e37c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 690 م² – حي السلام، رماح
-TRIGGER;VALUE=DATE-TIME:20261203T111500Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

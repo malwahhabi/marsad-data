@@ -20,70 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-42501fcc-7299-4634-9802-4e9fbd75c449@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
-DTSTART;TZID=Asia/Riyadh:20261201T110000
-DTEND;TZID=Asia/Riyadh:20261203T163000
-SUMMARY:فيلا 660 م² – الامير عبدالاله بن عبدال
- عزيز، القريات
-LOCATION:القريات، الامير عبدالاله بن عبدالعز
- يز
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 660 
- م²\nالموقع: القريات، الامير عبدالاله بن ع
- بدالعزيز\nالمنطقة: الجوف\nالافتتاح: 2026-12-01
-  11:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 16:30 (توق
- يت الرياض)\nالمنصة: إنفاذ\nالشركة: VioNest Establ
- ishment\nالمزاد: مزاد فرص الجوف\nسعر الافتتاح
- : 443\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/au
- ctions/42501fcc-7299-4634-9802-4e9fbd75c449\nمرصد المزادات: ht
- tps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/42501fcc-7299-4634-9802-4e9fbd7
- 5c449
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 660
-  م² – الامير عبدالاله بن عبدالعزيز، القر
- يات
-TRIGGER;VALUE=DATE-TIME:20261203T123000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-92c47d93-691e-4e28-b286-aae56ba12487@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
-DTSTART;TZID=Asia/Riyadh:20261201T110000
-DTEND;TZID=Asia/Riyadh:20261203T170000
-SUMMARY:فيلا 320 م² – حصيدة، القريات
-LOCATION:القريات، حصيدة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 320 
- م²\nالموقع: القريات، حصيدة\nالمنطقة: الجو
- ف\nالافتتاح: 2026-12-01 11:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-03 17:00 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: VioNest Establishment\nالمزاد: مزاد فرص ا
- لجوف\nسعر الافتتاح: 147\,500 ر.س\nصفحة المزاد: 
- https://auctions.infath.gov.sa/auctions/92c47d93-691e-4e28-b286-aae56ba124
- 87\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/92c47d93-691e-4e28-b286-aae56ba
- 12487
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 320
-  م² – حصيدة، القريات
-TRIGGER;VALUE=DATE-TIME:20261203T130000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-3ca4e12c-fcd2-4cb9-9f4b-b72235db99ec@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T162000
 SUMMARY:فيلا 500 م² – حي الواحه، القريات
@@ -112,8 +51,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7d76664e-baf2-43eb-8adb-d502e6bf097f@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T160000
 SUMMARY:فيلا 370 م² – السكنية القديمة الشرقية
@@ -143,8 +82,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-bee257d2-c28a-4ef4-9fbb-28e812f36fce@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T165000
 SUMMARY:فيلا 660 م² – الامير عبدالاله بن عبدال
@@ -176,8 +115,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-bf5dcaba-4bb0-4842-ac0d-b63e30a8bad1@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T170000
 SUMMARY:فيلا 617 م² – حي العيساوية بالجوف، الق

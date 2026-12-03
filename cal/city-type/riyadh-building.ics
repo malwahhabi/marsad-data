@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-08abddfd-fe28-4d7f-86a6-bb84be0e649c@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261126T100000
 DTEND;TZID=Asia/Riyadh:20261203T182000
 SUMMARY:عمارة 2\,112 م² – قرطبة، الرياض
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-13fd2006-4187-49ef-b758-5cf697326ad6@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261126T100000
 DTEND;TZID=Asia/Riyadh:20261203T172000
 SUMMARY:عمارة 600 م² – الروابي، الرياض
@@ -62,110 +62,20 @@ DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
  رياض)\nالإغلاق: 2026-12-03 17:20 (توقيت الرياض)\nا
  لمنصة: إنفاذ\nالشركة: شركة عيان العقارية 
  شخص واحد قابضة\nالمزاد: مستقبل الرياض\nسع
- ر الافتتاح: 3\,700\,000 ر.س\nصفحة المزاد: https://auc
- tions.infath.gov.sa/auctions/13fd2006-4187-49ef-b758-5cf697326ad6\nمرص
- د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
- ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
+ ر الافتتاح: 3\,700\,000 ر.س\nعدد المزايدين: 1\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/13fd2006-4187-4
+ 9ef-b758-5cf697326ad6\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/13fd2006-4187-49ef-b758-5cf6973
  26ad6
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
- 00 م² – الروابي، الرياض
-TRIGGER;VALUE=DATE-TIME:20261203T132000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:wasalt-5967919@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T163000
-SUMMARY:عمارة 3\,328 م² – حي المرسلات، الرياض
-LOCATION:الرياض، حي المرسلات
-DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
- ساحة: 3\,328 م²\nالموقع: الرياض، حي المرسلات\
- nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-03 16:30 (توقيت الرياض)\nالمنصة: وصلت\n
- الشركة: دار القياس للمزادات\nالمزاد: مزاد
-  نوادر الرياض\nسعر الافتتاح: 18\,500\,000 ر.س\nص
- فحة المزاد: https://auction.wasalt.sa/auction-group/1158\nمرص
- د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
- ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
-URL:https://auction.wasalt.sa/auction-group/1158
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
- \,328 م² – حي المرسلات، الرياض
-TRIGGER;VALUE=DATE-TIME:20261203T123000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-00b7b700-62d6-47de-9300-5ec680ed58f5@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
-DTSTART;TZID=Asia/Riyadh:20261201T104500
-DTEND;TZID=Asia/Riyadh:20261203T144500
-SUMMARY:عمارة 1\,015 م² – حي السعادة، الرياض
-LOCATION:الرياض، حي السعادة
-DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
- ساحة: 1\,015 م²\nالموقع: الرياض، حي السعادة\n
- المنطقة: الرياض\nالافتتاح: 2026-12-01 10:45 (توقي
- ت الرياض)\nالإغلاق: 2026-12-03 14:45 (توقيت الريا
- ض)\nالمنصة: إنفاذ\nالشركة: شركة تساند العق
- ارية شركة شخص واحد\nالمزاد: رؤى الرياض\nسع
- ر الافتتاح: 3\,350\,000 ر.س\nعدد المزايدات: 2\nعد
- د المزايدين: 3\nأعلى مزايدة: 3\,360\,000 ر.س\nصفح
- ة المزاد: https://auctions.infath.gov.sa/auctions/00b7b700-62d6-47d
- e-9300-5ec680ed58f5\nمرصد المزادات: https://alwahhabi.com/maza
- dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
- مزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/00b7b700-62d6-47de-9300-5ec680e
- d58f5
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
- \,015 م² – حي السعادة، الرياض
-TRIGGER;VALUE=DATE-TIME:20261203T104500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-53f2436b-c501-43bc-885e-7dfaddbfb8af@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
-DTSTART;TZID=Asia/Riyadh:20261201T104500
-DTEND;TZID=Asia/Riyadh:20261203T140000
-SUMMARY:عمارة 1\,225 م² – حي النسيم الغربي، الر
- ياض
-LOCATION:الرياض، حي النسيم الغربي
-DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
- ساحة: 1\,225 م²\nالموقع: الرياض، حي النسيم ال
- غربي\nالمنطقة: الرياض\nالافتتاح: 2026-12-01 10:45
-  (توقيت الرياض)\nالإغلاق: 2026-12-03 14:00 (توقيت 
- الرياض)\nالمنصة: إنفاذ\nالشركة: شركة تساند
-  العقارية شركة شخص واحد\nالمزاد: رؤى الري
- اض\nسعر الافتتاح: 3\,850\,000 ر.س\nصفحة المزاد: h
- ttps://auctions.infath.gov.sa/auctions/53f2436b-c501-43bc-885e-7dfaddbfb8a
- f\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/53f2436b-c501-43bc-885e-7dfaddb
- fb8af
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-59c6bf8e-4bc3-47f7-b20c-cdfa30b1a0b2@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261203T080000
 DTEND;TZID=Asia/Riyadh:20261207T200000
 SUMMARY:عمارة 1\,650 م² – حي بدر، الرياض
@@ -195,8 +105,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-1d974b06-5b56-4e9c-bc8c-58ed0769b878@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261203T130000
 DTEND;TZID=Asia/Riyadh:20261207T160000
 SUMMARY:عمارة 314 م² – الجرادية، الرياض
@@ -224,8 +134,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-cfc7967e-6ddb-4ffd-854e-449758d46e7e@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261203T130000
 DTEND;TZID=Asia/Riyadh:20261207T161000
 SUMMARY:عمارة 460 م² – ثليم، الرياض
@@ -254,8 +164,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48013@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T163000
 SUMMARY:عمارة 2\,284 م² – حي بدر، الرياض
@@ -282,8 +192,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66619@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261212T120000
 DTEND;TZID=Asia/Riyadh:20261214T160000
 SUMMARY:عمارة 1\,000 م² – حي الوادي، الرياض
@@ -310,8 +220,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66620@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261212T120000
 DTEND;TZID=Asia/Riyadh:20261214T161500
 SUMMARY:عمارة 910 م² – حي الفلاح، الرياض
@@ -338,8 +248,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66621@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261212T120000
 DTEND;TZID=Asia/Riyadh:20261214T163000
 SUMMARY:عمارة 900 م² – حي اليرموك، الرياض
@@ -366,8 +276,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66623@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261212T120000
 DTEND;TZID=Asia/Riyadh:20261214T170000
 SUMMARY:عمارة 1\,050 م² – حي اليرموك، الرياض
@@ -394,8 +304,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66624@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261212T120000
 DTEND;TZID=Asia/Riyadh:20261214T171500
 SUMMARY:عمارة 1\,050 م² – حي اليرموك، الرياض
@@ -422,8 +332,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66625@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261212T120000
 DTEND;TZID=Asia/Riyadh:20261214T173000
 SUMMARY:عمارة 1\,900 م² – حي الوادي، الرياض
@@ -449,9 +359,37 @@ TRIGGER;VALUE=DATE-TIME:20261214T133000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-6a8931a8-70fb-4360-92da-24a53b31c88f@alwahhabi.com
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
+DTSTART;TZID=Asia/Riyadh:20261214T120000
+DTEND;TZID=Asia/Riyadh:20261216T174000
+SUMMARY:عمارة – بدر، الرياض
+LOCATION:الرياض، بدر
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ وقع: الرياض، بدر\nالافتتاح: 2026-12-14 12:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-16 17:40 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: اصول الرياض\nسع
+ ر الافتتاح: 4\,300\,000 ر.س\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/6a8931a8-70fb-4360-92da-24a53b31c88f\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/6a8931a8-70fb-4360-92da-24a53b3
+ 1c88f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – بدر، الرياض
+TRIGGER;VALUE=DATE-TIME:20261216T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mobasher-66667@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261220T120000
 DTEND;TZID=Asia/Riyadh:20261222T163000
 SUMMARY:عمارة 910 م² – حي الفلاح، الرياض
@@ -478,8 +416,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66668@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261220T120000
 DTEND;TZID=Asia/Riyadh:20261222T164500
 SUMMARY:عمارة 750 م² – حي اليرموك، الرياض
@@ -506,8 +444,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66669@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261220T120000
 DTEND;TZID=Asia/Riyadh:20261222T170000
 SUMMARY:عمارة 1\,200 م² – حي الندوة، الرياض
@@ -534,8 +472,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66670@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261220T120000
 DTEND;TZID=Asia/Riyadh:20261222T171500
 SUMMARY:عمارة 1\,240 م² – حي الندوة، الرياض

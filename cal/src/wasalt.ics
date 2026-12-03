@@ -19,64 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:wasalt-5967919@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T163000
-SUMMARY:عمارة 3\,328 م² – حي المرسلات، الرياض
-LOCATION:الرياض، حي المرسلات
-DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
- ساحة: 3\,328 م²\nالموقع: الرياض، حي المرسلات\
- nالافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-03 16:30 (توقيت الرياض)\nالمنصة: وصلت\n
- الشركة: دار القياس للمزادات\nالمزاد: مزاد
-  نوادر الرياض\nسعر الافتتاح: 18\,500\,000 ر.س\nص
- فحة المزاد: https://auction.wasalt.sa/auction-group/1158\nمرص
- د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
- ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
-URL:https://auction.wasalt.sa/auction-group/1158
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
- \,328 م² – حي المرسلات، الرياض
-TRIGGER;VALUE=DATE-TIME:20261203T123000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:wasalt-5967923@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T163000
-SUMMARY:محل ومعرض 14\,401 م² – حي المناخ، الرياض
-LOCATION:الرياض، حي المناخ
-DESCRIPTION:نوع العقار: محل ومعرض\nالمساحة: 14\,401
-  م²\nالموقع: الرياض، حي المناخ\nالافتتاح: 2
- 026-12-01 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 16:3
- 0 (توقيت الرياض)\nالمنصة: وصلت\nالشركة: دار 
- القياس للمزادات\nالمزاد: مزاد نوادر الري
- اض\nسعر الافتتاح: 14\,500\,000 ر.س\nصفحة المزاد: 
- https://auction.wasalt.sa/auction-group/1158\nمرصد المزادات: h
- ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
-URL:https://auction.wasalt.sa/auction-group/1158
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
- عرض 14\,401 م² – حي المناخ، الرياض
-TRIGGER;VALUE=DATE-TIME:20261203T123000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:wasalt-6028756@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261205T100000
 DTEND;TZID=Asia/Riyadh:20261208T163000
 SUMMARY:فيلا 734 م² – الجبيل
@@ -102,8 +47,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-5982815@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:محل ومعرض 2\,071 م² – حي المشاعل، الريا
@@ -130,8 +75,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-5983850@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:فيلا 830 م² – حي الملز، الرياض
@@ -157,8 +102,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-5984290@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:استراحة 3\,570 م² – حي الرمال، الرياض
@@ -184,8 +129,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-5942713@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261224T180000
 SUMMARY:محل ومعرض 12\,794 م² – حي ام السلم جنوب، 

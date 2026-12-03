@@ -19,38 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-6d126c25-0435-4c94-b505-fdfb96c7c1ba@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T163000
-SUMMARY:أرض سكنية 792 م² – بقعاء
-LOCATION:بقعاء
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 792 م
- ²\nالموقع: بقعاء\nالمنطقة: حائل\nالافتتاح: 
- 2026-12-01 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 16:
- 30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
- كة المحافظ الذهبية العقارية شركة شخص واح
- د\nالمزاد: كرم حائل\nسعر الافتتاح: 42\,000 ر.س\
- nصفحة المزاد: https://auctions.infath.gov.sa/auctions/6d126c25-0
- 435-4c94-b505-fdfb96c7c1ba\nمرصد المزادات: https://alwahhabi.c
- om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/6d126c25-0435-4c94-b505-fdfb96c
- 7c1ba
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 792 م² – بقعاء
-TRIGGER;VALUE=DATE-TIME:20261203T123000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-5fd28bd4-e3ef-4636-8a57-e5629439fdf1@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261210T100000
 DTEND;TZID=Asia/Riyadh:20261214T170000
 SUMMARY:أرض زراعية ومزارع 1\,219\,942 م² – طريق بق

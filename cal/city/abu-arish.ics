@@ -19,38 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-229c30d2-5f2d-401e-b947-424e298605c8@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
-DTSTART;TZID=Asia/Riyadh:20261129T100000
-DTEND;TZID=Asia/Riyadh:20261203T160000
-SUMMARY:فيلا 640 م² – حي القحمة، أبو عريش
-LOCATION:أبو عريش، حي القحمة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 640 
- م²\nالموقع: أبو عريش، حي القحمة\nالمنطقة: 
- جيزان\nالافتتاح: 2026-11-29 10:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-03 16:00 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: شركة روى التنمية العقارية\
- nالمزاد: ربى جازان\nسعر الافتتاح: 329\,000 ر.س\
- nصفحة المزاد: https://auctions.infath.gov.sa/auctions/229c30d2-5
- f2d-401e-b947-424e298605c8\nمرصد المزادات: https://alwahhabi.c
- om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/229c30d2-5f2d-401e-b947-424e298
- 605c8
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 640
-  م² – حي القحمة، أبو عريش
-TRIGGER;VALUE=DATE-TIME:20261203T120000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-738ecf4f-74d7-434f-9022-fdee7a5addb1@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261203T191000
 SUMMARY:فيلا 1\,410 م² – الربيع، أبو عريش
@@ -78,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e0d1fa42-ffb9-43d5-968b-8901c37b2d41@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261203T185000
 SUMMARY:فيلا 640 م² – أبو عريش
@@ -107,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f0ef4ce3-698a-41d2-88f7-c1e21cd98402@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261129T100000
 DTEND;TZID=Asia/Riyadh:20261203T184000
 SUMMARY:محل ومعرض 6\,443 م² – حي النزهة، أبو عري

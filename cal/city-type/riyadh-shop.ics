@@ -20,36 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:wasalt-5967923@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T163000
-SUMMARY:محل ومعرض 14\,401 م² – حي المناخ، الرياض
-LOCATION:الرياض، حي المناخ
-DESCRIPTION:نوع العقار: محل ومعرض\nالمساحة: 14\,401
-  م²\nالموقع: الرياض، حي المناخ\nالافتتاح: 2
- 026-12-01 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 16:3
- 0 (توقيت الرياض)\nالمنصة: وصلت\nالشركة: دار 
- القياس للمزادات\nالمزاد: مزاد نوادر الري
- اض\nسعر الافتتاح: 14\,500\,000 ر.س\nصفحة المزاد: 
- https://auction.wasalt.sa/auction-group/1158\nمرصد المزادات: h
- ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
-URL:https://auction.wasalt.sa/auction-group/1158
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
- عرض 14\,401 م² – حي المناخ، الرياض
-TRIGGER;VALUE=DATE-TIME:20261203T123000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-64558316-15f3-4664-b06b-c729e2edcc3a@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261203T130000
 DTEND;TZID=Asia/Riyadh:20261207T163000
 SUMMARY:محل ومعرض 945 م² – الفيصلية، الرياض
@@ -77,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-8021e7a3-7ddb-4130-ae95-5e7ac5814252@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261203T130000
 DTEND;TZID=Asia/Riyadh:20261207T162000
 SUMMARY:محل ومعرض 593 م² – الصناعية القديمة، ا
@@ -107,8 +80,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-5982815@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:محل ومعرض 2\,071 م² – حي المشاعل، الريا
@@ -135,8 +108,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48011@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T163000
 SUMMARY:محل ومعرض 600 م² – حي بدر، الرياض
@@ -162,8 +135,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48012@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T163000
 SUMMARY:محل ومعرض 600 م² – حي بدر، الرياض
@@ -189,8 +162,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66622@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261212T120000
 DTEND;TZID=Asia/Riyadh:20261214T164500
 SUMMARY:محل ومعرض 1\,174 م² – حي الصناعية، الري
@@ -214,6 +187,35 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
  عرض 1\,174 م² – حي الصناعية، الرياض
 TRIGGER;VALUE=DATE-TIME:20261214T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7d302252-160f-4678-936b-94f87dd433b4@alwahhabi.com
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
+DTSTART;TZID=Asia/Riyadh:20261214T120000
+DTEND;TZID=Asia/Riyadh:20261216T182000
+SUMMARY:محل ومعرض – الصناعية القديمة، الريا
+ ض
+LOCATION:الرياض، الصناعية القديمة
+DESCRIPTION:نوع العقار: محل ومعرض\nالموقع: الري
+ اض، الصناعية القديمة\nالافتتاح: 2026-12-14 12:00
+  (توقيت الرياض)\nالإغلاق: 2026-12-16 18:20 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: اصول الريا
+ ض\nسعر الافتتاح: 3\,750\,000 ر.س\nصفحة المزاد: htt
+ ps://auctions.infath.gov.sa/auctions/7d302252-160f-4678-936b-94f87dd433b4\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7d302252-160f-4678-936b-94f87dd
+ 433b4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض – الصناعية القديمة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261216T142000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

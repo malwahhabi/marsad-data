@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في دومة الجندل - م
  حمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في دومة الجندل.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,65 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-13b20343-a0c4-4ec4-83c7-5b08de52de10@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
-DTSTART;TZID=Asia/Riyadh:20261201T110000
-DTEND;TZID=Asia/Riyadh:20261203T162000
-SUMMARY:أرض سكنية 628 م² – حي أبو عجرم، دومة ال
- جندل
-LOCATION:دومة الجندل، حي أبو عجرم
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 628 م
- ²\nالموقع: دومة الجندل، حي أبو عجرم\nالمنط
- قة: الجوف\nالافتتاح: 2026-12-01 11:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-03 16:20 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: VioNest Establishment\nالمزاد: م
- زاد فرص الجوف\nسعر الافتتاح: 72\,000 ر.س\nعدد 
- المزايدين: 1\nصفحة المزاد: https://auctions.infath.gov.
- sa/auctions/13b20343-a0c4-4ec4-83c7-5b08de52de10\nمرصد المزادا
- ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
- ة. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/13b20343-a0c4-4ec4-83c7-5b08de5
- 2de10
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 628 م² – حي أبو عجرم، دومة الجندل
-TRIGGER;VALUE=DATE-TIME:20261203T122000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-4cbba43b-7d10-4464-b798-56c5c5054da2@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
-DTSTART;TZID=Asia/Riyadh:20261201T110000
-DTEND;TZID=Asia/Riyadh:20261203T161000
-SUMMARY:أرض سكنية 617 م² – حي أبو عجرم، دومة ال
- جندل
-LOCATION:دومة الجندل، حي أبو عجرم
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 617 م
- ²\nالموقع: دومة الجندل، حي أبو عجرم\nالمنط
- قة: الجوف\nالافتتاح: 2026-12-01 11:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-03 16:10 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: VioNest Establishment\nالمزاد: م
- زاد فرص الجوف\nسعر الافتتاح: 93\,500 ر.س\nعدد 
- المزايدات: 1\nعدد المزايدين: 1\nأعلى مزايدة
- : 93\,500 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auc
- tions/4cbba43b-7d10-4464-b798-56c5c5054da2\nمرصد المزادات: htt
- ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
- كد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/4cbba43b-7d10-4464-b798-56c5c50
- 54da2
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 617 م² – حي أبو عجرم، دومة الجندل
-TRIGGER;VALUE=DATE-TIME:20261203T121000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

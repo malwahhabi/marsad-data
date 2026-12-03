@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-bbb326e5-bf22-4dbb-a886-c69ab5fd2d73@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261201T110000
 DTEND;TZID=Asia/Riyadh:20261203T172000
 SUMMARY:فيلا 500 م² – حي الناصرية، سكاكا
@@ -41,46 +41,11 @@ URL:https://auctions.infath.gov.sa/auctions/bbb326e5-bf22-4dbb-a886-c69ab5f
  d2d73
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 500
-  م² – حي الناصرية، سكاكا
-TRIGGER;VALUE=DATE-TIME:20261203T132000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-f2372ecc-a770-4718-aee5-e6b646690bc6@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
-DTSTART;TZID=Asia/Riyadh:20261201T110000
-DTEND;TZID=Asia/Riyadh:20261203T160000
-SUMMARY:فيلا 594 م² – حي المروج، سكاكا
-LOCATION:سكاكا، حي المروج
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 594 
- م²\nالموقع: سكاكا، حي المروج\nالمنطقة: الج
- وف\nالافتتاح: 2026-12-01 11:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-03 16:00 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: VioNest Establishment\nالمزاد: مزاد فرص 
- الجوف\nسعر الافتتاح: 505\,000 ر.س\nصفحة المزاد
- : https://auctions.infath.gov.sa/auctions/f2372ecc-a770-4718-aee5-e6b64669
- 0bc6\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
- أسعار ليست لحظية. تأكد من صفحة المزاد قبل
-  أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f2372ecc-a770-4718-aee5-e6b6466
- 90bc6
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 594
-  م² – حي المروج، سكاكا
-TRIGGER;VALUE=DATE-TIME:20261203T120000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c03b2edf-c341-4292-8d82-628de32543f5@alwahhabi.com
-DTSTAMP:20261203T101100Z
-LAST-MODIFIED:20261203T101100Z
+DTSTAMP:20261203T140700Z
+LAST-MODIFIED:20261203T140700Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T172000
 SUMMARY:فيلا 465 م² – حي المحمدية بالجوف، سكاك
