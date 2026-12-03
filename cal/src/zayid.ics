@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:zayid-FF534065-0FBC-4736-0D71-08DF4643E931@alwahhabi.com
-DTSTAMP:20261203T080800Z
-LAST-MODIFIED:20261203T080800Z
+DTSTAMP:20261203T101100Z
+LAST-MODIFIED:20261203T101100Z
 DTSTART;TZID=Asia/Riyadh:20261209T140000
 DTEND;TZID=Asia/Riyadh:20261216T160000
 SUMMARY:أخرى 9\,234 م² – المدينة الصناعية، المد
@@ -50,9 +50,68 @@ TRIGGER;VALUE=DATE-TIME:20261216T120000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:zayid-041B3465-75AB-46F9-F6A1-08DF507527CF@alwahhabi.com
+DTSTAMP:20261203T101100Z
+LAST-MODIFIED:20261203T101100Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261217T181500
+SUMMARY:أرض سكنية 1\,875 م² – حي الملك عبدالعزي
+ ز (السليمانية)، الرياض
+LOCATION:الرياض، حي الملك عبدالعزيز (السليما
+ نية)
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,875 
+ م²\nالموقع: الرياض، حي الملك عبدالعزيز (ا
+ لسليمانية)\nالمنطقة: منطقة الرياض\nالافتت
+ اح: 2026-12-14 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 17 18:15 (توقيت الرياض)\nالمنصة: زائد\nالشركة: 
+ أفعال العقارية\nالمزاد: سدن الرياض\nسعر ا
+ لافتتاح: 15\,656\,250 ر.س\nصفحة المزاد: https://zayid.s
+ a/Auct/k7PTY\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://zayid.sa/Auct/k7PTY
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,875 م² – حي الملك عبدالعزيز (السليما
+ نية)، الرياض
+TRIGGER;VALUE=DATE-TIME:20261217T141500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:zayid-C8C2A76C-80C9-4301-F6A0-08DF507527CF@alwahhabi.com
+DTSTAMP:20261203T101100Z
+LAST-MODIFIED:20261203T101100Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261217T181500
+SUMMARY:أرض تجارية 3\,541 م² – حي إشبيلية، الري
+ اض
+LOCATION:الرياض، حي إشبيلية
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 3\,541 م²\nالموقع: الرياض، حي إشبيلية\nال
+ منطقة: منطقة الرياض\nالافتتاح: 2026-12-14 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-17 18:15 (توقيت ا
+ لرياض)\nالمنصة: زائد\nالشركة: أفعال العقار
+ ية\nالمزاد: سدن الرياض\nسعر الافتتاح: 18\,058\
+ ,182 ر.س\nصفحة المزاد: https://zayid.sa/Auct/k7PTY\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://zayid.sa/Auct/k7PTY
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 3\,541 م² – حي إشبيلية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261217T141500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:zayid-B889B90E-B7B6-440F-F5F4-08DF506325FF@alwahhabi.com
-DTSTAMP:20261203T080800Z
-LAST-MODIFIED:20261203T080800Z
+DTSTAMP:20261203T101100Z
+LAST-MODIFIED:20261203T101100Z
 DTSTART;TZID=Asia/Riyadh:20270104T140000
 DTEND;TZID=Asia/Riyadh:20270110T160000
 SUMMARY:أرض سكنية 35\,730 م² – واحة مدن، ينبع

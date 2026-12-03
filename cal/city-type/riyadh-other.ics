@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48247@alwahhabi.com
-DTSTAMP:20261203T080800Z
-LAST-MODIFIED:20261203T080800Z
+DTSTAMP:20261203T101100Z
+LAST-MODIFIED:20261203T101100Z
 DTSTART;TZID=Asia/Riyadh:20261129T110000
 DTEND;TZID=Asia/Riyadh:20261210T194500
 SUMMARY:أخرى 12\,489 م² – الرياض
@@ -45,6 +45,61 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 12\
  ,489 م² – الرياض
 TRIGGER;VALUE=DATE-TIME:20261210T154500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-0d935319-c0ae-460f-a746-2a878664eaef@alwahhabi.com
+DTSTAMP:20261203T101100Z
+LAST-MODIFIED:20261203T101100Z
+DTSTART;TZID=Asia/Riyadh:20261213T080000
+DTEND;TZID=Asia/Riyadh:20261215T210000
+SUMMARY:أخرى – حي النهضة، الرياض
+LOCATION:الرياض، حي النهضة
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي النهضة\nالمنطقة: الرياض\nالافتتاح: 2026-12-1
+ 3 08:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 21:00 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالمزاد: بيارق 
+ الرياض\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/0d935319-c0ae-460f-a746-2a878664eaef\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0d935319-c0ae-460f-a746-2a87866
+ 4eaef
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي النهضة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2b770fd3-1540-43e3-bd04-c67d7bac572f@alwahhabi.com
+DTSTAMP:20261203T101100Z
+LAST-MODIFIED:20261203T101100Z
+DTSTART;TZID=Asia/Riyadh:20261213T080000
+DTEND;TZID=Asia/Riyadh:20261215T192000
+SUMMARY:أخرى 3\,150 م² – حي المونسية، الرياض
+LOCATION:الرياض، حي المونسية
+DESCRIPTION:نوع العقار: أخرى\nالمساحة: 3\,150 م²\nا
+ لموقع: الرياض، حي المونسية\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-13 08:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-15 19:20 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: بيارق الرياض\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/2b770fd3-1540-43e3-bd04-c67d7bac572f\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/2b770fd3-1540-43e3-bd04-c67d7ba
+ c572f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 3\,
+ 150 م² – حي المونسية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T152000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
