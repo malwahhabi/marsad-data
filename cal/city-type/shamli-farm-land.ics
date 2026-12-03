@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-0cbf701f-dc61-4dac-b6ba-b405bfe9e14f@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261201T100000
 DTEND;TZID=Asia/Riyadh:20261203T192000
 SUMMARY:أرض زراعية ومزارع 88\,000 م² – الشملي
@@ -33,19 +33,14 @@ DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 88\,000 م²\n
   (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
  ة المحافظ الذهبية العقارية شركة شخص واحد
  \nالمزاد: كرم حائل\nسعر الافتتاح: 225\,000 ر.س\n
- عدد المزايدين: 1\nصفحة المزاد: https://auctions.infa
- th.gov.sa/auctions/0cbf701f-dc61-4dac-b6ba-b405bfe9e14f\nمرصد المز
- ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
- حظية. تأكد من صفحة المزاد قبل أي قرار.
+ عدد المزايدات: 1\nعدد المزايدين: 1\nأعلى مز
+ ايدة: 225\,000 ر.س\nصفحة المزاد: https://auctions.infath.g
+ ov.sa/auctions/0cbf701f-dc61-4dac-b6ba-b405bfe9e14f\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/0cbf701f-dc61-4dac-b6ba-b405bfe
  9e14f
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 88\,000 م² – الشملي
-TRIGGER;VALUE=DATE-TIME:20261203T152000Z
-END:VALARM
 END:VEVENT
 END:VCALENDAR

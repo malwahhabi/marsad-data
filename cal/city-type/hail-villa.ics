@@ -19,85 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-3c4b0f88-fbc2-445c-bcf4-cc23a2de19c0@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T171000
-SUMMARY:فيلا 700 م² – حي الرصف، حائل
-LOCATION:حائل، حي الرصف
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 700 
- م²\nالموقع: حائل، حي الرصف\nالمنطقة: حائل\n
- الافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-03 17:10 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: شركة المحافظ الذهبية العقارية شر
- كة شخص واحد\nالمزاد: كرم حائل\nسعر الافتتا
- ح: 730\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
- auctions/3c4b0f88-fbc2-445c-bcf4-cc23a2de19c0\nمرصد المزادات: 
- https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
- تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/3c4b0f88-fbc2-445c-bcf4-cc23a2d
- e19c0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-7e053e11-412c-46c0-b8dc-7f8b4a882dfd@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T191000
-SUMMARY:فيلا 400 م² – الوادى، حائل
-LOCATION:حائل، الوادى
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
- م²\nالموقع: حائل، الوادى\nالمنطقة: حائل\nا
- لافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-03 19:10 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: شركة المحافظ الذهبية العقارية شرك
- ة شخص واحد\nالمزاد: كرم حائل\nسعر الافتتاح
- : 494\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/au
- ctions/7e053e11-412c-46c0-b8dc-7f8b4a882dfd\nمرصد المزادات: ht
- tps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/7e053e11-412c-46c0-b8dc-7f8b4a8
- 82dfd
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
-  م² – الوادى، حائل
-TRIGGER;VALUE=DATE-TIME:20261203T151000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-ccc95c80-7270-484b-8e7d-c21a3582a775@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T172000
-SUMMARY:فيلا 519 م² – السمراء، حائل
-LOCATION:حائل، السمراء
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 519 
- م²\nالموقع: حائل، السمراء\nالمنطقة: حائل\n
- الافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-03 17:20 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: شركة المحافظ الذهبية العقارية شر
- كة شخص واحد\nالمزاد: كرم حائل\nسعر الافتتا
- ح: 420\,000 ر.س\nعدد المزايدين: 2\nصفحة المزاد: h
- ttps://auctions.infath.gov.sa/auctions/ccc95c80-7270-484b-8e7d-c21a3582a77
- 5\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/ccc95c80-7270-484b-8e7d-c21a358
- 2a775
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-2a90ccca-3b9e-49a9-89af-8cfaa3b2d45c@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T162000
 SUMMARY:فيلا 720 م² – حي أجا، حائل
@@ -125,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66229@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261207T130000
 DTEND;TZID=Asia/Riyadh:20261209T191500
 SUMMARY:فيلا 319 م² – حي النفل، حائل

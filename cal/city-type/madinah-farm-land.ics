@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في المدي
  نة المنورة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في المدينة المنورة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,54 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-2bdca370-bdd7-4879-88d3-ce5870e8bff7@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261201T130000
-DTEND;TZID=Asia/Riyadh:20261203T180000
-SUMMARY:أرض زراعية ومزارع 11\,526 م² – حي البركة
- ، المدينة المنورة
-LOCATION:المدينة المنورة، حي البركة
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 11\,526 م²\n
- الموقع: المدينة المنورة، حي البركة\nالمن
- طقة: المدينة المنورة\nالافتتاح: 2026-12-01 13:00 
- (توقيت الرياض)\nالإغلاق: 2026-12-03 18:00 (توقيت ا
- لرياض)\nالمنصة: إنفاذ\nالشركة: شركة تساند 
- العقارية شركة شخص واحد\nالمزاد: شذا المدي
- نة\nسعر الافتتاح: 6\,600\,000 ر.س\nصفحة المزاد: h
- ttps://auctions.infath.gov.sa/auctions/2bdca370-bdd7-4879-88d3-ce5870e8bff
- 7\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/2bdca370-bdd7-4879-88d3-ce5870e
- 8bff7
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-70bd5e51-e8a3-418a-b448-f8f1b3652e40@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261201T130000
-DTEND;TZID=Asia/Riyadh:20261203T173000
-SUMMARY:أرض زراعية ومزارع 89\,126 م² – حي العشير
- ة، المدينة المنورة
-LOCATION:المدينة المنورة، حي العشيرة
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 89\,126 م²\n
- الموقع: المدينة المنورة، حي العشيرة\nالم
- نطقة: المدينة المنورة\nالافتتاح: 2026-12-01 13:0
- 0 (توقيت الرياض)\nالإغلاق: 2026-12-03 17:30 (توقيت 
- الرياض)\nالمنصة: إنفاذ\nالشركة: شركة تساند
-  العقارية شركة شخص واحد\nالمزاد: شذا المد
- ينة\nسعر الافتتاح: 2\,050\,000 ر.س\nصفحة المزاد:
-  https://auctions.infath.gov.sa/auctions/70bd5e51-e8a3-418a-b448-f8f1b3652
- e40\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
- أسعار ليست لحظية. تأكد من صفحة المزاد قبل
-  أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/70bd5e51-e8a3-418a-b448-f8f1b36
- 52e40
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

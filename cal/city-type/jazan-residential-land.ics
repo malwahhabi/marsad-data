@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في جازان - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في جازان.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,50 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-06442747-454f-49f5-b112-000fc23ce475@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261129T100000
-DTEND;TZID=Asia/Riyadh:20261203T175000
-SUMMARY:أرض سكنية 1\,000 م² – حي سبخه، جازان
-LOCATION:جازان، حي سبخه
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,000 
- م²\nالموقع: جازان، حي سبخه\nالمنطقة: جيزان
- \nالافتتاح: 2026-11-29 10:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-03 17:50 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالشركة: شركة روى التنمية العقارية\nالمز
- اد: ربى جازان\nسعر الافتتاح: 690\,000 ر.س\nصفحة
-  المزاد: https://auctions.infath.gov.sa/auctions/06442747-454f-49f5-
- b112-000fc23ce475\nمرصد المزادات: https://alwahhabi.com/mazada
- t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/06442747-454f-49f5-b112-000fc23
- ce475
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-aa3eff6d-2b3e-4aa0-a12a-203491e6973e@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261129T100000
-DTEND;TZID=Asia/Riyadh:20261203T180000
-SUMMARY:أرض سكنية 9\,450 م² – حي سبخه، جازان
-LOCATION:جازان، حي سبخه
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 9\,450 
- م²\nالموقع: جازان، حي سبخه\nالمنطقة: جيزان
- \nالافتتاح: 2026-11-29 10:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-03 18:00 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالشركة: شركة روى التنمية العقارية\nالمز
- اد: ربى جازان\nسعر الافتتاح: 4\,050\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/aa3eff6d-2b3e-4
- aa0-a12a-203491e6973e\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/aa3eff6d-2b3e-4aa0-a12a-203491e
- 6973e
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

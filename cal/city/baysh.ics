@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيش - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في بيش.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,27 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-dc46203e-eeb4-41c0-815e-66caa8a18370@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261129T100000
-DTEND;TZID=Asia/Riyadh:20261203T172000
-SUMMARY:أرض سكنية 11\,726 م² – حي الخضراء، بيش
-LOCATION:بيش، حي الخضراء
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 11\,726
-  م²\nالموقع: بيش، حي الخضراء\nالمنطقة: جيز
- ان\nالافتتاح: 2026-11-29 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-03 17:20 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة روى التنمية العقارية\nال
- مزاد: ربى جازان\nسعر الافتتاح: 8\,300\,000 ر.س\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/dc46203e-ee
- b4-41c0-815e-66caa8a18370\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/dc46203e-eeb4-41c0-815e-66caa8a
- 18370
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

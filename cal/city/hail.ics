@@ -19,143 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-3c4b0f88-fbc2-445c-bcf4-cc23a2de19c0@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T171000
-SUMMARY:فيلا 700 م² – حي الرصف، حائل
-LOCATION:حائل، حي الرصف
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 700 
- م²\nالموقع: حائل، حي الرصف\nالمنطقة: حائل\n
- الافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-03 17:10 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: شركة المحافظ الذهبية العقارية شر
- كة شخص واحد\nالمزاد: كرم حائل\nسعر الافتتا
- ح: 730\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
- auctions/3c4b0f88-fbc2-445c-bcf4-cc23a2de19c0\nمرصد المزادات: 
- https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
- تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/3c4b0f88-fbc2-445c-bcf4-cc23a2d
- e19c0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-58e635fa-810d-4a52-b3cc-809f1af50d14@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T181000
-SUMMARY:أرض سكنية 3\,338 م² – حائل
-LOCATION:حائل
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 3\,338 
- م²\nالموقع: حائل\nالمنطقة: حائل\nالافتتاح: 
- 2026-12-01 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 18:
- 10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
- كة المحافظ الذهبية العقارية شركة شخص واح
- د\nالمزاد: كرم حائل\nسعر الافتتاح: 130\,500 ر.س
- \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/58e635fa-
- 810d-4a52-b3cc-809f1af50d14\nمرصد المزادات: https://alwahhabi.
- com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
- حة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/58e635fa-810d-4a52-b3cc-809f1af
- 50d14
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 3\,338 م² – حائل
-TRIGGER;VALUE=DATE-TIME:20261203T141000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-7e053e11-412c-46c0-b8dc-7f8b4a882dfd@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T191000
-SUMMARY:فيلا 400 م² – الوادى، حائل
-LOCATION:حائل، الوادى
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
- م²\nالموقع: حائل، الوادى\nالمنطقة: حائل\nا
- لافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-03 19:10 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: شركة المحافظ الذهبية العقارية شرك
- ة شخص واحد\nالمزاد: كرم حائل\nسعر الافتتاح
- : 494\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/au
- ctions/7e053e11-412c-46c0-b8dc-7f8b4a882dfd\nمرصد المزادات: ht
- tps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/7e053e11-412c-46c0-b8dc-7f8b4a8
- 82dfd
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
-  م² – الوادى، حائل
-TRIGGER;VALUE=DATE-TIME:20261203T151000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-c4003514-ce27-479e-bedb-96f5e9b38862@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T185000
-SUMMARY:أرض سكنية 2\,594 م² – حائل
-LOCATION:حائل
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,594 
- م²\nالموقع: حائل\nالمنطقة: حائل\nالافتتاح: 
- 2026-12-01 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-03 18:
- 50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
- كة المحافظ الذهبية العقارية شركة شخص واح
- د\nالمزاد: كرم حائل\nسعر الافتتاح: 129\,000 ر.س
- \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/c4003514-
- ce27-479e-bedb-96f5e9b38862\nمرصد المزادات: https://alwahhabi.
- com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
- حة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/c4003514-ce27-479e-bedb-96f5e9b
- 38862
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 2\,594 م² – حائل
-TRIGGER;VALUE=DATE-TIME:20261203T145000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-ccc95c80-7270-484b-8e7d-c21a3582a775@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T172000
-SUMMARY:فيلا 519 م² – السمراء، حائل
-LOCATION:حائل، السمراء
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 519 
- م²\nالموقع: حائل، السمراء\nالمنطقة: حائل\n
- الافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-03 17:20 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: شركة المحافظ الذهبية العقارية شر
- كة شخص واحد\nالمزاد: كرم حائل\nسعر الافتتا
- ح: 420\,000 ر.س\nعدد المزايدين: 2\nصفحة المزاد: h
- ttps://auctions.infath.gov.sa/auctions/ccc95c80-7270-484b-8e7d-c21a3582a77
- 5\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/ccc95c80-7270-484b-8e7d-c21a358
- 2a775
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-f05ff424-99e9-464f-bd1c-3596e5749a5a@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261201T100000
 DTEND;TZID=Asia/Riyadh:20261203T193000
 SUMMARY:عمارة 161 م² – البلد، حائل
@@ -176,17 +42,11 @@ URL:https://auctions.infath.gov.sa/auctions/f05ff424-99e9-464f-bd1c-3596e57
  49a5a
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
- 61 م² – البلد، حائل
-TRIGGER;VALUE=DATE-TIME:20261203T153000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2011a4a8-7e46-42c5-b7f5-1f6f4c0494f9@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T161000
 SUMMARY:محل ومعرض 800 م² – الخماشيه، حائل
@@ -214,8 +74,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2a90ccca-3b9e-49a9-89af-8cfaa3b2d45c@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T162000
 SUMMARY:فيلا 720 م² – حي أجا، حائل
@@ -243,8 +103,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9430dfee-ac11-46d2-85fe-823e741dc8d3@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T164000
 SUMMARY:دور 696 م² – حي الخزامى، حائل
@@ -272,8 +132,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9f258878-f1a1-47cf-9c78-c488aa3925ad@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T160000
 SUMMARY:عمارة 1\,200 م² – أجا، حائل
@@ -301,8 +161,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b927e5bf-0342-40c3-aa60-3247b4396886@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T163000
 SUMMARY:عمارة 638 م² – حي السلام، حائل
@@ -330,8 +190,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ee5d00e0-331a-405b-9990-9c2c24694a5e@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T165000
 SUMMARY:أرض زراعية ومزارع 775\,407 م² – الخطة، ح
@@ -360,8 +220,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-eef86679-6976-4a48-8a0a-ac5db0496218@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T170000
 SUMMARY:أرض زراعية ومزارع 1\,886\,400 م² – حي الخو
@@ -390,8 +250,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66229@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261207T130000
 DTEND;TZID=Asia/Riyadh:20261209T191500
 SUMMARY:فيلا 319 م² – حي النفل، حائل
@@ -417,8 +277,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-412dd1ee-8ef6-49b9-8757-f3c6fd79af43@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261210T100000
 DTEND;TZID=Asia/Riyadh:20261214T190000
 SUMMARY:أرض سكنية 486 م² – لؤلؤة الخزامى، حائل
@@ -446,8 +306,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-53e02dbc-5f7d-4653-b597-747a1bb0150d@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261210T100000
 DTEND;TZID=Asia/Riyadh:20261214T175000
 SUMMARY:أرض سكنية 592 م² – حدرى البلاد، حائل
@@ -475,8 +335,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-91323df7-c4e2-4670-9c47-c87e180b14e6@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261210T100000
 DTEND;TZID=Asia/Riyadh:20261214T174000
 SUMMARY:أرض سكنية 713 م² – حدرى البلاد، حائل
@@ -504,8 +364,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a6121895-50bf-40dd-a38a-2119f7d60a1b@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261210T100000
 DTEND;TZID=Asia/Riyadh:20261214T062000
 SUMMARY:أرض سكنية 486 م² – لؤلؤة الخزامى، حائل
@@ -533,8 +393,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b6b2b891-5978-49a4-a64c-de7affef7f81@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261210T100000
 DTEND;TZID=Asia/Riyadh:20261214T171000
 SUMMARY:أرض سكنية 64\,400 م² – حدرى البلاد، حائل
@@ -562,8 +422,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c366a714-5984-4ee9-975c-e9c2ebc00007@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261210T100000
 DTEND;TZID=Asia/Riyadh:20261214T180000
 SUMMARY:أرض سكنية 537 م² – حدرى البلاد، حائل
@@ -591,8 +451,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d2fd8ef7-0063-4a02-92f4-15a0bee983f9@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261210T100000
 DTEND;TZID=Asia/Riyadh:20261214T172000
 SUMMARY:أرض سكنية 2\,880 م² – حائل
@@ -620,8 +480,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ee4dc60e-0e82-45db-8d83-5f4140a8c837@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261210T100000
 DTEND;TZID=Asia/Riyadh:20261214T184000
 SUMMARY:أرض سكنية 486 م² – لؤلؤة الخزامى، حائل

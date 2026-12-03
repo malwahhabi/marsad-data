@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات مبنى في حفر الباطن - محمد ال
+ وهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات مبنى الجارية والقادمة في ح
+ فر الباطن.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:mobasher-66683@alwahhabi.com
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T203000
+SUMMARY:مبنى 338 م² – حي العزيزية، حفر الباطن
+LOCATION:حفر الباطن، حي العزيزية
+DESCRIPTION:نوع العقار: مبنى سكني\nالمساحة: 338 م
+ ²\nالموقع: حفر الباطن، حي العزيزية\nالمنط
+ قة: المنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (
+ توقيت الرياض)\nالإغلاق: 2027-01-05 20:30 (توقيت ا
+ لرياض)\nالمنصة: مباشر\nالشركة: شركة بوابة 
+ أوان\nالمزاد: مزاد ثروات الشرقية العقاري
+ ة\nسعر الافتتاح: 650\,000 ر.س\nصفحة المزاد: https:
+ //mobasher.sa/auctions/t-container-details/5685\nمرصد المزادات
+ : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
+  تأكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 338
+  م² – حي العزيزية، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20270105T163000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

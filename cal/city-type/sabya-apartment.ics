@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في صبياء - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات شقة الجارية والقادمة في صب
- ياء.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,33 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-5199f164-15cb-4531-8c15-86128c48b093@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261129T100000
-DTEND;TZID=Asia/Riyadh:20261203T182000
-SUMMARY:شقة 151 م² – النهضة، صبياء
-LOCATION:صبياء، النهضة
-DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 151 م
- ²\nالموقع: صبياء، النهضة\nالمنطقة: جيزان\n
- الافتتاح: 2026-11-29 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-03 18:20 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: شركة روى التنمية العقارية\nالمزا
- د: ربى جازان\nسعر الافتتاح: 313\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/5199f164-15cb-4531-8
- c15-86128c48b093\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/5199f164-15cb-4531-8c15-86128c4
- 8b093
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 151 
- م² – النهضة، صبياء
-TRIGGER;VALUE=DATE-TIME:20261203T142000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

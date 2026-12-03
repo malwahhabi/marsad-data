@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-66ef4ede-c833-44b4-b859-dd3e5dcb7c09@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T185000
 SUMMARY:عمارة 500 م² – النخيل، الدمام
@@ -46,6 +46,118 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
  00 م² – النخيل، الدمام
 TRIGGER;VALUE=DATE-TIME:20261210T145000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66673@alwahhabi.com
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T180000
+SUMMARY:عمارة 711 م² – حي الفيحاء، الدمام
+LOCATION:الدمام، حي الفيحاء
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 711
+  م²\nالموقع: الدمام، حي الفيحاء\nالمنطقة: 
+ المنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-05 18:00 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: شركة بوابة أوا
+ ن\nالمزاد: مزاد ثروات الشرقية العقارية\nس
+ عر الافتتاح: 2\,900\,000 ر.س\nصفحة المزاد: https://m
+ obasher.sa/auctions/t-container-details/5685\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 11 م² – حي الفيحاء، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66674@alwahhabi.com
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T181500
+SUMMARY:عمارة 704 م² – حي الفيحاء، الدمام
+LOCATION:الدمام، حي الفيحاء
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 704
+  م²\nالموقع: الدمام، حي الفيحاء\nالمنطقة: 
+ المنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-05 18:15 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: شركة بوابة أوا
+ ن\nالمزاد: مزاد ثروات الشرقية العقارية\nس
+ عر الافتتاح: 2\,500\,000 ر.س\nصفحة المزاد: https://m
+ obasher.sa/auctions/t-container-details/5685\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 04 م² – حي الفيحاء، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T141500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66675@alwahhabi.com
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T183000
+SUMMARY:عمارة 392 م² – حي غرناطة، الدمام
+LOCATION:الدمام، حي غرناطة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 392
+  م²\nالموقع: الدمام، حي غرناطة\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 18:30 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة بوابة أوان\
+ nالمزاد: مزاد ثروات الشرقية العقارية\nسعر
+  الافتتاح: 1\,100\,000 ر.س\nصفحة المزاد: https://mobas
+ her.sa/auctions/t-container-details/5685\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 92 م² – حي غرناطة، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66676@alwahhabi.com
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T184500
+SUMMARY:عمارة 450 م² – حي غرناطة، الدمام
+LOCATION:الدمام، حي غرناطة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 450
+  م²\nالموقع: الدمام، حي غرناطة\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 18:45 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة بوابة أوان\
+ nالمزاد: مزاد ثروات الشرقية العقارية\nسعر
+  الافتتاح: 1\,000\,000 ر.س\nصفحة المزاد: https://mobas
+ her.sa/auctions/t-container-details/5685\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 50 م² – حي غرناطة، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T144500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

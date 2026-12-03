@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-ab36b714-05b0-40c1-b880-6d287d8c6579@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261130T110000
 DTEND;TZID=Asia/Riyadh:20261203T195000
 SUMMARY:مبنى 330 م² – حي الوسام، عفيف
@@ -40,17 +40,11 @@ URL:https://auctions.infath.gov.sa/auctions/ab36b714-05b0-40c1-b880-6d287d8
  c6579
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 330
-  م² – حي الوسام، عفيف
-TRIGGER;VALUE=DATE-TIME:20261203T155000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-47171@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261201T100000
 DTEND;TZID=Asia/Riyadh:20261203T194500
 SUMMARY:مبنى 233 م² – حي الخبر الجنوبية، الخبر
@@ -68,17 +62,11 @@ DESCRIPTION:نوع العقار: مبنى سكني\nالمساحة: 233 م
 URL:https://auctions.com.sa/auction_live/33482
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 233
-  م² – حي الخبر الجنوبية، الخبر
-TRIGGER;VALUE=DATE-TIME:20261203T154500Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-47172@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261201T100000
 DTEND;TZID=Asia/Riyadh:20261203T194500
 SUMMARY:مبنى 241 م² – حي مدينة العمال، الدمام
@@ -96,17 +84,11 @@ DESCRIPTION:نوع العقار: مبنى سكني\nالمساحة: 241 م
 URL:https://auctions.com.sa/auction_live/33482
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 241
-  م² – حي مدينة العمال، الدمام
-TRIGGER;VALUE=DATE-TIME:20261203T154500Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-6c338da2-cb22-481f-9b1f-27a5212cb598@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T184500
 SUMMARY:مبنى 803 م² – الشقة، بريدة
@@ -135,8 +117,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-6049cd16-7521-4e7e-b343-e4a2a9038c45@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261214T185000
 SUMMARY:مبنى 600 م² – حي الفرعين، احد رفيدة
@@ -164,8 +146,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66342@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261213T000000
 DTEND;TZID=Asia/Riyadh:20261216T161000
 SUMMARY:مبنى 1\,000 م² – حي الرويس، جدة
@@ -188,6 +170,62 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 1\,
  000 م² – حي الرويس، جدة
 TRIGGER;VALUE=DATE-TIME:20261216T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66678@alwahhabi.com
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T191500
+SUMMARY:مبنى 475 م² – حي البديع، الدمام
+LOCATION:الدمام، حي البديع
+DESCRIPTION:نوع العقار: مبنى سكني\nالمساحة: 475 م
+ ²\nالموقع: الدمام، حي البديع\nالمنطقة: الم
+ نطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2027-01-05 19:15 (توقيت الرياض)\n
+ المنصة: مباشر\nالشركة: شركة بوابة أوان\nال
+ مزاد: مزاد ثروات الشرقية العقارية\nسعر ال
+ افتتاح: 1\,700\,000 ر.س\nصفحة المزاد: https://mobasher.s
+ a/auctions/t-container-details/5685\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 475
+  م² – حي البديع، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T151500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66683@alwahhabi.com
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T203000
+SUMMARY:مبنى 338 م² – حي العزيزية، حفر الباطن
+LOCATION:حفر الباطن، حي العزيزية
+DESCRIPTION:نوع العقار: مبنى سكني\nالمساحة: 338 م
+ ²\nالموقع: حفر الباطن، حي العزيزية\nالمنط
+ قة: المنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (
+ توقيت الرياض)\nالإغلاق: 2027-01-05 20:30 (توقيت ا
+ لرياض)\nالمنصة: مباشر\nالشركة: شركة بوابة 
+ أوان\nالمزاد: مزاد ثروات الشرقية العقاري
+ ة\nسعر الافتتاح: 650\,000 ر.س\nصفحة المزاد: https:
+ //mobasher.sa/auctions/t-container-details/5685\nمرصد المزادات
+ : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
+  تأكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 338
+  م² – حي العزيزية، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20270105T163000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

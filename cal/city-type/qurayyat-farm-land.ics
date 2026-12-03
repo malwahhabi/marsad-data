@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في القري
  ات - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في القريات.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,51 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-1a0fa8f1-b4ff-4d6e-af87-35513a3b2b2c@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261201T110000
-DTEND;TZID=Asia/Riyadh:20261203T174000
-SUMMARY:أرض زراعية ومزارع 130\,000 م² – القريات
-LOCATION:القريات
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 130\,
- 000 م²\nالموقع: القريات\nالمنطقة: الجوف\nالا
- فتتاح: 2026-12-01 11:00 (توقيت الرياض)\nالإغلاق: 20
- 26-12-03 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
- ركة: VioNest Establishment\nالمزاد: مزاد فرص الجوف\n
- سعر الافتتاح: 454\,000 ر.س\nصفحة المزاد: https://au
- ctions.infath.gov.sa/auctions/1a0fa8f1-b4ff-4d6e-af87-35513a3b2b2c\nمرص
- د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
- ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
-URL:https://auctions.infath.gov.sa/auctions/1a0fa8f1-b4ff-4d6e-af87-35513a3
- b2b2c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-1d74f23d-ee8d-4bc6-9341-2f0e1930aaee@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261201T110000
-DTEND;TZID=Asia/Riyadh:20261203T171000
-SUMMARY:أرض زراعية ومزارع 715\,220 م² – الفيصلية
- ، القريات
-LOCATION:القريات، الفيصلية
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 715\,
- 220 م²\nالموقع: القريات، الفيصلية\nالمنطقة:
-  الجوف\nالافتتاح: 2026-12-01 11:00 (توقيت الرياض)\
- nالإغلاق: 2026-12-03 17:10 (توقيت الرياض)\nالمنصة:
-  إنفاذ\nالشركة: VioNest Establishment\nالمزاد: مزاد 
- فرص الجوف\nسعر الافتتاح: 945\,000 ر.س\nصفحة ال
- مزاد: https://auctions.infath.gov.sa/auctions/1d74f23d-ee8d-4bc6-9341-
- 2f0e1930aaee\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
- e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
- د قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/1d74f23d-ee8d-4bc6-9341-2f0e193
- 0aaee
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

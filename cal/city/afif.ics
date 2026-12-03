@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-1ba378e3-5772-43f7-991f-125c9c337101@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261130T110000
 DTEND;TZID=Asia/Riyadh:20261203T192000
 SUMMARY:فيلا 660 م² – حي النخيل، عفيف
@@ -40,46 +40,11 @@ URL:https://auctions.infath.gov.sa/auctions/1ba378e3-5772-43f7-991f-125c9c3
  37101
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 660
-  م² – حي النخيل، عفيف
-TRIGGER;VALUE=DATE-TIME:20261203T152000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-3059c474-9ebf-4d5b-b373-042a7e032bbd@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261130T110000
-DTEND;TZID=Asia/Riyadh:20261203T191000
-SUMMARY:فيلا 300 م² – حي الدانة، عفيف
-LOCATION:عفيف، حي الدانة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 300 
- م²\nالموقع: عفيف، حي الدانة\nالمنطقة: الري
- اض\nالافتتاح: 2026-11-30 11:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-03 19:10 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: مؤسسة كثيب نجد العقارية\nالمز
- اد: وسط المملكة\nسعر الافتتاح: 300\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/3059c474-9ebf-4
- d5b-b373-042a7e032bbd\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/3059c474-9ebf-4d5b-b373-042a7e0
- 32bbd
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 300
-  م² – حي الدانة، عفيف
-TRIGGER;VALUE=DATE-TIME:20261203T151000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ab36b714-05b0-40c1-b880-6d287d8c6579@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261130T110000
 DTEND;TZID=Asia/Riyadh:20261203T195000
 SUMMARY:مبنى 330 م² – حي الوسام، عفيف
@@ -98,104 +63,11 @@ URL:https://auctions.infath.gov.sa/auctions/ab36b714-05b0-40c1-b880-6d287d8
  c6579
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 330
-  م² – حي الوسام، عفيف
-TRIGGER;VALUE=DATE-TIME:20261203T155000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-d4c34b72-d087-40e9-826d-e189be0a5546@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261130T110000
-DTEND;TZID=Asia/Riyadh:20261203T184000
-SUMMARY:فيلا 360 م² – حي غرناطة، عفيف
-LOCATION:عفيف، حي غرناطة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 360 
- م²\nالموقع: عفيف، حي غرناطة\nالمنطقة: الري
- اض\nالافتتاح: 2026-11-30 11:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-03 18:40 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: مؤسسة كثيب نجد العقارية\nالمز
- اد: وسط المملكة\nسعر الافتتاح: 183\,500 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/d4c34b72-d087-4
- 0e9-826d-e189be0a5546\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d4c34b72-d087-40e9-826d-e189be0
- a5546
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 360
-  م² – حي غرناطة، عفيف
-TRIGGER;VALUE=DATE-TIME:20261203T144000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-f2f1e808-1caf-4463-bc8f-47fa27acb05a@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261130T110000
-DTEND;TZID=Asia/Riyadh:20261203T185000
-SUMMARY:فيلا 330 م² – حي الشلال، عفيف
-LOCATION:عفيف، حي الشلال
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 330 
- م²\nالموقع: عفيف، حي الشلال\nالمنطقة: الري
- اض\nالافتتاح: 2026-11-30 11:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-03 18:50 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: مؤسسة كثيب نجد العقارية\nالمز
- اد: وسط المملكة\nسعر الافتتاح: 378\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/f2f1e808-1caf-4
- 463-bc8f-47fa27acb05a\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f2f1e808-1caf-4463-bc8f-47fa27a
- cb05a
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 330
-  م² – حي الشلال، عفيف
-TRIGGER;VALUE=DATE-TIME:20261203T145000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-f32b7b35-5267-4269-a348-9178677776d3@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261130T110000
-DTEND;TZID=Asia/Riyadh:20261203T183000
-SUMMARY:فيلا 345 م² – حي غرناطة، عفيف
-LOCATION:عفيف، حي غرناطة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 345 
- م²\nالموقع: عفيف، حي غرناطة\nالمنطقة: الري
- اض\nالافتتاح: 2026-11-30 11:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-03 18:30 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: مؤسسة كثيب نجد العقارية\nالمز
- اد: وسط المملكة\nسعر الافتتاح: 359\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/f32b7b35-5267-4
- 269-a348-9178677776d3\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f32b7b35-5267-4269-a348-9178677
- 776d3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 345
-  م² – حي غرناطة، عفيف
-TRIGGER;VALUE=DATE-TIME:20261203T143000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-4479994b-5a12-409c-9dca-a2788ced3a8b@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T161000
 SUMMARY:فيلا 315 م² – الحزم، عفيف
@@ -223,8 +95,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-cc0b7ebf-3bf4-4516-8bd7-a7d4635bf72f@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
+DTSTAMP:20261203T161000Z
+LAST-MODIFIED:20261203T161000Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T171000
 SUMMARY:فيلا 300 م² – الشلال، عفيف

@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في حوطة بني تميم -
   محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في حوطة بني تميم.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,50 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-3df15e9e-8cfa-4764-9a7c-4913252c4965@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T171500
-SUMMARY:أرض سكنية 625 م² – حوطة بني تميم
-LOCATION:حوطة بني تميم
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 625 م
- ²\nالموقع: حوطة بني تميم\nالمنطقة: الرياض\n
- الافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-03 17:15 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: اريز للاستثمار\nالمزاد: مزاد بسات
- ين الخرج\nسعر الافتتاح: 103\,500 ر.س\nعدد المز
- ايدين: 1\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
- ons/3df15e9e-8cfa-4764-9a7c-4913252c4965\nمرصد المزادات: https
- ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
- د من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/3df15e9e-8cfa-4764-9a7c-4913252
- c4965
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-e91e0c12-33f3-4527-9202-c7f8a04ca183@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261201T100000
-DTEND;TZID=Asia/Riyadh:20261203T171000
-SUMMARY:أرض سكنية 575 م² – حوطة بني تميم
-LOCATION:حوطة بني تميم
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 575 م
- ²\nالموقع: حوطة بني تميم\nالمنطقة: الرياض\n
- الافتتاح: 2026-12-01 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-03 17:10 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: اريز للاستثمار\nالمزاد: مزاد بسات
- ين الخرج\nسعر الافتتاح: 89\,000 ر.س\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/e91e0c12-33f3-4527-9202-c7f8
- a04ca183\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e91e0c12-33f3-4527-9202-c7f8a04
- ca183
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

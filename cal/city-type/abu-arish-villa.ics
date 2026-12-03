@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في أبو عريش - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في أ
- بو عريش.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,62 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-738ecf4f-74d7-434f-9022-fdee7a5addb1@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261129T100000
-DTEND;TZID=Asia/Riyadh:20261203T191000
-SUMMARY:فيلا 1\,410 م² – الربيع، أبو عريش
-LOCATION:أبو عريش، الربيع
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,41
- 0 م²\nالموقع: أبو عريش، الربيع\nالمنطقة: جي
- زان\nالافتتاح: 2026-11-29 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-03 19:10 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة روى التنمية العقارية\nا
- لمزاد: ربى جازان\nسعر الافتتاح: 1\,150\,000 ر.س\
- nصفحة المزاد: https://auctions.infath.gov.sa/auctions/738ecf4f-7
- 4d7-434f-9022-fdee7a5addb1\nمرصد المزادات: https://alwahhabi.c
- om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/738ecf4f-74d7-434f-9022-fdee7a5
- addb1
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
- 410 م² – الربيع، أبو عريش
-TRIGGER;VALUE=DATE-TIME:20261203T151000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-e0d1fa42-ffb9-43d5-968b-8901c37b2d41@alwahhabi.com
-DTSTAMP:20261203T140700Z
-LAST-MODIFIED:20261203T140700Z
-DTSTART;TZID=Asia/Riyadh:20261129T100000
-DTEND;TZID=Asia/Riyadh:20261203T185000
-SUMMARY:فيلا 640 م² – أبو عريش
-LOCATION:أبو عريش
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 640 
- م²\nالموقع: أبو عريش\nالمنطقة: جيزان\nالاف
- تتاح: 2026-11-29 10:00 (توقيت الرياض)\nالإغلاق: 2026
- -12-03 18:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
- كة: شركة روى التنمية العقارية\nالمزاد: رب
- ى جازان\nسعر الافتتاح: 408\,000 ر.س\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/e0d1fa42-ffb9-43d5-968b-8901
- c37b2d41\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e0d1fa42-ffb9-43d5-968b-8901c37
- b2d41
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 640
-  م² – أبو عريش
-TRIGGER;VALUE=DATE-TIME:20261203T145000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR
