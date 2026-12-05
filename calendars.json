@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:31+03:00",
+  "generated_at": "2026-12-06T00:30+03:00",
   "base": "https://malwahhabi.github.io/marsad-data/",
   "all": "auctions.ics",
   "feeds": [
@@ -7,16 +7,16 @@
       "id": "all",
       "path": "auctions.ics",
       "name": "مزادات العقار - محمد الوهابي",
-      "n": 918,
-      "bytes": 1266236
+      "n": 917,
+      "bytes": 1264889
     },
     {
       "id": "city:الرياض",
       "city": "الرياض",
       "path": "cal/city/riyadh.ics",
       "name": "مزادات الرياض - محمد الوهابي",
-      "n": 347,
-      "bytes": 455074
+      "n": 346,
+      "bytes": 453727
     },
     {
       "id": "city:جدة",
@@ -755,20 +755,20 @@
       "bytes": 3306
     },
     {
-      "id": "type:قصر",
-      "type": "قصر",
-      "path": "cal/type/palace.ics",
-      "name": "مزادات قصر - محمد الوهابي",
-      "n": 2,
-      "bytes": 3111
-    },
-    {
       "id": "type:محطة وقود",
       "type": "محطة وقود",
       "path": "cal/type/gas-station.ics",
       "name": "مزادات محطة وقود - محمد الوهابي",
       "n": 2,
       "bytes": 3424
+    },
+    {
+      "id": "type:قصر",
+      "type": "قصر",
+      "path": "cal/type/palace.ics",
+      "name": "مزادات قصر - محمد الوهابي",
+      "n": 1,
+      "bytes": 1764
     },
     {
       "id": "type:__land",
@@ -783,8 +783,8 @@
       "type": "__bld",
       "path": "cal/type/buildings.ics",
       "name": "مزادات المباني والوحدات - محمد الوهابي",
-      "n": 399,
-      "bytes": 561863
+      "n": 398,
+      "bytes": 560516
     },
     {
       "id": "city-type:الرياض|أرض سكنية",
@@ -1417,15 +1417,6 @@
       "bytes": 3545
     },
     {
-      "id": "city-type:الرياض|قصر",
-      "city": "الرياض",
-      "type": "قصر",
-      "path": "cal/city-type/riyadh-palace.ics",
-      "name": "مزادات قصر في الرياض - محمد الوهابي",
-      "n": 2,
-      "bytes": 3128
-    },
-    {
       "id": "city-type:الرياض|محطة وقود",
       "city": "الرياض",
       "type": "محطة وقود",
@@ -1982,6 +1973,15 @@
       "name": "مزادات استراحة في الرياض - محمد الوهابي",
       "n": 1,
       "bytes": 1822
+    },
+    {
+      "id": "city-type:الرياض|قصر",
+      "city": "الرياض",
+      "type": "قصر",
+      "path": "cal/city-type/riyadh-palace.ics",
+      "name": "مزادات قصر في الرياض - محمد الوهابي",
+      "n": 1,
+      "bytes": 1781
     },
     {
       "id": "city-type:السليل|أرض سكنية",
@@ -2653,8 +2653,8 @@
       "src": "saudiauctions",
       "path": "cal/src/saudiauctions.ics",
       "name": "مزادات السعودية للمزادات - محمد الوهابي",
-      "n": 242,
-      "bytes": 309807
+      "n": 241,
+      "bytes": 308460
     },
     {
       "id": "src:mobasher",
@@ -3812,9 +3812,9 @@
     "أرض زراعية ومزارع": "cal/type/farm-land.ics",
     "دور": "cal/type/floor.ics",
     "مبنى": "cal/type/premises.ics",
-    "قصر": "cal/type/palace.ics",
     "محطة وقود": "cal/type/gas-station.ics",
     "فندق": "cal/type/hotel.ics",
+    "قصر": "cal/type/palace.ics",
     "__land": "cal/type/all-lands.ics",
     "__bld": "cal/type/buildings.ics"
   },
@@ -3906,7 +3906,6 @@
     "النعيرية|أرض سكنية": "cal/city-type/nuayriyah-residential-land.ics",
     "حفر الباطن|أرض سكنية": "cal/city-type/hafr-albatin-residential-land.ics",
     "حفر الباطن|عمارة": "cal/city-type/hafr-albatin-building.ics",
-    "الرياض|قصر": "cal/city-type/riyadh-palace.ics",
     "مكة المكرمة|محل ومعرض": "cal/city-type/makkah-shop.ics",
     "مكة المكرمة|أرض زراعية ومزارع": "cal/city-type/makkah-farm-land.ics",
     "الرياض|محطة وقود": "cal/city-type/riyadh-gas-station.ics",
@@ -3983,6 +3982,7 @@
     "أبها|عمارة": "cal/city-type/abha-building.ics",
     "جدة|مبنى": "cal/city-type/jeddah-premises.ics",
     "الطائف|عمارة": "cal/city-type/taif-building.ics",
+    "الرياض|قصر": "cal/city-type/riyadh-palace.ics",
     "الدمام|أرض تجارية": "cal/city-type/dammam-commercial-land.ics",
     "حفر الباطن|أرض تجارية": "cal/city-type/hafr-albatin-commercial-land.ics",
     "سكاكا|أرض تجارية": "cal/city-type/sakaka-commercial-land.ics",
@@ -4131,9 +4131,9 @@
       "أرض زراعية ومزارع": "farm-land",
       "دور": "floor",
       "مبنى": "premises",
-      "قصر": "palace",
       "محطة وقود": "gas-station",
       "فندق": "hotel",
+      "قصر": "palace",
       "__land": "all-lands",
       "__bld": "buildings"
     }
