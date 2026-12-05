@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:05+03:00",
+  "generated_at": "2026-12-05T17:08+03:00",
   "base": "https://malwahhabi.github.io/marsad-data/",
   "all": "auctions.ics",
   "feeds": [
@@ -7,8 +7,8 @@
       "id": "all",
       "path": "auctions.ics",
       "name": "مزادات العقار - محمد الوهابي",
-      "n": 919,
-      "bytes": 1267294
+      "n": 918,
+      "bytes": 1266034
     },
     {
       "id": "city:الرياض",
@@ -16,7 +16,7 @@
       "path": "cal/city/riyadh.ics",
       "name": "مزادات الرياض - محمد الوهابي",
       "n": 347,
-      "bytes": 454866
+      "bytes": 454938
     },
     {
       "id": "city:جدة",
@@ -24,7 +24,7 @@
       "path": "cal/city/jeddah.ics",
       "name": "مزادات جدة - محمد الوهابي",
       "n": 91,
-      "bytes": 126892
+      "bytes": 126922
     },
     {
       "id": "city:مكة المكرمة",
@@ -143,8 +143,8 @@
       "city": "الخبر",
       "path": "cal/city/khobar.ics",
       "name": "مزادات الخبر - محمد الوهابي",
-      "n": 9,
-      "bytes": 12986
+      "n": 8,
+      "bytes": 11624
     },
     {
       "id": "city:الدرعية",
@@ -656,7 +656,7 @@
       "path": "cal/type/residential-land.ics",
       "name": "مزادات أرض سكنية - محمد الوهابي",
       "n": 407,
-      "bytes": 544631
+      "bytes": 544661
     },
     {
       "id": "type:فيلا",
@@ -664,7 +664,7 @@
       "path": "cal/type/villa.ics",
       "name": "مزادات فيلا - محمد الوهابي",
       "n": 193,
-      "bytes": 271222
+      "bytes": 271294
     },
     {
       "id": "type:عمارة",
@@ -687,8 +687,8 @@
       "type": "أرض تجارية",
       "path": "cal/type/commercial-land.ics",
       "name": "مزادات أرض تجارية - محمد الوهابي",
-      "n": 55,
-      "bytes": 78721
+      "n": 54,
+      "bytes": 77359
     },
     {
       "id": "type:شقة",
@@ -775,8 +775,8 @@
       "type": "__land",
       "path": "cal/type/all-lands.ics",
       "name": "مزادات الأراضي - محمد الوهابي",
-      "n": 518,
-      "bytes": 703404
+      "n": 517,
+      "bytes": 702072
     },
     {
       "id": "type:__bld",
@@ -784,7 +784,7 @@
       "path": "cal/type/buildings.ics",
       "name": "مزادات المباني والوحدات - محمد الوهابي",
       "n": 399,
-      "bytes": 561649
+      "bytes": 561721
     },
     {
       "id": "city-type:الرياض|أرض سكنية",
@@ -802,7 +802,7 @@
       "path": "cal/city-type/jeddah-residential-land.ics",
       "name": "مزادات أرض سكنية في جدة - محمد الوهابي",
       "n": 28,
-      "bytes": 39553
+      "bytes": 39583
     },
     {
       "id": "city-type:الرياض|أرض تجارية",
@@ -829,7 +829,7 @@
       "path": "cal/city-type/riyadh-villa.ics",
       "name": "مزادات فيلا في الرياض - محمد الوهابي",
       "n": 26,
-      "bytes": 36729
+      "bytes": 36801
     },
     {
       "id": "city-type:مكة المكرمة|أرض سكنية",
@@ -1390,15 +1390,6 @@
       "bytes": 3404
     },
     {
-      "id": "city-type:الخبر|أرض تجارية",
-      "city": "الخبر",
-      "type": "أرض تجارية",
-      "path": "cal/city-type/khobar-commercial-land.ics",
-      "name": "مزادات أرض تجارية في الخبر - محمد الوهابي",
-      "n": 2,
-      "bytes": 3365
-    },
-    {
       "id": "city-type:الخرج|أرض سكنية",
       "city": "الخرج",
       "type": "أرض سكنية",
@@ -1883,6 +1874,15 @@
       "name": "مزادات فيلا في الحرجة - محمد الوهابي",
       "n": 1,
       "bytes": 1908
+    },
+    {
+      "id": "city-type:الخبر|أرض تجارية",
+      "city": "الخبر",
+      "type": "أرض تجارية",
+      "path": "cal/city-type/khobar-commercial-land.ics",
+      "name": "مزادات أرض تجارية في الخبر - محمد الوهابي",
+      "n": 1,
+      "bytes": 2003
     },
     {
       "id": "city-type:الخبر|أرض سكنية",
@@ -2646,7 +2646,7 @@
       "path": "cal/src/infath.ics",
       "name": "مزادات إنفاذ - محمد الوهابي",
       "n": 566,
-      "bytes": 809775
+      "bytes": 809877
     },
     {
       "id": "src:saudiauctions",
@@ -2669,8 +2669,8 @@
       "src": "soum",
       "path": "cal/src/soum.ics",
       "name": "مزادات سومتك - محمد الوهابي",
-      "n": 18,
-      "bytes": 23665
+      "n": 17,
+      "bytes": 22303
     },
     {
       "id": "src:wasalt",
@@ -3719,7 +3719,6 @@
   ],
   "cities": {
     "الرياض": "cal/city/riyadh.ics",
-    "الخبر": "cal/city/khobar.ics",
     "رنية": "cal/city/ranyah.ics",
     "ثقيف": "cal/city/thaqif.ics",
     "الموية": "cal/city/muwayh.ics",
@@ -3754,6 +3753,7 @@
     "الدمام": "cal/city/dammam.ics",
     "القطيف": "cal/city/qatif.ics",
     "حائل": "cal/city/hail.ics",
+    "الخبر": "cal/city/khobar.ics",
     "الشقيق": "cal/city/shaqiq.ics",
     "نجران": "cal/city/najran.ics",
     "تبوك": "cal/city/tabuk.ics",
@@ -3802,8 +3802,8 @@
   "types": {
     "أرض سكنية": "cal/type/residential-land.ics",
     "أخرى": "cal/type/other.ics",
-    "أرض تجارية": "cal/type/commercial-land.ics",
     "عمارة": "cal/type/building.ics",
+    "أرض تجارية": "cal/type/commercial-land.ics",
     "فيلا": "cal/type/villa.ics",
     "بيت": "cal/type/house.ics",
     "استراحة": "cal/type/resthouse.ics",
@@ -3821,7 +3821,6 @@
   "cityTypes": {
     "الرياض|أرض سكنية": "cal/city-type/riyadh-residential-land.ics",
     "الرياض|أخرى": "cal/city-type/riyadh-other.ics",
-    "الخبر|أرض تجارية": "cal/city-type/khobar-commercial-land.ics",
     "الرياض|عمارة": "cal/city-type/riyadh-building.ics",
     "الرياض|أرض تجارية": "cal/city-type/riyadh-commercial-land.ics",
     "الرياض|فيلا": "cal/city-type/riyadh-villa.ics",
@@ -3916,6 +3915,7 @@
     "حائل|محل ومعرض": "cal/city-type/hail-shop.ics",
     "الخبر|فيلا": "cal/city-type/khobar-villa.ics",
     "حائل|فيلا": "cal/city-type/hail-villa.ics",
+    "الخبر|أرض تجارية": "cal/city-type/khobar-commercial-land.ics",
     "الدمام|فيلا": "cal/city-type/dammam-villa.ics",
     "الجبيل|محل ومعرض": "cal/city-type/jubail-shop.ics",
     "الدمام|عمارة": "cal/city-type/dammam-building.ics",
@@ -4028,17 +4028,16 @@
   },
   "sources": {
     "saudiauctions": "cal/src/saudiauctions.ics",
-    "soum": "cal/src/soum.ics",
     "infath": "cal/src/infath.ics",
     "mobasher": "cal/src/mobasher.ics",
     "wasalt": "cal/src/wasalt.ics",
     "zayid": "cal/src/zayid.ics",
+    "soum": "cal/src/soum.ics",
     "dar": "cal/src/dar.ics"
   },
   "slugs": {
     "cities": {
       "الرياض": "riyadh",
-      "الخبر": "khobar",
       "رنية": "ranyah",
       "ثقيف": "thaqif",
       "الموية": "muwayh",
@@ -4073,6 +4072,7 @@
       "الدمام": "dammam",
       "القطيف": "qatif",
       "حائل": "hail",
+      "الخبر": "khobar",
       "الشقيق": "shaqiq",
       "نجران": "najran",
       "تبوك": "tabuk",
@@ -4121,8 +4121,8 @@
     "types": {
       "أرض سكنية": "residential-land",
       "أخرى": "other",
-      "أرض تجارية": "commercial-land",
       "عمارة": "building",
+      "أرض تجارية": "commercial-land",
       "فيلا": "villa",
       "بيت": "house",
       "استراحة": "resthouse",

@@ -20,37 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:soum-16105@alwahhabi.com
-DTSTAMP:20261205T120500Z
-LAST-MODIFIED:20261205T120500Z
-DTSTART;TZID=Asia/Riyadh:20261202T130000
-DTEND;TZID=Asia/Riyadh:20261205T170000
-SUMMARY:أرض تجارية 651 م² – حي الثقبة، الخبر
-LOCATION:الخبر، حي الثقبة
-DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
- حة: 651 م²\nالموقع: الخبر، حي الثقبة\nالمنطق
- ة: الشرقية\nالافتتاح: 2026-12-02 13:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-05 17:00 (توقيت الرياض)\nال
- منصة: سومتك\nالشركة: منصة سومتك للمزادات\n
- المزاد: فرصة الخبر\nسعر الافتتاح: 4\,200\,000 ر
- .س\nعدد المزايدات: 1\nأعلى مزايدة: 4\,250\,000 ر.
- س\nصفحة المزاد: https://soum.tech/auctions/1250\nمرصد ال
- مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
-  لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://soum.tech/auctions/1250
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 651 م² – حي الثقبة، الخبر
-TRIGGER;VALUE=DATE-TIME:20261205T130000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-3c5ed919-b249-4166-b77e-62400b987388@alwahhabi.com
-DTSTAMP:20261205T120500Z
-LAST-MODIFIED:20261205T120500Z
+DTSTAMP:20261205T140800Z
+LAST-MODIFIED:20261205T140800Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T190000
 SUMMARY:أرض تجارية 4\,368 م² – الكورنيش، الخبر
