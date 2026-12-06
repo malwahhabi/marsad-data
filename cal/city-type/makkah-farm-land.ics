@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-7ccff448-21bf-484a-8570-cf163c19000c@alwahhabi.com
-DTSTAMP:20261206T093400Z
-LAST-MODIFIED:20261206T093400Z
+DTSTAMP:20261206T113700Z
+LAST-MODIFIED:20261206T113700Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T181000
 SUMMARY:أرض زراعية ومزارع 147\,431 م² – مكة المك
@@ -48,6 +48,36 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
  اعية ومزارع 147\,431 م² – مكة المكرمة
 TRIGGER;VALUE=DATE-TIME:20261208T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8d7f3b36-db84-4d33-b262-2cad1b04c31a@alwahhabi.com
+DTSTAMP:20261206T113700Z
+LAST-MODIFIED:20261206T113700Z
+DTSTART;TZID=Asia/Riyadh:20261215T120000
+DTEND;TZID=Asia/Riyadh:20261217T162000
+SUMMARY:أرض زراعية ومزارع 216\,468 م² – المغمس، 
+ مكة المكرمة
+LOCATION:مكة المكرمة، المغمس
+DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمس
+ احة: 216\,468 م²\nالموقع: مكة المكرمة، المغمس\
+ nالمنطقة: مكة المكرمة\nالافتتاح: 2026-12-15 12:00
+  (توقيت الرياض)\nالإغلاق: 2026-12-17 16:20 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: أجياد مكة\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/8d7f3b36-db
+ 84-4d33-b262-2cad1b04c31a\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8d7f3b36-db84-4d33-b262-2cad1b0
+ 4c31a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 216\,468 م² – المغمس، مكة المكرم
+ ة
+TRIGGER;VALUE=DATE-TIME:20261217T122000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
