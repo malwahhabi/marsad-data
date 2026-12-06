@@ -21,29 +21,31 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-07e1908f-ef06-4ec3-848c-f0a7b23aec88@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T182000
-SUMMARY:فيلا – حي المطار، الرس حي المطار
+SUMMARY:فيلا 354 م² – حي المطار، الرس حي المطا
+ ر
 LOCATION:الرس حي المطار، حي المطار
-DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
- س حي المطار، حي المطار\nالمنطقة: مكة المك
- رمة\nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-16 18:20 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالمزاد: رواد القصيم\nصفحة المزاد: https:
- //auctions.infath.gov.sa/auctions/07e1908f-ef06-4ec3-848c-f0a7b23aec88\nم
- رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
- ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
- رار.
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 354 
+ م²\nالموقع: الرس حي المطار، حي المطار\nالم
+ نطقة: القصيم\nالافتتاح: 2026-12-13 11:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-16 18:20 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: شركة رواد المقاييس
+  للخدمات العقارية\nالمزاد: رواد القصيم\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/07e1908f-ef06
+ -4ec3-848c-f0a7b23aec88\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/07e1908f-ef06-4ec3-848c-f0a7b23
  aec88
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
-  حي المطار، الرس حي المطار
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 354
+  م² – حي المطار، الرس حي المطار
 TRIGGER;VALUE=DATE-TIME:20261216T142000Z
 END:VALARM
 END:VEVENT

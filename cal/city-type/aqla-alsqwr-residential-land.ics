@@ -21,20 +21,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-0034d949-ec47-4634-90a5-3faf35122103@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T163000
-SUMMARY:أرض سكنية – عقلة الصقور
+SUMMARY:أرض سكنية 702 م² – عقلة الصقور
 LOCATION:عقلة الصقور
-DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: عقلة 
- الصقور\nالمنطقة: مكة المكرمة\nالافتتاح: 202
- 6-12-13 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 16:30 
- (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: روا
- د القصيم\nصفحة المزاد: https://auctions.infath.gov.sa/auc
- tions/0034d949-ec47-4634-90a5-3faf35122103\nمرصد المزادات: htt
- ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
- كد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 702 م
+ ²\nالموقع: عقلة الصقور\nالمنطقة: القصيم\nا
+ لافتتاح: 2026-12-13 11:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-16 16:30 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: شركة رواد المقاييس للخدمات العقار
+ ية\nالمزاد: رواد القصيم\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/0034d949-ec47-4634-90a5-3faf35122103\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
 URL:https://auctions.infath.gov.sa/auctions/0034d949-ec47-4634-90a5-3faf351
  22103
 STATUS:CONFIRMED
@@ -42,7 +44,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية – عقلة الصقور
+ نية 702 م² – عقلة الصقور
 TRIGGER;VALUE=DATE-TIME:20261216T123000Z
 END:VALARM
 END:VEVENT

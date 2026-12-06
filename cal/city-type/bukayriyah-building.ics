@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في البكيرية - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ البكيرية.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-d3f91c21-7ac0-40c0-958d-577b455551a4@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T160000
+SUMMARY:عمارة 498 م² – الهلالية، البكيرية
+LOCATION:البكيرية، الهلالية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 498
+  م²\nالموقع: البكيرية، الهلالية\nالمنطقة: 
+ القصيم\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-15 16:00 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: شركة صفقة الأولى للمزادا
+ ت\nالمزاد: فرص القصيم\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/d3f91c21-7ac0-40c0-958d-577b455551a4\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/d3f91c21-7ac0-40c0-958d-577b455
+ 551a4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 98 م² – الهلالية، البكيرية
+TRIGGER;VALUE=DATE-TIME:20261215T120000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

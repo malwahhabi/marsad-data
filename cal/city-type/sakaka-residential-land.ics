@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في سكاكا - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في سكاكا.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,35 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-225c1b62-4a51-4382-ab5a-71200ae57fa5@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T174000
+SUMMARY:أرض سكنية 1\,980 م² – صوير الشمالى، سكا
+ كا
+LOCATION:سكاكا، صوير الشمالى
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,980 
+ م²\nالموقع: سكاكا، صوير الشمالى\nالمنطقة: 
+ الجوف\nالافتتاح: 2026-12-12 09:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-15 17:40 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: مؤسسة ابراهيم عبدالله برا
+ هيم القرعاوي العقارية\nالمزاد: رواسي الج
+ وف\nسعر الافتتاح: 170\,500 ر.س\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/225c1b62-4a51-4382-ab5a-71200ae57fa5\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/225c1b62-4a51-4382-ab5a-71200ae
+ 57fa5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,980 م² – صوير الشمالى، سكاكا
+TRIGGER;VALUE=DATE-TIME:20261215T134000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

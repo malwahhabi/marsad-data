@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض زراعية ومزارع في حريمل
+ اء - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في حريملاء.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:saudiauctions-48389@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261213T110000
+DTEND;TZID=Asia/Riyadh:20261217T200000
+SUMMARY:أرض زراعية ومزارع 50\,000 م² – حي دقلة، 
+ حريملاء
+LOCATION:حريملاء، حي دقلة
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 50\,0
+ 00 م²\nالموقع: حريملاء، حي دقلة\nالمنطقة: ح
+ ريملاء\nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-17 20:00 (توقيت الرياض)\nالمنصة
+ : السعودية للمزادات\nالشركة: شركة حمد غال
+ ب حمد السعدون العقارية\nالمزاد: فرص حريمل
+ اء\nسعر الافتتاح: 20\,000\,000 ر.س\nصفحة المزاد: 
+ https://auctions.com.sa/auction_live/33892\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33892
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 50\,000 م² – حي دقلة، حريملاء
+TRIGGER;VALUE=DATE-TIME:20261217T160000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48390@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261213T110000
+DTEND;TZID=Asia/Riyadh:20261217T200000
+SUMMARY:أرض زراعية ومزارع 50\,000 م² – حي دقلة، 
+ حريملاء
+LOCATION:حريملاء، حي دقلة
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 50\,0
+ 00 م²\nالموقع: حريملاء، حي دقلة\nالمنطقة: ح
+ ريملاء\nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-17 20:00 (توقيت الرياض)\nالمنصة
+ : السعودية للمزادات\nالشركة: شركة حمد غال
+ ب حمد السعدون العقارية\nالمزاد: فرص حريمل
+ اء\nسعر الافتتاح: 8\,000\,000 ر.س\nصفحة المزاد: h
+ ttps://auctions.com.sa/auction_live/33892\nمرصد المزادات: http
+ s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33892
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 50\,000 م² – حي دقلة، حريملاء
+TRIGGER;VALUE=DATE-TIME:20261217T160000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

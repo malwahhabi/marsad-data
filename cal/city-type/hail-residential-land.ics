@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في حائل - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في حائل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,236 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-412dd1ee-8ef6-49b9-8757-f3c6fd79af43@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261210T100000
+DTEND;TZID=Asia/Riyadh:20261214T190000
+SUMMARY:أرض سكنية 486 م² – لؤلؤة الخزامى، حائل
+LOCATION:حائل، لؤلؤة الخزامى
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 486 م
+ ²\nالموقع: حائل، لؤلؤة الخزامى\nالمنطقة: ح
+ ائل\nالافتتاح: 2026-12-10 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-14 19:00 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: مؤسسة امداد الانجاز التجاري
+ ة\nالمزاد: مزاد مدى\nسعر الافتتاح: 210\,000 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/412dd1ee-
+ 8ef6-49b9-8757-f3c6fd79af43\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/412dd1ee-8ef6-49b9-8757-f3c6fd7
+ 9af43
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 486 م² – لؤلؤة الخزامى، حائل
+TRIGGER;VALUE=DATE-TIME:20261214T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-53e02dbc-5f7d-4653-b597-747a1bb0150d@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261210T100000
+DTEND;TZID=Asia/Riyadh:20261214T175000
+SUMMARY:أرض سكنية 592 م² – حدرى البلاد، حائل
+LOCATION:حائل، حدرى البلاد
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 592 م
+ ²\nالموقع: حائل، حدرى البلاد\nالمنطقة: حائ
+ ل\nالافتتاح: 2026-12-10 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-14 17:50 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مؤسسة امداد الانجاز التجارية\n
+ المزاد: مزاد مدى\nسعر الافتتاح: 193\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/53e02dbc-5f7d
+ -4653-b597-747a1bb0150d\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/53e02dbc-5f7d-4653-b597-747a1bb
+ 0150d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 592 م² – حدرى البلاد، حائل
+TRIGGER;VALUE=DATE-TIME:20261214T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-91323df7-c4e2-4670-9c47-c87e180b14e6@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261210T100000
+DTEND;TZID=Asia/Riyadh:20261214T174000
+SUMMARY:أرض سكنية 713 م² – حدرى البلاد، حائل
+LOCATION:حائل، حدرى البلاد
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 713 م
+ ²\nالموقع: حائل، حدرى البلاد\nالمنطقة: حائ
+ ل\nالافتتاح: 2026-12-10 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-14 17:40 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مؤسسة امداد الانجاز التجارية\n
+ المزاد: مزاد مدى\nسعر الافتتاح: 241\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/91323df7-c4e2
+ -4670-9c47-c87e180b14e6\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/91323df7-c4e2-4670-9c47-c87e180
+ b14e6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 713 م² – حدرى البلاد، حائل
+TRIGGER;VALUE=DATE-TIME:20261214T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a6121895-50bf-40dd-a38a-2119f7d60a1b@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261210T100000
+DTEND;TZID=Asia/Riyadh:20261214T062000
+SUMMARY:أرض سكنية 486 م² – لؤلؤة الخزامى، حائل
+LOCATION:حائل، لؤلؤة الخزامى
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 486 م
+ ²\nالموقع: حائل، لؤلؤة الخزامى\nالمنطقة: ح
+ ائل\nالافتتاح: 2026-12-10 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-14 06:20 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: مؤسسة امداد الانجاز التجاري
+ ة\nالمزاد: مزاد مدى\nسعر الافتتاح: 210\,000 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/a6121895-
+ 50bf-40dd-a38a-2119f7d60a1b\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a6121895-50bf-40dd-a38a-2119f7d
+ 60a1b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 486 م² – لؤلؤة الخزامى، حائل
+TRIGGER;VALUE=DATE-TIME:20261214T022000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b6b2b891-5978-49a4-a64c-de7affef7f81@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261210T100000
+DTEND;TZID=Asia/Riyadh:20261214T171000
+SUMMARY:أرض سكنية 64\,400 م² – حدرى البلاد، حائل
+LOCATION:حائل، حدرى البلاد
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 64\,400
+  م²\nالموقع: حائل، حدرى البلاد\nالمنطقة: ح
+ ائل\nالافتتاح: 2026-12-10 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-14 17:10 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: مؤسسة امداد الانجاز التجاري
+ ة\nالمزاد: مزاد مدى\nسعر الافتتاح: 5\,900\,000 ر
+ .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b6b2b8
+ 91-5978-49a4-a64c-de7affef7f81\nمرصد المزادات: https://alwahha
+ bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b6b2b891-5978-49a4-a64c-de7affe
+ f7f81
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 64\,400 م² – حدرى البلاد، حائل
+TRIGGER;VALUE=DATE-TIME:20261214T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c366a714-5984-4ee9-975c-e9c2ebc00007@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261210T100000
+DTEND;TZID=Asia/Riyadh:20261214T180000
+SUMMARY:أرض سكنية 537 م² – حدرى البلاد، حائل
+LOCATION:حائل، حدرى البلاد
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 537 م
+ ²\nالموقع: حائل، حدرى البلاد\nالمنطقة: حائ
+ ل\nالافتتاح: 2026-12-10 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-14 18:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مؤسسة امداد الانجاز التجارية\n
+ المزاد: مزاد مدى\nسعر الافتتاح: 182\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/c366a714-5984
+ -4ee9-975c-e9c2ebc00007\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c366a714-5984-4ee9-975c-e9c2ebc
+ 00007
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 537 م² – حدرى البلاد، حائل
+TRIGGER;VALUE=DATE-TIME:20261214T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d2fd8ef7-0063-4a02-92f4-15a0bee983f9@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261210T100000
+DTEND;TZID=Asia/Riyadh:20261214T172000
+SUMMARY:أرض سكنية 2\,880 م² – حائل
+LOCATION:حائل
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,880 
+ م²\nالموقع: حائل\nالمنطقة: حائل\nالافتتاح: 
+ 2026-12-10 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-14 17:
+ 20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤ
+ سسة امداد الانجاز التجارية\nالمزاد: مزاد 
+ مدى\nسعر الافتتاح: 43\,000 ر.س\nصفحة المزاد: htt
+ ps://auctions.infath.gov.sa/auctions/d2fd8ef7-0063-4a02-92f4-15a0bee983f9\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d2fd8ef7-0063-4a02-92f4-15a0bee
+ 983f9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 2\,880 م² – حائل
+TRIGGER;VALUE=DATE-TIME:20261214T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ee4dc60e-0e82-45db-8d83-5f4140a8c837@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261210T100000
+DTEND;TZID=Asia/Riyadh:20261214T184000
+SUMMARY:أرض سكنية 486 م² – لؤلؤة الخزامى، حائل
+LOCATION:حائل، لؤلؤة الخزامى
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 486 م
+ ²\nالموقع: حائل، لؤلؤة الخزامى\nالمنطقة: ح
+ ائل\nالافتتاح: 2026-12-10 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-14 18:40 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: مؤسسة امداد الانجاز التجاري
+ ة\nالمزاد: مزاد مدى\nسعر الافتتاح: 219\,000 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/ee4dc60e-
+ 0e82-45db-8d83-5f4140a8c837\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ee4dc60e-0e82-45db-8d83-5f4140a
+ 8c837
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 486 م² – لؤلؤة الخزامى، حائل
+TRIGGER;VALUE=DATE-TIME:20261214T144000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

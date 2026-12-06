@@ -21,29 +21,31 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-150a125d-ab51-4ed2-8005-2613aaa6bac4@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T184000
-SUMMARY:فيلا – حي الريان، البدائع حي الريان
-LOCATION:البدائع حي الريان، حي الريان
-DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الب
- دائع حي الريان، حي الريان\nالمنطقة: مكة ا
- لمكرمة\nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-16 18:40 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالمزاد: رواد القصيم\nصفحة المزاد: 
- https://auctions.infath.gov.sa/auctions/150a125d-ab51-4ed2-8005-2613aaa6ba
- c4\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
+SUMMARY:فيلا 246 م² – الريان، البدائع حي الريا
+ ن
+LOCATION:البدائع حي الريان، الريان
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 246 
+ م²\nالموقع: البدائع حي الريان، الريان\nال
+ منطقة: القصيم\nالافتتاح: 2026-12-13 11:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-16 18:40 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: شركة رواد المقايي
+ س للخدمات العقارية\nالمزاد: رواد القصيم\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/150a125d-ab
+ 51-4ed2-8005-2613aaa6bac4\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/150a125d-ab51-4ed2-8005-2613aaa
  6bac4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
-  حي الريان، البدائع حي الريان
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 246
+  م² – الريان، البدائع حي الريان
 TRIGGER;VALUE=DATE-TIME:20261216T144000Z
 END:VALARM
 END:VEVENT

@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أخرى في الخبراء حي الياسمي
  ن - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أخرى الجارية والقادمة في ا
- لخبراء حي الياسمين.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-0bf0df7e-5e32-40f3-9e42-ed74203881c7@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261213T110000
-DTEND;TZID=Asia/Riyadh:20261216T181000
-SUMMARY:أخرى – حي الياسمين، الخبراء حي الياس
- مين
-LOCATION:الخبراء حي الياسمين، حي الياسمين
-DESCRIPTION:نوع العقار: أخرى\nالموقع: الخبراء ح
- ي الياسمين، حي الياسمين\nالمنطقة: مكة الم
- كرمة\nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-16 18:10 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالمزاد: رواد القصيم\nصفحة المزاد: http
- s://auctions.infath.gov.sa/auctions/0bf0df7e-5e32-40f3-9e42-ed74203881c7\n
- مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
- ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
- قرار.
-URL:https://auctions.infath.gov.sa/auctions/0bf0df7e-5e32-40f3-9e42-ed74203
- 881c7
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
-  حي الياسمين، الخبراء حي الياسمين
-TRIGGER;VALUE=DATE-TIME:20261216T141000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

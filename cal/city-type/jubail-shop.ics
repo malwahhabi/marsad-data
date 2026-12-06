@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محل ومعرض في الجبيل - محمد ا
  لوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
+  في الجبيل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,34 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-65f079b9-b229-4726-8feb-cbf98bde8a14@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261207T100000
+DTEND;TZID=Asia/Riyadh:20261210T184500
+SUMMARY:محل ومعرض 988 م² – صناعية العريفي، الج
+ بيل
+LOCATION:الجبيل، صناعية العريفي
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 988 م²\nالمو
+ قع: الجبيل، صناعية العريفي\nالمنطقة: المن
+ طقة الشرقية\nالافتتاح: 2026-12-07 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-10 18:45 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: مؤسسة أفق الأصول ال
+ عقارية\nالمزاد: مكاسب الشرقية\nسعر الافتت
+ اح: 840\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.s
+ a/auctions/65f079b9-b229-4726-8feb-cbf98bde8a14\nمرصد المزادات
+ : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
+  تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/65f079b9-b229-4726-8feb-cbf98bd
+ e8a14
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 988 م² – صناعية العريفي، الجبيل
+TRIGGER;VALUE=DATE-TIME:20261210T144500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

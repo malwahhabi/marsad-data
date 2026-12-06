@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في احد رفيدة - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات شقة الجارية والقادمة في اح
+ د رفيدة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-e5c96172-ced6-4cdf-8cc4-ff354b94f114@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T174000
+SUMMARY:شقة 183 م² – احد رفيدة
+LOCATION:احد رفيدة
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 183 م
+ ²\nالموقع: احد رفيدة\nالمنطقة: عسير\nالافت
+ تاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-22 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة تارا للتطوير والاستثمار العقاري 
+ شخص واحد قابضة\nالمزاد: ثروات الجنوب\nسعر 
+ الافتتاح: 338\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/e5c96172-ced6-4cdf-8cc4-ff354b94f114\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e5c96172-ced6-4cdf-8cc4-ff354b9
+ 4f114
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 183 
+ م² – احد رفيدة
+TRIGGER;VALUE=DATE-TIME:20261222T134000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

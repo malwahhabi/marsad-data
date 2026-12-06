@@ -21,29 +21,31 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-8a5e7351-9cbc-45e9-9cde-d1b713c5522d@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T165000
-SUMMARY:فيلا – حي الخزامى، عنيزة حي الخزامى
+SUMMARY:فيلا 483 م² – حي الخزامى، عنيزة حي الخ
+ زامى
 LOCATION:عنيزة حي الخزامى، حي الخزامى
-DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: عني
- زة حي الخزامى، حي الخزامى\nالمنطقة: مكة ا
- لمكرمة\nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-16 16:50 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالمزاد: رواد القصيم\nصفحة المزاد: 
- https://auctions.infath.gov.sa/auctions/8a5e7351-9cbc-45e9-9cde-d1b713c552
- 2d\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 483 
+ م²\nالموقع: عنيزة حي الخزامى، حي الخزامى\n
+ المنطقة: القصيم\nالافتتاح: 2026-12-13 11:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-16 16:50 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: شركة رواد المقا
+ ييس للخدمات العقارية\nالمزاد: رواد القصي
+ م\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/8a5e735
+ 1-9cbc-45e9-9cde-d1b713c5522d\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/8a5e7351-9cbc-45e9-9cde-d1b713c
  5522d
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
-  حي الخزامى، عنيزة حي الخزامى
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 483
+  م² – حي الخزامى، عنيزة حي الخزامى
 TRIGGER;VALUE=DATE-TIME:20261216T125000Z
 END:VALARM
 END:VEVENT

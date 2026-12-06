@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات البشائر - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في البشائر.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-69f48246-fd37-447d-b15e-8078695786f8@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261206T093000
+DTEND;TZID=Asia/Riyadh:20261208T163000
+SUMMARY:أرض سكنية 638 م² – حي خثعم، البشائر
+LOCATION:البشائر، حي خثعم
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 638 م
+ ²\nالموقع: البشائر، حي خثعم\nالمنطقة: عسير
+ \nالافتتاح: 2026-12-06 09:30 (توقيت الرياض)\nالإغل
+ اق: 2026-12-08 16:30 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة ختم العقارية\nالمزاد: ضواحي
+  الباحة\nسعر الافتتاح: 89\,000 ر.س\nعدد المزاي
+ دين: 1\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ 69f48246-fd37-447d-b15e-8078695786f8\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/69f48246-fd37-447d-b15e-8078695
+ 786f8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 638 م² – حي خثعم، البشائر
+TRIGGER;VALUE=DATE-TIME:20261208T123000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

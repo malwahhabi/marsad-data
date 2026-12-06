@@ -19,22 +19,140 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-4dfda93d-6aa6-45a2-90d1-1e1e7e8c0145@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T182000
+SUMMARY:استراحة 1\,883 م² – الفويلق، البكيرية
+LOCATION:البكيرية، الفويلق
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 1\,883 م
+ ²\nالموقع: البكيرية، الفويلق\nالمنطقة: ال
+ قصيم\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-15 18:20 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة صفقة الأولى للمزادات\n
+ المزاد: فرص القصيم\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/4dfda93d-6aa6-45a2-90d1-1e1e7e8c0145\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4dfda93d-6aa6-45a2-90d1-1e1e7e8
+ c0145
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 1\,883 م² – الفويلق، البكيرية
+TRIGGER;VALUE=DATE-TIME:20261215T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c818af82-5302-4cd8-be8c-f4fd8b8571e7@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T162000
+SUMMARY:أرض زراعية ومزارع 342\,250 م² – البكيرية
+LOCATION:البكيرية
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 342\,
+ 250 م²\nالموقع: البكيرية\nالمنطقة: القصيم\nا
+ لافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-15 16:20 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: شركة صفقة الأولى للمزادات\nالمزاد:
+  فرص القصيم\nصفحة المزاد: https://auctions.infath.gov.s
+ a/auctions/c818af82-5302-4cd8-be8c-f4fd8b8571e7\nمرصد المزادات
+ : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
+  تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c818af82-5302-4cd8-be8c-f4fd8b8
+ 571e7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 342\,250 م² – البكيرية
+TRIGGER;VALUE=DATE-TIME:20261215T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d3f91c21-7ac0-40c0-958d-577b455551a4@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T160000
+SUMMARY:عمارة 498 م² – الهلالية، البكيرية
+LOCATION:البكيرية، الهلالية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 498
+  م²\nالموقع: البكيرية، الهلالية\nالمنطقة: 
+ القصيم\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-15 16:00 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: شركة صفقة الأولى للمزادا
+ ت\nالمزاد: فرص القصيم\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/d3f91c21-7ac0-40c0-958d-577b455551a4\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/d3f91c21-7ac0-40c0-958d-577b455
+ 551a4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 98 م² – الهلالية، البكيرية
+TRIGGER;VALUE=DATE-TIME:20261215T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d5240b41-e866-491d-bb19-05bb70318f9c@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T164000
+SUMMARY:أرض زراعية ومزارع 28\,935 م² – شرق الهلا
+ لية، البكيرية
+LOCATION:البكيرية، شرق الهلالية
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 28\,935 م²\n
+ الموقع: البكيرية، شرق الهلالية\nالمنطقة: 
+ القصيم\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-15 16:40 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: شركة صفقة الأولى للمزادا
+ ت\nالمزاد: فرص القصيم\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/d5240b41-e866-491d-bb19-05bb70318f9c\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/d5240b41-e866-491d-bb19-05bb703
+ 18f9c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 28\,935 م² – شرق الهلالية، البك
+ يرية
+TRIGGER;VALUE=DATE-TIME:20261215T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-668cf581-58ef-48c3-96c2-3ea6b076ac2f@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T180000
-SUMMARY:أرض زراعية ومزارع – الرابية، البكير
- ية
+SUMMARY:أرض زراعية ومزارع 881\,107 م² – الرابية،
+  البكيرية
 LOCATION:البكيرية، الرابية
-DESCRIPTION:نوع العقار: أرض زراعية\nالموقع: الب
- كيرية، الرابية\nالمنطقة: مكة المكرمة\nالا
- فتتاح: 2026-12-13 11:00 (توقيت الرياض)\nالإغلاق: 20
- 26-12-16 18:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالم
- زاد: رواد القصيم\nصفحة المزاد: https://auctions.inf
- ath.gov.sa/auctions/668cf581-58ef-48c3-96c2-3ea6b076ac2f\nمرصد الم
- زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
- لحظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 881\,
+ 107 م²\nالموقع: البكيرية، الرابية\nالمنطقة:
+  القصيم\nالافتتاح: 2026-12-13 11:00 (توقيت الرياض
+ )\nالإغلاق: 2026-12-16 18:00 (توقيت الرياض)\nالمنص
+ ة: إنفاذ\nالشركة: شركة رواد المقاييس للخد
+ مات العقارية\nالمزاد: رواد القصيم\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/668cf581-58ef-48c3-96c
+ 2-3ea6b076ac2f\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/668cf581-58ef-48c3-96c2-3ea6b07
  6ac2f
 STATUS:CONFIRMED
@@ -42,7 +160,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – الرابية، البكيرية
+ اعية ومزارع 881\,107 م² – الرابية، البكيرية
 TRIGGER;VALUE=DATE-TIME:20261216T140000Z
 END:VALARM
 END:VEVENT

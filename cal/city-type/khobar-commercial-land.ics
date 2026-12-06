@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض تجارية في الخبر - محمد ا
  لوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
+ ة في الخبر.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-3c5ed919-b249-4166-b77e-62400b987388@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261207T100000
+DTEND;TZID=Asia/Riyadh:20261210T190000
+SUMMARY:أرض تجارية 4\,368 م² – الكورنيش، الخبر
+LOCATION:الخبر، الكورنيش
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 4\,36
+ 8 م²\nالموقع: الخبر، الكورنيش\nالمنطقة: ال
+ منطقة الشرقية\nالافتتاح: 2026-12-07 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-10 19:00 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: مؤسسة أفق الأصول ا
+ لعقارية\nالمزاد: مكاسب الشرقية\nسعر الافت
+ تاح: 8\,950\,000 ر.س\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/3c5ed919-b249-4166-b77e-62400b987388\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3c5ed919-b249-4166-b77e-62400b9
+ 87388
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 4\,368 م² – الكورنيش، الخبر
+TRIGGER;VALUE=DATE-TIME:20261210T150000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

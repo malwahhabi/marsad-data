@@ -20,38 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-7a432bd8-70ad-4395-a0a3-20bcd6df3c37@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261206T130000
-DTEND;TZID=Asia/Riyadh:20261208T173000
-SUMMARY:استراحة 900 م² – حي العوالي، الرياض
-LOCATION:الرياض، حي العوالي
-DESCRIPTION:نوع العقار: أرض\nالمساحة: 900 م²\nالمو
- قع: الرياض، حي العوالي\nالمنطقة: الرياض\nا
- لافتتاح: 2026-12-06 13:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-08 17:30 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: شركة السعدون العقارية\nالمزاد: مزا
- د منبع الاستثمار\nسعر الافتتاح: 2\,100\,000 ر.س
- \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/7a432bd8-
- 70ad-4395-a0a3-20bcd6df3c37\nمرصد المزادات: https://alwahhabi.
- com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
- حة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/7a432bd8-70ad-4395-a0a3-20bcd6d
- f3c37
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 900 م² – حي العوالي، الرياض
-TRIGGER;VALUE=DATE-TIME:20261208T133000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:wasalt-5984290@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:استراحة 3\,570 م² – حي الرمال، الرياض
@@ -73,34 +44,6 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
  ة 3\,570 م² – حي الرمال، الرياض
 TRIGGER;VALUE=DATE-TIME:20261213T151000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-4dfda93d-6aa6-45a2-90d1-1e1e7e8c0145@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261212T100000
-DTEND;TZID=Asia/Riyadh:20261215T182000
-SUMMARY:استراحة – الفويلق، الرياض
-LOCATION:الرياض، الفويلق
-DESCRIPTION:نوع العقار: استراحة\nالموقع: الرياض
- ، الفويلق\nالمنطقة: الرياض\nالافتتاح: 2026-12
- -12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 18:20 (ت
- وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة 
- صفقة الأولى للمزادات\nالمزاد: فرص القصيم\
- nصفحة المزاد: https://auctions.infath.gov.sa/auctions/4dfda93d-6
- aa6-45a2-90d1-1e1e7e8c0145\nمرصد المزادات: https://alwahhabi.c
- om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/4dfda93d-6aa6-45a2-90d1-1e1e7e8
- c0145
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة – الفويلق، الرياض
-TRIGGER;VALUE=DATE-TIME:20261215T142000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

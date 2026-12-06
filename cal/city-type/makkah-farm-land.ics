@@ -21,24 +21,23 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-7ccff448-21bf-484a-8570-cf163c19000c@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T181000
 SUMMARY:أرض زراعية ومزارع 147\,431 م² – مكة المك
  رمة
 LOCATION:مكة المكرمة
-DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمس
- احة: 147\,431 م²\nالموقع: مكة المكرمة\nالمنطقة
- : مكة المكرمة\nالافتتاح: 2026-12-06 12:00 (توقيت ا
- لرياض)\nالإغلاق: 2026-12-08 18:10 (توقيت الرياض)\n
- المنصة: إنفاذ\nالشركة: مؤسسة موسى محمد مو
- سى الحيدري للتجارة\nالمزاد: ثروات مكة\nسع
- ر الافتتاح: 4\,850\,000 ر.س\nصفحة المزاد: https://auc
- tions.infath.gov.sa/auctions/7ccff448-21bf-484a-8570-cf163c19000c\nمرص
- د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
- ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 147\,
+ 431 م²\nالموقع: مكة المكرمة\nالمنطقة: مكة ال
+ مكرمة\nالافتتاح: 2026-12-06 12:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-08 18:10 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: مؤسسة موسى محمد موسى الحيد
+ ري للتجارة\nالمزاد: ثروات مكة\nسعر الافتت
+ اح: 4\,850\,000 ر.س\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/7ccff448-21bf-484a-8570-cf163c19000c\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/7ccff448-21bf-484a-8570-cf163c1
  9000c
 STATUS:CONFIRMED
@@ -51,23 +50,55 @@ TRIGGER;VALUE=DATE-TIME:20261208T141000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-63b42bab-1434-48ac-9e41-c07047c4e66e@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261213T130000
+DTEND;TZID=Asia/Riyadh:20261216T200000
+SUMMARY:أرض زراعية ومزارع 973\,235 م² – الثنية، 
+ مكة المكرمة
+LOCATION:مكة المكرمة، الثنية
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 973\,
+ 235 م²\nالموقع: مكة المكرمة، الثنية\nالمنطق
+ ة: مكة المكرمة\nالافتتاح: 2026-12-13 13:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-16 20:00 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: شركة السعدون العق
+ ارية\nالمزاد: مزاد بروج مكة\nسعر الافتتاح:
+  66\,500\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/63b42bab-1434-48ac-9e41-c07047c4e66e\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/63b42bab-1434-48ac-9e41-c07047c
+ 4e66e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 973\,235 م² – الثنية، مكة المكرم
+ ة
+TRIGGER;VALUE=DATE-TIME:20261216T160000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-8d7f3b36-db84-4d33-b262-2cad1b04c31a@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T162000
 SUMMARY:أرض زراعية ومزارع 216\,468 م² – المغمس، 
  مكة المكرمة
 LOCATION:مكة المكرمة، المغمس
-DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمس
- احة: 216\,468 م²\nالموقع: مكة المكرمة، المغمس\
- nالمنطقة: مكة المكرمة\nالافتتاح: 2026-12-15 12:00
-  (توقيت الرياض)\nالإغلاق: 2026-12-17 16:20 (توقيت 
- الرياض)\nالمنصة: إنفاذ\nالمزاد: أجياد مكة\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/8d7f3b36-db
- 84-4d33-b262-2cad1b04c31a\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 216\,
+ 468 م²\nالموقع: مكة المكرمة، المغمس\nالمنطق
+ ة: مكة المكرمة\nالافتتاح: 2026-12-15 12:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-17 16:20 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: مؤسسة موسى محمد مو
+ سى الحيدري للتجارة\nالمزاد: أجياد مكة\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/8d7f3b36-db84-4
+ d33-b262-2cad1b04c31a\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/8d7f3b36-db84-4d33-b262-2cad1b0
  4c31a
 STATUS:CONFIRMED

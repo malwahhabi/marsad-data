@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض تجارية في غير محددة - مح
  مد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
- ة في غير محددة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,88 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-476b9243-9fdb-40a0-82b3-fc9ec078d82f@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T153500
-SUMMARY:أرض تجارية 596 م² – المعمورة
-LOCATION:المعمورة
-DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 596 
- م²\nالموقع: المعمورة\nالافتتاح: 2026-12-06 10:00 (
- توقيت الرياض)\nالإغلاق: 2026-12-08 15:35 (توقيت ا
- لرياض)\nالمنصة: إنفاذ\nالشركة: شركة تحالف 
- نمو\nالمزاد: مزاد صفوة الخميس\nسعر الافتت
- اح: 840\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.s
- a/auctions/476b9243-9fdb-40a0-82b3-fc9ec078d82f\nمرصد المزادات
- : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
-  تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/476b9243-9fdb-40a0-82b3-fc9ec07
- 8d82f
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 596 م² – المعمورة
-TRIGGER;VALUE=DATE-TIME:20261208T113500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-e520f60f-7eca-4f76-87e3-2183475bd138@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T151500
-SUMMARY:أرض تجارية 600 م² – المعمورة
-LOCATION:المعمورة
-DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 600 
- م²\nالموقع: المعمورة\nالافتتاح: 2026-12-06 10:00 (
- توقيت الرياض)\nالإغلاق: 2026-12-08 15:15 (توقيت ا
- لرياض)\nالمنصة: إنفاذ\nالشركة: شركة تحالف 
- نمو\nالمزاد: مزاد صفوة الخميس\nسعر الافتت
- اح: 790\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.s
- a/auctions/e520f60f-7eca-4f76-87e3-2183475bd138\nمرصد المزادات
- : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
-  تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e520f60f-7eca-4f76-87e3-2183475
- bd138
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 600 م² – المعمورة
-TRIGGER;VALUE=DATE-TIME:20261208T111500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-fb56b540-e4af-48f4-85d4-5a51e5301cdf@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T151000
-SUMMARY:أرض تجارية 600 م² – المعمورة
-LOCATION:المعمورة
-DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 600 
- م²\nالموقع: المعمورة\nالافتتاح: 2026-12-06 10:00 (
- توقيت الرياض)\nالإغلاق: 2026-12-08 15:10 (توقيت ا
- لرياض)\nالمنصة: إنفاذ\nالشركة: شركة تحالف 
- نمو\nالمزاد: مزاد صفوة الخميس\nسعر الافتت
- اح: 815\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.s
- a/auctions/fb56b540-e4af-48f4-85d4-5a51e5301cdf\nمرصد المزادات
- : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
-  تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/fb56b540-e4af-48f4-85d4-5a51e53
- 01cdf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 600 م² – المعمورة
-TRIGGER;VALUE=DATE-TIME:20261208T111000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

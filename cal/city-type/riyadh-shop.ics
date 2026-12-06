@@ -20,9 +20,70 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-64558316-15f3-4664-b06b-c729e2edcc3a@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261203T130000
+DTEND;TZID=Asia/Riyadh:20261207T163000
+SUMMARY:محل ومعرض 945 م² – الفيصلية، الرياض
+LOCATION:الرياض، الفيصلية
+DESCRIPTION:نوع العقار: مستودع تجاري\nالمساحة: 9
+ 45 م²\nالموقع: الرياض، الفيصلية\nالمنطقة: ا
+ لرياض\nالافتتاح: 2026-12-03 13:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-07 16:30 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: وكالة شرق أبها للمزادات\nا
+ لمزاد: بشأئر الرياض\nسعر الافتتاح: 1\,450\,000 
+ ر.س\nعدد المزايدات: 6\nعدد المزايدين: 9\nأعل
+ ى مزايدة: 1\,510\,000 ر.س\nصفحة المزاد: https://auction
+ s.infath.gov.sa/auctions/64558316-15f3-4664-b06b-c729e2edcc3a\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/64558316-15f3-4664-b06b-c729e2e
+ dcc3a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 945 م² – الفيصلية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261207T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8021e7a3-7ddb-4130-ae95-5e7ac5814252@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261203T130000
+DTEND;TZID=Asia/Riyadh:20261207T162000
+SUMMARY:محل ومعرض 593 م² – الصناعية القديمة، ا
+ لرياض
+LOCATION:الرياض، الصناعية القديمة
+DESCRIPTION:نوع العقار: ورشة تجاري\nالمساحة: 593 
+ م²\nالموقع: الرياض، الصناعية القديمة\nالم
+ نطقة: الرياض\nالافتتاح: 2026-12-03 13:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-07 16:20 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: وكالة شرق أبها للم
+ زادات\nالمزاد: بشأئر الرياض\nسعر الافتتاح
+ : 1\,800\,000 ر.س\nعدد المزايدين: 2\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/8021e7a3-7ddb-4130-ae95-5e7ac58142
+ 52\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8021e7a3-7ddb-4130-ae95-5e7ac58
+ 14252
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 593 م² – الصناعية القديمة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261207T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wasalt-5982815@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:محل ومعرض 2\,071 م² – حي المشاعل، الريا
@@ -49,8 +110,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48011@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T163000
 SUMMARY:محل ومعرض 600 م² – حي بدر، الرياض
@@ -76,8 +137,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48012@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T163000
 SUMMARY:محل ومعرض 600 م² – حي بدر، الرياض
@@ -103,8 +164,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66622@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261212T120000
 DTEND;TZID=Asia/Riyadh:20261214T164500
 SUMMARY:محل ومعرض 1\,174 م² – حي الصناعية، الري
@@ -132,23 +193,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7d302252-160f-4678-936b-94f87dd433b4@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T182000
-SUMMARY:محل ومعرض – الصناعية القديمة، الريا
- ض
+SUMMARY:محل ومعرض 1\,174 م² – الصناعية القديمة،
+  الرياض
 LOCATION:الرياض، الصناعية القديمة
-DESCRIPTION:نوع العقار: محل ومعرض\nالموقع: الري
- اض، الصناعية القديمة\nالافتتاح: 2026-12-14 12:00
-  (توقيت الرياض)\nالإغلاق: 2026-12-16 18:20 (توقيت 
- الرياض)\nالمنصة: إنفاذ\nالشركة: شركة عالم 
- المساومة العقارية\nالمزاد: اصول الرياض\nس
- عر الافتتاح: 3\,750\,000 ر.س\nصفحة المزاد: https://a
- uctions.infath.gov.sa/auctions/7d302252-160f-4678-936b-94f87dd433b4\nمر
- صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
-  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
+DESCRIPTION:نوع العقار: ورشة تجاري\nالمساحة: 1\,17
+ 4 م²\nالموقع: الرياض، الصناعية القديمة\nال
+ منطقة: الرياض\nالافتتاح: 2026-12-14 12:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-16 18:20 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: شركة عالم المساوم
+ ة العقارية\nالمزاد: اصول الرياض\nسعر الاف
+ تتاح: 3\,750\,000 ر.س\nصفحة المزاد: https://auctions.infat
+ h.gov.sa/auctions/7d302252-160f-4678-936b-94f87dd433b4\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/7d302252-160f-4678-936b-94f87dd
  433b4
 STATUS:CONFIRMED
@@ -156,14 +217,14 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
- عرض – الصناعية القديمة، الرياض
+ عرض 1\,174 م² – الصناعية القديمة، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T142000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66898@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T164500
 SUMMARY:محل ومعرض 1\,125 م² – حي المروة، الرياض

@@ -21,29 +21,30 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-19d7c0be-caca-41e7-ab6b-cea00fbc6f69@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T190500
-SUMMARY:بيت – الكلابية، الأحساء
+SUMMARY:بيت 966 م² – الكلابية، الأحساء
 LOCATION:الأحساء، الكلابية
-DESCRIPTION:نوع العقار: بيت شعبي\nالموقع: الأحس
- اء، الكلابية\nالافتتاح: 2026-12-14 10:00 (توقيت ا
- لرياض)\nالإغلاق: 2026-12-16 19:05 (توقيت الرياض)\n
- المنصة: إنفاذ\nالشركة: مؤسسة رسملة العقار
- ية\nالمزاد: فرص الأحساء\nسعر الافتتاح: 885\,0
- 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/1
- 9d7c0be-caca-41e7-ab6b-cea00fbc6f69\nمرصد المزادات: https://al
- wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 966 م²\
+ nالموقع: الأحساء، الكلابية\nالمنطقة: المن
+ طقة الشرقية\nالافتتاح: 2026-12-14 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-16 19:05 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: مؤسسة رسملة العقاري
+ ة\nالمزاد: فرص الأحساء\nسعر الافتتاح: 885\,000
+  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/19d
+ 7c0be-caca-41e7-ab6b-cea00fbc6f69\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/19d7c0be-caca-41e7-ab6b-cea00fb
  c6f69
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت – 
- الكلابية، الأحساء
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 966 
+ م² – الكلابية، الأحساء
 TRIGGER;VALUE=DATE-TIME:20261216T150500Z
 END:VALARM
 END:VEVENT

@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في عفيف - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ع
+ فيف.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,62 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-4479994b-5a12-409c-9dca-a2788ced3a8b@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T161000
+SUMMARY:فيلا 315 م² – الحزم، عفيف
+LOCATION:عفيف، الحزم
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 315 
+ م²\nالموقع: عفيف، الحزم\nالمنطقة: الرياض\n
+ الافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-16 16:10 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: شركة فرصة كاش العقارية شخص واحد\n
+ المزاد: ديار نجد\nسعر الافتتاح: 210\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/4479994b-5a12
+ -409c-9dca-a2788ced3a8b\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4479994b-5a12-409c-9dca-a2788ce
+ d3a8b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 315
+  م² – الحزم، عفيف
+TRIGGER;VALUE=DATE-TIME:20261216T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cc0b7ebf-3bf4-4516-8bd7-a7d4635bf72f@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T171000
+SUMMARY:فيلا 300 م² – الشلال، عفيف
+LOCATION:عفيف، الشلال
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 300 
+ م²\nالموقع: عفيف، الشلال\nالمنطقة: الرياض\
+ nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-16 17:10 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة فرصة كاش العقارية شخص واحد\
+ nالمزاد: ديار نجد\nسعر الافتتاح: 327\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/cc0b7ebf-3b
+ f4-4516-8bd7-a7d4635bf72f\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cc0b7ebf-3bf4-4516-8bd7-a7d4635
+ bf72f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 300
+  م² – الشلال، عفيف
+TRIGGER;VALUE=DATE-TIME:20261216T131000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

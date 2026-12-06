@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أخرى في غير محددة - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أخرى الجارية والقادمة في غ
- ير محددة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,60 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-26ec4a4c-762c-43ca-9192-d3205f4a77bb@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T165000
-SUMMARY:أخرى – الرصراص
-LOCATION:الرصراص
-DESCRIPTION:نوع العقار: أخرى\nالموقع: الرصراص\nا
- لافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-08 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: شركة تحالف نمو\nالمزاد: مزاد صفوة ا
- لخميس\nسعر الافتتاح: 960\,000 ر.س\nصفحة المزاد
- : https://auctions.infath.gov.sa/auctions/26ec4a4c-762c-43ca-9192-d3205f4a
- 77bb\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
- أسعار ليست لحظية. تأكد من صفحة المزاد قبل
-  أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/26ec4a4c-762c-43ca-9192-d3205f4
- a77bb
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
-  الرصراص
-TRIGGER;VALUE=DATE-TIME:20261208T125000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-78b7cb87-f69b-4d16-a454-c78eddbd1a92@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T164500
-SUMMARY:أخرى – الرصراص
-LOCATION:الرصراص
-DESCRIPTION:نوع العقار: أخرى\nالموقع: الرصراص\nا
- لافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-08 16:45 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: شركة تحالف نمو\nالمزاد: مزاد صفوة ا
- لخميس\nسعر الافتتاح: 1\,550\,000 ر.س\nعدد المزا
- يدين: 1\nصفحة المزاد: https://auctions.infath.gov.sa/auction
- s/78b7cb87-f69b-4d16-a454-c78eddbd1a92\nمرصد المزادات: https:/
- /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
-  من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/78b7cb87-f69b-4d16-a454-c78eddb
- d1a92
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
-  الرصراص
-TRIGGER;VALUE=DATE-TIME:20261208T124500Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

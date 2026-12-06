@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في غير مح
  ددة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في غير محددة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,121 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-f1f00000-1253-4606-bbb7-c9952e6b04c6@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T155000
-SUMMARY:أرض زراعية ومزارع 59\,113 م² – الجبل
-LOCATION:الجبل
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 59\,113 م²\n
- الموقع: الجبل\nالافتتاح: 2026-12-06 10:00 (توقيت 
- الرياض)\nالإغلاق: 2026-12-08 15:50 (توقيت الرياض)\
- nالمنصة: إنفاذ\nالشركة: شركة تحالف نمو\nال
- مزاد: مزاد صفوة الخميس\nسعر الافتتاح: 11\,000
- \,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
- s/f1f00000-1253-4606-bbb7-c9952e6b04c6\nمرصد المزادات: https:/
- /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
-  من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f1f00000-1253-4606-bbb7-c9952e6
- b04c6
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 59\,113 م² – الجبل
-TRIGGER;VALUE=DATE-TIME:20261208T115000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-5fd28bd4-e3ef-4636-8a57-e5629439fdf1@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261210T100000
-DTEND;TZID=Asia/Riyadh:20261214T170000
-SUMMARY:أرض زراعية ومزارع 1\,219\,942 م² – طريق بق
- عاء الشرقية
-LOCATION:طريق بقعاء الشرقية
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 1\,219\,942 م
- ²\nالموقع: طريق بقعاء الشرقية\nالافتتاح: 20
- 26-12-10 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-14 17:00
-  (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤس
- سة امداد الانجاز التجارية\nالمزاد: مزاد م
- دى\nسعر الافتتاح: 2\,900\,000 ر.س\nصفحة المزاد: h
- ttps://auctions.infath.gov.sa/auctions/5fd28bd4-e3ef-4636-8a57-e5629439fdf
- 1\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/5fd28bd4-e3ef-4636-8a57-e562943
- 9fdf1
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 1\,219\,942 م² – طريق بقعاء الشرق
- ية
-TRIGGER;VALUE=DATE-TIME:20261214T130000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-7786f4cc-dbf2-4a1e-94a6-645a056eae9c@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261212T100000
-DTEND;TZID=Asia/Riyadh:20261214T173000
-SUMMARY:أرض زراعية ومزارع – حي ظهرة ابو سارح
- ة
-LOCATION:حي ظهرة ابو سارحة
-DESCRIPTION:نوع العقار: مزرعة\nالموقع: حي ظهرة ا
- بو سارحة\nالافتتاح: 2026-12-12 10:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-14 17:30 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالشركة: مؤسسة نجوم الشمال العق
- ارية\nالمزاد: ربيع عسير\nسعر الافتتاح: 444\,0
- 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/7
- 786f4cc-dbf2-4a1e-94a6-645a056eae9c\nمرصد المزادات: https://al
- wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/7786f4cc-dbf2-4a1e-94a6-645a056
- eae9c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – حي ظهرة ابو سارحة
-TRIGGER;VALUE=DATE-TIME:20261214T133000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-6e492ebb-2d12-4a30-9e79-a5a8d53f4470@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261214T100000
-DTEND;TZID=Asia/Riyadh:20261216T175000
-SUMMARY:أرض زراعية ومزارع 1\,039\,706 م²
-LOCATION:إنفاذ
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 1\,03
- 9\,706 م²\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\
- nالإغلاق: 2026-12-16 17:50 (توقيت الرياض)\nالمنصة:
-  إنفاذ\nالشركة: شركة فرصة كاش العقارية شخ
- ص واحد\nالمزاد: ديار نجد\nسعر الافتتاح: 1\,10
- 0\,000 ر.س\nعدد المزايدين: 1\nصفحة المزاد: https:/
- /auctions.infath.gov.sa/auctions/6e492ebb-2d12-4a30-9e79-a5a8d53f4470\nم
- رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
- ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
- رار.
-URL:https://auctions.infath.gov.sa/auctions/6e492ebb-2d12-4a30-9e79-a5a8d53
- f4470
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 1\,039\,706 م²
-TRIGGER;VALUE=DATE-TIME:20261216T135000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -21,22 +21,23 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-14bf61c8-1e35-4f06-892c-2071b0b36122@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T161000
-SUMMARY:أرض زراعية ومزارع – حي الشيحية، البك
- يرية حي الشيحية
+SUMMARY:أرض زراعية ومزارع 1\,000\,000 م² – حي الشي
+ حية، البكيرية حي الشيحية
 LOCATION:البكيرية حي الشيحية، حي الشيحية
-DESCRIPTION:نوع العقار: مزرعة\nالموقع: البكيرية
-  حي الشيحية، حي الشيحية\nالمنطقة: مكة الم
- كرمة\nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-16 16:10 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالمزاد: رواد القصيم\nصفحة المزاد: http
- s://auctions.infath.gov.sa/auctions/14bf61c8-1e35-4f06-892c-2071b0b36122\n
- مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
- ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
- قرار.
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 1\,000\,000 م
+ ²\nالموقع: البكيرية حي الشيحية، حي الشيحي
+ ة\nالمنطقة: القصيم\nالافتتاح: 2026-12-13 11:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-16 16:10 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالشركة: شركة رواد الم
+ قاييس للخدمات العقارية\nالمزاد: رواد الق
+ صيم\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/14b
+ f61c8-1e35-4f06-892c-2071b0b36122\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/14bf61c8-1e35-4f06-892c-2071b0b
  36122
 STATUS:CONFIRMED
@@ -44,8 +45,8 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – حي الشيحية، البكيرية حي ال
- شيحية
+ اعية ومزارع 1\,000\,000 م² – حي الشيحية، البك
+ يرية حي الشيحية
 TRIGGER;VALUE=DATE-TIME:20261216T121000Z
 END:VALARM
 END:VEVENT

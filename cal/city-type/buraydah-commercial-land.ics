@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض تجارية في بريدة - محمد ا
  لوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
+ ة في بريدة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,34 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-74767e29-90c8-476b-8ab0-7b6df1808ae4@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T174000
+SUMMARY:أرض تجارية 28\,734 م² – حي النخيل، بريدة
+LOCATION:بريدة، حي النخيل
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 28\,734 م²\nالموقع: بريدة، حي النخيل\nالمن
+ طقة: القصيم\nالافتتاح: 2026-12-06 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-08 17:40 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: مكتب ابراهيم عبدالع
+ زيز ابراهيم القرعاوي للتطوير والاستثمار
+  العقاري\nالمزاد: مزاد عبق بريدة\nسعر الاف
+ تتاح: 8\,450\,000 ر.س\nصفحة المزاد: https://auctions.infat
+ h.gov.sa/auctions/74767e29-90c8-476b-8ab0-7b6df1808ae4\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/74767e29-90c8-476b-8ab0-7b6df18
+ 08ae4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 28\,734 م² – حي النخيل، بريدة
+TRIGGER;VALUE=DATE-TIME:20261208T134000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

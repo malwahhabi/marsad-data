@@ -21,30 +21,32 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-0bf0df7e-5e32-40f3-9e42-ed74203881c7@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T181000
-SUMMARY:أخرى – حي الياسمين، الخبراء حي الياس
- مين
+SUMMARY:محل ومعرض 800 م² – حي الياسمين، الخبرا
+ ء حي الياسمين
 LOCATION:الخبراء حي الياسمين، حي الياسمين
-DESCRIPTION:نوع العقار: أخرى\nالموقع: الخبراء ح
- ي الياسمين، حي الياسمين\nالمنطقة: مكة الم
- كرمة\nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-16 18:10 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالمزاد: رواد القصيم\nصفحة المزاد: http
- s://auctions.infath.gov.sa/auctions/0bf0df7e-5e32-40f3-9e42-ed74203881c7\n
- مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
- ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
- قرار.
+DESCRIPTION:نوع العقار: ورشة تجاري\nالمساحة: 800 
+ م²\nالموقع: الخبراء حي الياسمين، حي الياس
+ مين\nالمنطقة: القصيم\nالافتتاح: 2026-12-13 11:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-16 18:10 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة رواد ا
+ لمقاييس للخدمات العقارية\nالمزاد: رواد ا
+ لقصيم\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /0bf0df7e-5e32-40f3-9e42-ed74203881c7\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/0bf0df7e-5e32-40f3-9e42-ed74203
  881c7
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
-  حي الياسمين، الخبراء حي الياسمين
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 800 م² – حي الياسمين، الخبراء حي الياس
+ مين
 TRIGGER;VALUE=DATE-TIME:20261216T141000Z
 END:VALARM
 END:VEVENT

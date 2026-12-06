@@ -20,38 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-466345ec-685e-4db5-812a-3674dcf413cb@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261206T110000
-DTEND;TZID=Asia/Riyadh:20261208T173000
-SUMMARY:أرض سكنية 525 م² – حفر الباطن
-LOCATION:حفر الباطن
-DESCRIPTION:نوع العقار: أرض\nالمساحة: 525 م²\nالمو
- قع: حفر الباطن\nالمنطقة: المنطقة الشرقية\n
- الافتتاح: 2026-12-06 11:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-08 17:30 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: شركة شبكة الاصول العقارية\nالمزا
- د: نخب الشرق\nسعر الافتتاح: 84\,000 ر.س\nصفحة ا
- لمزاد: https://auctions.infath.gov.sa/auctions/466345ec-685e-4db5-812
- a-3674dcf413cb\nمرصد المزادات: https://alwahhabi.com/mazadat-l
- ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
- اد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/466345ec-685e-4db5-812a-3674dcf
- 413cb
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 525 م² – حفر الباطن
-TRIGGER;VALUE=DATE-TIME:20261208T133000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-6e4cc5f2-b3b1-4400-ac59-86d5da92c9b5@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261206T110000
 DTEND;TZID=Asia/Riyadh:20261208T170000
 SUMMARY:أرض سكنية 560 م² – المروج، حفر الباطن
@@ -81,8 +52,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f3408bb8-f251-4a9e-bfd6-3f267017fc96@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261206T152000
 DTEND;TZID=Asia/Riyadh:20261209T160000
 SUMMARY:أرض سكنية 465 م² – السليمانية، حفر الب
@@ -111,8 +82,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66691@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261213T100000
 DTEND;TZID=Asia/Riyadh:20261217T164000
 SUMMARY:أرض سكنية 530 م² – حي الربوة، حفر البا
@@ -140,8 +111,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66692@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261213T100000
 DTEND;TZID=Asia/Riyadh:20261217T165000
 SUMMARY:أرض سكنية 530 م² – حي النزهة، حفر البا
@@ -169,8 +140,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66693@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261213T100000
 DTEND;TZID=Asia/Riyadh:20261217T170000
 SUMMARY:أرض سكنية 531 م² – حي الربوة، حفر البا
@@ -198,8 +169,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66694@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261213T100000
 DTEND;TZID=Asia/Riyadh:20261217T171000
 SUMMARY:أرض سكنية 532 م² – حي الربوة، حفر البا
@@ -227,23 +198,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-65f0650a-fada-4243-aa98-8e177a9dd4f9@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T163000
-SUMMARY:أرض سكنية 440 م² – حي التلال، حفر البا
- طن
-LOCATION:حفر الباطن، حي التلال
+SUMMARY:أرض سكنية 440 م² – التلال، حفر الباطن
+LOCATION:حفر الباطن، التلال
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 440 م
- ²\nالموقع: حفر الباطن، حي التلال\nالمنطقة:
-  المنطقة الشرقية\nالافتتاح: 2026-12-14 10:00 (توق
- يت الرياض)\nالإغلاق: 2026-12-16 16:30 (توقيت الري
- اض)\nالمنصة: إنفاذ\nالشركة: شركة ساعي العق
- ارية\nالمزاد: نوادر حفر الباطن\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/65f0650a-fada-4243-aa98-8e17
- 7a9dd4f9\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
+ ²\nالموقع: حفر الباطن، التلال\nالمنطقة: ال
+ منطقة الشرقية\nالافتتاح: 2026-12-14 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-16 16:30 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: شركة ساعي العقاري
+ ة\nالمزاد: نوادر حفر الباطن\nصفحة المزاد: h
+ ttps://auctions.infath.gov.sa/auctions/65f0650a-fada-4243-aa98-8e177a9dd4f
+ 9\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/65f0650a-fada-4243-aa98-8e177a9
  dd4f9
 STATUS:CONFIRMED
@@ -251,14 +221,14 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 440 م² – حي التلال، حفر الباطن
+ نية 440 م² – التلال، حفر الباطن
 TRIGGER;VALUE=DATE-TIME:20261216T123000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7a3ed9b4-99a4-47ad-b2bb-ee535a5b7bfd@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T171000
 SUMMARY:أرض سكنية 380 م² – الباطن، حفر الباطن
@@ -286,8 +256,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d5360cf2-9481-42b4-b42b-89bb2efe5be3@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T173000
 SUMMARY:أرض سكنية 500 م² – الباطن، حفر الباطن

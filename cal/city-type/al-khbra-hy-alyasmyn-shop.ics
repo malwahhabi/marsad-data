@@ -1,0 +1,53 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات محل ومعرض في الخبراء حي الي
+ اسمين - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
+  في الخبراء حي الياسمين.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-0bf0df7e-5e32-40f3-9e42-ed74203881c7@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261213T110000
+DTEND;TZID=Asia/Riyadh:20261216T181000
+SUMMARY:محل ومعرض 800 م² – حي الياسمين، الخبرا
+ ء حي الياسمين
+LOCATION:الخبراء حي الياسمين، حي الياسمين
+DESCRIPTION:نوع العقار: ورشة تجاري\nالمساحة: 800 
+ م²\nالموقع: الخبراء حي الياسمين، حي الياس
+ مين\nالمنطقة: القصيم\nالافتتاح: 2026-12-13 11:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-16 18:10 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة رواد ا
+ لمقاييس للخدمات العقارية\nالمزاد: رواد ا
+ لقصيم\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /0bf0df7e-5e32-40f3-9e42-ed74203881c7\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0bf0df7e-5e32-40f3-9e42-ed74203
+ 881c7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 800 م² – حي الياسمين، الخبراء حي الياس
+ مين
+TRIGGER;VALUE=DATE-TIME:20261216T141000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

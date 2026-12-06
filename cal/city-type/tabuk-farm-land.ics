@@ -21,21 +21,23 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-5f2da7c2-b33d-4a47-8af6-a99626332812@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261211T100000
 DTEND;TZID=Asia/Riyadh:20261213T210000
-SUMMARY:أرض زراعية ومزارع – شمال طريق، تبوك
+SUMMARY:أرض زراعية ومزارع 50\,000 م² – شمال طريق
+ ، تبوك
 LOCATION:تبوك، شمال طريق
-DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمو
- قع: تبوك، شمال طريق\nالافتتاح: 2026-12-11 10:00 (ت
- وقيت الرياض)\nالإغلاق: 2026-12-13 21:00 (توقيت ال
- رياض)\nالمنصة: إنفاذ\nالشركة: شركة فريد ال
- عقارية\nالمزاد: مزاد فريد تبوك\nسعر الافت
- تاح: 5\,200\,000 ر.س\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/5f2da7c2-b33d-4a47-8af6-a99626332812\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 50\,0
+ 00 م²\nالموقع: تبوك، شمال طريق\nالمنطقة: تب
+ وك\nالافتتاح: 2026-12-11 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-13 21:00 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة فريد العقارية\nالمزاد: مز
+ اد فريد تبوك\nسعر الافتتاح: 5\,200\,000 ر.س\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/5f2da7c2-b33d-4a4
+ 7-8af6-a99626332812\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/5f2da7c2-b33d-4a47-8af6-a996263
  32812
 STATUS:CONFIRMED
@@ -43,27 +45,29 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – شمال طريق، تبوك
+ اعية ومزارع 50\,000 م² – شمال طريق، تبوك
 TRIGGER;VALUE=DATE-TIME:20261213T170000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-cb9e7211-082a-4dfe-abc4-9e7bdde5067e@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261211T100000
 DTEND;TZID=Asia/Riyadh:20261213T200000
-SUMMARY:أرض زراعية ومزارع – الفنار، تبوك
+SUMMARY:أرض زراعية ومزارع 100\,000 م² – الفنار، 
+ تبوك
 LOCATION:تبوك، الفنار
-DESCRIPTION:نوع العقار: مزرعة\nالموقع: تبوك، ال
- فنار\nالافتتاح: 2026-12-11 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-13 20:00 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة فريد العقارية\nالمزاد: 
- مزاد فريد تبوك\nسعر الافتتاح: 4\,300\,000 ر.س\nص
- فحة المزاد: https://auctions.infath.gov.sa/auctions/cb9e7211-082a
- -4dfe-abc4-9e7bdde5067e\nمرصد المزادات: https://alwahhabi.com/
- mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 100\,
+ 000 م²\nالموقع: تبوك، الفنار\nالمنطقة: تبوك\
+ nالافتتاح: 2026-12-11 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-13 20:00 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة فريد العقارية\nالمزاد: مزاد
+  فريد تبوك\nسعر الافتتاح: 4\,300\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/cb9e7211-082a-4dfe-a
+ bc4-9e7bdde5067e\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/cb9e7211-082a-4dfe-abc4-9e7bdde
  5067e
 STATUS:CONFIRMED
@@ -71,7 +75,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – الفنار، تبوك
+ اعية ومزارع 100\,000 م² – الفنار، تبوك
 TRIGGER;VALUE=DATE-TIME:20261213T160000Z
 END:VALARM
 END:VEVENT

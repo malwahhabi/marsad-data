@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات نفي - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في نفي.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,62 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-6e492ebb-2d12-4a30-9e79-a5a8d53f4470@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T175000
+SUMMARY:أرض زراعية ومزارع 1\,039\,706 م² – نفي
+LOCATION:نفي
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 1\,03
+ 9\,706 م²\nالموقع: نفي\nالمنطقة: الرياض\nالاف
+ تتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-16 17:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: شركة فرصة كاش العقارية شخص واحد\nالمز
+ اد: ديار نجد\nسعر الافتتاح: 1\,100\,000 ر.س\nعدد 
+ المزايدين: 1\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/6e492ebb-2d12-4a30-9e79-a5a8d53f4470\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6e492ebb-2d12-4a30-9e79-a5a8d53
+ f4470
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 1\,039\,706 م² – نفي
+TRIGGER;VALUE=DATE-TIME:20261216T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-764a60ac-cd4c-48d6-9151-85803b77fdf2@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T174000
+SUMMARY:أرض سكنية 460 م² – نفي
+LOCATION:نفي
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 460 م
+ ²\nالموقع: نفي\nالمنطقة: الرياض\nالافتتاح: 
+ 2026-12-14 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 17:
+ 40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة فرصة كاش العقارية شخص واحد\nالمزاد: دي
+ ار نجد\nسعر الافتتاح: 50\,500 ر.س\nصفحة المزاد
+ : https://auctions.infath.gov.sa/auctions/764a60ac-cd4c-48d6-9151-85803b77
+ fdf2\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/764a60ac-cd4c-48d6-9151-85803b7
+ 7fdf2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 460 م² – نفي
+TRIGGER;VALUE=DATE-TIME:20261216T134000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

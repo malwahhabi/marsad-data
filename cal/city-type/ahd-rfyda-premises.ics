@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات مبنى في احد رفيدة - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات مبنى الجارية والقادمة في ا
+ حد رفيدة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-6049cd16-7521-4e7e-b343-e4a2a9038c45@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261214T185000
+SUMMARY:مبنى 600 م² – حي الفرعين، احد رفيدة
+LOCATION:احد رفيدة، حي الفرعين
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 600 م²\
+ nالموقع: احد رفيدة، حي الفرعين\nالمنطقة: ع
+ سير\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-14 18:50 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: مؤسسة نجوم الشمال العقارية\n
+ المزاد: ربيع عسير\nسعر الافتتاح: 230\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/6049cd16-75
+ 21-4e7e-b343-e4a2a9038c45\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6049cd16-7521-4e7e-b343-e4a2a90
+ 38c45
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 600
+  م² – حي الفرعين، احد رفيدة
+TRIGGER;VALUE=DATE-TIME:20261214T145000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -20,59 +20,31 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-6f2ab200-0866-4507-a0b6-bc0578358606@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261208T100000
-DTEND;TZID=Asia/Riyadh:20261210T163000
-SUMMARY:عمارة – حي الرحمانية، تبوك
-LOCATION:تبوك، حي الرحمانية
-DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: تب
- وك، حي الرحمانية\nالمنطقة: تبوك\nالافتتاح
- : 2026-12-08 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-10 1
- 6:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
- ركة اعمال الحجازية التجارية\nالمزاد: تبو
- ك وتيما\nسعر الافتتاح: 530\,000 ر.س\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/6f2ab200-0866-4507-a0b6-bc05
- 78358606\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/6f2ab200-0866-4507-a0b6-bc05783
- 58606
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
- – حي الرحمانية، تبوك
-TRIGGER;VALUE=DATE-TIME:20261210T123000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-5a3ac389-ded5-4f27-80f4-be45ae302b08@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261211T100000
 DTEND;TZID=Asia/Riyadh:20261213T202000
-SUMMARY:عمارة – حي الفيصلية، تبوك
-LOCATION:تبوك، حي الفيصلية
-DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: تب
- وك، حي الفيصلية\nالافتتاح: 2026-12-11 10:00 (توقي
- ت الرياض)\nالإغلاق: 2026-12-13 20:20 (توقيت الريا
- ض)\nالمنصة: إنفاذ\nالشركة: شركة فريد العقا
- رية\nالمزاد: مزاد فريد تبوك\nسعر الافتتاح:
-  515\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auc
- tions/5a3ac389-ded5-4f27-80f4-be45ae302b08\nمرصد المزادات: htt
- ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
- كد من صفحة المزاد قبل أي قرار.
+SUMMARY:عمارة 697 م² – الفيصلية، تبوك
+LOCATION:تبوك، الفيصلية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 697
+  م²\nالموقع: تبوك، الفيصلية\nالمنطقة: تبوك
+ \nالافتتاح: 2026-12-11 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-13 20:20 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة فريد العقارية\nالمزاد: مزاد
+  فريد تبوك\nسعر الافتتاح: 515\,000 ر.س\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/5a3ac389-ded5-4f27-80f4-
+ be45ae302b08\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/5a3ac389-ded5-4f27-80f4-be45ae3
  02b08
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
- – حي الفيصلية، تبوك
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 97 م² – الفيصلية، تبوك
 TRIGGER;VALUE=DATE-TIME:20261213T162000Z
 END:VALARM
 END:VEVENT

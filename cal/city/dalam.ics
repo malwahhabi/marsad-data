@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات الدلم - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في الدلم.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,34 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-42d62e14-2a80-4513-ba6b-ab546647f32b@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T164000
+SUMMARY:أرض زراعية ومزارع 104\,000 م² – حي الضبي
+ عه، الدلم
+LOCATION:الدلم، حي الضبيعه
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 104\,000 م²\
+ nالموقع: الدلم، حي الضبيعه\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-08 16:40 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة المحافظ الذهبية العقاري
+ ة شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر ا
+ لافتتاح: 6\,250\,000 ر.س\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/42d62e14-2a80-4513-ba6b-ab546647f32b\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/42d62e14-2a80-4513-ba6b-ab54664
+ 7f32b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 104\,000 م² – حي الضبيعه، الدلم
+TRIGGER;VALUE=DATE-TIME:20261208T124000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

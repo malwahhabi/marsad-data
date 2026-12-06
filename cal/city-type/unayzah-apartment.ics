@@ -20,28 +20,30 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-a21cc624-a3e1-4860-b74a-efe45ebccbde@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T160000
-SUMMARY:شقة – الشفاء، عنيزة
+SUMMARY:شقة 251 م² – الشفاء، عنيزة
 LOCATION:عنيزة، الشفاء
-DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: عنيز
- ة، الشفاء\nالمنطقة: مكة المكرمة\nالافتتاح
- : 2026-12-13 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 1
- 6:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: ر
- واد القصيم\nصفحة المزاد: https://auctions.infath.gov.sa
- /auctions/a21cc624-a3e1-4860-b74a-efe45ebccbde\nمرصد المزادات:
-  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
- تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 251 م
+ ²\nالموقع: عنيزة، الشفاء\nالمنطقة: القصيم\
+ nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-16 16:00 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة رواد المقاييس للخدمات العق
+ ارية\nالمزاد: رواد القصيم\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/a21cc624-a3e1-4860-b74a-efe45ebccbde\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
 URL:https://auctions.infath.gov.sa/auctions/a21cc624-a3e1-4860-b74a-efe45eb
  ccbde
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
- الشفاء، عنيزة
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 251 
+ م² – الشفاء، عنيزة
 TRIGGER;VALUE=DATE-TIME:20261216T120000Z
 END:VALARM
 END:VEVENT

@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات الامواة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في الامواة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-9c29a455-b444-4df5-95da-4a2d021877aa@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T180000
+SUMMARY:فيلا 800 م² – الامواة
+LOCATION:الامواة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 800 
+ م²\nالموقع: الامواة\nالمنطقة: عسير\nالافتت
+ اح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 22 18:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : شركة تارا للتطوير والاستثمار العقاري ش
+ خص واحد قابضة\nالمزاد: ثروات الجنوب\nسعر ا
+ لافتتاح: 273\,000 ر.س\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/9c29a455-b444-4df5-95da-4a2d021877aa\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9c29a455-b444-4df5-95da-4a2d021
+ 877aa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 800
+  م² – الامواة
+TRIGGER;VALUE=DATE-TIME:20261222T140000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

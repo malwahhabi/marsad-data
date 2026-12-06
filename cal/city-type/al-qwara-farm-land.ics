@@ -21,20 +21,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-bba46d09-5569-418c-857e-7fcbfb6825f1@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T183000
-SUMMARY:أرض زراعية ومزارع – القوارة
+SUMMARY:أرض زراعية ومزارع 55\,038 م² – القوارة
 LOCATION:القوارة
-DESCRIPTION:نوع العقار: أرض زراعية\nالموقع: الق
- وارة\nالمنطقة: مكة المكرمة\nالافتتاح: 2026-12
- -13 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 18:30 (ت
- وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: رواد 
- القصيم\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
- ns/bba46d09-5569-418c-857e-7fcbfb6825f1\nمرصد المزادات: https:
- //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
- د من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 55\,0
+ 38 م²\nالموقع: القوارة\nالمنطقة: القصيم\nال
+ افتتاح: 2026-12-13 11:00 (توقيت الرياض)\nالإغلاق: 
+ 2026-12-16 18:30 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة رواد المقاييس للخدمات العقاري
+ ة\nالمزاد: رواد القصيم\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/bba46d09-5569-418c-857e-7fcbfb6825f1\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
 URL:https://auctions.infath.gov.sa/auctions/bba46d09-5569-418c-857e-7fcbfb6
  825f1
 STATUS:CONFIRMED
@@ -42,7 +44,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – القوارة
+ اعية ومزارع 55\,038 م² – القوارة
 TRIGGER;VALUE=DATE-TIME:20261216T143000Z
 END:VALARM
 END:VEVENT

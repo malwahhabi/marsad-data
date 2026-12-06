@@ -20,9 +20,38 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-66ef4ede-c833-44b4-b859-dd3e5dcb7c09@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261207T100000
+DTEND;TZID=Asia/Riyadh:20261210T185000
+SUMMARY:عمارة 500 م² – النخيل، الدمام
+LOCATION:الدمام، النخيل
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 500
+  م²\nالموقع: الدمام، النخيل\nالمنطقة: المن
+ طقة الشرقية\nالافتتاح: 2026-12-07 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-10 18:50 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: مؤسسة أفق الأصول ال
+ عقارية\nالمزاد: مكاسب الشرقية\nسعر الافتت
+ اح: 1\,150\,000 ر.س\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/66ef4ede-c833-44b4-b859-dd3e5dcb7c09\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/66ef4ede-c833-44b4-b859-dd3e5dc
+ b7c09
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 00 م² – النخيل، الدمام
+TRIGGER;VALUE=DATE-TIME:20261210T145000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mobasher-66673@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T180000
 SUMMARY:عمارة 711 م² – حي الفيحاء، الدمام
@@ -49,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66674@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T181500
 SUMMARY:عمارة 704 م² – حي الفيحاء، الدمام
@@ -77,8 +106,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66675@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T183000
 SUMMARY:عمارة 392 م² – حي غرناطة، الدمام
@@ -105,8 +134,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66676@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T184500
 SUMMARY:عمارة 450 م² – حي غرناطة، الدمام

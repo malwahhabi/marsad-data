@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-66226@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261207T130000
 DTEND;TZID=Asia/Riyadh:20261209T190500
 SUMMARY:أرض سكنية 640 م² – حي خباش، نجران
@@ -47,8 +47,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66228@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261207T130000
 DTEND;TZID=Asia/Riyadh:20261209T191000
 SUMMARY:أرض سكنية 1\,120 م² – حي شرق المطار، نجر
@@ -76,8 +76,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3042493e-7f17-4417-9e8d-3497ab76f8a4@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261208T100000
 DTEND;TZID=Asia/Riyadh:20261210T174000
 SUMMARY:أرض سكنية 380 م² – الفهد، نجران
@@ -104,125 +104,9 @@ TRIGGER;VALUE=DATE-TIME:20261210T134000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-46084229-5191-4eea-8179-5890362b523c@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261208T100000
-DTEND;TZID=Asia/Riyadh:20261210T173000
-SUMMARY:فيلا 1\,260 م² – نجران
-LOCATION:نجران
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,26
- 0 م²\nالموقع: نجران\nالمنطقة: نجران\nالافتت
- اح: 2026-12-08 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
- 10 17:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
- : شركة ركز العقارية شركة شخص واحد\nالمزاد:
-  نوادر نجران\nسعر الافتتاح: 110\,500 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/46084229-5191-4eea-8
- 179-5890362b523c\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/46084229-5191-4eea-8179-5890362
- b523c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
- 260 م² – نجران
-TRIGGER;VALUE=DATE-TIME:20261210T133000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-4859cd2e-ed0c-473a-9080-5886ad69fa12@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261208T100000
-DTEND;TZID=Asia/Riyadh:20261210T175000
-SUMMARY:فيلا 800 م² – نجران
-LOCATION:نجران
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 800 
- م²\nالموقع: نجران\nالمنطقة: نجران\nالافتتا
- ح: 2026-12-08 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-10
-  17:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
- شركة ركز العقارية شركة شخص واحد\nالمزاد: 
- نوادر نجران\nسعر الافتتاح: 216\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/4859cd2e-ed0c-473a-9
- 080-5886ad69fa12\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/4859cd2e-ed0c-473a-9080-5886ad6
- 9fa12
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 800
-  م² – نجران
-TRIGGER;VALUE=DATE-TIME:20261210T135000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-56467e11-0292-4606-abed-8e32ed8ce4fc@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261208T100000
-DTEND;TZID=Asia/Riyadh:20261210T165000
-SUMMARY:فيلا 1\,260 م² – نجران
-LOCATION:نجران
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,26
- 0 م²\nالموقع: نجران\nالمنطقة: نجران\nالافتت
- اح: 2026-12-08 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
- 10 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
- : شركة ركز العقارية شركة شخص واحد\nالمزاد:
-  نوادر نجران\nسعر الافتتاح: 313\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/56467e11-0292-4606-a
- bed-8e32ed8ce4fc\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/56467e11-0292-4606-abed-8e32ed8
- ce4fc
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
- 260 م² – نجران
-TRIGGER;VALUE=DATE-TIME:20261210T125000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-5fdaacfd-8db5-45f8-8090-aa08b848b885@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261208T100000
-DTEND;TZID=Asia/Riyadh:20261210T170000
-SUMMARY:فيلا 687 م² – نجران
-LOCATION:نجران
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 687 
- م²\nالموقع: نجران\nالمنطقة: نجران\nالافتتا
- ح: 2026-12-08 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-10
-  17:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
- شركة ركز العقارية شركة شخص واحد\nالمزاد: 
- نوادر نجران\nسعر الافتتاح: 300\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/5fdaacfd-8db5-45f8-8
- 090-aa08b848b885\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/5fdaacfd-8db5-45f8-8090-aa08b84
- 8b885
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 687
-  م² – نجران
-TRIGGER;VALUE=DATE-TIME:20261210T130000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-6d80a1d8-296e-48a8-88e3-7f2f67c24c1c@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261208T100000
 DTEND;TZID=Asia/Riyadh:20261210T171000
 SUMMARY:فيلا 800 م² – الروضة، نجران
@@ -249,38 +133,9 @@ TRIGGER;VALUE=DATE-TIME:20261210T131000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-d1d5cdaa-f89e-4767-9170-7fa14812c50b@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261208T100000
-DTEND;TZID=Asia/Riyadh:20261210T180000
-SUMMARY:فيلا 704 م² – نجران
-LOCATION:نجران
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 704 
- م²\nالموقع: نجران\nالمنطقة: نجران\nالافتتا
- ح: 2026-12-08 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-10
-  18:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
- شركة ركز العقارية شركة شخص واحد\nالمزاد: 
- نوادر نجران\nسعر الافتتاح: 222\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/d1d5cdaa-f89e-4767-9
- 170-7fa14812c50b\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d1d5cdaa-f89e-4767-9170-7fa1481
- 2c50b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 704
-  م² – نجران
-TRIGGER;VALUE=DATE-TIME:20261210T140000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-e0349d79-a771-4e5e-b57b-c807ca5aaeb4@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261208T100000
 DTEND;TZID=Asia/Riyadh:20261210T172000
 SUMMARY:فيلا 775 م² – نجران

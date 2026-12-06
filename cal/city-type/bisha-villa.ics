@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في بيشة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ب
+ يشة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-93a78bc0-3112-409a-89b6-2a0d932dca49@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261214T172000
+SUMMARY:فيلا 626 م² – حي الفيض، بيشة
+LOCATION:بيشة، حي الفيض
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 626 
+ م²\nالموقع: بيشة، حي الفيض\nالمنطقة: عسير\n
+ الافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-14 17:20 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: مؤسسة نجوم الشمال العقارية\nالمز
+ اد: ربيع عسير\nسعر الافتتاح: 555\,000 ر.س\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/93a78bc0-3112-409a-
+ 89b6-2a0d932dca49\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/93a78bc0-3112-409a-89b6-2a0d932
+ dca49
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 626
+  م² – حي الفيض، بيشة
+TRIGGER;VALUE=DATE-TIME:20261214T132000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

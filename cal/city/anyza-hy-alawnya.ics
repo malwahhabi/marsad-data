@@ -21,22 +21,23 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-945e7d6d-01ba-4bbc-97c4-a13617f031be@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T170000
-SUMMARY:أرض سكنية – حي العونية، عنيزة حي الع
- ونية
+SUMMARY:أرض سكنية 500 م² – حي العونية، عنيزة ح
+ ي العونية
 LOCATION:عنيزة حي العونية، حي العونية
-DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: عنيز
- ة حي العونية، حي العونية\nالمنطقة: مكة ال
- مكرمة\nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-16 17:00 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالمزاد: رواد القصيم\nصفحة المزاد: ht
- tps://auctions.infath.gov.sa/auctions/945e7d6d-01ba-4bbc-97c4-a13617f031be
- \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
- عار ليست لحظية. تأكد من صفحة المزاد قبل أ
- ي قرار.
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 500 م
+ ²\nالموقع: عنيزة حي العونية، حي العونية\nا
+ لمنطقة: القصيم\nالافتتاح: 2026-12-13 11:00 (توقيت
+  الرياض)\nالإغلاق: 2026-12-16 17:00 (توقيت الرياض)
+ \nالمنصة: إنفاذ\nالشركة: شركة رواد المقايي
+ س للخدمات العقارية\nالمزاد: رواد القصيم\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/945e7d6d-01
+ ba-4bbc-97c4-a13617f031be\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/945e7d6d-01ba-4bbc-97c4-a13617f
  031be
 STATUS:CONFIRMED
@@ -44,7 +45,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية – حي العونية، عنيزة حي العونية
+ نية 500 م² – حي العونية، عنيزة حي العونية
 TRIGGER;VALUE=DATE-TIME:20261216T130000Z
 END:VALARM
 END:VEVENT

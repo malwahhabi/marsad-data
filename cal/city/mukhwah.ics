@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات المخواة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في المخواة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-dc4f5971-7110-40eb-9612-0fa1ed0e4c7f@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261206T093000
+DTEND;TZID=Asia/Riyadh:20261208T162000
+SUMMARY:عمارة 311 م² – حي بني عاصم، المخواة
+LOCATION:المخواة، حي بني عاصم
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 311
+  م²\nالموقع: المخواة، حي بني عاصم\nالمنطقة
+ : الباحة\nالافتتاح: 2026-12-06 09:30 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-08 16:20 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة ختم العقارية\nالمز
+ اد: ضواحي الباحة\nسعر الافتتاح: 220\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/dc4f5971-7110
+ -40eb-9612-0fa1ed0e4c7f\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/dc4f5971-7110-40eb-9612-0fa1ed0
+ e4c7f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 11 م² – حي بني عاصم، المخواة
+TRIGGER;VALUE=DATE-TIME:20261208T122000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

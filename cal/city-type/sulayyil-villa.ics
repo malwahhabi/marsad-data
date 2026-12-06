@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في السليل - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لسليل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,62 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-9c46745f-53c3-4993-b20a-6cc85bbc5383@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261205T100000
+DTEND;TZID=Asia/Riyadh:20261207T165000
+SUMMARY:فيلا 660 م² – حي ال حنيش، السليل
+LOCATION:السليل، حي ال حنيش
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 660 
+ م²\nالموقع: السليل، حي ال حنيش\nالمنطقة: ا
+ لرياض\nالافتتاح: 2026-12-05 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-07 16:50 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: مؤسسة سين برج العقارية\nال
+ مزاد: مزاد ديار\nسعر الافتتاح: 210\,000 ر.س\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/9c46745f-53c3-4
+ 993-b20a-6cc85bbc5383\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9c46745f-53c3-4993-b20a-6cc85bb
+ c5383
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 660
+  م² – حي ال حنيش، السليل
+TRIGGER;VALUE=DATE-TIME:20261207T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c9883501-42a3-43b3-8d31-31c7d3632a98@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261205T100000
+DTEND;TZID=Asia/Riyadh:20261207T180000
+SUMMARY:فيلا 3\,720 م² – حي الشفا، السليل
+LOCATION:السليل، حي الشفا
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 3\,72
+ 0 م²\nالموقع: السليل، حي الشفا\nالمنطقة: ال
+ رياض\nالافتتاح: 2026-12-05 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-07 18:00 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مؤسسة سين برج العقارية\nالم
+ زاد: مزاد ديار\nسعر الافتتاح: 2\,100\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/c9883501-42a3
+ -43b3-8d31-31c7d3632a98\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c9883501-42a3-43b3-8d31-31c7d36
+ 32a98
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 3\,
+ 720 م² – حي الشفا، السليل
+TRIGGER;VALUE=DATE-TIME:20261207T140000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

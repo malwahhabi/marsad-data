@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أخرى في حفر الباطن - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أخرى الجارية والقادمة في ح
- فر الباطن.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,34 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-ce4794dd-0e81-486b-bcbb-8da7d72291c2@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261206T110000
-DTEND;TZID=Asia/Riyadh:20261208T165000
-SUMMARY:أخرى – البلدية، حفر الباطن
-LOCATION:حفر الباطن، البلدية
-DESCRIPTION:نوع العقار: أخرى\nالموقع: حفر الباط
- ن، البلدية\nالمنطقة: المنطقة الشرقية\nالا
- فتتاح: 2026-12-06 11:00 (توقيت الرياض)\nالإغلاق: 20
- 26-12-08 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
- ركة: شركة شبكة الاصول العقارية\nالمزاد: ن
- خب الشرق\nسعر الافتتاح: 1\,250\,000 ر.س\nعدد الم
- زايدات: 2\nعدد المزايدين: 3\nأعلى مزايدة: 1\,2
- 60\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
- ons/ce4794dd-0e81-486b-bcbb-8da7d72291c2\nمرصد المزادات: https
- ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
- د من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/ce4794dd-0e81-486b-bcbb-8da7d72
- 291c2
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
-  البلدية، حفر الباطن
-TRIGGER;VALUE=DATE-TIME:20261208T125000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

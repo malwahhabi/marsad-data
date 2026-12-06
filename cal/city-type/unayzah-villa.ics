@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في عنيزة - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ع
+ نيزة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-4a84a10f-7379-45c5-8422-4a42d08030d8@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T163000
+SUMMARY:فيلا 120 م² – الشفاء، عنيزة
+LOCATION:عنيزة، الشفاء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 120 
+ م²\nالموقع: عنيزة، الشفاء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-15 16:30 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة صفقة الأولى للمزادات\nالم
+ زاد: فرص القصيم\nصفحة المزاد: https://auctions.infat
+ h.gov.sa/auctions/4a84a10f-7379-45c5-8422-4a42d08030d8\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4a84a10f-7379-45c5-8422-4a42d08
+ 030d8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 120
+  م² – الشفاء، عنيزة
+TRIGGER;VALUE=DATE-TIME:20261215T123000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

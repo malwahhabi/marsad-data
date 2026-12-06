@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في الحرجة - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لحرجة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-23394b6a-19c7-40c6-bd42-5897145d374b@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T165000
+SUMMARY:فيلا 770 م² – الحرجة
+LOCATION:الحرجة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 770 
+ م²\nالموقع: الحرجة\nالمنطقة: عسير\nالافتتا
+ ح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-22
+  16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ شركة تارا للتطوير والاستثمار العقاري شخ
+ ص واحد قابضة\nالمزاد: ثروات الجنوب\nسعر ال
+ افتتاح: 198\,000 ر.س\nصفحة المزاد: https://auctions.infa
+ th.gov.sa/auctions/23394b6a-19c7-40c6-bd42-5897145d374b\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/23394b6a-19c7-40c6-bd42-5897145
+ d374b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 770
+  م² – الحرجة
+TRIGGER;VALUE=DATE-TIME:20261222T125000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات قصر في مكة المكرمة - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات قصر الجارية والقادمة في مك
- ة المكرمة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-71c9cb34-2396-4a60-b1b1-5adc65aa5c40@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
-DTSTART;TZID=Asia/Riyadh:20261215T120000
-DTEND;TZID=Asia/Riyadh:20261217T172000
-SUMMARY:قصر – المحمدية، مكة المكرمة
-LOCATION:مكة المكرمة، المحمدية
-DESCRIPTION:نوع العقار: قصر\nالموقع: مكة المكرم
- ة، المحمدية\nالمنطقة: الرياض\nالافتتاح: 202
- 6-12-15 12:00 (توقيت الرياض)\nالإغلاق: 2026-12-17 17:20 
- (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: روا
- فد مكة\nصفحة المزاد: https://auctions.infath.gov.sa/auction
- s/71c9cb34-2396-4a60-b1b1-5adc65aa5c40\nمرصد المزادات: https:/
- /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
-  من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/71c9cb34-2396-4a60-b1b1-5adc65a
- a5c40
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: قصر – 
- المحمدية، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261217T132000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

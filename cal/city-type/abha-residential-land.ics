@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في أبها - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في أبها.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-1dc82746-9a25-4be4-b9ea-87d3231f0e7f@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T173000
+SUMMARY:أرض سكنية 721 م² – أبها
+LOCATION:أبها
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 721 م
+ ²\nالموقع: أبها\nالمنطقة: عسير\nالافتتاح: 20
+ 26-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-22 17:30
+  (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
+ ة تارا للتطوير والاستثمار العقاري شخص وا
+ حد قابضة\nالمزاد: ثروات الجنوب\nسعر الافت
+ تاح: 555\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/1dc82746-9a25-4be4-b9ea-87d3231f0e7f\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1dc82746-9a25-4be4-b9ea-87d3231
+ f0e7f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 721 م² – أبها
+TRIGGER;VALUE=DATE-TIME:20261222T133000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -21,20 +21,23 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-626238d8-fb94-4ff8-99ad-ecd810d60059@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T164000
-SUMMARY:أرض زراعية ومزارع – عيون الجواء
+SUMMARY:أرض زراعية ومزارع 67\,001 م² – عيون الجو
+ اء
 LOCATION:عيون الجواء
-DESCRIPTION:نوع العقار: أرض زراعية\nالموقع: عيو
- ن الجواء\nالمنطقة: مكة المكرمة\nالافتتاح: 
- 2026-12-13 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 16:
- 40 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: رو
- اد القصيم\nصفحة المزاد: https://auctions.infath.gov.sa/a
- uctions/626238d8-fb94-4ff8-99ad-ecd810d60059\nمرصد المزادات: h
- ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 67\,0
+ 01 م²\nالموقع: عيون الجواء\nالمنطقة: القصيم
+ \nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-16 16:40 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة رواد المقاييس للخدمات العق
+ ارية\nالمزاد: رواد القصيم\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/626238d8-fb94-4ff8-99ad-ecd810d60059\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
 URL:https://auctions.infath.gov.sa/auctions/626238d8-fb94-4ff8-99ad-ecd810d
  60059
 STATUS:CONFIRMED
@@ -42,7 +45,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – عيون الجواء
+ اعية ومزارع 67\,001 م² – عيون الجواء
 TRIGGER;VALUE=DATE-TIME:20261216T124000Z
 END:VALARM
 END:VEVENT

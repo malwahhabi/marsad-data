@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-8ba28e2a-4919-4e67-9870-418698711d3a@alwahhabi.com
-DTSTAMP:20261206T174700Z
-LAST-MODIFIED:20261206T174700Z
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
 DTSTART;TZID=Asia/Riyadh:20261213T100000
 DTEND;TZID=Asia/Riyadh:20261215T172500
 SUMMARY:أرض تجارية 700 م² – حي الجوهرة مشاع، ا
@@ -48,6 +48,36 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
  ارية 700 م² – حي الجوهرة مشاع، الدمام
 TRIGGER;VALUE=DATE-TIME:20261215T132500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8dbb68ba-d8b1-4fdf-a652-5295de2a06cd@alwahhabi.com
+DTSTAMP:20261206T210000Z
+LAST-MODIFIED:20261206T210000Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T173000
+SUMMARY:أرض تجارية 1\,610 م² – الفردوس، الدمام
+LOCATION:الدمام، الفردوس
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 1\,61
+ 0 م²\nالموقع: الدمام، الفردوس\nالمنطقة: ال
+ منطقة الشرقية\nالافتتاح: 2026-12-13 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-15 17:30 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: شركة أدير العقاري
+ ة مساهمة سعودية مقفلة\nالمزاد: سوار الدما
+ م\nسعر الافتتاح: 4\,500\,000 ر.س\nصفحة المزاد: htt
+ ps://auctions.infath.gov.sa/auctions/8dbb68ba-d8b1-4fdf-a652-5295de2a06cd\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8dbb68ba-d8b1-4fdf-a652-5295de2
+ a06cd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 1\,610 م² – الفردوس، الدمام
+TRIGGER;VALUE=DATE-TIME:20261215T133000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
