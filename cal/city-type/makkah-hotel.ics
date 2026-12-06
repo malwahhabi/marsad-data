@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-3cf09bdb-2480-4ae4-ba7a-000b888431a6@alwahhabi.com
-DTSTAMP:20261206T113700Z
-LAST-MODIFIED:20261206T113700Z
+DTSTAMP:20261206T134100Z
+LAST-MODIFIED:20261206T134100Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T204000
 SUMMARY:فندق 484 م² – مكة المكرمة
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a435e67c-5a85-49f5-8464-29799ce3a2d8@alwahhabi.com
-DTSTAMP:20261206T113700Z
-LAST-MODIFIED:20261206T113700Z
+DTSTAMP:20261206T134100Z
+LAST-MODIFIED:20261206T134100Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T184000
 SUMMARY:فندق 1\,648 م² – حي الششه، مكة المكرمة
@@ -78,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e2d4179a-7e85-4f5b-af4b-eb4fa09ebdb0@alwahhabi.com
-DTSTAMP:20261206T113700Z
-LAST-MODIFIED:20261206T113700Z
+DTSTAMP:20261206T134100Z
+LAST-MODIFIED:20261206T134100Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T192000
 SUMMARY:فندق 1\,801 م² – حي محلة المسفلة كدى، مك
@@ -104,6 +104,61 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 1\,
  801 م² – حي محلة المسفلة كدى، مكة المكرمة
 TRIGGER;VALUE=DATE-TIME:20261216T152000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-0fdd6252-c7c3-4c9e-911d-f91852d8780a@alwahhabi.com
+DTSTAMP:20261206T134100Z
+LAST-MODIFIED:20261206T134100Z
+DTSTART;TZID=Asia/Riyadh:20261215T120000
+DTEND;TZID=Asia/Riyadh:20261217T171000
+SUMMARY:فندق – العابدية، مكة المكرمة
+LOCATION:مكة المكرمة، العابدية
+DESCRIPTION:نوع العقار: فندق\nالموقع: مكة المكر
+ مة، العابدية\nالمنطقة: مكة المكرمة\nالافت
+ تاح: 2026-12-15 12:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-17 17:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزا
+ د: أجياد مكة\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/0fdd6252-c7c3-4c9e-911d-f91852d8780a\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0fdd6252-c7c3-4c9e-911d-f91852d
+ 8780a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق –
+  العابدية، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261217T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-195b4e6c-8a22-475e-86e4-007393d8d40a@alwahhabi.com
+DTSTAMP:20261206T134100Z
+LAST-MODIFIED:20261206T134100Z
+DTSTART;TZID=Asia/Riyadh:20261215T120000
+DTEND;TZID=Asia/Riyadh:20261217T165000
+SUMMARY:فندق 400 م² – الروضة، مكة المكرمة
+LOCATION:مكة المكرمة، الروضة
+DESCRIPTION:نوع العقار: فندق\nالمساحة: 400 م²\nالم
+ وقع: مكة المكرمة، الروضة\nالمنطقة: مكة ال
+ مكرمة\nالافتتاح: 2026-12-15 12:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-17 16:50 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالمزاد: أجياد مكة\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/195b4e6c-8a22-475e-86e4-007393d8d40a\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/195b4e6c-8a22-475e-86e4-007393d
+ 8d40a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 400
+  م² – الروضة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261217T125000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
