@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات تيماء - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في تيماء.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,33 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-6f2ab200-0866-4507-a0b6-bc0578358606@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261208T100000
-DTEND;TZID=Asia/Riyadh:20261210T163000
-SUMMARY:عمارة 660 م² – حي الرحمانية، تيماء
-LOCATION:تيماء، حي الرحمانية
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 660
-  م²\nالموقع: تيماء، حي الرحمانية\nالمنطقة:
-  تبوك\nالافتتاح: 2026-12-08 10:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-10 16:30 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: شركة اعمال الحجازية التجا
- رية\nالمزاد: تبوك وتيما\nسعر الافتتاح: 530\,0
- 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/6
- f2ab200-0866-4507-a0b6-bc0578358606\nمرصد المزادات: https://al
- wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/6f2ab200-0866-4507-a0b6-bc05783
- 58606
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
- 60 م² – حي الرحمانية، تيماء
-TRIGGER;VALUE=DATE-TIME:20261210T123000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

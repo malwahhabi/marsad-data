@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في جدة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات بيت الجارية والقادمة في جد
- ة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,33 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-6435bf35-dd72-45ad-b133-f20a0e1b8684@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T170000
-SUMMARY:بيت 892 م² – الصالحية، جدة
-LOCATION:جدة، الصالحية
-DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 892 م²\
- nالموقع: جدة، الصالحية\nالمنطقة: مكة المك
- رمة\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-08 17:00 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة زد للمزادات العقارية\nا
- لمزاد: دار جدة\nسعر الافتتاح: 1\,300\,000 ر.س\nص
- فحة المزاد: https://auctions.infath.gov.sa/auctions/6435bf35-dd72
- -45ad-b133-f20a0e1b8684\nمرصد المزادات: https://alwahhabi.com/
- mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/6435bf35-dd72-45ad-b133-f20a0e1
- b8684
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 892 
- م² – الصالحية، جدة
-TRIGGER;VALUE=DATE-TIME:20261208T130000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

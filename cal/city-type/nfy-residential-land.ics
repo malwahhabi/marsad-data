@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في نفي - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في نفي.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,32 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-764a60ac-cd4c-48d6-9151-85803b77fdf2@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261214T100000
-DTEND;TZID=Asia/Riyadh:20261216T174000
-SUMMARY:أرض سكنية 460 م² – نفي
-LOCATION:نفي
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 460 م
- ²\nالموقع: نفي\nالمنطقة: الرياض\nالافتتاح: 
- 2026-12-14 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 17:
- 40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
- كة فرصة كاش العقارية\nالمزاد: ديار نجد\nسع
- ر الافتتاح: 50\,500 ر.س\nصفحة المزاد: https://auction
- s.infath.gov.sa/auctions/764a60ac-cd4c-48d6-9151-85803b77fdf2\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/764a60ac-cd4c-48d6-9151-85803b7
- 7fdf2
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 460 م² – نفي
-TRIGGER;VALUE=DATE-TIME:20261216T134000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

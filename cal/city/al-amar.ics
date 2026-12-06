@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات العمار - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في العمار.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,32 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-bd97f32f-15f0-4ec6-9131-cbcf25af4984@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261212T100000
-DTEND;TZID=Asia/Riyadh:20261215T183000
-SUMMARY:أرض زراعية ومزارع 4\,043\,715 م² – العمار
-LOCATION:العمار
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 4\,043\,715 م
- ²\nالموقع: العمار\nالمنطقة: القصيم\nالافتت
- اح: 2026-12-12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
- 15 18:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
- : شركة صفقة الأولى للمزادات\nالمزاد: فرص ا
- لقصيم\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
- /bd97f32f-15f0-4ec6-9131-cbcf25af4984\nمرصد المزادات: https://
- alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/bd97f32f-15f0-4ec6-9131-cbcf25a
- f4984
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 4\,043\,715 م² – العمار
-TRIGGER;VALUE=DATE-TIME:20261215T143000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

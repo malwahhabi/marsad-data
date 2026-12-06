@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في أبها - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات شقة الجارية والقادمة في أب
- ها.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,33 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-6b15ec79-844c-49e7-920c-1867ee4ab554@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261220T100000
-DTEND;TZID=Asia/Riyadh:20261222T171000
-SUMMARY:شقة 267 م² – أبها
-LOCATION:أبها
-DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 267 م
- ²\nالموقع: أبها\nالمنطقة: عسير\nالافتتاح: 20
- 26-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-22 17:10
-  (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
- ة تارا للتطوير والاستثمار العقاري شخص وا
- حد قابضة\nالمزاد: ثروات الجنوب\nسعر الافت
- تاح: 438\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov
- .sa/auctions/6b15ec79-844c-49e7-920c-1867ee4ab554\nمرصد المزادا
- ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
- ة. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/6b15ec79-844c-49e7-920c-1867ee4
- ab554
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 267 
- م² – أبها
-TRIGGER;VALUE=DATE-TIME:20261222T131000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

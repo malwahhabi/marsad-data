@@ -20,120 +20,31 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-1661c3af-040f-4d95-a1e5-9b85055d7a61@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T163000
-SUMMARY:عمارة 806 م² – الرصراص، خميس مشيط
-LOCATION:خميس مشيط، الرصراص
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 806
-  م²\nالموقع: خميس مشيط، الرصراص\nالمنطقة: 
- عسير\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-08 16:30 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة تحالف نمو\nالمزاد: مزاد
-  صفوة الخميس\nسعر الافتتاح: 960\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/1661c3af-040f-4d95-a
- 1e5-9b85055d7a61\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/1661c3af-040f-4d95-a1e5-9b85055
- d7a61
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 8
- 06 م² – الرصراص، خميس مشيط
-TRIGGER;VALUE=DATE-TIME:20261208T123000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-69de6b3a-73e8-4842-8d42-58e9823fd32e@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T161000
-SUMMARY:عمارة 400 م² – شباعة، خميس مشيط
-LOCATION:خميس مشيط، شباعة
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 400
-  م²\nالموقع: خميس مشيط، شباعة\nالمنطقة: عس
- ير\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-08 16:10 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة تحالف نمو\nالمزاد: مزاد ص
- فوة الخميس\nسعر الافتتاح: 498\,000 ر.س\nصفحة ا
- لمزاد: https://auctions.infath.gov.sa/auctions/69de6b3a-73e8-4842-8d4
- 2-58e9823fd32e\nمرصد المزادات: https://alwahhabi.com/mazadat-l
- ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
- اد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/69de6b3a-73e8-4842-8d42-58e9823
- fd32e
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
- 00 م² – شباعة، خميس مشيط
-TRIGGER;VALUE=DATE-TIME:20261208T121000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-d57c9bc9-5236-4d2b-837f-9a3e1a4b9f02@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T164000
-SUMMARY:عمارة 750 م² – شباعة، خميس مشيط
+SUMMARY:عمارة – شباعة، خميس مشيط
 LOCATION:خميس مشيط، شباعة
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 750
-  م²\nالموقع: خميس مشيط، شباعة\nالمنطقة: عس
- ير\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-08 16:40 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة تحالف نمو\nالمزاد: مزاد ص
- فوة الخميس\nسعر الافتتاح: 1\,350\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/d57c9bc9-5236-4d2b-8
- 37f-9a3e1a4b9f02\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
+DESCRIPTION:نوع العقار: عمارة\nالموقع: خميس مشي
+ ط، شباعة\nالافتتاح: 2026-12-06 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-08 16:40 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة تحالف نمو\nالمزاد: 
+ مزاد صفوة الخميس\nسعر الافتتاح: 1\,350\,000 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d57c9bc9-
+ 5236-4d2b-837f-9a3e1a4b9f02\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/d57c9bc9-5236-4d2b-837f-9a3e1a4
  b9f02
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
- 50 م² – شباعة، خميس مشيط
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – شباعة، خميس مشيط
 TRIGGER;VALUE=DATE-TIME:20261208T124000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-e64ffa39-b6a4-4b2a-a6e0-026d356b3d20@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T162500
-SUMMARY:عمارة 554 م² – الهرير الشرقي، خميس مشي
- ط
-LOCATION:خميس مشيط، الهرير الشرقي
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 554 
- م²\nالموقع: خميس مشيط، الهرير الشرقي\nالم
- نطقة: عسير\nالافتتاح: 2026-12-06 10:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-08 16:25 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: شركة تحالف نمو\nالمزا
- د: مزاد صفوة الخميس\nسعر الافتتاح: 655\,000 ر.
- س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/e64ffa3
- 9-b6a4-4b2a-a6e0-026d356b3d20\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e64ffa39-b6a4-4b2a-a6e0-026d356
- b3d20
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
- 54 م² – الهرير الشرقي، خميس مشيط
-TRIGGER;VALUE=DATE-TIME:20261208T122500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات يدمة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في يدمة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,91 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-46084229-5191-4eea-8179-5890362b523c@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261208T100000
-DTEND;TZID=Asia/Riyadh:20261210T173000
-SUMMARY:فيلا 1\,260 م² – يدمة
-LOCATION:يدمة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,26
- 0 م²\nالموقع: يدمة\nالمنطقة: نجران\nالافتتا
- ح: 2026-12-08 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-10
-  17:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
- شركة ركز العقارية شركة شخص واحد\nالمزاد: 
- نوادر نجران\nسعر الافتتاح: 110\,500 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/46084229-5191-4eea-8
- 179-5890362b523c\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/46084229-5191-4eea-8179-5890362
- b523c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
- 260 م² – يدمة
-TRIGGER;VALUE=DATE-TIME:20261210T133000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-4859cd2e-ed0c-473a-9080-5886ad69fa12@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261208T100000
-DTEND;TZID=Asia/Riyadh:20261210T175000
-SUMMARY:فيلا 800 م² – يدمة
-LOCATION:يدمة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 800 
- م²\nالموقع: يدمة\nالمنطقة: نجران\nالافتتاح
- : 2026-12-08 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-10 1
- 7:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
- ركة ركز العقارية شركة شخص واحد\nالمزاد: ن
- وادر نجران\nسعر الافتتاح: 216\,000 ر.س\nصفحة ا
- لمزاد: https://auctions.infath.gov.sa/auctions/4859cd2e-ed0c-473a-908
- 0-5886ad69fa12\nمرصد المزادات: https://alwahhabi.com/mazadat-l
- ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
- اد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/4859cd2e-ed0c-473a-9080-5886ad6
- 9fa12
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 800
-  م² – يدمة
-TRIGGER;VALUE=DATE-TIME:20261210T135000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-56467e11-0292-4606-abed-8e32ed8ce4fc@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261208T100000
-DTEND;TZID=Asia/Riyadh:20261210T165000
-SUMMARY:فيلا 1\,260 م² – يدمة
-LOCATION:يدمة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,26
- 0 م²\nالموقع: يدمة\nالمنطقة: نجران\nالافتتا
- ح: 2026-12-08 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-10
-  16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
- شركة ركز العقارية شركة شخص واحد\nالمزاد: 
- نوادر نجران\nسعر الافتتاح: 313\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/56467e11-0292-4606-a
- bed-8e32ed8ce4fc\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/56467e11-0292-4606-abed-8e32ed8
- ce4fc
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
- 260 م² – يدمة
-TRIGGER;VALUE=DATE-TIME:20261210T125000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-0c192db7-dbe6-4223-8b0d-5dae07f39b23@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T163000
 SUMMARY:أرض زراعية ومزارع 716 م² – الدالوة، ال
@@ -51,9 +51,40 @@ TRIGGER;VALUE=DATE-TIME:20261208T123000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-4d93be4f-3a97-4b44-a737-6215dffe5ff1@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T165000
+SUMMARY:أرض زراعية ومزارع 1\,272 م² – الأحساء
+LOCATION:الأحساء
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 1\,272 م²\n
+ الموقع: الأحساء\nالمنطقة: المنطقة الشرقي
+ ة\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-08 16:50 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مؤسسة مفرج طرجم مفرج السهلي لل
+ عقارات\nالمزاد: ريف الاحساء\nسعر الافتتاح
+ : 486\,000 ر.س\nعدد المزايدات: 1\nعدد المزايدين:
+  2\nأعلى مزايدة: 486\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/4d93be4f-3a97-4b44-a737-6215dffe5ff1\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/4d93be4f-3a97-4b44-a737-6215dff
+ e5ff1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 1\,272 م² – الأحساء
+TRIGGER;VALUE=DATE-TIME:20261208T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-68ccce5d-7250-45d5-8fcc-4609641d26fd@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T170000
 SUMMARY:أرض زراعية ومزارع 7\,354 م² – اللويمي، 
@@ -82,8 +113,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9f7d3d11-3e1a-4378-93b8-713c8629408d@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T162000
 SUMMARY:أرض زراعية ومزارع 7\,240 م² – الجبيل، ا
@@ -112,8 +143,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-eab333f1-6458-47bf-94e2-762e9594977d@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T164000
 SUMMARY:أرض زراعية ومزارع 7\,749 م² – الأحساء
@@ -142,8 +173,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f0cbb212-f6f7-4750-9743-95853ba924bf@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T161000
 SUMMARY:أرض زراعية ومزارع 1\,933 م² – الأحساء
@@ -171,22 +202,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a0444095-826b-455c-8056-91188d263628@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T210000
 SUMMARY:أرض زراعية ومزارع 9\,567 م² – الأحساء
 LOCATION:الأحساء
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 9\,56
- 7 م²\nالموقع: الأحساء\nالمنطقة: المنطقة ال
- شرقية\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-16 21:00 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: مؤسسة رسملة العقارية\nالمز
- اد: فرص الأحساء\nسعر الافتتاح: 4\,100\,000 ر.س\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/a0444095-82
- 6b-455c-8056-91188d263628\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمس
+ احة: 9\,567 م²\nالموقع: الأحساء\nالافتتاح: 2026-
+ 12-14 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 21:00 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسس
+ ة رسملة العقارية\nالمزاد: فرص الأحساء\nسع
+ ر الافتتاح: 4\,100\,000 ر.س\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/a0444095-826b-455c-8056-91188d263628\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
 URL:https://auctions.infath.gov.sa/auctions/a0444095-826b-455c-8056-91188d2
  63628
 STATUS:CONFIRMED

@@ -20,38 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-5d3d2dbe-ef97-45d9-b371-525498cf3672@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T162000
-SUMMARY:شقة 182 م² – النور، خميس مشيط
-LOCATION:خميس مشيط، النور
-DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 182 م
- ²\nالموقع: خميس مشيط، النور\nالمنطقة: عسير
- \nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-08 16:20 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالشركة: شركة تحالف نمو\nالمزاد: مزاد صفو
- ة الخميس\nسعر الافتتاح: 323\,000 ر.س\nصفحة الم
- زاد: https://auctions.infath.gov.sa/auctions/5d3d2dbe-ef97-45d9-b371-52
- 5498cf3672\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/5d3d2dbe-ef97-45d9-b371-525498c
- f3672
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 182 
- م² – النور، خميس مشيط
-TRIGGER;VALUE=DATE-TIME:20261208T122000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-70bd3c30-1712-4eac-95c9-f7aa5ff80bae@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261220T090000
 DTEND;TZID=Asia/Riyadh:20261222T175000
 SUMMARY:شقة 193 م² – النسيم، خميس مشيط
@@ -79,9 +50,38 @@ TRIGGER;VALUE=DATE-TIME:20261222T135000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-6b15ec79-844c-49e7-920c-1867ee4ab554@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T171000
+SUMMARY:شقة 267 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 267 م
+ ²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالافت
+ تاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-22 17:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة تارا للتطوير والاستثمار العقاري 
+ شخص واحد قابضة\nالمزاد: ثروات الجنوب\nسعر 
+ الافتتاح: 438\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/6b15ec79-844c-49e7-920c-1867ee4ab554\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6b15ec79-844c-49e7-920c-1867ee4
+ ab554
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 267 
+ م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20261222T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-6d34c4d1-0d3d-4e01-8f30-da083d683548@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T172000
 SUMMARY:شقة 221 م² – خميس مشيط
@@ -105,6 +105,35 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 221 
  م² – خميس مشيط
 TRIGGER;VALUE=DATE-TIME:20261222T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e5c96172-ced6-4cdf-8cc4-ff354b94f114@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T174000
+SUMMARY:شقة 183 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 183 م
+ ²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالافت
+ تاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-22 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة تارا للتطوير والاستثمار العقاري 
+ شخص واحد قابضة\nالمزاد: ثروات الجنوب\nسعر 
+ الافتتاح: 338\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/e5c96172-ced6-4cdf-8cc4-ff354b94f114\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e5c96172-ced6-4cdf-8cc4-ff354b9
+ 4f114
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 183 
+ م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20261222T134000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

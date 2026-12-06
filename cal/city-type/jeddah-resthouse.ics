@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-131bffaa-89e3-4b4c-a247-9c204b6b2dc3@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261207T160000
 DTEND;TZID=Asia/Riyadh:20261209T202000
 SUMMARY:استراحة 824 م² – حي الكوثر، جدة
@@ -46,6 +46,34 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
  ة 824 م² – حي الكوثر، جدة
 TRIGGER;VALUE=DATE-TIME:20261209T162000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66755@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T161500
+SUMMARY:استراحة 991 م² – حي الفضيلة، جدة
+LOCATION:جدة، حي الفضيلة
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 991 م²\n
+ الموقع: جدة، حي الفضيلة\nالمنطقة: مكة الم
+ كرمة\nالافتتاح: 2026-12-28 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-30 16:15 (توقيت الرياض)\nالمنصة: م
+ باشر\nالشركة: شركة سلين العقارية\nالمزاد: 
+ مزاد النزهة\nسعر الافتتاح: 2\,180\,000 ر.س\nصفح
+ ة المزاد: https://mobasher.sa/auctions/t-container-details/5691\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://mobasher.sa/auctions/t-container-details/5691
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 991 م² – حي الفضيلة، جدة
+TRIGGER;VALUE=DATE-TIME:20261230T121500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

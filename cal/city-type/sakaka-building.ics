@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في سكاكا - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
- سكاكا.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,65 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-489e5c39-e670-480c-8bf0-360c88ab652b@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261212T090000
-DTEND;TZID=Asia/Riyadh:20261215T161000
-SUMMARY:عمارة 985 م² – حي المحمدية بالجوف، سكا
- كا
-LOCATION:سكاكا، حي المحمدية بالجوف
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 985
-  م²\nالموقع: سكاكا، حي المحمدية بالجوف\nال
- منطقة: الجوف\nالافتتاح: 2026-12-12 09:00 (توقيت ا
- لرياض)\nالإغلاق: 2026-12-15 16:10 (توقيت الرياض)\n
- المنصة: إنفاذ\nالشركة: مؤسسة ابراهيم عبدا
- لله براهيم القرعاوي العقارية\nالمزاد: رو
- اسي الجوف\nسعر الافتتاح: 630\,000 ر.س\nصفحة ال
- مزاد: https://auctions.infath.gov.sa/auctions/489e5c39-e670-480c-8bf0-
- 360c88ab652b\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
- e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
- د قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/489e5c39-e670-480c-8bf0-360c88a
- b652b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
- 85 م² – حي المحمدية بالجوف، سكاكا
-TRIGGER;VALUE=DATE-TIME:20261215T121000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-ff595bfe-9271-4aa3-bbfb-2a7c3457cca3@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261212T090000
-DTEND;TZID=Asia/Riyadh:20261215T163000
-SUMMARY:عمارة 327 م² – حي الربوة بالجوف، سكاكا
-LOCATION:سكاكا، حي الربوة بالجوف
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 327
-  م²\nالموقع: سكاكا، حي الربوة بالجوف\nالمن
- طقة: الجوف\nالافتتاح: 2026-12-12 09:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-15 16:30 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: مؤسسة ابراهيم عبدالل
- ه براهيم القرعاوي العقارية\nالمزاد: رواس
- ي الجوف\nسعر الافتتاح: 690\,000 ر.س\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/ff595bfe-9271-4aa3-bbfb-2a7c
- 3457cca3\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/ff595bfe-9271-4aa3-bbfb-2a7c345
- 7cca3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
- 27 م² – حي الربوة بالجوف، سكاكا
-TRIGGER;VALUE=DATE-TIME:20261215T123000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

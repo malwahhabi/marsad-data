@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات مبنى في غير محددة - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات مبنى الجارية والقادمة في غ
+ ير محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,61 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-6049cd16-7521-4e7e-b343-e4a2a9038c45@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261214T185000
+SUMMARY:مبنى – حي الفرعين
+LOCATION:حي الفرعين
+DESCRIPTION:نوع العقار: مبنى سكني\nالموقع: حي ال
+ فرعين\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-14 18:50 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: مؤسسة نجوم الشمال العقاري
+ ة\nالمزاد: ربيع عسير\nسعر الافتتاح: 230\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/6049cd1
+ 6-7521-4e7e-b343-e4a2a9038c45\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6049cd16-7521-4e7e-b343-e4a2a90
+ 38c45
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى –
+  حي الفرعين
+TRIGGER;VALUE=DATE-TIME:20261214T145000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-982b2814-9464-4114-bc4f-b9a2effe5bfb@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T153000
+SUMMARY:مبنى – حي ضاحية الملك فهد
+LOCATION:حي ضاحية الملك فهد
+DESCRIPTION:نوع العقار: مبنى\nالموقع: حي ضاحية ا
+ لملك فهد\nالمنطقة: الحدود الشمالية\nالافت
+ تاح: 2026-12-14 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-16 15:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: مؤسسة سهم التعاون للخدمات العقارية\nال
+ مزاد: علياء الحدود الشمالية\nسعر الافتتا
+ ح: 570\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/982b2814-9464-4114-bc4f-b9a2effe5bfb\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/982b2814-9464-4114-bc4f-b9a2eff
+ e5bfb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى –
+  حي ضاحية الملك فهد
+TRIGGER;VALUE=DATE-TIME:20261216T113000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

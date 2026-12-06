@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في رفحاء - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
- رفحاء.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,34 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-91f52344-fac7-4053-81b3-bd59fc5768d5@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261214T100000
-DTEND;TZID=Asia/Riyadh:20261216T161500
-SUMMARY:عمارة 498 م² – حي المدينة، رفحاء
-LOCATION:رفحاء، حي المدينة
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 498
-  م²\nالموقع: رفحاء، حي المدينة\nالمنطقة: ا
- لحدود الشمالية\nالافتتاح: 2026-12-14 10:00 (توقي
- ت الرياض)\nالإغلاق: 2026-12-16 16:15 (توقيت الريا
- ض)\nالمنصة: إنفاذ\nالشركة: مؤسسة سهم التعا
- ون للخدمات العقارية\nالمزاد: علياء الحدو
- د الشمالية\nسعر الافتتاح: 334\,000 ر.س\nصفحة ا
- لمزاد: https://auctions.infath.gov.sa/auctions/91f52344-fac7-4053-81b
- 3-bd59fc5768d5\nمرصد المزادات: https://alwahhabi.com/mazadat-l
- ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
- اد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/91f52344-fac7-4053-81b3-bd59fc5
- 768d5
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
- 98 م² – حي المدينة، رفحاء
-TRIGGER;VALUE=DATE-TIME:20261216T121500Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

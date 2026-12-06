@@ -1,0 +1,82 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أخرى في بريدة - محمد الوهاب
+ ي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أخرى الجارية والقادمة في ب
+ ريدة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-acc565f4-5dc6-45f4-8aae-fa7e4f0c9464@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T190000
+SUMMARY:أخرى – حي السليمانية، بريدة
+LOCATION:بريدة، حي السليمانية
+DESCRIPTION:نوع العقار: أخرى\nالموقع: بريدة، حي 
+ السليمانية\nالمنطقة: القصيم\nالافتتاح: 2026
+ -12-06 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-08 19:00 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مكتب
+  ابراهيم عبدالعزيز ابراهيم القرعاوي للت
+ طوير والاستثمار العقاري\nالمزاد: مزاد عب
+ ق بريدة\nسعر الافتتاح: 515\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/acc565f4-5dc6-45f4-8aae-fa7e
+ 4f0c9464\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/acc565f4-5dc6-45f4-8aae-fa7e4f0
+ c9464
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي السليمانية، بريدة
+TRIGGER;VALUE=DATE-TIME:20261208T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d267d51c-277c-499a-a47c-72e3a411ac39@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T185500
+SUMMARY:أخرى 7\,409 م² – شرق الهدية، بريدة
+LOCATION:بريدة، شرق الهدية
+DESCRIPTION:نوع العقار: أخرى\nالمساحة: 7\,409 م²\nا
+ لموقع: بريدة، شرق الهدية\nالمنطقة: القصيم
+ \nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-08 18:55 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: مكتب ابراهيم عبدالعزيز ابراهيم 
+ القرعاوي للتطوير والاستثمار العقاري\nال
+ مزاد: مزاد عبق بريدة\nسعر الافتتاح: 805\,000 ر
+ .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d267d5
+ 1c-277c-499a-a47c-72e3a411ac39\nمرصد المزادات: https://alwahha
+ bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d267d51c-277c-499a-a47c-72e3a41
+ 1ac39
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 7\,
+ 409 م² – شرق الهدية، بريدة
+TRIGGER;VALUE=DATE-TIME:20261208T145500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

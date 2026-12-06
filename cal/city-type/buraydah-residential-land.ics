@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-0af41ef7-1232-4198-a096-ce1c54be34b5@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T183500
 SUMMARY:أرض سكنية 1\,818 م² – الربوة، بريدة
@@ -51,8 +51,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2f22b4e3-28c2-47e9-9187-cac163cf312f@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T182000
 SUMMARY:أرض سكنية 625 م² – حي المنار، بريدة
@@ -81,24 +81,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-397df25e-cac6-415a-9b99-82817a51db46@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T180500
-SUMMARY:أرض سكنية 898 م² – حي المطار القديم، ب
- ريدة
-LOCATION:بريدة، حي المطار القديم
-DESCRIPTION:نوع العقار: أرض\nالمساحة: 898 م²\nالمو
- قع: بريدة، حي المطار القديم\nالمنطقة: الق
- صيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-08 18:05 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: مكتب ابراهيم عبدالعزيز ابرا
- هيم القرعاوي للتطوير والاستثمار العقاري
- \nالمزاد: مزاد عبق بريدة\nسعر الافتتاح: 323\,
- 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
- 397df25e-cac6-415a-9b99-82817a51db46\nمرصد المزادات: https://a
- lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
+SUMMARY:أرض سكنية 898 م² – حي المطار، بريدة
+LOCATION:بريدة، حي المطار
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 898 م
+ ²\nالموقع: بريدة، حي المطار\nالمنطقة: القص
+ يم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-08 18:05 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: مكتب ابراهيم عبدالعزيز ابراه
+ يم القرعاوي للتطوير والاستثمار العقاري\n
+ المزاد: مزاد عبق بريدة\nسعر الافتتاح: 323\,00
+ 0 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/39
+ 7df25e-cac6-415a-9b99-82817a51db46\nمرصد المزادات: https://alw
+ ahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/397df25e-cac6-415a-9b99-82817a5
  1db46
 STATUS:CONFIRMED
@@ -106,14 +105,14 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 898 م² – حي المطار القديم، بريدة
+ نية 898 م² – حي المطار، بريدة
 TRIGGER;VALUE=DATE-TIME:20261208T140500Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3c4922d7-8ad6-45a6-83eb-1bf226acd434@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T182500
 SUMMARY:أرض سكنية 500 م² – حي المنار، بريدة
@@ -142,23 +141,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-4bb0aa75-8158-44a9-a0bd-f2f54893f3fc@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T181000
 SUMMARY:أرض سكنية 352 م² – حي الرفيعة، بريدة
 LOCATION:بريدة، حي الرفيعة
-DESCRIPTION:نوع العقار: أرض\nالمساحة: 352 م²\nالمو
- قع: بريدة، حي الرفيعة\nالمنطقة: القصيم\nال
- افتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق: 
- 2026-12-08 18:10 (توقيت الرياض)\nالمنصة: إنفاذ\nال
- شركة: مكتب ابراهيم عبدالعزيز ابراهيم الق
- رعاوي للتطوير والاستثمار العقاري\nالمزا
- د: مزاد عبق بريدة\nسعر الافتتاح: 136\,000 ر.س\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/4bb0aa75-81
- 58-44a9-a0bd-f2f54893f3fc\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 352 م
+ ²\nالموقع: بريدة، حي الرفيعة\nالمنطقة: الق
+ صيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-08 18:10 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: مكتب ابراهيم عبدالعزيز ابرا
+ هيم القرعاوي للتطوير والاستثمار العقاري
+ \nالمزاد: مزاد عبق بريدة\nسعر الافتتاح: 136\,
+ 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ 4bb0aa75-8158-44a9-a0bd-f2f54893f3fc\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/4bb0aa75-8158-44a9-a0bd-f2f5489
  3f3fc
 STATUS:CONFIRMED
@@ -172,24 +171,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-4fb181d9-e578-4fbe-b165-5ff1202c8b61@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T180000
-SUMMARY:أرض سكنية 334 م² – حي المطار القديم، ب
- ريدة
-LOCATION:بريدة، حي المطار القديم
-DESCRIPTION:نوع العقار: أرض\nالمساحة: 334 م²\nالمو
- قع: بريدة، حي المطار القديم\nالمنطقة: الق
- صيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-08 18:00 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: مكتب ابراهيم عبدالعزيز ابرا
- هيم القرعاوي للتطوير والاستثمار العقاري
- \nالمزاد: مزاد عبق بريدة\nسعر الافتتاح: 126\,
- 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
- 4fb181d9-e578-4fbe-b165-5ff1202c8b61\nمرصد المزادات: https://a
- lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
+SUMMARY:أرض سكنية 334 م² – حي المطار ال، بريدة
+LOCATION:بريدة، حي المطار ال
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 334 م
+ ²\nالموقع: بريدة، حي المطار ال\nالمنطقة: ا
+ لقصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-08 18:00 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: مكتب ابراهيم عبدالعزيز اب
+ راهيم القرعاوي للتطوير والاستثمار العقا
+ ري\nالمزاد: مزاد عبق بريدة\nسعر الافتتاح: 1
+ 26\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/4fb181d9-e578-4fbe-b165-5ff1202c8b61\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/4fb181d9-e578-4fbe-b165-5ff1202
  c8b61
 STATUS:CONFIRMED
@@ -197,29 +195,59 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 334 م² – حي المطار القديم، بريدة
+ نية 334 م² – حي المطار ال، بريدة
 TRIGGER;VALUE=DATE-TIME:20261208T140000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-74767e29-90c8-476b-8ab0-7b6df1808ae4@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T174000
+SUMMARY:أرض سكنية 28\,734 م² – حي النخيل، بريدة
+LOCATION:بريدة، حي النخيل
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 28\,734
+  م²\nالموقع: بريدة، حي النخيل\nالمنطقة: ال
+ قصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-08 17:40 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مكتب ابراهيم عبدالعزيز ابر
+ اهيم القرعاوي للتطوير والاستثمار العقار
+ ي\nالمزاد: مزاد عبق بريدة\nسعر الافتتاح: 8\,
+ 450\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auct
+ ions/74767e29-90c8-476b-8ab0-7b6df1808ae4\nمرصد المزادات: http
+ s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/74767e29-90c8-476b-8ab0-7b6df18
+ 08ae4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 28\,734 م² – حي النخيل، بريدة
+TRIGGER;VALUE=DATE-TIME:20261208T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-b49f68ac-6280-4559-8be5-930dbd01879b@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T174500
 SUMMARY:أرض سكنية 416 م² – حي الصالحية، بريدة
 LOCATION:بريدة، حي الصالحية
-DESCRIPTION:نوع العقار: أرض\nالمساحة: 416 م²\nالمو
- قع: بريدة، حي الصالحية\nالمنطقة: القصيم\nا
- لافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-08 17:45 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: مكتب ابراهيم عبدالعزيز ابراهيم ال
- قرعاوي للتطوير والاستثمار العقاري\nالمز
- اد: مزاد عبق بريدة\nسعر الافتتاح: 366\,000 ر.س\
- nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b49f68ac-6
- 280-4559-8be5-930dbd01879b\nمرصد المزادات: https://alwahhabi.c
- om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 416 م
+ ²\nالموقع: بريدة، حي الصالحية\nالمنطقة: ال
+ قصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-08 17:45 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مكتب ابراهيم عبدالعزيز ابر
+ اهيم القرعاوي للتطوير والاستثمار العقار
+ ي\nالمزاد: مزاد عبق بريدة\nسعر الافتتاح: 366
+ \,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
+ s/b49f68ac-6280-4559-8be5-930dbd01879b\nمرصد المزادات: https:/
+ /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
+  من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/b49f68ac-6280-4559-8be5-930dbd0
  1879b
 STATUS:CONFIRMED
@@ -233,8 +261,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e81c7dc9-2d05-409d-a295-31db60630483@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T183000
 SUMMARY:أرض سكنية 500 م² – حي المنار، بريدة
@@ -263,8 +291,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f081a3c5-8d15-491f-a230-368d84ba30ad@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T181500
 SUMMARY:أرض سكنية 625 م² – حي المنار، بريدة
@@ -293,24 +321,24 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f13c4779-fbaf-4f0b-89dc-994c125266c5@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T175000
 SUMMARY:أرض سكنية 439 م² – حي المطار القديم، ب
  ريدة
 LOCATION:بريدة، حي المطار القديم
-DESCRIPTION:نوع العقار: أرض\nالمساحة: 439 م²\nالمو
- قع: بريدة، حي المطار القديم\nالمنطقة: الق
- صيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-08 17:50 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: مكتب ابراهيم عبدالعزيز ابرا
- هيم القرعاوي للتطوير والاستثمار العقاري
- \nالمزاد: مزاد عبق بريدة\nسعر الافتتاح: 372\,
- 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
- f13c4779-fbaf-4f0b-89dc-994c125266c5\nمرصد المزادات: https://a
- lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 439 م
+ ²\nالموقع: بريدة، حي المطار القديم\nالمنط
+ قة: القصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-08 17:50 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: مكتب ابراهيم عبدالعز
+ يز ابراهيم القرعاوي للتطوير والاستثمار 
+ العقاري\nالمزاد: مزاد عبق بريدة\nسعر الاف
+ تتاح: 372\,000 ر.س\nصفحة المزاد: https://auctions.infath.g
+ ov.sa/auctions/f13c4779-fbaf-4f0b-89dc-994c125266c5\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/f13c4779-fbaf-4f0b-89dc-994c125
  266c5
 STATUS:CONFIRMED
@@ -324,8 +352,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66475@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261208T000000
 DTEND;TZID=Asia/Riyadh:20261210T162000
 SUMMARY:أرض سكنية 1\,447 م² – حي المليداء، بريد

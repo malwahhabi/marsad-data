@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في سكاكا - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في س
- كاكا.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,35 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-c03b2edf-c341-4292-8d82-628de32543f5@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261212T090000
-DTEND;TZID=Asia/Riyadh:20261215T172000
-SUMMARY:فيلا 465 م² – حي المحمدية بالجوف، سكاك
- ا
-LOCATION:سكاكا، حي المحمدية بالجوف
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 465 
- م²\nالموقع: سكاكا، حي المحمدية بالجوف\nال
- منطقة: الجوف\nالافتتاح: 2026-12-12 09:00 (توقيت ا
- لرياض)\nالإغلاق: 2026-12-15 17:20 (توقيت الرياض)\n
- المنصة: إنفاذ\nالشركة: مؤسسة ابراهيم عبدا
- لله براهيم القرعاوي العقارية\nالمزاد: رو
- اسي الجوف\nسعر الافتتاح: 282\,000 ر.س\nصفحة ال
- مزاد: https://auctions.infath.gov.sa/auctions/c03b2edf-c341-4292-8d82-
- 628de32543f5\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
- e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
- د قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/c03b2edf-c341-4292-8d82-628de32
- 543f5
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 465
-  م² – حي المحمدية بالجوف، سكاكا
-TRIGGER;VALUE=DATE-TIME:20261215T132000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

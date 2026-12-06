@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في البدائع - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
- لبدائع.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,60 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-34317472-d7c0-42dd-9d7a-197307459620@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261212T100000
-DTEND;TZID=Asia/Riyadh:20261215T165000
-SUMMARY:فيلا 400 م² – البدائع
-LOCATION:البدائع
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
- م²\nالموقع: البدائع\nالمنطقة: القصيم\nالاف
- تتاح: 2026-12-12 10:00 (توقيت الرياض)\nالإغلاق: 2026
- -12-15 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
- كة: شركة صفقة الأولى للمزادات\nالمزاد: فر
- ص القصيم\nصفحة المزاد: https://auctions.infath.gov.sa/auc
- tions/34317472-d7c0-42dd-9d7a-197307459620\nمرصد المزادات: htt
- ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
- كد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/34317472-d7c0-42dd-9d7a-1973074
- 59620
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
-  م² – البدائع
-TRIGGER;VALUE=DATE-TIME:20261215T125000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-5acd32e9-6526-4353-953c-0c53a6f1c726@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261212T100000
-DTEND;TZID=Asia/Riyadh:20261215T180000
-SUMMARY:فيلا 1\,038 م² – الخليج، البدائع
-LOCATION:البدائع، الخليج
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,03
- 8 م²\nالموقع: البدائع، الخليج\nالمنطقة: ال
- قصيم\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-15 18:00 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة صفقة الأولى للمزادات\n
- المزاد: فرص القصيم\nصفحة المزاد: https://auctions
- .infath.gov.sa/auctions/5acd32e9-6526-4353-953c-0c53a6f1c726\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/5acd32e9-6526-4353-953c-0c53a6f
- 1c726
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
- 038 م² – الخليج، البدائع
-TRIGGER;VALUE=DATE-TIME:20261215T140000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

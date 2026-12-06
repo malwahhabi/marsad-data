@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات السليل - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في السليل.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,120 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-9c46745f-53c3-4993-b20a-6cc85bbc5383@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261205T100000
-DTEND;TZID=Asia/Riyadh:20261207T165000
-SUMMARY:فيلا 660 م² – حي ال حنيش، السليل
-LOCATION:السليل، حي ال حنيش
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 660 
- م²\nالموقع: السليل، حي ال حنيش\nالمنطقة: ا
- لرياض\nالافتتاح: 2026-12-05 10:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-07 16:50 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: مؤسسة سين برج العقارية\nال
- مزاد: مزاد ديار\nسعر الافتتاح: 210\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/9c46745f-53c3-4
- 993-b20a-6cc85bbc5383\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/9c46745f-53c3-4993-b20a-6cc85bb
- c5383
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 660
-  م² – حي ال حنيش، السليل
-TRIGGER;VALUE=DATE-TIME:20261207T125000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-aa528600-8b4b-4d78-bdee-c86bd6374ce9@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261205T100000
-DTEND;TZID=Asia/Riyadh:20261207T170000
-SUMMARY:استراحة 660 م² – حي ال حنيش، السليل
-LOCATION:السليل، حي ال حنيش
-DESCRIPTION:نوع العقار: استراحة\nالمساحة: 660 م²\n
- الموقع: السليل، حي ال حنيش\nالمنطقة: الري
- اض\nالافتتاح: 2026-12-05 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-07 17:00 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: مؤسسة سين برج العقارية\nالمزا
- د: مزاد ديار\nسعر الافتتاح: 98\,500 ر.س\nصفحة ا
- لمزاد: https://auctions.infath.gov.sa/auctions/aa528600-8b4b-4d78-bde
- e-c86bd6374ce9\nمرصد المزادات: https://alwahhabi.com/mazadat-l
- ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
- اد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/aa528600-8b4b-4d78-bdee-c86bd63
- 74ce9
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 660 م² – حي ال حنيش، السليل
-TRIGGER;VALUE=DATE-TIME:20261207T130000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-c9883501-42a3-43b3-8d31-31c7d3632a98@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261205T100000
-DTEND;TZID=Asia/Riyadh:20261207T180000
-SUMMARY:فيلا 3\,720 م² – حي الشفا، السليل
-LOCATION:السليل، حي الشفا
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 3\,72
- 0 م²\nالموقع: السليل، حي الشفا\nالمنطقة: ال
- رياض\nالافتتاح: 2026-12-05 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-07 18:00 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: مؤسسة سين برج العقارية\nالم
- زاد: مزاد ديار\nسعر الافتتاح: 2\,100\,000 ر.س\nص
- فحة المزاد: https://auctions.infath.gov.sa/auctions/c9883501-42a3
- -43b3-8d31-31c7d3632a98\nمرصد المزادات: https://alwahhabi.com/
- mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/c9883501-42a3-43b3-8d31-31c7d36
- 32a98
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 3\,
- 720 م² – حي الشفا، السليل
-TRIGGER;VALUE=DATE-TIME:20261207T140000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-f241667f-a246-4b7c-9fa4-ae8d07e45047@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261205T100000
-DTEND;TZID=Asia/Riyadh:20261207T164000
-SUMMARY:أرض سكنية 420 م² – حي ال حنيش، السليل
-LOCATION:السليل، حي ال حنيش
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 420 م
- ²\nالموقع: السليل، حي ال حنيش\nالمنطقة: ال
- رياض\nالافتتاح: 2026-12-05 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-07 16:40 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: مؤسسة سين برج العقارية\nالم
- زاد: مزاد ديار\nسعر الافتتاح: 75\,500 ر.س\nصفح
- ة المزاد: https://auctions.infath.gov.sa/auctions/f241667f-a246-4b7
- c-9fa4-ae8d07e45047\nمرصد المزادات: https://alwahhabi.com/maza
- dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
- مزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f241667f-a246-4b7c-9fa4-ae8d07e
- 45047
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 420 م² – حي ال حنيش، السليل
-TRIGGER;VALUE=DATE-TIME:20261207T124000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

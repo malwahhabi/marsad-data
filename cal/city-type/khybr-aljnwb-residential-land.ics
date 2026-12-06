@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في خيبر الجنوب - م
  حمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في خيبر الجنوب.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,34 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-4adf011b-b99b-4a70-bf4f-52caafe00eb9@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261212T100000
-DTEND;TZID=Asia/Riyadh:20261214T190000
-SUMMARY:أرض سكنية 750 م² – حي خيبر الجنب، خيبر 
- الجنوب
-LOCATION:خيبر الجنوب، حي خيبر الجنب
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 750 م
- ²\nالموقع: خيبر الجنوب، حي خيبر الجنب\nالم
- نطقة: عسير\nالافتتاح: 2026-12-12 10:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-14 19:00 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: مؤسسة نجوم الشمال ال
- عقارية\nالمزاد: ربيع عسير\nسعر الافتتاح: 66
- \,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
- s/4adf011b-b99b-4a70-bf4f-52caafe00eb9\nمرصد المزادات: https:/
- /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
-  من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/4adf011b-b99b-4a70-bf4f-52caafe
- 00eb9
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 750 م² – حي خيبر الجنب، خيبر الجنوب
-TRIGGER;VALUE=DATE-TIME:20261214T150000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -21,30 +21,29 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-f07d98f4-02cf-4a59-a2e9-26e2d2d142fe@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261214T163000
-SUMMARY:عمارة 524 م² – حي سر ثبته، أبها
+SUMMARY:عمارة – حي سر ثبته، أبها
 LOCATION:أبها، حي سر ثبته
-DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 5
- 24 م²\nالموقع: أبها، حي سر ثبته\nالمنطقة: عس
- ير\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-14 16:30 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: مؤسسة نجوم الشمال العقارية\nا
- لمزاد: ربيع عسير\nسعر الافتتاح: 2\,150\,000 ر.س\
- nصفحة المزاد: https://auctions.infath.gov.sa/auctions/f07d98f4-0
- 2cf-4a59-a2e9-26e2d2d142fe\nمرصد المزادات: https://alwahhabi.c
- om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: عمارة تجارية\nالموقع: أ
+ بها، حي سر ثبته\nالافتتاح: 2026-12-12 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-14 16:30 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: مؤسسة نجوم الشم
+ ال العقارية\nالمزاد: ربيع عسير\nسعر الافت
+ تاح: 2\,150\,000 ر.س\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/f07d98f4-02cf-4a59-a2e9-26e2d2d142fe\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/f07d98f4-02cf-4a59-a2e9-26e2d2d
  142fe
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
- 24 م² – حي سر ثبته، أبها
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – حي سر ثبته، أبها
 TRIGGER;VALUE=DATE-TIME:20261214T123000Z
 END:VALARM
 END:VEVENT

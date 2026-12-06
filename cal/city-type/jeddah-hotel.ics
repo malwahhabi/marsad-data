@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات فندق في جدة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فندق الجارية والقادمة في ج
- دة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,63 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-79fb772e-2c7d-4509-91da-15a01f2003ea@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261207T160000
-DTEND;TZID=Asia/Riyadh:20261209T203000
-SUMMARY:فندق 1\,760 م² – حي الحمراء، جدة
-LOCATION:جدة، حي الحمراء
-DESCRIPTION:نوع العقار: فندق\nالمساحة: 1\,760 م²\nا
- لموقع: جدة، حي الحمراء\nالمنطقة: مكة المك
- رمة\nالافتتاح: 2026-12-07 16:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-09 20:30 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة طيبة الخير للتنمية المح
- دودة\nالمزاد: ثروات جدة\nسعر الافتتاح: 16\,00
- 0\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
- ns/79fb772e-2c7d-4509-91da-15a01f2003ea\nمرصد المزادات: https:
- //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
- د من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/79fb772e-2c7d-4509-91da-15a01f2
- 003ea
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 1\,
- 760 م² – حي الحمراء، جدة
-TRIGGER;VALUE=DATE-TIME:20261209T163000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-e2d4179a-7e85-4f5b-af4b-eb4fa09ebdb0@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261213T130000
-DTEND;TZID=Asia/Riyadh:20261216T192000
-SUMMARY:فندق 1\,801 م² – حي محلة المسفلة كدى، جد
- ة
-LOCATION:جدة، حي محلة المسفلة كدى
-DESCRIPTION:نوع العقار: فندق\nالمساحة: 1\,801 م²\nا
- لموقع: جدة، حي محلة المسفلة كدى\nالمنطقة: 
- مكة المكرمة\nالافتتاح: 2026-12-13 13:00 (توقيت ال
- رياض)\nالإغلاق: 2026-12-16 19:20 (توقيت الرياض)\nا
- لمنصة: إنفاذ\nالشركة: شركة السعدون العقار
- ية\nالمزاد: مزاد بروج مكة\nصفحة المزاد: https
- ://auctions.infath.gov.sa/auctions/e2d4179a-7e85-4f5b-af4b-eb4fa09ebdb0\n
- مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
- ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
- قرار.
-URL:https://auctions.infath.gov.sa/auctions/e2d4179a-7e85-4f5b-af4b-eb4fa09
- ebdb0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 1\,
- 801 م² – حي محلة المسفلة كدى، جدة
-TRIGGER;VALUE=DATE-TIME:20261216T152000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

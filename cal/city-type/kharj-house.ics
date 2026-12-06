@@ -19,9 +19,38 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-427e551a-623b-4b06-96a2-1a6131abec30@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T162000
+SUMMARY:بيت 107 م² – الخرج
+LOCATION:الخرج
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 107 م²\
+ nالموقع: الخرج\nالمنطقة: الرياض\nالافتتاح:
+  2026-12-06 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-08 16
+ :20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
+ ركة المحافظ الذهبية العقارية شركة شخص وا
+ حد\nالمزاد: صفوة الخرج\nسعر الافتتاح: 56\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/427e
+ 551a-623b-4b06-96a2-1a6131abec30\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/427e551a-623b-4b06-96a2-1a6131a
+ bec30
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 107 
+ م² – الخرج
+TRIGGER;VALUE=DATE-TIME:20261208T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-72def765-ed94-4d65-907a-a6f84f37bb67@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T172000
 SUMMARY:بيت 340 م² – حي النهضة، الخرج
@@ -32,11 +61,12 @@ DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 340 م²\
  لاق: 2026-12-08 17:20 (توقيت الرياض)\nالمنصة: إنفا
  ذ\nالشركة: شركة المحافظ الذهبية العقارية 
  شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر الا
- فتتاح: 164\,000 ر.س\nعدد المزايدين: 3\nصفحة الم
- زاد: https://auctions.infath.gov.sa/auctions/72def765-ed94-4d65-907a-a6
- f84f37bb67\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
+ فتتاح: 164\,000 ر.س\nعدد المزايدات: 1\nعدد المز
+ ايدين: 3\nأعلى مزايدة: 164\,000 ر.س\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/72def765-ed94-4d65-907a-a6f84f
+ 37bb67\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/72def765-ed94-4d65-907a-a6f84f3
  7bb67
 STATUS:CONFIRMED
@@ -50,8 +80,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-cac85951-4b67-4b8e-8ac8-5d171d57f600@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T171000
 SUMMARY:بيت 398 م² – حي النهضة، الخرج

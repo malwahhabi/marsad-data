@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في الرياض - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات شقة الجارية والقادمة في ال
+ رياض.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,149 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-00197579-61fa-439b-a68e-0437dbdd4940@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T183000
+SUMMARY:شقة 105 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 105 م
+ ²\nالموقع: الرياض\nالمنطقة: الرياض\nالافتت
+ اح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 08 18:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : شركة زد للمزادات العقارية\nالمزاد: دار ج
+ دة\nسعر الافتتاح: 238\,000 ر.س\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/00197579-61fa-439b-a68e-0437dbdd4940\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/00197579-61fa-439b-a68e-0437dbd
+ d4940
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 105 
+ م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20261208T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3597c3c8-7434-4dcd-9125-4e9e102d068c@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T180000
+SUMMARY:شقة 219 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 219 م
+ ²\nالموقع: الرياض\nالمنطقة: الرياض\nالافتت
+ اح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 08 18:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : شركة زد للمزادات العقارية\nالمزاد: دار ج
+ دة\nسعر الافتتاح: 415\,000 ر.س\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/3597c3c8-7434-4dcd-9125-4e9e102d068c\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/3597c3c8-7434-4dcd-9125-4e9e102
+ d068c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 219 
+ م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20261208T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5a4e50b7-c6f8-476f-ac79-11507be62e83@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T181000
+SUMMARY:شقة 138 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 138 م
+ ²\nالموقع: الرياض\nالمنطقة: الرياض\nالافتت
+ اح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 08 18:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : شركة زد للمزادات العقارية\nالمزاد: دار ج
+ دة\nسعر الافتتاح: 353\,000 ر.س\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/5a4e50b7-c6f8-476f-ac79-11507be62e83\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/5a4e50b7-c6f8-476f-ac79-11507be
+ 62e83
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 138 
+ م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20261208T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7d0b4144-94d3-44c5-9192-304cf0eafcdd@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T182000
+SUMMARY:شقة 136 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 136 م
+ ²\nالموقع: الرياض\nالمنطقة: الرياض\nالافتت
+ اح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 08 18:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : شركة زد للمزادات العقارية\nالمزاد: دار ج
+ دة\nسعر الافتتاح: 293\,000 ر.س\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/7d0b4144-94d3-44c5-9192-304cf0eafcdd\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/7d0b4144-94d3-44c5-9192-304cf0e
+ afcdd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 136 
+ م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20261208T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e476037c-1623-41a5-8387-ca7fbea76152@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261206T100000
+DTEND;TZID=Asia/Riyadh:20261208T175000
+SUMMARY:شقة 129 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 129 م
+ ²\nالموقع: الرياض\nالمنطقة: الرياض\nالافتت
+ اح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 08 17:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : شركة زد للمزادات العقارية\nالمزاد: دار ج
+ دة\nسعر الافتتاح: 340\,000 ر.س\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/e476037c-1623-41a5-8387-ca7fbea76152\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/e476037c-1623-41a5-8387-ca7fbea
+ 76152
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 129 
+ م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20261208T135000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

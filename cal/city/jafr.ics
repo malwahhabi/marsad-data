@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات الجفر - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في الجفر.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,34 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-4d93be4f-3a97-4b44-a737-6215dffe5ff1@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T165000
-SUMMARY:أرض زراعية ومزارع 1\,272 م² – الجفر
-LOCATION:الجفر
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 1\,272 م²\n
- الموقع: الجفر\nالمنطقة: المنطقة الشرقية\n
- الافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-08 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: مؤسسة مفرج طرجم مفرج السهلي للعق
- ارات\nالمزاد: ريف الاحساء\nسعر الافتتاح: 48
- 6\,000 ر.س\nعدد المزايدين: 2\nصفحة المزاد: https:/
- /auctions.infath.gov.sa/auctions/4d93be4f-3a97-4b44-a737-6215dffe5ff1\nم
- رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
- ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
- رار.
-URL:https://auctions.infath.gov.sa/auctions/4d93be4f-3a97-4b44-a737-6215dff
- e5ff1
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 1\,272 م² – الجفر
-TRIGGER;VALUE=DATE-TIME:20261208T125000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

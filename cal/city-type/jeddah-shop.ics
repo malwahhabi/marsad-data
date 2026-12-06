@@ -20,14 +20,42 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-65f079b9-b229-4726-8feb-cbf98bde8a14@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261207T100000
+DTEND;TZID=Asia/Riyadh:20261210T184500
+SUMMARY:محل ومعرض – جدة
+LOCATION:جدة
+DESCRIPTION:نوع العقار: محل ومعرض\nالموقع: جدة\n
+ المنطقة: مكة المكرمة\nالافتتاح: 2026-12-07 10:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-10 18:45 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة أفق ا
+ لأصول العقارية\nالمزاد: مكاسب الشرقية\nسع
+ ر الافتتاح: 840\,000 ر.س\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/65f079b9-b229-4726-8feb-cbf98bde8a14\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/65f079b9-b229-4726-8feb-cbf98bd
+ e8a14
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض – جدة
+TRIGGER;VALUE=DATE-TIME:20261210T144500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-239e0ec1-6c9b-49bf-a109-4a3dc0053d28@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261207T160000
 DTEND;TZID=Asia/Riyadh:20261209T215000
-SUMMARY:محل ومعرض 8\,400 م² – حي الجوهرة، جدة
+SUMMARY:محل ومعرض 2\,400 م² – حي الجوهرة، جدة
 LOCATION:جدة، حي الجوهرة
-DESCRIPTION:نوع العقار: معرض\nالمساحة: 8\,400 م²\nا
+DESCRIPTION:نوع العقار: معرض\nالمساحة: 2\,400 م²\nا
  لموقع: جدة، حي الجوهرة\nالمنطقة: مكة المك
  رمة\nالافتتاح: 2026-12-07 16:00 (توقيت الرياض)\nال
  إغلاق: 2026-12-09 21:50 (توقيت الرياض)\nالمنصة: إن
@@ -44,29 +72,28 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
- عرض 8\,400 م² – حي الجوهرة، جدة
+ عرض 2\,400 م² – حي الجوهرة، جدة
 TRIGGER;VALUE=DATE-TIME:20261209T175000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2853396f-df08-4084-a956-42444cf47527@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261210T130000
 DTEND;TZID=Asia/Riyadh:20261213T161000
-SUMMARY:محل ومعرض 2\,070 م² – حي الجوهرة، جدة
+SUMMARY:محل ومعرض – حي الجوهرة، جدة
 LOCATION:جدة، حي الجوهرة
-DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 2
- \,070 م²\nالموقع: جدة، حي الجوهرة\nالمنطقة: م
- كة المكرمة\nالافتتاح: 2026-12-10 13:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-13 16:10 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: مؤسسة عادل ابراهيم ج
- ميل العمري التجارية\nالمزاد: أصداف الغرب
- ية\nسعر الافتتاح: 5\,650\,000 ر.س\nصفحة المزاد: h
- ttps://auctions.infath.gov.sa/auctions/2853396f-df08-4084-a956-42444cf4752
- 7\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
+DESCRIPTION:نوع العقار: محل ومعرض\nالموقع: جدة، 
+ حي الجوهرة\nالمنطقة: مكة المكرمة\nالافتتا
+ ح: 2026-12-10 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-13
+  16:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ مؤسسة عادل ابراهيم جميل العمري التجارية\
+ nالمزاد: أصداف الغربية\nسعر الافتتاح: 5\,650\
+ ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /2853396f-df08-4084-a956-42444cf47527\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/2853396f-df08-4084-a956-42444cf
  47527
 STATUS:CONFIRMED
@@ -74,14 +101,14 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
- عرض 2\,070 م² – حي الجوهرة، جدة
+ عرض – حي الجوهرة، جدة
 TRIGGER;VALUE=DATE-TIME:20261213T121000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-5942713@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261224T180000
 SUMMARY:محل ومعرض 12\,794 م² – حي ام السلم جنوب، 

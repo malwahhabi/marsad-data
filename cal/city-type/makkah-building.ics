@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-65059@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261203T140000
 DTEND;TZID=Asia/Riyadh:20261206T220000
 SUMMARY:عمارة 660 م² – حي الشوقية، مكة المكرمة
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-0cb8bb39-6dd5-45e9-bad1-e44590718175@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T182000
 SUMMARY:عمارة 504 م² – العمرة، مكة المكرمة
@@ -79,8 +79,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-1cbf1973-2844-4afc-97d7-454779d08c60@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T185000
 SUMMARY:عمارة 757 م² – الكعكية، مكة المكرمة
@@ -109,8 +109,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-6b301e9f-aa0f-4666-a9a4-a8e2cad1d18a@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T190000
 SUMMARY:عمارة 787 م² – الهجرة، مكة المكرمة
@@ -139,8 +139,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ae729b9f-04fe-46c6-b0bd-7546d8051dea@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T184000
 SUMMARY:عمارة 254 م² – وادي جليل، مكة المكرمة
@@ -169,8 +169,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-bbfedaba-6950-47eb-b69d-6e9e15965ee8@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T191000
 SUMMARY:عمارة 324 م² – المرسلات، مكة المكرمة
@@ -198,23 +198,111 @@ TRIGGER;VALUE=DATE-TIME:20261208T151000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-fafba7cd-cf60-48d1-9666-f0217bec7350@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T170500
+SUMMARY:عمارة – حي الرياض، مكة المكرمة
+LOCATION:مكة المكرمة، حي الرياض
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: مك
+ ة المكرمة، حي الرياض\nالمنطقة: مكة المكرم
+ ة\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-15 17:05 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مؤسسة ثبات القمة للخدمات العقا
+ رية\nالمزاد: مهاد جدة\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/fafba7cd-cf60-48d1-9666-f0217bec7350\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/fafba7cd-cf60-48d1-9666-f0217be
+ c7350
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – حي الرياض، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261215T130500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2bfef850-8d70-4169-ba34-e9e44ae4046f@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261213T130000
+DTEND;TZID=Asia/Riyadh:20261216T194000
+SUMMARY:عمارة 805 م² – حي الشهداء شارع الحج، م
+ كة المكرمة
+LOCATION:مكة المكرمة، حي الشهداء شارع الحج
+DESCRIPTION:نوع العقار: عمارة\nالمساحة: 805 م²\nال
+ موقع: مكة المكرمة، حي الشهداء شارع الحج\n
+ الافتتاح: 2026-12-13 13:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-16 19:40 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: شركة السعدون العقارية\nالمزاد: مز
+ اد بروج مكة\nسعر الافتتاح: 3\,650\,000 ر.س\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/2bfef850-8d70-4169-
+ ba34-e9e44ae4046f\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2bfef850-8d70-4169-ba34-e9e44ae
+ 4046f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 8
+ 05 م² – حي الشهداء شارع الحج، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261216T154000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3f0a34cd-3a24-4d5b-b3b1-86de0066e931@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261213T130000
+DTEND;TZID=Asia/Riyadh:20261216T201000
+SUMMARY:عمارة 613 م² – حي الحمراء، مكة المكرمة
+LOCATION:مكة المكرمة، حي الحمراء
+DESCRIPTION:نوع العقار: عمارة\nالمساحة: 613 م²\nال
+ موقع: مكة المكرمة، حي الحمراء\nالافتتاح: 2
+ 026-12-13 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 20:1
+ 0 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة السعدون العقارية\nالمزاد: مزاد بروج مك
+ ة\nسعر الافتتاح: 3\,350\,000 ر.س\nصفحة المزاد: htt
+ ps://auctions.infath.gov.sa/auctions/3f0a34cd-3a24-4d5b-b3b1-86de0066e931\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3f0a34cd-3a24-4d5b-b3b1-86de006
+ 6e931
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 13 م² – حي الحمراء، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261216T161000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-8296608a-9f1d-41c8-b7f9-8962912cf25e@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T195000
 SUMMARY:عمارة 209 م² – حي كدي، مكة المكرمة
 LOCATION:مكة المكرمة، حي كدي
-DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
- ساحة: 209 م²\nالموقع: مكة المكرمة، حي كدي\nا
- لمنطقة: مكة المكرمة\nالافتتاح: 2026-12-13 13:00 (
- توقيت الرياض)\nالإغلاق: 2026-12-16 19:50 (توقيت ا
- لرياض)\nالمنصة: إنفاذ\nالشركة: شركة السعدو
- ن العقارية\nالمزاد: مزاد بروج مكة\nصفحة ال
- مزاد: https://auctions.infath.gov.sa/auctions/8296608a-9f1d-41c8-b7f9-
- 8962912cf25e\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
- e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
- د قبل أي قرار.
+DESCRIPTION:نوع العقار: عمارة\nالمساحة: 209 م²\nال
+ موقع: مكة المكرمة، حي كدي\nالافتتاح: 2026-12-1
+ 3 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 19:50 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة ا
+ لسعدون العقارية\nالمزاد: مزاد بروج مكة\nس
+ عر الافتتاح: 1\,100\,000 ر.س\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/8296608a-9f1d-41c8-b7f9-8962912cf25e\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
 URL:https://auctions.infath.gov.sa/auctions/8296608a-9f1d-41c8-b7f9-8962912
  cf25e
 STATUS:CONFIRMED
@@ -228,22 +316,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-cfecf9f9-a02a-4c1d-8d70-b5525b3fb573@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T181000
 SUMMARY:عمارة 192 م² – حي الأندلس، مكة المكرمة
 LOCATION:مكة المكرمة، حي الأندلس
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 192
-  م²\nالموقع: مكة المكرمة، حي الأندلس\nالمن
- طقة: مكة المكرمة\nالافتتاح: 2026-12-13 13:00 (توق
- يت الرياض)\nالإغلاق: 2026-12-16 18:10 (توقيت الري
- اض)\nالمنصة: إنفاذ\nالشركة: شركة السعدون ا
- لعقارية\nالمزاد: مزاد بروج مكة\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/cfecf9f9-a02a-4c1d-8d70-b552
- 5b3fb573\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
+DESCRIPTION:نوع العقار: عمارة\nالمساحة: 192 م²\nال
+ موقع: مكة المكرمة، حي الأندلس\nالافتتاح: 2
+ 026-12-13 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 18:1
+ 0 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة السعدون العقارية\nالمزاد: مزاد بروج مك
+ ة\nسعر الافتتاح: 1\,050\,000 ر.س\nصفحة المزاد: htt
+ ps://auctions.infath.gov.sa/auctions/cfecf9f9-a02a-4c1d-8d70-b5525b3fb573\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
 URL:https://auctions.infath.gov.sa/auctions/cfecf9f9-a02a-4c1d-8d70-b5525b3
  fb573
 STATUS:CONFIRMED
@@ -257,23 +345,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ff22bc5e-1152-4937-ace1-20c52d499813@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T203000
 SUMMARY:عمارة 732 م² – حي الشهداء طريق العشر، 
  مكة المكرمة
 LOCATION:مكة المكرمة، حي الشهداء طريق العشر
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 732
-  م²\nالموقع: مكة المكرمة، حي الشهداء طريق 
- العشر\nالمنطقة: مكة المكرمة\nالافتتاح: 2026-
- 12-13 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 20:30 (
- توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة
-  السعدون العقارية\nالمزاد: مزاد بروج مكة\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/ff22bc5e-11
- 52-4937-ace1-20c52d499813\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: عمارة\nالمساحة: 732 م²\nال
+ موقع: مكة المكرمة، حي الشهداء طريق العشر\
+ nالافتتاح: 2026-12-13 13:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-16 20:30 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة السعدون العقارية\nالمزاد: م
+ زاد بروج مكة\nسعر الافتتاح: 1\,350\,000 ر.س\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/ff22bc5e-1152-493
+ 7-ace1-20c52d499813\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/ff22bc5e-1152-4937-ace1-20c52d4
  99813
 STATUS:CONFIRMED
@@ -288,8 +376,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dar-1395@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:عمارة 445 م² – حي العزيزية، مكة المكرم
@@ -316,8 +404,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dar-1390@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270114T180000
 SUMMARY:عمارة 567 م² – حي العمرة، مكة المكرمة

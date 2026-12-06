@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في بقعاء 
  - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في بقعاء.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,35 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-5fd28bd4-e3ef-4636-8a57-e5629439fdf1@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261210T100000
-DTEND;TZID=Asia/Riyadh:20261214T170000
-SUMMARY:أرض زراعية ومزارع 1\,219\,942 م² – طريق بق
- عاء الشرقية، بقعاء
-LOCATION:بقعاء، طريق بقعاء الشرقية
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 1\,219\,942 م
- ²\nالموقع: بقعاء، طريق بقعاء الشرقية\nالم
- نطقة: حائل\nالافتتاح: 2026-12-10 10:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-14 17:00 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: مؤسسة امداد الانجاز 
- التجارية\nالمزاد: مزاد مدى\nسعر الافتتاح: 
- 2\,900\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/a
- uctions/5fd28bd4-e3ef-4636-8a57-e5629439fdf1\nمرصد المزادات: h
- ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/5fd28bd4-e3ef-4636-8a57-e562943
- 9fdf1
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 1\,219\,942 م² – طريق بقعاء الشرق
- ية، بقعاء
-TRIGGER;VALUE=DATE-TIME:20261214T130000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

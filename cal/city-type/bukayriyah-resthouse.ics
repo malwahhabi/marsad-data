@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات استراحة في البكيرية - محمد 
  الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات استراحة الجارية والقادمة ف
- ي البكيرية.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,32 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-4dfda93d-6aa6-45a2-90d1-1e1e7e8c0145@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261212T100000
-DTEND;TZID=Asia/Riyadh:20261215T182000
-SUMMARY:استراحة 1\,883 م² – الفويلق، البكيرية
-LOCATION:البكيرية، الفويلق
-DESCRIPTION:نوع العقار: استراحة\nالمساحة: 1\,883 م
- ²\nالموقع: البكيرية، الفويلق\nالمنطقة: ال
- قصيم\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-15 18:20 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة صفقة الأولى للمزادات\n
- المزاد: فرص القصيم\nصفحة المزاد: https://auctions
- .infath.gov.sa/auctions/4dfda93d-6aa6-45a2-90d1-1e1e7e8c0145\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/4dfda93d-6aa6-45a2-90d1-1e1e7e8
- c0145
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 1\,883 م² – الفويلق، البكيرية
-TRIGGER;VALUE=DATE-TIME:20261215T142000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

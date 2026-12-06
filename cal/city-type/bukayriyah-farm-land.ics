@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في البكي
  رية - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في البكيرية.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,63 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-c818af82-5302-4cd8-be8c-f4fd8b8571e7@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261212T100000
-DTEND;TZID=Asia/Riyadh:20261215T162000
-SUMMARY:أرض زراعية ومزارع 342\,250 م² – البكيرية
-LOCATION:البكيرية
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 342\,
- 250 م²\nالموقع: البكيرية\nالمنطقة: القصيم\nا
- لافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-15 16:20 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: شركة صفقة الأولى للمزادات\nالمزاد:
-  فرص القصيم\nصفحة المزاد: https://auctions.infath.gov.s
- a/auctions/c818af82-5302-4cd8-be8c-f4fd8b8571e7\nمرصد المزادات
- : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
-  تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/c818af82-5302-4cd8-be8c-f4fd8b8
- 571e7
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 342\,250 م² – البكيرية
-TRIGGER;VALUE=DATE-TIME:20261215T122000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-d5240b41-e866-491d-bb19-05bb70318f9c@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261212T100000
-DTEND;TZID=Asia/Riyadh:20261215T164000
-SUMMARY:أرض زراعية ومزارع 28\,935 م² – شرق الهلا
- لية، البكيرية
-LOCATION:البكيرية، شرق الهلالية
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 28\,935 م²\n
- الموقع: البكيرية، شرق الهلالية\nالمنطقة: 
- القصيم\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-15 16:40 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: شركة صفقة الأولى للمزادا
- ت\nالمزاد: فرص القصيم\nصفحة المزاد: https://auct
- ions.infath.gov.sa/auctions/d5240b41-e866-491d-bb19-05bb70318f9c\nمرصد
-  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
- يست لحظية. تأكد من صفحة المزاد قبل أي قرا
- ر.
-URL:https://auctions.infath.gov.sa/auctions/d5240b41-e866-491d-bb19-05bb703
- 18f9c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 28\,935 م² – شرق الهلالية، البك
- يرية
-TRIGGER;VALUE=DATE-TIME:20261215T124000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض سكنية في ثول - محمد الوه
+ ابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في ثول.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:mobasher-66757@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T163000
+SUMMARY:أرض سكنية 900 م² – حي الشرائع، ثول
+LOCATION:ثول، حي الشرائع
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 900 م²\nالمو
+ قع: ثول، حي الشرائع\nالمنطقة: مكة المكرمة\
+ nالافتتاح: 2026-12-28 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-30 16:30 (توقيت الرياض)\nالمنصة: مباشر
+ \nالشركة: شركة سلين العقارية\nالمزاد: مزاد
+  النزهة\nسعر الافتتاح: 400\,000 ر.س\nصفحة المز
+ اد: https://mobasher.sa/auctions/t-container-details/5691\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5691
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 900 م² – حي الشرائع، ثول
+TRIGGER;VALUE=DATE-TIME:20261230T123000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات الليث - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في الليث.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,33 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-f46da95d-7475-45ed-9be0-0638250f8925@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261210T130000
-DTEND;TZID=Asia/Riyadh:20261213T174000
-SUMMARY:أرض زراعية ومزارع 295\,950 م² – الليث
-LOCATION:الليث
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 295\,
- 950 م²\nالموقع: الليث\nالمنطقة: مكة المكرمة\
- nالافتتاح: 2026-12-10 13:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-13 17:40 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالشركة: مؤسسة عادل ابراهيم جميل العمري 
- التجارية\nالمزاد: أصداف الغربية\nسعر الاف
- تتاح: 2\,000\,000 ر.س\nصفحة المزاد: https://auctions.infat
- h.gov.sa/auctions/f46da95d-7475-45ed-9be0-0638250f8925\nمرصد المز
- ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
- حظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f46da95d-7475-45ed-9be0-0638250
- f8925
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 295\,950 م² – الليث
-TRIGGER;VALUE=DATE-TIME:20261213T134000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

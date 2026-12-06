@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في النعيرية - محم
  د الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في النعيرية.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-466345ec-685e-4db5-812a-3674dcf413cb@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261206T110000
-DTEND;TZID=Asia/Riyadh:20261208T173000
-SUMMARY:أرض سكنية 525 م² – الروابي، النعيرية
-LOCATION:النعيرية، الروابي
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 525 م
- ²\nالموقع: النعيرية، الروابي\nالمنطقة: ال
- منطقة الشرقية\nالافتتاح: 2026-12-06 11:00 (توقيت 
- الرياض)\nالإغلاق: 2026-12-08 17:30 (توقيت الرياض)\
- nالمنصة: إنفاذ\nالشركة: شركة شبكة الاصول ا
- لعقارية\nالمزاد: نخب الشرق\nسعر الافتتاح: 
- 84\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
- ons/466345ec-685e-4db5-812a-3674dcf413cb\nمرصد المزادات: https
- ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
- د من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/466345ec-685e-4db5-812a-3674dcf
- 413cb
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 525 م² – الروابي، النعيرية
-TRIGGER;VALUE=DATE-TIME:20261208T133000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في القويعية - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
- لقويعية.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-b2cb25db-ed32-41e7-a39a-03ef0318382a@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261214T100000
-DTEND;TZID=Asia/Riyadh:20261216T160000
-SUMMARY:فيلا 837 م² – القويعية
-LOCATION:القويعية
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 837 
- م²\nالموقع: القويعية\nالمنطقة: الرياض\nالا
- فتتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإغلاق: 20
- 26-12-16 16:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
- ركة: شركة فرصة كاش العقارية\nالمزاد: ديار 
- نجد\nسعر الافتتاح: 575\,000 ر.س\nصفحة المزاد: ht
- tps://auctions.infath.gov.sa/auctions/b2cb25db-ed32-41e7-a39a-03ef0318382a
- \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
- عار ليست لحظية. تأكد من صفحة المزاد قبل أ
- ي قرار.
-URL:https://auctions.infath.gov.sa/auctions/b2cb25db-ed32-41e7-a39a-03ef031
- 8382a
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 837
-  م² – القويعية
-TRIGGER;VALUE=DATE-TIME:20261216T120000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

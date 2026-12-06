@@ -19,38 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-da47e525-ab91-4957-871b-8a80cd5ad918@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261203T100000
-DTEND;TZID=Asia/Riyadh:20261206T185000
-SUMMARY:استراحة 512 م² – الخرمة
-LOCATION:الخرمة
-DESCRIPTION:نوع العقار: استراحة\nالمساحة: 512 م²\n
- الموقع: الخرمة\nالمنطقة: مكة المكرمة\nالا
- فتتاح: 2026-12-03 10:00 (توقيت الرياض)\nالإغلاق: 20
- 26-12-06 18:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
- ركة: شركة عقاراتي للعقارات شركة شخص واحد\
- nالمزاد: شعاع الطائف\nسعر الافتتاح: 200\,000 ر
- .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/da47e5
- 25-ab91-4957-871b-8a80cd5ad918\nمرصد المزادات: https://alwahha
- bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/da47e525-ab91-4957-871b-8a80cd5
- ad918
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 512 م² – الخرمة
-TRIGGER;VALUE=DATE-TIME:20261206T145000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-ca7a98e5-2da0-4aea-aa01-0951faaad61f@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261205T090000
 DTEND;TZID=Asia/Riyadh:20261207T171000
 SUMMARY:استراحة 278 م² – حي القبلتين، المدينة 
@@ -58,15 +29,14 @@ SUMMARY:استراحة 278 م² – حي القبلتين، المدينة
 LOCATION:المدينة المنورة، حي القبلتين
 DESCRIPTION:نوع العقار: استراحة\nالمساحة: 278 م²\n
  الموقع: المدينة المنورة، حي القبلتين\nال
- منطقة: المدينة المنورة\nالافتتاح: 2026-12-05 09
- :00 (توقيت الرياض)\nالإغلاق: 2026-12-07 17:10 (توقي
- ت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مك
- تب بصمة الاتقان للخدمات العقارية\nالمزاد
- : بصمة المدينة\nسعر الافتتاح: 360\,000 ر.س\nصفح
- ة المزاد: https://auctions.infath.gov.sa/auctions/ca7a98e5-2da0-4ae
- a-aa01-0951faaad61f\nمرصد المزادات: https://alwahhabi.com/maza
- dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
- مزاد قبل أي قرار.
+ افتتاح: 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 
+ 2026-12-07 17:10 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: مؤسسة مكتب بصمة الاتقان للخدمات ال
+ عقارية\nالمزاد: بصمة المدينة\nسعر الافتتا
+ ح: 360\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/ca7a98e5-2da0-4aea-aa01-0951faaad61f\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/ca7a98e5-2da0-4aea-aa01-0951faa
  ad61f
 STATUS:CONFIRMED
@@ -80,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d4ff1198-43c6-41fb-866e-31f7aea9c1ad@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261205T090000
 DTEND;TZID=Asia/Riyadh:20261207T165000
 SUMMARY:استراحة 625 م² – حي البيداء أبار علي، 
@@ -90,15 +60,14 @@ LOCATION:المدينة المنورة، حي البيداء أبار عل
  ي
 DESCRIPTION:نوع العقار: استراحة\nالمساحة: 625 م²\n
  الموقع: المدينة المنورة، حي البيداء أبار
-  علي\nالمنطقة: المدينة المنورة\nالافتتاح: 
- 2026-12-05 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-07 16:
- 50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤ
- سسة مكتب بصمة الاتقان للخدمات العقارية\n
- المزاد: بصمة المدينة\nسعر الافتتاح: 855\,000 
- ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d4ff
- 1198-43c6-41fb-866e-31f7aea9c1ad\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
+  علي\nالافتتاح: 2026-12-05 09:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-07 16:50 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مؤسسة مكتب بصمة الاتقان للخ
+ دمات العقارية\nالمزاد: بصمة المدينة\nسعر 
+ الافتتاح: 855\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/d4ff1198-43c6-41fb-866e-31f7aea9c1ad\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/d4ff1198-43c6-41fb-866e-31f7aea
  9c1ad
 STATUS:CONFIRMED
@@ -113,22 +82,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-aa528600-8b4b-4d78-bdee-c86bd6374ce9@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261205T100000
 DTEND;TZID=Asia/Riyadh:20261207T170000
-SUMMARY:استراحة 660 م² – حي ال حنيش، السليل
-LOCATION:السليل، حي ال حنيش
+SUMMARY:استراحة 660 م² – حي ال حنيش، وادي الدو
+ اسر
+LOCATION:وادي الدواسر، حي ال حنيش
 DESCRIPTION:نوع العقار: استراحة\nالمساحة: 660 م²\n
- الموقع: السليل، حي ال حنيش\nالمنطقة: الري
- اض\nالافتتاح: 2026-12-05 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-07 17:00 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: مؤسسة سين برج العقارية\nالمزا
- د: مزاد ديار\nسعر الافتتاح: 98\,500 ر.س\nصفحة ا
- لمزاد: https://auctions.infath.gov.sa/auctions/aa528600-8b4b-4d78-bde
- e-c86bd6374ce9\nمرصد المزادات: https://alwahhabi.com/mazadat-l
- ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
- اد قبل أي قرار.
+ الموقع: وادي الدواسر، حي ال حنيش\nالمنطقة
+ : الرياض\nالافتتاح: 2026-12-05 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-07 17:00 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مؤسسة سين برج العقارية\
+ nالمزاد: مزاد ديار\nسعر الافتتاح: 98\,500 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/aa528600-8b
+ 4b-4d78-bdee-c86bd6374ce9\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/aa528600-8b4b-4d78-bdee-c86bd63
  74ce9
 STATUS:CONFIRMED
@@ -136,44 +106,43 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 660 م² – حي ال حنيش، السليل
+ ة 660 م² – حي ال حنيش، وادي الدواسر
 TRIGGER;VALUE=DATE-TIME:20261207T130000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-d267d51c-277c-499a-a47c-72e3a411ac39@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T185500
-SUMMARY:استراحة 7\,409 م² – شرق الهدية، بريدة
-LOCATION:بريدة، شرق الهدية
-DESCRIPTION:نوع العقار: استراحة\nالمساحة: 7\,409 م
- ²\nالموقع: بريدة، شرق الهدية\nالمنطقة: الق
- صيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-08 18:55 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: مكتب ابراهيم عبدالعزيز ابرا
- هيم القرعاوي للتطوير والاستثمار العقاري
- \nالمزاد: مزاد عبق بريدة\nسعر الافتتاح: 805\,
- 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
- d267d51c-277c-499a-a47c-72e3a411ac39\nمرصد المزادات: https://a
- lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d267d51c-277c-499a-a47c-72e3a41
- 1ac39
+UID:infath-7a432bd8-70ad-4395-a0a3-20bcd6df3c37@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261206T130000
+DTEND;TZID=Asia/Riyadh:20261208T173000
+SUMMARY:استراحة 900 م² – حي العوالي، الرياض
+LOCATION:الرياض، حي العوالي
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 900 م²\nالمو
+ قع: الرياض، حي العوالي\nالمنطقة: الرياض\nا
+ لافتتاح: 2026-12-06 13:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-08 17:30 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: شركة السعدون العقارية\nالمزاد: مزا
+ د منبع الاستثمار\nسعر الافتتاح: 2\,100\,000 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/7a432bd8-
+ 70ad-4395-a0a3-20bcd6df3c37\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7a432bd8-70ad-4395-a0a3-20bcd6d
+ f3c37
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 7\,409 م² – شرق الهدية، بريدة
-TRIGGER;VALUE=DATE-TIME:20261208T145500Z
+ ة 900 م² – حي العوالي، الرياض
+TRIGGER;VALUE=DATE-TIME:20261208T133000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-131bffaa-89e3-4b4c-a247-9c204b6b2dc3@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261207T160000
 DTEND;TZID=Asia/Riyadh:20261209T202000
 SUMMARY:استراحة 824 م² – حي الكوثر، جدة
@@ -201,8 +170,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-5984290@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:استراحة 3\,570 م² – حي الرمال، الرياض
@@ -228,22 +197,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-5531bbe5-e11d-478c-9d63-47d33722dec3@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261211T100000
 DTEND;TZID=Asia/Riyadh:20261213T194000
-SUMMARY:استراحة 220 م² – حي السعادة، تبوك
+SUMMARY:استراحة – حي السعادة، تبوك
 LOCATION:تبوك، حي السعادة
-DESCRIPTION:نوع العقار: استراحة\nالمساحة: 220 م²\n
- الموقع: تبوك، حي السعادة\nالمنطقة: تبوك\nا
- لافتتاح: 2026-12-11 10:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-13 19:40 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: شركة فريد العقارية\nالمزاد: مزاد ف
- ريد تبوك\nسعر الافتتاح: 121\,500 ر.س\nصفحة الم
- زاد: https://auctions.infath.gov.sa/auctions/5531bbe5-e11d-478c-9d63-47
- d33722dec3\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
+DESCRIPTION:نوع العقار: استراحة\nالموقع: تبوك، 
+ حي السعادة\nالافتتاح: 2026-12-11 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-13 19:40 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: شركة فريد العقارية\nا
+ لمزاد: مزاد فريد تبوك\nسعر الافتتاح: 121\,500 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/5531
+ bbe5-e11d-478c-9d63-47d33722dec3\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/5531bbe5-e11d-478c-9d63-47d3372
  2dec3
 STATUS:CONFIRMED
@@ -251,27 +219,27 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 220 م² – حي السعادة، تبوك
+ ة – حي السعادة، تبوك
 TRIGGER;VALUE=DATE-TIME:20261213T154000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-4dfda93d-6aa6-45a2-90d1-1e1e7e8c0145@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T182000
-SUMMARY:استراحة 1\,883 م² – الفويلق، البكيرية
-LOCATION:البكيرية، الفويلق
-DESCRIPTION:نوع العقار: استراحة\nالمساحة: 1\,883 م
- ²\nالموقع: البكيرية، الفويلق\nالمنطقة: ال
- قصيم\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-15 18:20 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة صفقة الأولى للمزادات\n
- المزاد: فرص القصيم\nصفحة المزاد: https://auctions
- .infath.gov.sa/auctions/4dfda93d-6aa6-45a2-90d1-1e1e7e8c0145\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+SUMMARY:استراحة – الفويلق، الرياض
+LOCATION:الرياض، الفويلق
+DESCRIPTION:نوع العقار: استراحة\nالموقع: الرياض
+ ، الفويلق\nالمنطقة: الرياض\nالافتتاح: 2026-12
+ -12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 18:20 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة 
+ صفقة الأولى للمزادات\nالمزاد: فرص القصيم\
+ nصفحة المزاد: https://auctions.infath.gov.sa/auctions/4dfda93d-6
+ aa6-45a2-90d1-1e1e7e8c0145\nمرصد المزادات: https://alwahhabi.c
+ om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/4dfda93d-6aa6-45a2-90d1-1e1e7e8
  c0145
 STATUS:CONFIRMED
@@ -279,95 +247,64 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 1\,883 م² – الفويلق، البكيرية
+ ة – الفويلق، الرياض
 TRIGGER;VALUE=DATE-TIME:20261215T142000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-58d303c5-fd5b-4b37-aec3-de079828afb0@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261212T100000
-DTEND;TZID=Asia/Riyadh:20261215T161000
-SUMMARY:استراحة 528 م² – الحي الأخضر، بريدة
-LOCATION:بريدة، الحي الأخضر
-DESCRIPTION:نوع العقار: استراحة\nالمساحة: 528 م²\n
- الموقع: بريدة، الحي الأخضر\nالمنطقة: القص
- يم\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-15 16:10 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة صفقة الأولى للمزادات\nال
- مزاد: فرص القصيم\nصفحة المزاد: https://auctions.inf
- ath.gov.sa/auctions/58d303c5-fd5b-4b37-aec3-de079828afb0\nمرصد الم
- زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
- لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/58d303c5-fd5b-4b37-aec3-de07982
- 8afb0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 528 م² – الحي الأخضر، بريدة
-TRIGGER;VALUE=DATE-TIME:20261215T121000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-b322c33e-456e-498b-b634-f4c9be173a0f@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
-DTSTART;TZID=Asia/Riyadh:20261212T100000
-DTEND;TZID=Asia/Riyadh:20261215T173000
-SUMMARY:استراحة 1\,420 م² – المنتزه الغربى، بري
- دة
-LOCATION:بريدة، المنتزه الغربى
-DESCRIPTION:نوع العقار: استراحة\nالمساحة: 1\,420 م
- ²\nالموقع: بريدة، المنتزه الغربى\nالمنطقة
- : القصيم\nالافتتاح: 2026-12-12 10:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-15 17:30 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالشركة: شركة صفقة الأولى للمزا
- دات\nالمزاد: فرص القصيم\nصفحة المزاد: https://
- auctions.infath.gov.sa/auctions/b322c33e-456e-498b-b634-f4c9be173a0f\nمر
- صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
-  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
-URL:https://auctions.infath.gov.sa/auctions/b322c33e-456e-498b-b634-f4c9be1
- 73a0f
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 1\,420 م² – المنتزه الغربى، بريدة
-TRIGGER;VALUE=DATE-TIME:20261215T133000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:mobasher-66701@alwahhabi.com
-DTSTAMP:20261206T051700Z
-LAST-MODIFIED:20261206T051700Z
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
 DTSTART;TZID=Asia/Riyadh:20261220T110000
 DTEND;TZID=Asia/Riyadh:20261222T210000
-SUMMARY:استراحة 10\,000 م² – حي العمارية، الدرع
- ية
-LOCATION:الدرعية، حي العمارية
+SUMMARY:استراحة 10\,000 م² – الدرعية
+LOCATION:الدرعية
 DESCRIPTION:نوع العقار: استراحة\nالمساحة: 10\,000 م
- ²\nالموقع: الدرعية، حي العمارية\nالمنطقة: 
- الرياض\nالافتتاح: 2026-12-20 11:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-22 21:00 (توقيت الرياض)\nالمنصة
- : مباشر\nالشركة: أماثل العقارية\nالمزاد: م
- زاد خُزَام العمارية\nسعر الافتتاح: 6\,000\,000
-  ر.س\nصفحة المزاد: https://mobasher.sa/auctions/t-container-de
- tails/5688\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
+ ²\nالموقع: الدرعية\nالمنطقة: الرياض\nالافت
+ تاح: 2026-12-20 11:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-22 21:00 (توقيت الرياض)\nالمنصة: مباشر\nالشرك
+ ة: شركة أماثل العقارية\nالمزاد: مزاد خُزَ
+ ام العمارية\nسعر الافتتاح: 6\,000\,000 ر.س\nصفح
+ ة المزاد: https://mobasher.sa/auctions/t-container-details/5688\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
 URL:https://mobasher.sa/auctions/t-container-details/5688
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 10\,000 م² – حي العمارية، الدرعية
+ ة 10\,000 م² – الدرعية
 TRIGGER;VALUE=DATE-TIME:20261222T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66755@alwahhabi.com
+DTSTAMP:20261206T073100Z
+LAST-MODIFIED:20261206T073100Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T161500
+SUMMARY:استراحة 991 م² – حي الفضيلة، جدة
+LOCATION:جدة، حي الفضيلة
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 991 م²\n
+ الموقع: جدة، حي الفضيلة\nالمنطقة: مكة الم
+ كرمة\nالافتتاح: 2026-12-28 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-30 16:15 (توقيت الرياض)\nالمنصة: م
+ باشر\nالشركة: شركة سلين العقارية\nالمزاد: 
+ مزاد النزهة\nسعر الافتتاح: 2\,180\,000 ر.س\nصفح
+ ة المزاد: https://mobasher.sa/auctions/t-container-details/5691\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://mobasher.sa/auctions/t-container-details/5691
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 991 م² – حي الفضيلة، جدة
+TRIGGER;VALUE=DATE-TIME:20261230T121500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
