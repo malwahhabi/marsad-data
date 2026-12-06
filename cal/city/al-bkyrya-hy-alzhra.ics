@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات البكيرية حي الزهراء - محمد 
+ الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في البكيرية حي الزهراء.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-4c40bfcd-ac21-4fc6-883e-c4f4987f22f8@alwahhabi.com
+DTSTAMP:20261206T154400Z
+LAST-MODIFIED:20261206T154400Z
+DTSTART;TZID=Asia/Riyadh:20261213T110000
+DTEND;TZID=Asia/Riyadh:20261216T174000
+SUMMARY:فيلا – حي الزهراء، البكيرية حي الزهر
+ اء
+LOCATION:البكيرية حي الزهراء، حي الزهراء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الب
+ كيرية حي الزهراء، حي الزهراء\nالمنطقة: مك
+ ة المكرمة\nالافتتاح: 2026-12-13 11:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-16 17:40 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالمزاد: رواد القصيم\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/4c40bfcd-ac21-4fc6-883e-c4f4
+ 987f22f8\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4c40bfcd-ac21-4fc6-883e-c4f4987
+ f22f8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الزهراء، البكيرية حي الزهراء
+TRIGGER;VALUE=DATE-TIME:20261216T134000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

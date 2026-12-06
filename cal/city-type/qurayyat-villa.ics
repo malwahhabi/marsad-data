@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في القريات - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
- لقريات.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,35 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-bee257d2-c28a-4ef4-9fbb-28e812f36fce@alwahhabi.com
-DTSTAMP:20261206T134100Z
-LAST-MODIFIED:20261206T134100Z
-DTSTART;TZID=Asia/Riyadh:20261212T090000
-DTEND;TZID=Asia/Riyadh:20261215T165000
-SUMMARY:فيلا – الامير عبدالاله بن عبدالعزيز
- ، القريات
-LOCATION:القريات، الامير عبدالاله بن عبدالعز
- يز
-DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الق
- ريات، الامير عبدالاله بن عبدالعزيز\nالاف
- تتاح: 2026-12-12 09:00 (توقيت الرياض)\nالإغلاق: 2026
- -12-15 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
- كة: مؤسسة ابراهيم عبدالله براهيم القرعاو
- ي العقارية\nالمزاد: رواسي الجوف\nسعر الاف
- تتاح: 384\,000 ر.س\nصفحة المزاد: https://auctions.infath.g
- ov.sa/auctions/bee257d2-c28a-4ef4-9fbb-28e812f36fce\nمرصد المزاد
- ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
- ية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/bee257d2-c28a-4ef4-9fbb-28e812f
- 36fce
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
-  الامير عبدالاله بن عبدالعزيز، القريات
-TRIGGER;VALUE=DATE-TIME:20261215T125000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48328@alwahhabi.com
-DTSTAMP:20261206T134100Z
-LAST-MODIFIED:20261206T134100Z
+DTSTAMP:20261206T154400Z
+LAST-MODIFIED:20261206T154400Z
 DTSTART;TZID=Asia/Riyadh:20261213T090000
 DTEND;TZID=Asia/Riyadh:20261215T170000
 SUMMARY:قصر 2\,501 م² – الرياض
@@ -44,6 +44,33 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: قصر 2\,50
  1 م² – الرياض
 TRIGGER;VALUE=DATE-TIME:20261215T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-71c9cb34-2396-4a60-b1b1-5adc65aa5c40@alwahhabi.com
+DTSTAMP:20261206T154400Z
+LAST-MODIFIED:20261206T154400Z
+DTSTART;TZID=Asia/Riyadh:20261215T120000
+DTEND;TZID=Asia/Riyadh:20261217T172000
+SUMMARY:قصر – المحمدية، مكة المكرمة
+LOCATION:مكة المكرمة، المحمدية
+DESCRIPTION:نوع العقار: قصر\nالموقع: مكة المكرم
+ ة، المحمدية\nالمنطقة: الرياض\nالافتتاح: 202
+ 6-12-15 12:00 (توقيت الرياض)\nالإغلاق: 2026-12-17 17:20 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: روا
+ فد مكة\nصفحة المزاد: https://auctions.infath.gov.sa/auction
+ s/71c9cb34-2396-4a60-b1b1-5adc65aa5c40\nمرصد المزادات: https:/
+ /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
+  من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/71c9cb34-2396-4a60-b1b1-5adc65a
+ a5c40
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: قصر – 
+ المحمدية، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261217T132000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

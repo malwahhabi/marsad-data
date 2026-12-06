@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات عنيزة حي الحفيرة - محمد الو
+ هابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في عنيزة حي الحفيرة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-cf00057c-7708-46da-8d3b-1daa559fe2c1@alwahhabi.com
+DTSTAMP:20261206T154400Z
+LAST-MODIFIED:20261206T154400Z
+DTSTART;TZID=Asia/Riyadh:20261213T110000
+DTEND;TZID=Asia/Riyadh:20261216T171000
+SUMMARY:أرض زراعية ومزارع – حي الحفيرة، عنيز
+ ة حي الحفيرة
+LOCATION:عنيزة حي الحفيرة، حي الحفيرة
+DESCRIPTION:نوع العقار: أرض زراعية\nالموقع: عني
+ زة حي الحفيرة، حي الحفيرة\nالمنطقة: مكة ا
+ لمكرمة\nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-16 17:10 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالمزاد: رواد القصيم\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/cf00057c-7708-46da-8d3b-1daa559fe2
+ c1\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cf00057c-7708-46da-8d3b-1daa559
+ fe2c1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – حي الحفيرة، عنيزة حي الحفي
+ رة
+TRIGGER;VALUE=DATE-TIME:20261216T131000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

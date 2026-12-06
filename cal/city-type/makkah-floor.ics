@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات دور في مكة المكرمة - محمد ال
+ وهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات دور الجارية والقادمة في مك
+ ة المكرمة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-b7d9089d-84eb-4f91-b912-c1723a11fe8e@alwahhabi.com
+DTSTAMP:20261206T154400Z
+LAST-MODIFIED:20261206T154400Z
+DTSTART;TZID=Asia/Riyadh:20261215T120000
+DTEND;TZID=Asia/Riyadh:20261217T175000
+SUMMARY:دور 728 م² – جعرانة، مكة المكرمة
+LOCATION:مكة المكرمة، جعرانة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 728 م
+ ²\nالموقع: مكة المكرمة، جعرانة\nالمنطقة: ا
+ لرياض\nالافتتاح: 2026-12-15 12:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-17 17:50 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالمزاد: روافد مكة\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/b7d9089d-84eb-4f91-b912-c1723a11fe8e\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/b7d9089d-84eb-4f91-b912-c1723a1
+ 1fe8e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 728 
+ م² – جعرانة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261217T135000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

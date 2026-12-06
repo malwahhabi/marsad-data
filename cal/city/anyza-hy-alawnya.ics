@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات عنيزة حي العونية - محمد الو
+ هابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في عنيزة حي العونية.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-945e7d6d-01ba-4bbc-97c4-a13617f031be@alwahhabi.com
+DTSTAMP:20261206T154400Z
+LAST-MODIFIED:20261206T154400Z
+DTSTART;TZID=Asia/Riyadh:20261213T110000
+DTEND;TZID=Asia/Riyadh:20261216T170000
+SUMMARY:أرض سكنية – حي العونية، عنيزة حي الع
+ ونية
+LOCATION:عنيزة حي العونية، حي العونية
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: عنيز
+ ة حي العونية، حي العونية\nالمنطقة: مكة ال
+ مكرمة\nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-16 17:00 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالمزاد: رواد القصيم\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/945e7d6d-01ba-4bbc-97c4-a13617f031be
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/945e7d6d-01ba-4bbc-97c4-a13617f
+ 031be
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – حي العونية، عنيزة حي العونية
+TRIGGER;VALUE=DATE-TIME:20261216T130000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

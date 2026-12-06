@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات ثقيف - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في ثقيف.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,27 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-5e93e16c-51c9-493f-b927-331e13e85a13@alwahhabi.com
-DTSTAMP:20261206T134100Z
-LAST-MODIFIED:20261206T134100Z
-DTSTART;TZID=Asia/Riyadh:20261203T100000
-DTEND;TZID=Asia/Riyadh:20261206T172500
-SUMMARY:عمارة 441 م² – حي المدانة، ثقيف
-LOCATION:ثقيف، حي المدانة
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 441
-  م²\nالموقع: ثقيف، حي المدانة\nالمنطقة: ال
- رياض\nالافتتاح: 2026-12-03 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-06 17:25 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة عقاراتي للعقارات شركة 
- شخص واحد\nالمزاد: شعاع الطائف\nسعر الافتت
- اح: 625\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.s
- a/auctions/5e93e16c-51c9-493f-b927-331e13e85a13\nمرصد المزادات
- : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
-  تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/5e93e16c-51c9-493f-b927-331e13e
- 85a13
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

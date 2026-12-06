@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض زراعية ومزارع في القوا
+ رة - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في القوارة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-bba46d09-5569-418c-857e-7fcbfb6825f1@alwahhabi.com
+DTSTAMP:20261206T154400Z
+LAST-MODIFIED:20261206T154400Z
+DTSTART;TZID=Asia/Riyadh:20261213T110000
+DTEND;TZID=Asia/Riyadh:20261216T183000
+SUMMARY:أرض زراعية ومزارع – القوارة
+LOCATION:القوارة
+DESCRIPTION:نوع العقار: أرض زراعية\nالموقع: الق
+ وارة\nالمنطقة: مكة المكرمة\nالافتتاح: 2026-12
+ -13 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 18:30 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: رواد 
+ القصيم\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/bba46d09-5569-418c-857e-7fcbfb6825f1\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/bba46d09-5569-418c-857e-7fcbfb6
+ 825f1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – القوارة
+TRIGGER;VALUE=DATE-TIME:20261216T143000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

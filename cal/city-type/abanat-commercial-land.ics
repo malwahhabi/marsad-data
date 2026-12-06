@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض تجارية في ابانات - محمد 
+ الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
+ ة في ابانات.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-e35b56cb-fe90-4718-a420-08d6d4c77d23@alwahhabi.com
+DTSTAMP:20261206T154400Z
+LAST-MODIFIED:20261206T154400Z
+DTSTART;TZID=Asia/Riyadh:20261213T110000
+DTEND;TZID=Asia/Riyadh:20261216T192000
+SUMMARY:أرض تجارية – ابانات
+LOCATION:ابانات
+DESCRIPTION:نوع العقار: أرض تجارية\nالموقع: ابا
+ نات\nالمنطقة: مكة المكرمة\nالافتتاح: 2026-12-1
+ 3 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 19:20 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالمزاد: رواد ا
+ لقصيم\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /e35b56cb-fe90-4718-a420-08d6d4c77d23\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e35b56cb-fe90-4718-a420-08d6d4c
+ 77d23
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية – ابانات
+TRIGGER;VALUE=DATE-TIME:20261216T152000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR
