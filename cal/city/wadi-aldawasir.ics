@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات وادي الدواسر - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في وادي الدواسر.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,28 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-1ce26e2b-aab9-4e06-a617-7971eb7de192@alwahhabi.com
-DTSTAMP:20261207T141000Z
-LAST-MODIFIED:20261207T141000Z
-DTSTART;TZID=Asia/Riyadh:20261205T100000
-DTEND;TZID=Asia/Riyadh:20261207T175000
-SUMMARY:أرض سكنية 26\,618 م² – حي العليا، وادي ا
- لدواسر
-LOCATION:وادي الدواسر، حي العليا
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 26\,618
-  م²\nالموقع: وادي الدواسر، حي العليا\nالمن
- طقة: الرياض\nالافتتاح: 2026-12-05 10:00 (توقيت ال
- رياض)\nالإغلاق: 2026-12-07 17:50 (توقيت الرياض)\nا
- لمنصة: إنفاذ\nالشركة: مؤسسة سين برج العقا
- رية\nالمزاد: مزاد ديار\nسعر الافتتاح: 2\,000\,
- 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
- 1ce26e2b-aab9-4e06-a617-7971eb7de192\nمرصد المزادات: https://a
- lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/1ce26e2b-aab9-4e06-a617-7971eb7
- de192
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

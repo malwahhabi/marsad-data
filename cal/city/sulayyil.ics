@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات السليل - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في السليل.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,27 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-c9883501-42a3-43b3-8d31-31c7d3632a98@alwahhabi.com
-DTSTAMP:20261207T141000Z
-LAST-MODIFIED:20261207T141000Z
-DTSTART;TZID=Asia/Riyadh:20261205T100000
-DTEND;TZID=Asia/Riyadh:20261207T180000
-SUMMARY:فيلا 3\,720 م² – حي الشفا، السليل
-LOCATION:السليل، حي الشفا
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 3\,72
- 0 م²\nالموقع: السليل، حي الشفا\nالمنطقة: ال
- رياض\nالافتتاح: 2026-12-05 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-07 18:00 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: مؤسسة سين برج العقارية\nالم
- زاد: مزاد ديار\nسعر الافتتاح: 2\,100\,000 ر.س\nص
- فحة المزاد: https://auctions.infath.gov.sa/auctions/c9883501-42a3
- -43b3-8d31-31c7d3632a98\nمرصد المزادات: https://alwahhabi.com/
- mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/c9883501-42a3-43b3-8d31-31c7d36
- 32a98
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

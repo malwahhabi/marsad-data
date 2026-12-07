@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أخرى في الخرج - محمد الوهاب
+ ي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أخرى الجارية والقادمة في ا
+ لخرج.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:saudiauctions-48339@alwahhabi.com
+DTSTAMP:20261207T164500Z
+LAST-MODIFIED:20261207T164500Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261223T180000
+SUMMARY:أخرى 10\,000 م² – حي القطار، الخرج
+LOCATION:الخرج، حي القطار
+DESCRIPTION:نوع العقار: أخرى\nالمساحة: 10\,000 م²\nا
+ لموقع: الخرج، حي القطار\nالمنطقة: الخرج\nا
+ لافتتاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-23 18:00 (توقيت الرياض)\nالمنصة: السعودي
+ ة للمزادات\nالشركة: شركة صروح المدائن للم
+ زادات\nالمزاد: صروح الرياض\nسعر الافتتاح: 
+ 2\,100\,000 ر.س\nصفحة المزاد: https://auctions.com.sa/auction_
+ live/33885\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33885
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 10\
+ ,000 م² – حي القطار، الخرج
+TRIGGER;VALUE=DATE-TIME:20261223T140000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

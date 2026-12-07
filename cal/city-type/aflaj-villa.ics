@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في الأفلاج - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
- لأفلاج.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,50 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-bfec062b-83e8-45d1-ac18-6bad294c4ab3@alwahhabi.com
-DTSTAMP:20261207T141000Z
-LAST-MODIFIED:20261207T141000Z
-DTSTART;TZID=Asia/Riyadh:20261205T100000
-DTEND;TZID=Asia/Riyadh:20261207T173000
-SUMMARY:فيلا 625 م² – الملك فهد، الأفلاج
-LOCATION:الأفلاج، الملك فهد
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 625 
- م²\nالموقع: الأفلاج، الملك فهد\nالمنطقة: ا
- لرياض\nالافتتاح: 2026-12-05 10:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-07 17:30 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: مؤسسة سين برج العقارية\nال
- مزاد: مزاد ديار\nسعر الافتتاح: 310\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/bfec062b-83e8-4
- 5d1-ac18-6bad294c4ab3\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/bfec062b-83e8-45d1-ac18-6bad294
- c4ab3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-fb4a8bfb-0175-4c1b-8e01-9afc17b248ca@alwahhabi.com
-DTSTAMP:20261207T141000Z
-LAST-MODIFIED:20261207T141000Z
-DTSTART;TZID=Asia/Riyadh:20261205T100000
-DTEND;TZID=Asia/Riyadh:20261207T172000
-SUMMARY:فيلا 625 م² – الملك فهد، الأفلاج
-LOCATION:الأفلاج، الملك فهد
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 625 
- م²\nالموقع: الأفلاج، الملك فهد\nالمنطقة: ا
- لرياض\nالافتتاح: 2026-12-05 10:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-07 17:20 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: مؤسسة سين برج العقارية\nال
- مزاد: مزاد ديار\nسعر الافتتاح: 283\,000 ر.س\nعد
- د المزايدين: 1\nصفحة المزاد: https://auctions.infath.g
- ov.sa/auctions/fb4a8bfb-0175-4c1b-8e01-9afc17b248ca\nمرصد المزاد
- ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
- ية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/fb4a8bfb-0175-4c1b-8e01-9afc17b
- 248ca
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

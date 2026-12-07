@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض تجارية في المدينة المن
  ورة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
- ة في المدينة المنورة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,37 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-6871ec40-1a2a-4a26-b681-616eafbb9eb3@alwahhabi.com
-DTSTAMP:20261207T141000Z
-LAST-MODIFIED:20261207T141000Z
-DTSTART;TZID=Asia/Riyadh:20261205T090000
-DTEND;TZID=Asia/Riyadh:20261207T182000
-SUMMARY:أرض تجارية 127 م² – حي الأصيفرين بمنطق
- ة الخزرج، المدينة المنورة
-LOCATION:المدينة المنورة، حي الأصيفرين بمنطق
- ة الخزرج
-DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
- حة: 127 م²\nالموقع: المدينة المنورة، حي الأ
- صيفرين بمنطقة الخزرج\nالمنطقة: المدينة ا
- لمنورة\nالافتتاح: 2026-12-05 09:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-07 18:20 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: مؤسسة مكتب بصمة الاتقان ل
- لخدمات العقارية\nالمزاد: بصمة المدينة\nسع
- ر الافتتاح: 416\,000 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/6871ec40-1a2a-4a26-b681-616eafbb9eb3\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/6871ec40-1a2a-4a26-b681-616eafb
- b9eb3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 127 م² – حي الأصيفرين بمنطقة الخزرج، 
- المدينة المنورة
-TRIGGER;VALUE=DATE-TIME:20261207T142000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

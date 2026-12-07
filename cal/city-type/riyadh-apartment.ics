@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في الرياض - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات شقة الجارية والقادمة في ال
+ رياض.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:saudiauctions-48344@alwahhabi.com
+DTSTAMP:20261207T164500Z
+LAST-MODIFIED:20261207T164500Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261223T180000
+SUMMARY:شقة 161 م² – حي العزيزية، الرياض
+LOCATION:الرياض، حي العزيزية
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 161 م
+ ²\nالموقع: الرياض، حي العزيزية\nالمنطقة: ا
+ لرياض\nالافتتاح: 2026-12-20 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-23 18:00 (توقيت الرياض)\nالمنصة: 
+ السعودية للمزادات\nالشركة: شركة صروح الم
+ دائن للمزادات\nالمزاد: صروح الرياض\nسعر ا
+ لافتتاح: 600\,000 ر.س\nصفحة المزاد: https://auctions.co
+ m.sa/auction_live/33885\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33885
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 161 
+ م² – حي العزيزية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261223T140000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في الأفلاج - محمد 
  الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في الأفلاج.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-db86628f-86c0-427b-a9b5-62c37c0b13c0@alwahhabi.com
-DTSTAMP:20261207T141000Z
-LAST-MODIFIED:20261207T141000Z
-DTSTART;TZID=Asia/Riyadh:20261205T100000
-DTEND;TZID=Asia/Riyadh:20261207T174000
-SUMMARY:أرض سكنية 625 م² – الملك فهد، الأفلاج
-LOCATION:الأفلاج، الملك فهد
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 625 م
- ²\nالموقع: الأفلاج، الملك فهد\nالمنطقة: ال
- رياض\nالافتتاح: 2026-12-05 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-07 17:40 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: مؤسسة سين برج العقارية\nالم
- زاد: مزاد ديار\nسعر الافتتاح: 196\,000 ر.س\nصفح
- ة المزاد: https://auctions.infath.gov.sa/auctions/db86628f-86c0-427
- b-a9b5-62c37c0b13c0\nمرصد المزادات: https://alwahhabi.com/maza
- dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
- مزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/db86628f-86c0-427b-a9b5-62c37c0
- b13c0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

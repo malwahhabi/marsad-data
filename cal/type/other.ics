@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48247@alwahhabi.com
-DTSTAMP:20261207T141000Z
-LAST-MODIFIED:20261207T141000Z
+DTSTAMP:20261207T164500Z
+LAST-MODIFIED:20261207T164500Z
 DTSTART;TZID=Asia/Riyadh:20261129T110000
 DTEND;TZID=Asia/Riyadh:20261210T194500
 SUMMARY:أخرى 12\,489 م² – الرياض
@@ -48,8 +48,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:zayid-FF534065-0FBC-4736-0D71-08DF4643E931@alwahhabi.com
-DTSTAMP:20261207T141000Z
-LAST-MODIFIED:20261207T141000Z
+DTSTAMP:20261207T164500Z
+LAST-MODIFIED:20261207T164500Z
 DTSTART;TZID=Asia/Riyadh:20261209T140000
 DTEND;TZID=Asia/Riyadh:20261216T160000
 SUMMARY:أخرى 9\,234 م² – المدينة الصناعية، المد
@@ -75,6 +75,34 @@ DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 9\,
  234 م² – المدينة الصناعية، المدينة المنور
  ة
 TRIGGER;VALUE=DATE-TIME:20261216T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48339@alwahhabi.com
+DTSTAMP:20261207T164500Z
+LAST-MODIFIED:20261207T164500Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261223T180000
+SUMMARY:أخرى 10\,000 م² – حي القطار، الخرج
+LOCATION:الخرج، حي القطار
+DESCRIPTION:نوع العقار: أخرى\nالمساحة: 10\,000 م²\nا
+ لموقع: الخرج، حي القطار\nالمنطقة: الخرج\nا
+ لافتتاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-23 18:00 (توقيت الرياض)\nالمنصة: السعودي
+ ة للمزادات\nالشركة: شركة صروح المدائن للم
+ زادات\nالمزاد: صروح الرياض\nسعر الافتتاح: 
+ 2\,100\,000 ر.س\nصفحة المزاد: https://auctions.com.sa/auction_
+ live/33885\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33885
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 10\
+ ,000 م² – حي القطار، الخرج
+TRIGGER;VALUE=DATE-TIME:20261223T140000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
