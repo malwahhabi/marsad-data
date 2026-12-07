@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في السليل - محمد ا
  لوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في السليل.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-f241667f-a246-4b7c-9fa4-ae8d07e45047@alwahhabi.com
-DTSTAMP:20261207T120400Z
-LAST-MODIFIED:20261207T120400Z
-DTSTART;TZID=Asia/Riyadh:20261205T100000
-DTEND;TZID=Asia/Riyadh:20261207T164000
-SUMMARY:أرض سكنية 420 م² – حي ال حنيش، السليل
-LOCATION:السليل، حي ال حنيش
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 420 م
- ²\nالموقع: السليل، حي ال حنيش\nالمنطقة: ال
- رياض\nالافتتاح: 2026-12-05 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-07 16:40 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: مؤسسة سين برج العقارية\nالم
- زاد: مزاد ديار\nسعر الافتتاح: 75\,500 ر.س\nصفح
- ة المزاد: https://auctions.infath.gov.sa/auctions/f241667f-a246-4b7
- c-9fa4-ae8d07e45047\nمرصد المزادات: https://alwahhabi.com/maza
- dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
- مزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f241667f-a246-4b7c-9fa4-ae8d07e
- 45047
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 420 م² – حي ال حنيش، السليل
-TRIGGER;VALUE=DATE-TIME:20261207T124000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR
