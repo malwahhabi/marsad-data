@@ -20,9 +20,66 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-129813d6-544a-473e-b5b9-49a3f78ef12c@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T161000
+SUMMARY:أرض سكنية 1\,125 م² – أبها
+LOCATION:أبها
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,125 
+ م²\nالموقع: أبها\nالمنطقة: عسير\nالافتتاح: 
+ 2026-12-13 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 16:
+ 10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة يازي للاستثمار\nالمزاد: سحاب عسير\nسعر 
+ الافتتاح: 735\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/129813d6-544a-473e-b5b9-49a3f78ef12c\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/129813d6-544a-473e-b5b9-49a3f78
+ ef12c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,125 م² – أبها
+TRIGGER;VALUE=DATE-TIME:20261215T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d78fea21-f87c-493a-86c9-45b40b574eca@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T165500
+SUMMARY:أرض سكنية 369 م² – الشفاء، أبها
+LOCATION:أبها، الشفاء
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 369 م
+ ²\nالموقع: أبها، الشفاء\nالمنطقة: عسير\nال
+ افتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2026-12-15 16:55 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة يازي للاستثمار\nالمزاد: سحاب ع
+ سير\nسعر الافتتاح: 375\,000 ر.س\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/d78fea21-f87c-493a-86c9-45b40b574eca
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d78fea21-f87c-493a-86c9-45b40b5
+ 74eca
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 369 م² – الشفاء، أبها
+TRIGGER;VALUE=DATE-TIME:20261215T125500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-1dc82746-9a25-4be4-b9ea-87d3231f0e7f@alwahhabi.com
-DTSTAMP:20261207T164500Z
-LAST-MODIFIED:20261207T164500Z
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T173000
 SUMMARY:أرض سكنية 721 م² – أبها

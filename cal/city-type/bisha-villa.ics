@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-93a78bc0-3112-409a-89b6-2a0d932dca49@alwahhabi.com
-DTSTAMP:20261207T164500Z
-LAST-MODIFIED:20261207T164500Z
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261214T172000
 SUMMARY:فيلا 626 م² – حي الفيض، بيشة
@@ -45,6 +45,34 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 626
   م² – حي الفيض، بيشة
 TRIGGER;VALUE=DATE-TIME:20261214T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3b556215-c538-4f06-9f66-4b4e0f4d14ed@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T164500
+SUMMARY:فيلا 693 م² – بيشة
+LOCATION:بيشة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 693 
+ م²\nالموقع: بيشة\nالمنطقة: عسير\nالافتتاح: 
+ 2026-12-13 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 16:
+ 45 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة يازي للاستثمار\nالمزاد: سحاب عسير\nسعر 
+ الافتتاح: 439\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/3b556215-c538-4f06-9f66-4b4e0f4d14ed\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3b556215-c538-4f06-9f66-4b4e0f4
+ d14ed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 693
+  م² – بيشة
+TRIGGER;VALUE=DATE-TIME:20261215T124500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -19,9 +19,37 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-343a3d49-cb8a-422b-8714-426b9335967c@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T160500
+SUMMARY:شقة 460 م² – أبها
+LOCATION:أبها
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 460 م
+ ²\nالموقع: أبها\nالمنطقة: عسير\nالافتتاح: 20
+ 26-12-13 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 16:05
+  (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
+ ة يازي للاستثمار\nالمزاد: سحاب عسير\nسعر ا
+ لافتتاح: 770\,000 ر.س\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/343a3d49-cb8a-422b-8714-426b9335967c\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/343a3d49-cb8a-422b-8714-426b933
+ 5967c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 460 
+ م² – أبها
+TRIGGER;VALUE=DATE-TIME:20261215T120500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-6b15ec79-844c-49e7-920c-1867ee4ab554@alwahhabi.com
-DTSTAMP:20261207T164500Z
-LAST-MODIFIED:20261207T164500Z
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T171000
 SUMMARY:شقة 267 م² – أبها

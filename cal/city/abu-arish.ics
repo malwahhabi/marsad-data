@@ -20,21 +20,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-6d80264c-e74f-4fc6-9f3d-24c3f290e975@alwahhabi.com
-DTSTAMP:20261207T164500Z
-LAST-MODIFIED:20261207T164500Z
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
 DTSTART;TZID=Asia/Riyadh:20261208T110000
 DTEND;TZID=Asia/Riyadh:20261213T210000
-SUMMARY:أرض سكنية – حي القحمة، أبو عريش
-LOCATION:أبو عريش، حي القحمة
-DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: أبو ع
- ريش، حي القحمة\nالمنطقة: جازان\nالافتتاح: 
- 2026-12-08 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-13 21:
- 00 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: نج
- وم جيزان\nسعر الافتتاح: 78\,000 ر.س\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/6d80264c-e74f-4fc6-9f3d-24c3
- f290e975\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
+SUMMARY:أرض سكنية 632 م² – حي القدمة، أبو عريش
+LOCATION:أبو عريش، حي القدمة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 632 م
+ ²\nالموقع: أبو عريش، حي القدمة\nالمنطقة: ج
+ يزان\nالافتتاح: 2026-12-08 11:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-13 21:00 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مؤسسة كثيب نجد العقارية\nال
+ مزاد: نجوم جيزان\nسعر الافتتاح: 78\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/6d80264c-e74f
+ -4fc6-9f3d-24c3f290e975\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/6d80264c-e74f-4fc6-9f3d-24c3f29
  0e975
 STATUS:CONFIRMED
@@ -42,7 +43,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية – حي القحمة، أبو عريش
+ نية 632 م² – حي القدمة، أبو عريش
 TRIGGER;VALUE=DATE-TIME:20261213T170000Z
 END:VALARM
 END:VEVENT

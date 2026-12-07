@@ -1,0 +1,80 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض زراعية ومزارع في أبها - 
+ محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في أبها.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-5f20338e-a009-41be-bbe8-aad5566d3da8@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T153500
+SUMMARY:أرض زراعية ومزارع 7\,849 م² – المسك، أب
+ ها
+LOCATION:أبها، المسك
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 7\,84
+ 9 م²\nالموقع: أبها، المسك\nالمنطقة: عسير\nا
+ لافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-15 15:35 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: شركة يازي للاستثمار\nالمزاد: سحاب 
+ عسير\nسعر الافتتاح: 1\,850\,000 ر.س\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/5f20338e-a009-41be-bbe8-aad556
+ 6d3da8\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5f20338e-a009-41be-bbe8-aad5566
+ d3da8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 7\,849 م² – المسك، أبها
+TRIGGER;VALUE=DATE-TIME:20261215T113500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-824cf579-3083-4bf6-9cf2-27ef3903fbb6@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T153000
+SUMMARY:أرض زراعية ومزارع 52\,993 م² – أبها
+LOCATION:أبها
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 52\,993 م²\n
+ الموقع: أبها\nالمنطقة: عسير\nالافتتاح: 2026-1
+ 2-13 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 15:30 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة 
+ يازي للاستثمار\nالمزاد: سحاب عسير\nسعر ال
+ افتتاح: 12\,000\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/824cf579-3083-4bf6-9cf2-27ef3903fbb6\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/824cf579-3083-4bf6-9cf2-27ef390
+ 3fbb6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 52\,993 م² – أبها
+TRIGGER;VALUE=DATE-TIME:20261215T113000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

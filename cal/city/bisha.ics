@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-27f20eeb-d480-43be-ba2a-5d4e1427473a@alwahhabi.com
-DTSTAMP:20261207T164500Z
-LAST-MODIFIED:20261207T164500Z
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261214T164000
 SUMMARY:عمارة 415 م² – الروشن، بيشة
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-55817621-fbf0-41dd-a8ee-dbbcd93f74a7@alwahhabi.com
-DTSTAMP:20261207T164500Z
-LAST-MODIFIED:20261207T164500Z
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261214T165000
 SUMMARY:عمارة 510 م² – حي الحزامي، بيشة
@@ -78,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-93a78bc0-3112-409a-89b6-2a0d932dca49@alwahhabi.com
-DTSTAMP:20261207T164500Z
-LAST-MODIFIED:20261207T164500Z
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261214T172000
 SUMMARY:فيلا 626 م² – حي الفيض، بيشة
@@ -103,6 +103,121 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 626
   م² – حي الفيض، بيشة
 TRIGGER;VALUE=DATE-TIME:20261214T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3b556215-c538-4f06-9f66-4b4e0f4d14ed@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T164500
+SUMMARY:فيلا 693 م² – بيشة
+LOCATION:بيشة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 693 
+ م²\nالموقع: بيشة\nالمنطقة: عسير\nالافتتاح: 
+ 2026-12-13 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 16:
+ 45 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة يازي للاستثمار\nالمزاد: سحاب عسير\nسعر 
+ الافتتاح: 439\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/3b556215-c538-4f06-9f66-4b4e0f4d14ed\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3b556215-c538-4f06-9f66-4b4e0f4
+ d14ed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 693
+  م² – بيشة
+TRIGGER;VALUE=DATE-TIME:20261215T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-47b3bd11-c7b8-487d-81bd-e400759899bb@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T162000
+SUMMARY:شقة 192 م² – الروشن، بيشة
+LOCATION:بيشة، الروشن
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 192 م
+ ²\nالموقع: بيشة، الروشن\nالمنطقة: عسير\nال
+ افتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2026-12-15 16:20 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة يازي للاستثمار\nالمزاد: سحاب ع
+ سير\nسعر الافتتاح: 267\,000 ر.س\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/47b3bd11-c7b8-487d-81bd-e400759899bb
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/47b3bd11-c7b8-487d-81bd-e400759
+ 899bb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 192 
+ م² – الروشن، بيشة
+TRIGGER;VALUE=DATE-TIME:20261215T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d8df4306-d5a9-4eb7-97ec-2b0b421e8f21@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T163500
+SUMMARY:أرض زراعية ومزارع 14\,493 م² – النغلية، 
+ بيشة
+LOCATION:بيشة، النغلية
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 14\,4
+ 93 م²\nالموقع: بيشة، النغلية\nالمنطقة: عسير
+ \nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-15 16:35 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة يازي للاستثمار\nالمزاد: سحا
+ ب عسير\nسعر الافتتاح: 550\,000 ر.س\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/d8df4306-d5a9-4eb7-97ec-2b0b42
+ 1e8f21\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d8df4306-d5a9-4eb7-97ec-2b0b421
+ e8f21
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 14\,493 م² – النغلية، بيشة
+TRIGGER;VALUE=DATE-TIME:20261215T123500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-de8e6390-94a7-4e67-8913-d5605d608344@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T164000
+SUMMARY:شقة 235 م² – بيشة
+LOCATION:بيشة
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 235 م
+ ²\nالموقع: بيشة\nالمنطقة: عسير\nالافتتاح: 20
+ 26-12-13 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 16:40
+  (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
+ ة يازي للاستثمار\nالمزاد: سحاب عسير\nسعر ا
+ لافتتاح: 249\,000 ر.س\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/de8e6390-94a7-4e67-8913-d5605d608344\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/de8e6390-94a7-4e67-8913-d5605d6
+ 08344
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 235 
+ م² – بيشة
+TRIGGER;VALUE=DATE-TIME:20261215T124000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -21,21 +21,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-3055ec43-2112-44f9-bf10-1d4d4339d779@alwahhabi.com
-DTSTAMP:20261207T164500Z
-LAST-MODIFIED:20261207T164500Z
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
 DTSTART;TZID=Asia/Riyadh:20261208T110000
 DTEND;TZID=Asia/Riyadh:20261213T201000
-SUMMARY:أرض سكنية – مجعر، صامطة
+SUMMARY:أرض سكنية 24\,179 م² – مجعر، صامطة
 LOCATION:صامطة، مجعر
-DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: صامط
- ة، مجعر\nالمنطقة: جازان\nالافتتاح: 2026-12-08 11
- :00 (توقيت الرياض)\nالإغلاق: 2026-12-13 20:10 (توقي
- ت الرياض)\nالمنصة: إنفاذ\nالمزاد: نجوم جيز
- ان\nسعر الافتتاح: 2\,700\,000 ر.س\nصفحة المزاد: h
- ttps://auctions.infath.gov.sa/auctions/3055ec43-2112-44f9-bf10-1d4d4339d77
- 9\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 24\,179
+  م²\nالموقع: صامطة، مجعر\nالمنطقة: جيزان\nا
+ لافتتاح: 2026-12-08 11:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-13 20:10 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: مؤسسة كثيب نجد العقارية\nالمزاد: ن
+ جوم جيزان\nسعر الافتتاح: 2\,700\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/3055ec43-2112-44f9-bf1
+ 0-1d4d4339d779\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/3055ec43-2112-44f9-bf10-1d4d433
  9d779
 STATUS:CONFIRMED
@@ -43,7 +44,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية – مجعر، صامطة
+ نية 24\,179 م² – مجعر، صامطة
 TRIGGER;VALUE=DATE-TIME:20261213T161000Z
 END:VALARM
 END:VEVENT

@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات شقة في بيشة - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات شقة الجارية والقادمة في بي
+ شة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-47b3bd11-c7b8-487d-81bd-e400759899bb@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T162000
+SUMMARY:شقة 192 م² – الروشن، بيشة
+LOCATION:بيشة، الروشن
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 192 م
+ ²\nالموقع: بيشة، الروشن\nالمنطقة: عسير\nال
+ افتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2026-12-15 16:20 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة يازي للاستثمار\nالمزاد: سحاب ع
+ سير\nسعر الافتتاح: 267\,000 ر.س\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/47b3bd11-c7b8-487d-81bd-e400759899bb
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/47b3bd11-c7b8-487d-81bd-e400759
+ 899bb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 192 
+ م² – الروشن، بيشة
+TRIGGER;VALUE=DATE-TIME:20261215T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-de8e6390-94a7-4e67-8913-d5605d608344@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T164000
+SUMMARY:شقة 235 م² – بيشة
+LOCATION:بيشة
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 235 م
+ ²\nالموقع: بيشة\nالمنطقة: عسير\nالافتتاح: 20
+ 26-12-13 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 16:40
+  (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
+ ة يازي للاستثمار\nالمزاد: سحاب عسير\nسعر ا
+ لافتتاح: 249\,000 ر.س\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/de8e6390-94a7-4e67-8913-d5605d608344\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/de8e6390-94a7-4e67-8913-d5605d6
+ 08344
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 235 
+ م² – بيشة
+TRIGGER;VALUE=DATE-TIME:20261215T124000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

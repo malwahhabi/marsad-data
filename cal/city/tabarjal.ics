@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-0b8c89ee-bdaf-4a77-9af2-98de8c03855a@alwahhabi.com
-DTSTAMP:20261207T164500Z
-LAST-MODIFIED:20261207T164500Z
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T173000
 SUMMARY:فيلا 775 م² – حي الخالدية في طبرجل بال
@@ -51,8 +51,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-11c9658f-1217-4157-8ed1-ba32f9b2b47e@alwahhabi.com
-DTSTAMP:20261207T164500Z
-LAST-MODIFIED:20261207T164500Z
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T171000
 SUMMARY:فيلا 571 م² – حي الربوة في طبرجل بالجو
@@ -82,8 +82,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2197a847-4a40-496c-b568-acc7ed79c3c6@alwahhabi.com
-DTSTAMP:20261207T164500Z
-LAST-MODIFIED:20261207T164500Z
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T180000
 SUMMARY:أرض زراعية ومزارع 100\,000 م² – حي ميقوع
@@ -109,6 +109,35 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
  اعية ومزارع 100\,000 م² – حي ميقوع، طبرجل
 TRIGGER;VALUE=DATE-TIME:20261215T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3036c9aa-e76d-46e9-b919-6d39afc9bbe9@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T171000
+SUMMARY:أرض سكنية 625 م² – طبرجل
+LOCATION:طبرجل
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 625 م
+ ²\nالموقع: طبرجل\nالمنطقة: الجوف\nالافتتاح
+ : 2026-12-14 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 1
+ 7:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: م
+ ؤسسة أمجد عوض البلوي العقارية\nالمزاد: بو
+ ابة الجوف\nسعر الافتتاح: 72\,500 ر.س\nصفحة الم
+ زاد: https://auctions.infath.gov.sa/auctions/3036c9aa-e76d-46e9-b919-6d
+ 39afc9bbe9\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3036c9aa-e76d-46e9-b919-6d39afc
+ 9bbe9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 625 م² – طبرجل
+TRIGGER;VALUE=DATE-TIME:20261216T131000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

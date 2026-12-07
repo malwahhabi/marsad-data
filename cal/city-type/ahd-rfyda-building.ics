@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات عمارة في احد رفيدة - محمد ال
+ وهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ احد رفيدة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-c6c11aaa-b462-4532-bb8a-878b679bca15@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T165000
+SUMMARY:عمارة 320 م² – احد رفيدة
+LOCATION:احد رفيدة
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 320 م²\nالموقع: احد رفيدة\nالمنطقة: عس
+ ير\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-15 16:50 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة يازي للاستثمار\nالمزاد: س
+ حاب عسير\nسعر الافتتاح: 492\,000 ر.س\nصفحة الم
+ زاد: https://auctions.infath.gov.sa/auctions/c6c11aaa-b462-4532-bb8a-87
+ 8b679bca15\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c6c11aaa-b462-4532-bb8a-878b679
+ bca15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 20 م² – احد رفيدة
+TRIGGER;VALUE=DATE-TIME:20261215T125000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

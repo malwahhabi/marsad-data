@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات عمارة في بلقرن - محمد الوها
+ بي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ بلقرن.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-4f4a115c-a522-4c08-b26f-0b6bdb039d89@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T155500
+SUMMARY:عمارة 700 م² – بلقرن
+LOCATION:بلقرن
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 700
+  م²\nالموقع: بلقرن\nالمنطقة: عسير\nالافتتا
+ ح: 2026-12-13 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15
+  15:55 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ شركة يازي للاستثمار\nالمزاد: سحاب عسير\nس
+ عر الافتتاح: 755\,000 ر.س\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/4f4a115c-a522-4c08-b26f-0b6bdb039d89\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/4f4a115c-a522-4c08-b26f-0b6bdb0
+ 39d89
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 00 م² – بلقرن
+TRIGGER;VALUE=DATE-TIME:20261215T115500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

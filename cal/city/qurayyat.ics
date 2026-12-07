@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-3ca4e12c-fcd2-4cb9-9f4b-b72235db99ec@alwahhabi.com
-DTSTAMP:20261207T164500Z
-LAST-MODIFIED:20261207T164500Z
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T162000
 SUMMARY:فيلا 500 م² – حي الواحه، القريات
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7d76664e-baf2-43eb-8adb-d502e6bf097f@alwahhabi.com
-DTSTAMP:20261207T164500Z
-LAST-MODIFIED:20261207T164500Z
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T160000
 SUMMARY:فيلا 370 م² – السكنية القديمة الشرقية
@@ -81,8 +81,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-bee257d2-c28a-4ef4-9fbb-28e812f36fce@alwahhabi.com
-DTSTAMP:20261207T164500Z
-LAST-MODIFIED:20261207T164500Z
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T165000
 SUMMARY:فيلا 660 م² – الامير عبدالاله بن عبدال
@@ -114,8 +114,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-bf5dcaba-4bb0-4842-ac0d-b63e30a8bad1@alwahhabi.com
-DTSTAMP:20261207T164500Z
-LAST-MODIFIED:20261207T164500Z
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T170000
 SUMMARY:فيلا 617 م² – حي العيساوية بالجوف، الق
@@ -141,6 +141,180 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 617
   م² – حي العيساوية بالجوف، القريات
 TRIGGER;VALUE=DATE-TIME:20261215T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-04ec71e2-914a-4568-8141-3dbcb7ba31ce@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T163000
+SUMMARY:أرض سكنية 660 م² – الياسمين، القريات
+LOCATION:القريات، الياسمين
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 660 م
+ ²\nالموقع: القريات، الياسمين\nالمنطقة: ال
+ جوف\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-16 16:30 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: مؤسسة أمجد عوض البلوي العقار
+ ية\nالمزاد: بوابة الجوف\nسعر الافتتاح: 108\,0
+ 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/0
+ 4ec71e2-914a-4568-8141-3dbcb7ba31ce\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/04ec71e2-914a-4568-8141-3dbcb7b
+ a31ce
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 660 م² – الياسمين، القريات
+TRIGGER;VALUE=DATE-TIME:20261216T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-60890938-0daf-4a68-819e-cdfdba23d7e2@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T164000
+SUMMARY:أرض سكنية 765 م² – الياسمين، القريات
+LOCATION:القريات، الياسمين
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 765 م
+ ²\nالموقع: القريات، الياسمين\nالمنطقة: ال
+ جوف\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-16 16:40 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: مؤسسة أمجد عوض البلوي العقار
+ ية\nالمزاد: بوابة الجوف\nسعر الافتتاح: 128\,0
+ 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/6
+ 0890938-0daf-4a68-819e-cdfdba23d7e2\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/60890938-0daf-4a68-819e-cdfdba2
+ 3d7e2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 765 م² – الياسمين، القريات
+TRIGGER;VALUE=DATE-TIME:20261216T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-87d13a9b-63b8-482e-ad17-14d64add9ea0@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T162000
+SUMMARY:أرض سكنية 660 م² – الياسمين، القريات
+LOCATION:القريات، الياسمين
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 660 م
+ ²\nالموقع: القريات، الياسمين\nالمنطقة: ال
+ جوف\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-16 16:20 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: مؤسسة أمجد عوض البلوي العقار
+ ية\nالمزاد: بوابة الجوف\nسعر الافتتاح: 108\,0
+ 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/8
+ 7d13a9b-63b8-482e-ad17-14d64add9ea0\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/87d13a9b-63b8-482e-ad17-14d64ad
+ d9ea0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 660 م² – الياسمين، القريات
+TRIGGER;VALUE=DATE-TIME:20261216T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9a7ddc3d-af86-4efc-81b9-29c1116d7f85@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T173000
+SUMMARY:فيلا 399 م² – الشفا، القريات
+LOCATION:القريات، الشفا
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 399 
+ م²\nالموقع: القريات، الشفا\nالمنطقة: الجو
+ ف\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-16 17:30 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مؤسسة أمجد عوض البلوي العقارية
+ \nالمزاد: بوابة الجوف\nسعر الافتتاح: 188\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/9a7d
+ dc3d-af86-4efc-81b9-29c1116d7f85\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9a7ddc3d-af86-4efc-81b9-29c1116
+ d7f85
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 399
+  م² – الشفا، القريات
+TRIGGER;VALUE=DATE-TIME:20261216T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ac5ac29e-6400-4565-a524-3c36ff25f53a@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T180000
+SUMMARY:فيلا 625 م² – الفيصلية، القريات
+LOCATION:القريات، الفيصلية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 625 
+ م²\nالموقع: القريات، الفيصلية\nالمنطقة: ا
+ لجوف\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-16 18:00 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مؤسسة أمجد عوض البلوي العقا
+ رية\nالمزاد: بوابة الجوف\nسعر الافتتاح: 208\
+ ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /ac5ac29e-6400-4565-a524-3c36ff25f53a\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ac5ac29e-6400-4565-a524-3c36ff2
+ 5f53a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 625
+  م² – الفيصلية، القريات
+TRIGGER;VALUE=DATE-TIME:20261216T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cd9ca99e-1ae8-40a8-a588-e2d847511ee0@alwahhabi.com
+DTSTAMP:20261207T190100Z
+LAST-MODIFIED:20261207T190100Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T174000
+SUMMARY:فيلا 420 م² – الشفا، القريات
+LOCATION:القريات، الشفا
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 420 
+ م²\nالموقع: القريات، الشفا\nالمنطقة: الجو
+ ف\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-16 17:40 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مؤسسة أمجد عوض البلوي العقارية
+ \nالمزاد: بوابة الجوف\nسعر الافتتاح: 165\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/cd9c
+ a99e-1ae8-40a8-a588-e2d847511ee0\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cd9ca99e-1ae8-40a8-a588-e2d8475
+ 11ee0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 420
+  م² – الشفا، القريات
+TRIGGER;VALUE=DATE-TIME:20261216T134000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
