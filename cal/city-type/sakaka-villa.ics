@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-c03b2edf-c341-4292-8d82-628de32543f5@alwahhabi.com
-DTSTAMP:20261207T072800Z
-LAST-MODIFIED:20261207T072800Z
+DTSTAMP:20261207T100000Z
+LAST-MODIFIED:20261207T100000Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T172000
 SUMMARY:فيلا 465 م² – حي المحمدية بالجوف، سكاك
@@ -48,6 +48,90 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 465
   م² – حي المحمدية بالجوف، سكاكا
 TRIGGER;VALUE=DATE-TIME:20261215T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9a7ddc3d-af86-4efc-81b9-29c1116d7f85@alwahhabi.com
+DTSTAMP:20261207T100000Z
+LAST-MODIFIED:20261207T100000Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T173000
+SUMMARY:فيلا 399 م² – سكاكا
+LOCATION:سكاكا
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 399 
+ م²\nالموقع: سكاكا\nالمنطقة: الجوف\nالافتتا
+ ح: 2026-12-14 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-16
+  17:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: 
+ بوابة الجوف\nسعر الافتتاح: 188\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/9a7ddc3d-af86-4efc-8
+ 1b9-29c1116d7f85\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9a7ddc3d-af86-4efc-81b9-29c1116
+ d7f85
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 399
+  م² – سكاكا
+TRIGGER;VALUE=DATE-TIME:20261216T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ac5ac29e-6400-4565-a524-3c36ff25f53a@alwahhabi.com
+DTSTAMP:20261207T100000Z
+LAST-MODIFIED:20261207T100000Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T180000
+SUMMARY:فيلا 625 م² – سكاكا
+LOCATION:سكاكا
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 625 
+ م²\nالموقع: سكاكا\nالمنطقة: الجوف\nالافتتا
+ ح: 2026-12-14 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-16
+  18:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: 
+ بوابة الجوف\nسعر الافتتاح: 208\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/ac5ac29e-6400-4565-a
+ 524-3c36ff25f53a\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ac5ac29e-6400-4565-a524-3c36ff2
+ 5f53a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 625
+  م² – سكاكا
+TRIGGER;VALUE=DATE-TIME:20261216T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cd9ca99e-1ae8-40a8-a588-e2d847511ee0@alwahhabi.com
+DTSTAMP:20261207T100000Z
+LAST-MODIFIED:20261207T100000Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T174000
+SUMMARY:فيلا 420 م² – سكاكا
+LOCATION:سكاكا
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 420 
+ م²\nالموقع: سكاكا\nالمنطقة: الجوف\nالافتتا
+ ح: 2026-12-14 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-16
+  17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: 
+ بوابة الجوف\nسعر الافتتاح: 165\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/cd9ca99e-1ae8-40a8-a
+ 588-e2d847511ee0\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cd9ca99e-1ae8-40a8-a588-e2d8475
+ 11ee0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 420
+  م² – سكاكا
+TRIGGER;VALUE=DATE-TIME:20261216T134000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
