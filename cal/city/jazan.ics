@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات جازان - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في جازان.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-14303d3e-8931-4250-bf2f-75d12f5d59dd@alwahhabi.com
+DTSTAMP:20261207T120400Z
+LAST-MODIFIED:20261207T120400Z
+DTSTART;TZID=Asia/Riyadh:20261208T110000
+DTEND;TZID=Asia/Riyadh:20261213T200000
+SUMMARY:عمارة – حي الروضة، جازان
+LOCATION:جازان، حي الروضة
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ وقع: جازان، حي الروضة\nالمنطقة: جازان\nالا
+ فتتاح: 2026-12-08 11:00 (توقيت الرياض)\nالإغلاق: 20
+ 26-12-13 20:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالم
+ زاد: نجوم جيزان\nسعر الافتتاح: 2\,150\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/14303d3e-89
+ 31-4250-bf2f-75d12f5d59dd\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/14303d3e-8931-4250-bf2f-75d12f5
+ d59dd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – حي الروضة، جازان
+TRIGGER;VALUE=DATE-TIME:20261213T160000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

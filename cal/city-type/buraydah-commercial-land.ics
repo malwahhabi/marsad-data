@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-74767e29-90c8-476b-8ab0-7b6df1808ae4@alwahhabi.com
-DTSTAMP:20261207T100000Z
-LAST-MODIFIED:20261207T100000Z
+DTSTAMP:20261207T120400Z
+LAST-MODIFIED:20261207T120400Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T174000
 SUMMARY:أرض تجارية 28\,734 م² – حي النخيل، بريدة
@@ -47,6 +47,33 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
  ارية 28\,734 م² – حي النخيل، بريدة
 TRIGGER;VALUE=DATE-TIME:20261208T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soum-16160@alwahhabi.com
+DTSTAMP:20261207T120400Z
+LAST-MODIFIED:20261207T120400Z
+DTSTART;TZID=Asia/Riyadh:20261213T080000
+DTEND;TZID=Asia/Riyadh:20261217T190000
+SUMMARY:أرض تجارية 827 م² – الشفاء، بريدة
+LOCATION:بريدة، الشفاء
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 827 
+ م²\nالموقع: بريدة، الشفاء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-13 08:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-17 19:00 (توقيت الرياض)\nالمنصة: سومت
+ ك\nالشركة: مكتب معاذ الضحيان للعقارات\nال
+ مزاد: مزاد تجاري بريدة\nصفحة المزاد: https://s
+ oum.tech/auctions/1257\nمرصد المزادات: https://alwahhabi.com/m
+ azadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://soum.tech/auctions/1257
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 827 م² – الشفاء، بريدة
+TRIGGER;VALUE=DATE-TIME:20261217T150000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

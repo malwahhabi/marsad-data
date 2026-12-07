@@ -1,0 +1,130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات ضمد - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في ضمد.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-13664641-5da6-457d-b6be-1a37ca72a6a4@alwahhabi.com
+DTSTAMP:20261207T120400Z
+LAST-MODIFIED:20261207T120400Z
+DTSTART;TZID=Asia/Riyadh:20261208T110000
+DTEND;TZID=Asia/Riyadh:20261213T202000
+SUMMARY:استراحة – ضمد
+LOCATION:ضمد
+DESCRIPTION:نوع العقار: أرض\nالموقع: ضمد\nالمنطق
+ ة: جازان\nالافتتاح: 2026-12-08 11:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-13 20:20 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالمزاد: نجوم جيزان\nسعر الافتتا
+ ح: 560\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/13664641-5da6-457d-b6be-1a37ca72a6a4\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/13664641-5da6-457d-b6be-1a37ca7
+ 2a6a4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة – ضمد
+TRIGGER;VALUE=DATE-TIME:20261213T162000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1916cd70-a30c-4574-92b5-a6326beb6f95@alwahhabi.com
+DTSTAMP:20261207T120400Z
+LAST-MODIFIED:20261207T120400Z
+DTSTART;TZID=Asia/Riyadh:20261208T110000
+DTEND;TZID=Asia/Riyadh:20261213T203000
+SUMMARY:عمارة – حي الخالدية، ضمد
+LOCATION:ضمد، حي الخالدية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: ضم
+ د، حي الخالدية\nالمنطقة: جازان\nالافتتاح: 
+ 2026-12-08 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-13 20:
+ 30 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: نج
+ وم جيزان\nسعر الافتتاح: 2\,400\,000 ر.س\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/1916cd70-a30c-4574-92b5-
+ a6326beb6f95\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1916cd70-a30c-4574-92b5-a6326be
+ b6f95
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – حي الخالدية، ضمد
+TRIGGER;VALUE=DATE-TIME:20261213T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2de6814b-1ff3-42a3-99c9-28f1cc409276@alwahhabi.com
+DTSTAMP:20261207T120400Z
+LAST-MODIFIED:20261207T120400Z
+DTSTART;TZID=Asia/Riyadh:20261208T110000
+DTEND;TZID=Asia/Riyadh:20261213T205000
+SUMMARY:عمارة – ضمد
+LOCATION:ضمد
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: ضم
+ د\nالمنطقة: جازان\nالافتتاح: 2026-12-08 11:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-13 20:50 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: نجوم جيزان\nسعر
+  الافتتاح: 770\,000 ر.س\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/2de6814b-1ff3-42a3-99c9-28f1cc409276\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2de6814b-1ff3-42a3-99c9-28f1cc4
+ 09276
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – ضمد
+TRIGGER;VALUE=DATE-TIME:20261213T165000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-94896bef-1372-4b9a-8b14-023e87abac1f@alwahhabi.com
+DTSTAMP:20261207T120400Z
+LAST-MODIFIED:20261207T120400Z
+DTSTART;TZID=Asia/Riyadh:20261208T110000
+DTEND;TZID=Asia/Riyadh:20261213T204000
+SUMMARY:عمارة – ضمد
+LOCATION:ضمد
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: ضم
+ د\nالمنطقة: جازان\nالافتتاح: 2026-12-08 11:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-13 20:40 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: نجوم جيزان\nسعر
+  الافتتاح: 1\,550\,000 ر.س\nصفحة المزاد: https://aucti
+ ons.infath.gov.sa/auctions/94896bef-1372-4b9a-8b14-023e87abac1f\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/94896bef-1372-4b9a-8b14-023e87a
+ bac1f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – ضمد
+TRIGGER;VALUE=DATE-TIME:20261213T164000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض سكنية في صامطة - محمد ال
+ وهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في صامطة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-3055ec43-2112-44f9-bf10-1d4d4339d779@alwahhabi.com
+DTSTAMP:20261207T120400Z
+LAST-MODIFIED:20261207T120400Z
+DTSTART;TZID=Asia/Riyadh:20261208T110000
+DTEND;TZID=Asia/Riyadh:20261213T201000
+SUMMARY:أرض سكنية – مجعر، صامطة
+LOCATION:صامطة، مجعر
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: صامط
+ ة، مجعر\nالمنطقة: جازان\nالافتتاح: 2026-12-08 11
+ :00 (توقيت الرياض)\nالإغلاق: 2026-12-13 20:10 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالمزاد: نجوم جيز
+ ان\nسعر الافتتاح: 2\,700\,000 ر.س\nصفحة المزاد: h
+ ttps://auctions.infath.gov.sa/auctions/3055ec43-2112-44f9-bf10-1d4d4339d77
+ 9\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3055ec43-2112-44f9-bf10-1d4d433
+ 9d779
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – مجعر، صامطة
+TRIGGER;VALUE=DATE-TIME:20261213T161000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR
