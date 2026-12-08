@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-0c192db7-dbe6-4223-8b0d-5dae07f39b23@alwahhabi.com
-DTSTAMP:20261208T102200Z
-LAST-MODIFIED:20261208T102200Z
+DTSTAMP:20261208T122600Z
+LAST-MODIFIED:20261208T122600Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T163000
 SUMMARY:أرض زراعية ومزارع 716 م² – الدالوة، ال
@@ -34,8 +34,8 @@ DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 716
  الرياض)\nالإغلاق: 2026-12-08 16:30 (توقيت الرياض)\
  nالمنصة: إنفاذ\nالشركة: مؤسسة مفرج طرجم مف
  رج السهلي للعقارات\nالمزاد: ريف الاحساء\n
- سعر الافتتاح: 308\,000 ر.س\nعدد المزايدات: 4\nع
- دد المزايدين: 5\nأعلى مزايدة: 317\,000 ر.س\nصفح
+ سعر الافتتاح: 308\,000 ر.س\nعدد المزايدات: 7\nع
+ دد المزايدين: 6\nأعلى مزايدة: 326\,000 ر.س\nصفح
  ة المزاد: https://auctions.infath.gov.sa/auctions/0c192db7-dbe6-422
  3-8b0d-5dae07f39b23\nمرصد المزادات: https://alwahhabi.com/maza
  dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
@@ -53,8 +53,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-68ccce5d-7250-45d5-8fcc-4609641d26fd@alwahhabi.com
-DTSTAMP:20261208T102200Z
-LAST-MODIFIED:20261208T102200Z
+DTSTAMP:20261208T122600Z
+LAST-MODIFIED:20261208T122600Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T170000
 SUMMARY:أرض زراعية ومزارع 7\,354 م² – اللويمي، 
@@ -83,8 +83,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9f7d3d11-3e1a-4378-93b8-713c8629408d@alwahhabi.com
-DTSTAMP:20261208T102200Z
-LAST-MODIFIED:20261208T102200Z
+DTSTAMP:20261208T122600Z
+LAST-MODIFIED:20261208T122600Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T162000
 SUMMARY:أرض زراعية ومزارع 7\,240 م² – الجبيل، ا
@@ -96,7 +96,7 @@ DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 7\,240 م²\n
  اض)\nالإغلاق: 2026-12-08 16:20 (توقيت الرياض)\nالم
  نصة: إنفاذ\nالشركة: مؤسسة مفرج طرجم مفرج ا
  لسهلي للعقارات\nالمزاد: ريف الاحساء\nسعر 
- الافتتاح: 2\,200\,000 ر.س\nعدد المزايدين: 1\nصفح
+ الافتتاح: 2\,200\,000 ر.س\nعدد المزايدين: 3\nصفح
  ة المزاد: https://auctions.infath.gov.sa/auctions/9f7d3d11-3e1a-437
  8-93b8-713c8629408d\nمرصد المزادات: https://alwahhabi.com/maza
  dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
@@ -105,17 +105,11 @@ URL:https://auctions.infath.gov.sa/auctions/9f7d3d11-3e1a-4378-93b8-713c862
  9408d
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 7\,240 م² – الجبيل، الأحساء
-TRIGGER;VALUE=DATE-TIME:20261208T122000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-eab333f1-6458-47bf-94e2-762e9594977d@alwahhabi.com
-DTSTAMP:20261208T102200Z
-LAST-MODIFIED:20261208T102200Z
+DTSTAMP:20261208T122600Z
+LAST-MODIFIED:20261208T122600Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T164000
 SUMMARY:أرض زراعية ومزارع 7\,749 م² – الأحساء
@@ -144,8 +138,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f0cbb212-f6f7-4750-9743-95853ba924bf@alwahhabi.com
-DTSTAMP:20261208T102200Z
-LAST-MODIFIED:20261208T102200Z
+DTSTAMP:20261208T122600Z
+LAST-MODIFIED:20261208T122600Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T161000
 SUMMARY:أرض زراعية ومزارع 1\,933 م² – الأحساء
@@ -164,17 +158,11 @@ URL:https://auctions.infath.gov.sa/auctions/f0cbb212-f6f7-4750-9743-95853ba
  924bf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 1\,933 م² – الأحساء
-TRIGGER;VALUE=DATE-TIME:20261208T121000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a0444095-826b-455c-8056-91188d263628@alwahhabi.com
-DTSTAMP:20261208T102200Z
-LAST-MODIFIED:20261208T102200Z
+DTSTAMP:20261208T122600Z
+LAST-MODIFIED:20261208T122600Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T210000
 SUMMARY:أرض زراعية ومزارع 9\,567 م² – الأحساء

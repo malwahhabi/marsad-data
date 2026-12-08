@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-476b9243-9fdb-40a0-82b3-fc9ec078d82f@alwahhabi.com
-DTSTAMP:20261208T102200Z
-LAST-MODIFIED:20261208T102200Z
+DTSTAMP:20261208T122600Z
+LAST-MODIFIED:20261208T122600Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T153500
 SUMMARY:أرض تجارية 596 م² – المعمورة، خميس مشي
@@ -42,71 +42,5 @@ URL:https://auctions.infath.gov.sa/auctions/476b9243-9fdb-40a0-82b3-fc9ec07
  8d82f
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 596 م² – المعمورة، خميس مشيط
-TRIGGER;VALUE=DATE-TIME:20261208T113500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-e520f60f-7eca-4f76-87e3-2183475bd138@alwahhabi.com
-DTSTAMP:20261208T102200Z
-LAST-MODIFIED:20261208T102200Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T151500
-SUMMARY:أرض تجارية 600 م² – المعمورة، خميس مشي
- ط
-LOCATION:خميس مشيط، المعمورة
-DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 600 
- م²\nالموقع: خميس مشيط، المعمورة\nالمنطقة: 
- عسير\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-08 15:15 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة تحالف نمو\nالمزاد: مزاد
-  صفوة الخميس\nسعر الافتتاح: 790\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/e520f60f-7eca-4f76-8
- 7e3-2183475bd138\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e520f60f-7eca-4f76-87e3-2183475
- bd138
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 600 م² – المعمورة، خميس مشيط
-TRIGGER;VALUE=DATE-TIME:20261208T111500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-fb56b540-e4af-48f4-85d4-5a51e5301cdf@alwahhabi.com
-DTSTAMP:20261208T102200Z
-LAST-MODIFIED:20261208T102200Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T151000
-SUMMARY:أرض تجارية 600 م² – المعمورة، خميس مشي
- ط
-LOCATION:خميس مشيط، المعمورة
-DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 600 
- م²\nالموقع: خميس مشيط، المعمورة\nالمنطقة: 
- عسير\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-08 15:10 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة تحالف نمو\nالمزاد: مزاد
-  صفوة الخميس\nسعر الافتتاح: 815\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/fb56b540-e4af-48f4-8
- 5d4-5a51e5301cdf\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/fb56b540-e4af-48f4-85d4-5a51e53
- 01cdf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 600 م² – المعمورة، خميس مشيط
-TRIGGER;VALUE=DATE-TIME:20261208T111000Z
-END:VALARM
 END:VEVENT
 END:VCALENDAR
