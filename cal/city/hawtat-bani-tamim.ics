@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات حوطة بني تميم - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في حوطة بني تميم.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,29 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-f9d11520-ec7d-459c-9dec-2e451a8150b9@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T181000
-SUMMARY:فيلا 528 م² – حي الحزام الحلوة، حوطة ب
- ني تميم
-LOCATION:حوطة بني تميم، حي الحزام الحلوة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 528 
- م²\nالموقع: حوطة بني تميم، حي الحزام الحل
- وة\nالمنطقة: الرياض\nالافتتاح: 2026-12-06 10:00 (ت
- وقيت الرياض)\nالإغلاق: 2026-12-08 18:10 (توقيت ال
- رياض)\nالمنصة: إنفاذ\nالشركة: شركة المحافظ
-  الذهبية العقارية شركة شخص واحد\nالمزاد: 
- صفوة الخرج\nسعر الافتتاح: 299\,000 ر.س\nصفحة ا
- لمزاد: https://auctions.infath.gov.sa/auctions/f9d11520-ec7d-459c-9de
- c-2e451a8150b9\nمرصد المزادات: https://alwahhabi.com/mazadat-l
- ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
- اد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f9d11520-ec7d-459c-9dec-2e451a8
- 150b9
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

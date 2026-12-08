@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-0c46e886-0f99-4512-931e-2270d131bff2@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261205T130000
 DTEND;TZID=Asia/Riyadh:20261209T164500
 SUMMARY:أرض سكنية 479 م² – حي المعابدة، مكة ال
@@ -51,8 +51,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-36f97344-78ea-4bab-910e-bda3e469f87c@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261205T130000
 DTEND;TZID=Asia/Riyadh:20261209T170000
 SUMMARY:أرض سكنية 92 م² – حي العتيبية، مكة الم
@@ -81,8 +81,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a01f5296-6ae8-49ea-b8a0-7131e9f5d086@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261205T130000
 DTEND;TZID=Asia/Riyadh:20261209T164000
 SUMMARY:أرض سكنية 159 م² – حي الروابي، مكة الم
@@ -111,8 +111,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d8a4d53e-ddef-40ff-b790-9da65ae67ed2@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261205T130000
 DTEND;TZID=Asia/Riyadh:20261209T161500
 SUMMARY:أرض سكنية 663 م² – حي العزيزية، مكة ال
@@ -141,8 +141,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-08e2eb69-e835-4448-b654-8441a7c7fd2d@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T203000
 SUMMARY:أرض سكنية 282 م² – وادي جليل، مكة المك
@@ -154,26 +154,21 @@ DESCRIPTION:نوع العقار: أرض\nالمساحة: 282 م²\nالمو
  \nالإغلاق: 2026-12-08 20:30 (توقيت الرياض)\nالمنصة
  : إنفاذ\nالشركة: مؤسسة موسى محمد موسى الحي
  دري للتجارة\nالمزاد: ثروات مكة\nسعر الافت
- تاح: 339\,000 ر.س\nعدد المزايدين: 1\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/08e2eb69-e835-4448-b654-8441a7
- c7fd2d\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
+ تاح: 339\,000 ر.س\nعدد المزايدات: 1\nعدد المزاي
+ دين: 2\nأعلى مزايدة: 339\,000 ر.س\nصفحة المزاد: h
+ ttps://auctions.infath.gov.sa/auctions/08e2eb69-e835-4448-b654-8441a7c7fd2
+ d\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/08e2eb69-e835-4448-b654-8441a7c
  7fd2d
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 282 م² – وادي جليل، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261208T163000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-1a16b56d-7caf-4d5e-a02a-0f3e2b5c2983@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T211000
 SUMMARY:أرض سكنية 279 م² – وادي جليل، مكة المك
@@ -185,11 +180,12 @@ DESCRIPTION:نوع العقار: أرض\nالمساحة: 279 م²\nالمو
  \nالإغلاق: 2026-12-08 21:10 (توقيت الرياض)\nالمنصة
  : إنفاذ\nالشركة: مؤسسة موسى محمد موسى الحي
  دري للتجارة\nالمزاد: ثروات مكة\nسعر الافت
- تاح: 349\,000 ر.س\nعدد المزايدين: 1\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/1a16b56d-7caf-4d5e-a02a-0f3e2b
- 5c2983\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
+ تاح: 349\,000 ر.س\nعدد المزايدات: 1\nعدد المزاي
+ دين: 2\nأعلى مزايدة: 349\,000 ر.س\nصفحة المزاد: h
+ ttps://auctions.infath.gov.sa/auctions/1a16b56d-7caf-4d5e-a02a-0f3e2b5c298
+ 3\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/1a16b56d-7caf-4d5e-a02a-0f3e2b5
  c2983
 STATUS:CONFIRMED
@@ -203,8 +199,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2044db4b-202e-4d2a-8340-d3eb824dec0a@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T205000
 SUMMARY:أرض سكنية 300 م² – وادي جليل، مكة المك
@@ -216,11 +212,12 @@ DESCRIPTION:نوع العقار: أرض\nالمساحة: 300 م²\nالمو
  \nالإغلاق: 2026-12-08 20:50 (توقيت الرياض)\nالمنصة
  : إنفاذ\nالشركة: مؤسسة موسى محمد موسى الحي
  دري للتجارة\nالمزاد: ثروات مكة\nسعر الافت
- تاح: 375\,000 ر.س\nعدد المزايدين: 1\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/2044db4b-202e-4d2a-8340-d3eb82
- 4dec0a\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
+ تاح: 375\,000 ر.س\nعدد المزايدات: 1\nعدد المزاي
+ دين: 2\nأعلى مزايدة: 375\,000 ر.س\nصفحة المزاد: h
+ ttps://auctions.infath.gov.sa/auctions/2044db4b-202e-4d2a-8340-d3eb824dec0
+ a\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/2044db4b-202e-4d2a-8340-d3eb824
  dec0a
 STATUS:CONFIRMED
@@ -234,8 +231,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-397a7041-4ff2-4aba-8283-410b48bade10@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T202000
 SUMMARY:أرض سكنية 301 م² – وادي جليل، مكة المك
@@ -257,17 +254,11 @@ URL:https://auctions.infath.gov.sa/auctions/397a7041-4ff2-4aba-8283-410b48b
  ade10
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 301 م² – وادي جليل، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261208T162000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-39fd3ed3-9665-4b77-8df0-cb50b6d4b76c@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T194000
 SUMMARY:أرض سكنية 296 م² – وادي جليل، مكة المك
@@ -279,8 +270,8 @@ DESCRIPTION:نوع العقار: أرض\nالمساحة: 296 م²\nالمو
  \nالإغلاق: 2026-12-08 19:40 (توقيت الرياض)\nالمنصة
  : إنفاذ\nالشركة: مؤسسة موسى محمد موسى الحي
  دري للتجارة\nالمزاد: ثروات مكة\nسعر الافت
- تاح: 393\,000 ر.س\nعدد المزايدات: 2\nعدد المزاي
- دين: 4\nأعلى مزايدة: 396\,000 ر.س\nصفحة المزاد: h
+ تاح: 393\,000 ر.س\nعدد المزايدات: 3\nعدد المزاي
+ دين: 5\nأعلى مزايدة: 399\,000 ر.س\nصفحة المزاد: h
  ttps://auctions.infath.gov.sa/auctions/39fd3ed3-9665-4b77-8df0-cb50b6d4b76
  c\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
  سعار ليست لحظية. تأكد من صفحة المزاد قبل 
@@ -289,17 +280,11 @@ URL:https://auctions.infath.gov.sa/auctions/39fd3ed3-9665-4b77-8df0-cb50b6d
  4b76c
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 296 م² – وادي جليل، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261208T154000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3e86b1c8-f294-45ac-9761-ed797373ed87@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T210000
 SUMMARY:أرض سكنية 300 م² – وادي جليل، مكة المك
@@ -330,8 +315,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-441f1994-dfcc-40dc-95ff-d6dca722915b@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T200000
 SUMMARY:أرض سكنية 271 م² – وادي جليل، مكة المك
@@ -343,26 +328,21 @@ DESCRIPTION:نوع العقار: أرض\nالمساحة: 271 م²\nالمو
  \nالإغلاق: 2026-12-08 20:00 (توقيت الرياض)\nالمنصة
  : إنفاذ\nالشركة: مؤسسة موسى محمد موسى الحي
  دري للتجارة\nالمزاد: ثروات مكة\nسعر الافت
- تاح: 341\,000 ر.س\nعدد المزايدين: 1\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/441f1994-dfcc-40dc-95ff-d6dca7
- 22915b\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
+ تاح: 341\,000 ر.س\nعدد المزايدات: 1\nعدد المزاي
+ دين: 2\nأعلى مزايدة: 341\,000 ر.س\nصفحة المزاد: h
+ ttps://auctions.infath.gov.sa/auctions/441f1994-dfcc-40dc-95ff-d6dca722915
+ b\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/441f1994-dfcc-40dc-95ff-d6dca72
  2915b
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 271 م² – وادي جليل، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261208T160000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-60c28c85-0ea2-4026-8f04-fba31982ae7f@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T212000
 SUMMARY:أرض سكنية 302 م² – وادي جليل، مكة المك
@@ -374,11 +354,12 @@ DESCRIPTION:نوع العقار: أرض\nالمساحة: 302 م²\nالمو
  \nالإغلاق: 2026-12-08 21:20 (توقيت الرياض)\nالمنصة
  : إنفاذ\nالشركة: مؤسسة موسى محمد موسى الحي
  دري للتجارة\nالمزاد: ثروات مكة\nسعر الافت
- تاح: 308\,000 ر.س\nعدد المزايدين: 1\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/60c28c85-0ea2-4026-8f04-fba319
- 82ae7f\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
+ تاح: 308\,000 ر.س\nعدد المزايدات: 1\nعدد المزاي
+ دين: 2\nأعلى مزايدة: 308\,000 ر.س\nصفحة المزاد: h
+ ttps://auctions.infath.gov.sa/auctions/60c28c85-0ea2-4026-8f04-fba31982ae7
+ f\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/60c28c85-0ea2-4026-8f04-fba3198
  2ae7f
 STATUS:CONFIRMED
@@ -391,39 +372,9 @@ TRIGGER;VALUE=DATE-TIME:20261208T172000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-686d56ee-8623-43b2-9f90-ed4f8ecb72e9@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
-DTSTART;TZID=Asia/Riyadh:20261206T120000
-DTEND;TZID=Asia/Riyadh:20261208T192000
-SUMMARY:أرض سكنية 321 م² – وادي جليل، مكة المك
- رمة
-LOCATION:مكة المكرمة، وادي جليل
-DESCRIPTION:نوع العقار: أرض\nالمساحة: 321 م²\nالمو
- قع: مكة المكرمة، وادي جليل\nالمنطقة: مكة ا
- لمكرمة\nالافتتاح: 2026-12-06 12:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-08 19:20 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: مؤسسة موسى محمد موسى الحي
- دري للتجارة\nالمزاد: ثروات مكة\nسعر الافت
- تاح: 376\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov
- .sa/auctions/686d56ee-8623-43b2-9f90-ed4f8ecb72e9\nمرصد المزادا
- ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
- ة. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/686d56ee-8623-43b2-9f90-ed4f8ec
- b72e9
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 321 م² – وادي جليل، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261208T152000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-79013dcc-f7b2-4dd9-bade-62860e8d07ec@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T204000
 SUMMARY:أرض سكنية 904 م² – وادي جليل، مكة المك
@@ -435,10 +386,11 @@ DESCRIPTION:نوع العقار: أرض\nالمساحة: 904 م²\nالمو
  \nالإغلاق: 2026-12-08 20:40 (توقيت الرياض)\nالمنصة
  : إنفاذ\nالشركة: مؤسسة موسى محمد موسى الحي
  دري للتجارة\nالمزاد: ثروات مكة\nسعر الافت
- تاح: 1\,150\,000 ر.س\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/79013dcc-f7b2-4dd9-bade-62860e8d07ec\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
+ تاح: 1\,150\,000 ر.س\nعدد المزايدين: 1\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/79013dcc-f7b2-4dd9-bade-6286
+ 0e8d07ec\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/79013dcc-f7b2-4dd9-bade-62860e8
  d07ec
 STATUS:CONFIRMED
@@ -452,8 +404,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-922dc1a9-2845-4304-9fc6-4befa2675d5f@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T213000
 SUMMARY:أرض سكنية 668 م² – وادي جليل، مكة المك
@@ -481,40 +433,9 @@ TRIGGER;VALUE=DATE-TIME:20261208T173000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-c28b433f-1030-4465-a6dd-1fed6dc1e80c@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
-DTSTART;TZID=Asia/Riyadh:20261206T120000
-DTEND;TZID=Asia/Riyadh:20261208T193000
-SUMMARY:أرض سكنية 299 م² – وادي جليل، مكة المك
- رمة
-LOCATION:مكة المكرمة، وادي جليل
-DESCRIPTION:نوع العقار: أرض\nالمساحة: 299 م²\nالمو
- قع: مكة المكرمة، وادي جليل\nالمنطقة: مكة ا
- لمكرمة\nالافتتاح: 2026-12-06 12:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-08 19:30 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: مؤسسة موسى محمد موسى الحي
- دري للتجارة\nالمزاد: ثروات مكة\nسعر الافت
- تاح: 397\,000 ر.س\nعدد المزايدين: 2\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/c28b433f-1030-4465-a6dd-1fed6d
- c1e80c\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/c28b433f-1030-4465-a6dd-1fed6dc
- 1e80c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 299 م² – وادي جليل، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261208T153000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-d6df4957-4e5b-4aca-85a6-cc9b1e544642@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T195000
 SUMMARY:أرض سكنية 296 م² – وادي جليل، مكة المك
@@ -527,7 +448,7 @@ DESCRIPTION:نوع العقار: أرض\nالمساحة: 296 م²\nالمو
  : إنفاذ\nالشركة: مؤسسة موسى محمد موسى الحي
  دري للتجارة\nالمزاد: ثروات مكة\nسعر الافت
  تاح: 451\,000 ر.س\nعدد المزايدات: 1\nعدد المزاي
- دين: 3\nأعلى مزايدة: 451\,000 ر.س\nصفحة المزاد: h
+ دين: 4\nأعلى مزايدة: 451\,000 ر.س\nصفحة المزاد: h
  ttps://auctions.infath.gov.sa/auctions/d6df4957-4e5b-4aca-85a6-cc9b1e54464
  2\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
  سعار ليست لحظية. تأكد من صفحة المزاد قبل 
@@ -536,17 +457,11 @@ URL:https://auctions.infath.gov.sa/auctions/d6df4957-4e5b-4aca-85a6-cc9b1e5
  44642
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 296 م² – وادي جليل، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261208T155000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f2ab816a-c072-43f3-9f79-203c8970a7cc@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261206T120000
 DTEND;TZID=Asia/Riyadh:20261208T201000
 SUMMARY:أرض سكنية 308 م² – وادي جليل، مكة المك
@@ -567,17 +482,11 @@ URL:https://auctions.infath.gov.sa/auctions/f2ab816a-c072-43f3-9f79-203c897
  0a7cc
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 308 م² – وادي جليل، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261208T161000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2236186b-ea8f-44df-bd8f-f9fb6f044c68@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T202000
 SUMMARY:أرض سكنية 7\,602 م² – التنعيم، مكة المك
@@ -606,8 +515,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-df488e3d-aae5-49c7-901f-a3356749f38e@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T193000
 SUMMARY:أرض سكنية 4\,721 م² – التنعيم، مكة المك
@@ -636,8 +545,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3aea0f8b-31c8-4391-9aa8-e97ee690f378@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T174000
 SUMMARY:أرض سكنية 1\,015 م² – مكة المكرمة
@@ -665,8 +574,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-42a9c31c-74e2-4a51-9877-0414aef733c3@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T175500
 SUMMARY:أرض سكنية 81 م² – الاندلس، مكة المكرم
@@ -695,8 +604,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-be78bc49-e4d7-4133-b1da-91651d4d4c42@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T174500
 SUMMARY:أرض سكنية 1\,507 م² – العوالي، مكة المك

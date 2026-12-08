@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في بريدة 
  - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في بريدة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,34 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-cca1a244-28ad-4ed8-92d2-0f2a2db75184@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T191500
-SUMMARY:أرض زراعية ومزارع 168\,000 م² – بريدة
-LOCATION:بريدة
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 168\,
- 000 م²\nالموقع: بريدة\nالمنطقة: القصيم\nالاف
- تتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق: 2026
- -12-08 19:15 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
- كة: مكتب ابراهيم عبدالعزيز ابراهيم القرع
- اوي للتطوير والاستثمار العقاري\nالمزاد: 
- مزاد عبق بريدة\nسعر الافتتاح: 215\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/cca1a244-28ad-4
- ed8-92d2-0f2a2db75184\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/cca1a244-28ad-4ed8-92d2-0f2a2db
- 75184
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 168\,000 م² – بريدة
-TRIGGER;VALUE=DATE-TIME:20261208T151500Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

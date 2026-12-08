@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-5f20338e-a009-41be-bbe8-aad5566d3da8@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261213T100000
 DTEND;TZID=Asia/Riyadh:20261215T153500
 SUMMARY:أرض زراعية ومزارع 7\,849 م² – المسك، أب
@@ -51,8 +51,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-824cf579-3083-4bf6-9cf2-27ef3903fbb6@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
 DTSTART;TZID=Asia/Riyadh:20261213T100000
 DTEND;TZID=Asia/Riyadh:20261215T153000
 SUMMARY:أرض زراعية ومزارع 52\,993 م² – أبها
@@ -75,6 +75,66 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
  اعية ومزارع 52\,993 م² – أبها
 TRIGGER;VALUE=DATE-TIME:20261215T113000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-260f1c7d-1431-4086-ba4f-ab89318a8fb7@alwahhabi.com
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
+DTSTART;TZID=Asia/Riyadh:20261222T100000
+DTEND;TZID=Asia/Riyadh:20261224T185000
+SUMMARY:أرض زراعية ومزارع 65\,570 م² – حي بني ما
+ لك، أبها
+LOCATION:أبها، حي بني مالك
+DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمس
+ احة: 65\,570 م²\nالموقع: أبها، حي بني مالك\nال
+ منطقة: مكة المكرمة\nالافتتاح: 2026-12-22 10:00 (ت
+ وقيت الرياض)\nالإغلاق: 2026-12-24 18:50 (توقيت ال
+ رياض)\nالمنصة: إنفاذ\nالمزاد: مزاد كنوز عس
+ ير\nسعر الافتتاح: 7\,800\,000 ر.س\nصفحة المزاد: h
+ ttps://auctions.infath.gov.sa/auctions/260f1c7d-1431-4086-ba4f-ab89318a8fb
+ 7\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/260f1c7d-1431-4086-ba4f-ab89318
+ a8fb7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 65\,570 م² – حي بني مالك، أبها
+TRIGGER;VALUE=DATE-TIME:20261224T145000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-89da53a2-95e9-467a-9f74-2dc120684a53@alwahhabi.com
+DTSTAMP:20261208T163400Z
+LAST-MODIFIED:20261208T163400Z
+DTSTART;TZID=Asia/Riyadh:20261222T100000
+DTEND;TZID=Asia/Riyadh:20261224T181000
+SUMMARY:أرض زراعية ومزارع 6\,560 م² – حي المحار
+ ث، أبها
+LOCATION:أبها، حي المحارث
+DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمس
+ احة: 6\,560 م²\nالموقع: أبها، حي المحارث\nالم
+ نطقة: مكة المكرمة\nالافتتاح: 2026-12-22 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-24 18:10 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالمزاد: مزاد كنوز عسي
+ ر\nسعر الافتتاح: 1\,950\,000 ر.س\nصفحة المزاد: htt
+ ps://auctions.infath.gov.sa/auctions/89da53a2-95e9-467a-9f74-2dc120684a53\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/89da53a2-95e9-467a-9f74-2dc1206
+ 84a53
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 6\,560 م² – حي المحارث، أبها
+TRIGGER;VALUE=DATE-TIME:20261224T141000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

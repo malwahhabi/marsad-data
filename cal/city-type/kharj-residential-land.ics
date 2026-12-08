@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في الخرج - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في الخرج.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-f1efbc49-2d26-4da2-8ba6-9070229fba9c@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T175000
-SUMMARY:أرض سكنية 731 م² – حي السهباء، الخرج
-LOCATION:الخرج، حي السهباء
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 731 م
- ²\nالموقع: الخرج، حي السهباء\nالمنطقة: الر
- ياض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-08 17:50 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة المحافظ الذهبية العقار
- ية شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر 
- الافتتاح: 255\,000 ر.س\nصفحة المزاد: https://auctions.
- infath.gov.sa/auctions/f1efbc49-2d26-4da2-8ba6-9070229fba9c\nمرصد ال
- مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
-  لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f1efbc49-2d26-4da2-8ba6-9070229
- fba9c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

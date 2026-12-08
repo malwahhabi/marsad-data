@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات مبنى في بريدة - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات مبنى الجارية والقادمة في ب
- ريدة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,34 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-6c338da2-cb22-481f-9b1f-27a5212cb598@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T184500
-SUMMARY:مبنى 803 م² – الشقة، بريدة
-LOCATION:بريدة، الشقة
-DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 803 م²\
- nالموقع: بريدة، الشقة\nالمنطقة: القصيم\nال
- افتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق: 
- 2026-12-08 18:45 (توقيت الرياض)\nالمنصة: إنفاذ\nال
- شركة: مكتب ابراهيم عبدالعزيز ابراهيم الق
- رعاوي للتطوير والاستثمار العقاري\nالمزا
- د: مزاد عبق بريدة\nسعر الافتتاح: 209\,000 ر.س\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/6c338da2-cb
- 22-481f-9b1f-27a5212cb598\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/6c338da2-cb22-481f-9b1f-27a5212
- cb598
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 803
-  م² – الشقة، بريدة
-TRIGGER;VALUE=DATE-TIME:20261208T144500Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

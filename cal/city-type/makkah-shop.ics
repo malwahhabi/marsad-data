@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محل ومعرض في مكة المكرمة - م
  حمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
-  في مكة المكرمة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,30 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-1fabc502-8275-43f6-9040-31bb79fcf6d0@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
-DTSTART;TZID=Asia/Riyadh:20261206T120000
-DTEND;TZID=Asia/Riyadh:20261208T183000
-SUMMARY:محل ومعرض 2\,500 م² – الخضراء، مكة المك
- رمة
-LOCATION:مكة المكرمة، الخضراء
-DESCRIPTION:نوع العقار: معرض\nالمساحة: 2\,500 م²\nا
- لموقع: مكة المكرمة، الخضراء\nالمنطقة: مكة
-  المكرمة\nالافتتاح: 2026-12-06 12:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-08 18:30 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالشركة: مؤسسة موسى محمد موسى ال
- حيدري للتجارة\nالمزاد: ثروات مكة\nسعر الا
- فتتاح: 8\,950\,000 ر.س\nعدد المزايدات: 1\nعدد الم
- زايدين: 4\nأعلى مزايدة: 8\,950\,000 ر.س\nصفحة الم
- زاد: https://auctions.infath.gov.sa/auctions/1fabc502-8275-43f6-9040-31
- bb79fcf6d0\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/1fabc502-8275-43f6-9040-31bb79f
- cf6d0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في الخرج - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
- لخرج.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,29 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-a203a49a-53c9-4d78-844b-b998b8baa6f5@alwahhabi.com
-DTSTAMP:20261208T143100Z
-LAST-MODIFIED:20261208T143100Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T174000
-SUMMARY:فيلا 387 م² – حي النهضة، الخرج
-LOCATION:الخرج، حي النهضة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 387 
- م²\nالموقع: الخرج، حي النهضة\nالمنطقة: الر
- ياض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-08 17:40 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة المحافظ الذهبية العقار
- ية شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر 
- الافتتاح: 199\,000 ر.س\nعدد المزايدات: 1\nعدد ا
- لمزايدين: 3\nأعلى مزايدة: 199\,000 ر.س\nصفحة ال
- مزاد: https://auctions.infath.gov.sa/auctions/a203a49a-53c9-4d78-844b-
- b998b8baa6f5\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
- e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
- د قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/a203a49a-53c9-4d78-844b-b998b8b
- aa6f5
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
