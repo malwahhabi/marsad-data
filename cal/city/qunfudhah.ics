@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات القنفذة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في القنفذة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,27 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-9814584d-ac6f-4ada-a872-25c2e1b8b813@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T093000
-DTEND;TZID=Asia/Riyadh:20261208T155000
-SUMMARY:أرض سكنية 633 م² – حي الشاطئ، القنفذة
-LOCATION:القنفذة، حي الشاطئ
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 633 م
- ²\nالموقع: القنفذة، حي الشاطئ\nالمنطقة: مك
- ة المكرمة\nالافتتاح: 2026-12-06 09:30 (توقيت الري
- اض)\nالإغلاق: 2026-12-08 15:50 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: شركة ختم العقارية\nالم
- زاد: ضواحي الباحة\nسعر الافتتاح: 156\,500 ر.س\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/9814584d-ac
- 6f-4ada-a872-25c2e1b8b813\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/9814584d-ac6f-4ada-a872-25c2e1b
- 8b813
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

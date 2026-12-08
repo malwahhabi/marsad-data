@@ -20,32 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-ea72636b-0117-47b2-9986-d5d845689254@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T161000
-SUMMARY:أرض سكنية 630 م² – حي الواحة، الخرج
-LOCATION:الخرج، حي الواحة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 630 م
- ²\nالموقع: الخرج، حي الواحة\nالمنطقة: الري
- اض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-08 16:10 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة المحافظ الذهبية العقاري
- ة شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر ا
- لافتتاح: 82\,500 ر.س\nصفحة المزاد: https://auctions.inf
- ath.gov.sa/auctions/ea72636b-0117-47b2-9986-d5d845689254\nمرصد الم
- زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
- لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/ea72636b-0117-47b2-9986-d5d8456
- 89254
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-f1efbc49-2d26-4da2-8ba6-9070229fba9c@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T175000
 SUMMARY:أرض سكنية 731 م² – حي السهباء، الخرج
@@ -64,11 +41,5 @@ URL:https://auctions.infath.gov.sa/auctions/f1efbc49-2d26-4da2-8ba6-9070229
  fba9c
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 731 م² – حي السهباء، الخرج
-TRIGGER;VALUE=DATE-TIME:20261208T135000Z
-END:VALARM
 END:VEVENT
 END:VCALENDAR

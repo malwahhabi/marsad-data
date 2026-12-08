@@ -19,36 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:wasalt-6028756@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261205T100000
-DTEND;TZID=Asia/Riyadh:20261208T163000
-SUMMARY:فيلا 734 م² – الجبيل
-LOCATION:الجبيل
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 734 
- م²\nالموقع: الجبيل\nالافتتاح: 2026-12-05 10:00 (تو
- قيت الرياض)\nالإغلاق: 2026-12-08 16:30 (توقيت الر
- ياض)\nالمنصة: وصلت\nالشركة: شركة الثروة ال
- اولى العقارية\nالمزاد: مزاد فيلا الجبيل\n
- سعر الافتتاح: 1\,480\,000 ر.س\nصفحة المزاد: https:/
- /auction.wasalt.sa/auction-group/1199\nمرصد المزادات: https://
- alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
-URL:https://auction.wasalt.sa/auction-group/1199
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 734
-  م² – الجبيل
-TRIGGER;VALUE=DATE-TIME:20261208T123000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-65f079b9-b229-4726-8feb-cbf98bde8a14@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T184500
 SUMMARY:محل ومعرض 988 م² – صناعية العريفي، الج
@@ -79,8 +52,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dar-1388@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261231T180000
 SUMMARY:أرض سكنية 89\,959 م² – حي روضه الخالدية،

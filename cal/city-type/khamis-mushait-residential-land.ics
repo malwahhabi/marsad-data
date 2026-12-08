@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في خميس مشيط - محم
  د الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في خميس مشيط.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,96 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-56acc829-3575-40a9-9c42-043ccee71962@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T154000
-SUMMARY:أرض سكنية 596 م² – المعمورة، خميس مشيط
-LOCATION:خميس مشيط، المعمورة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 596 م
- ²\nالموقع: خميس مشيط، المعمورة\nالمنطقة: ع
- سير\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-08 15:40 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة تحالف نمو\nالمزاد: مزاد 
- صفوة الخميس\nسعر الافتتاح: 855\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/56acc829-3575-40a9-9
- c42-043ccee71962\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/56acc829-3575-40a9-9c42-043ccee
- 71962
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-b50916a5-510b-4103-ae48-9809a850fe1d@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T153000
-SUMMARY:أرض سكنية 600 م² – المعمورة، خميس مشيط
-LOCATION:خميس مشيط، المعمورة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
- ²\nالموقع: خميس مشيط، المعمورة\nالمنطقة: ع
- سير\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-08 15:30 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة تحالف نمو\nالمزاد: مزاد 
- صفوة الخميس\nسعر الافتتاح: 338\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/b50916a5-510b-4103-a
- e48-9809a850fe1d\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/b50916a5-510b-4103-ae48-9809a85
- 0fe1d
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-c017f115-5abb-46c5-af17-16fbca778b67@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T161500
-SUMMARY:أرض سكنية 461 م² – شباعة، خميس مشيط
-LOCATION:خميس مشيط، شباعة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 461 م
- ²\nالموقع: خميس مشيط، شباعة\nالمنطقة: عسير
- \nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-08 16:15 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالشركة: شركة تحالف نمو\nالمزاد: مزاد صفو
- ة الخميس\nسعر الافتتاح: 338\,000 ر.س\nصفحة الم
- زاد: https://auctions.infath.gov.sa/auctions/c017f115-5abb-46c5-af17-16
- fbca778b67\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/c017f115-5abb-46c5-af17-16fbca7
- 78b67
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-f670cc31-58f5-40ba-9745-2bfddc5fd11e@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T154500
-SUMMARY:أرض سكنية 600 م² – المعمورة، خميس مشيط
-LOCATION:خميس مشيط، المعمورة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
- ²\nالموقع: خميس مشيط، المعمورة\nالمنطقة: ع
- سير\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-08 15:45 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة تحالف نمو\nالمزاد: مزاد 
- صفوة الخميس\nسعر الافتتاح: 328\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/f670cc31-58f5-40ba-9
- 745-2bfddc5fd11e\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f670cc31-58f5-40ba-9745-2bfddc5
- fd11e
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

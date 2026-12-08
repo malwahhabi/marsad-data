@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في الجبيل - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
- لجبيل.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:wasalt-6028756@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261205T100000
-DTEND;TZID=Asia/Riyadh:20261208T163000
-SUMMARY:فيلا 734 م² – الجبيل
-LOCATION:الجبيل
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 734 
- م²\nالموقع: الجبيل\nالافتتاح: 2026-12-05 10:00 (تو
- قيت الرياض)\nالإغلاق: 2026-12-08 16:30 (توقيت الر
- ياض)\nالمنصة: وصلت\nالشركة: شركة الثروة ال
- اولى العقارية\nالمزاد: مزاد فيلا الجبيل\n
- سعر الافتتاح: 1\,480\,000 ر.س\nصفحة المزاد: https:/
- /auction.wasalt.sa/auction-group/1199\nمرصد المزادات: https://
- alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
-URL:https://auction.wasalt.sa/auction-group/1199
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 734
-  م² – الجبيل
-TRIGGER;VALUE=DATE-TIME:20261208T123000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

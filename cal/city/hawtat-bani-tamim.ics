@@ -20,32 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-427e551a-623b-4b06-96a2-1a6131abec30@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T162000
-SUMMARY:بيت 107 م² – حوطة بني تميم
-LOCATION:حوطة بني تميم
-DESCRIPTION:نوع العقار: بيت\nالمساحة: 107 م²\nالمو
- قع: حوطة بني تميم\nالمنطقة: الرياض\nالافتت
- اح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
- 08 16:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
- : شركة المحافظ الذهبية العقارية شركة شخص 
- واحد\nالمزاد: صفوة الخرج\nسعر الافتتاح: 56\,
- 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
- 427e551a-623b-4b06-96a2-1a6131abec30\nمرصد المزادات: https://a
- lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/427e551a-623b-4b06-96a2-1a6131a
- bec30
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-f9d11520-ec7d-459c-9dec-2e451a8150b9@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T181000
 SUMMARY:فيلا 528 م² – حي الحزام الحلوة، حوطة ب
@@ -66,11 +43,5 @@ URL:https://auctions.infath.gov.sa/auctions/f9d11520-ec7d-459c-9dec-2e451a8
  150b9
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 528
-  م² – حي الحزام الحلوة، حوطة بني تميم
-TRIGGER;VALUE=DATE-TIME:20261208T141000Z
-END:VALARM
 END:VEVENT
 END:VCALENDAR

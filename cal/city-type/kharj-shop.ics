@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محل ومعرض في الخرج - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
-  في الخرج.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,35 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-d9d1fe63-2f3b-45f5-9966-460eaada796e@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T163000
-SUMMARY:محل ومعرض 726 م² – حي الناصفة، الخرج
-LOCATION:الخرج، حي الناصفة
-DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 7
- 26 م²\nالموقع: الخرج، حي الناصفة\nالمنطقة: 
- الرياض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-08 16:30 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: شركة المحافظ الذهبية الع
- قارية شركة شخص واحد\nالمزاد: صفوة الخرج\nس
- عر الافتتاح: 1\,600\,000 ر.س\nعدد المزايدات: 7\nع
- دد المزايدين: 4\nأعلى مزايدة: 1\,660\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/d9d1fe63-2f3b-4
- 5f5-9966-460eaada796e\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d9d1fe63-2f3b-45f5-9966-460eaad
- a796e
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
- عرض 726 م² – حي الناصفة، الخرج
-TRIGGER;VALUE=DATE-TIME:20261208T123000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

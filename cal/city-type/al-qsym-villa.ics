@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-245970b6-6529-404e-9cb9-6fbabca0b907@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T174000
 SUMMARY:فيلا 461 م² – القصيم
@@ -41,46 +41,11 @@ URL:https://auctions.infath.gov.sa/auctions/245970b6-6529-404e-9cb9-6fbabca
  0b907
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 461
-  م² – القصيم
-TRIGGER;VALUE=DATE-TIME:20261208T134000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-2a9859b3-e4a9-4165-afdd-be588181d40d@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T173000
-SUMMARY:فيلا 600 م² – الملك فيصل، القصيم
-LOCATION:القصيم، الملك فيصل
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
- م²\nالموقع: القصيم، الملك فيصل\nالمنطقة: ا
- لقصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-08 17:30 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: شركة المنصة الأولى للمزاد
- ات\nالمزاد: مزاد الوسم\nسعر الافتتاح: 400\,000
-  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/2a9
- 859b3-e4a9-4165-afdd-be588181d40d\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/2a9859b3-e4a9-4165-afdd-be58818
- 1d40d
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
-  م² – الملك فيصل، القصيم
-TRIGGER;VALUE=DATE-TIME:20261208T133000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7387169c-867b-46ab-94f8-ebfbb8975530@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T191000
 SUMMARY:فيلا 688 م² – حي الطلعة، القصيم
@@ -108,8 +73,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7ac51e02-6680-4e3b-adca-9152fff879ab@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T175000
 SUMMARY:فيلا 488 م² – الملك فهد، القصيم
@@ -128,17 +93,11 @@ URL:https://auctions.infath.gov.sa/auctions/7ac51e02-6680-4e3b-adca-9152fff
  879ab
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 488
-  م² – الملك فهد، القصيم
-TRIGGER;VALUE=DATE-TIME:20261208T135000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-89af5848-cf38-4173-86d9-82ba9dd34e9c@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T185000
 SUMMARY:فيلا 308 م² – حي الأندلس، القصيم
@@ -166,8 +125,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-8e6dc5a5-0c25-4cfb-b789-4e9b2ea1109b@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T180000
 SUMMARY:فيلا 1\,260 م² – حي الربوة، القصيم
@@ -184,139 +143,6 @@ DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,26
   صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/8e6dc5a5-0c25-4cfb-b789-4e9b2ea
  1109b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
- 260 م² – حي الربوة، القصيم
-TRIGGER;VALUE=DATE-TIME:20261208T140000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-944737c1-6714-4927-8c3d-6165b5bed856@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T170000
-SUMMARY:فيلا 616 م² – الروضة، القصيم
-LOCATION:القصيم، الروضة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 616 
- م²\nالموقع: القصيم، الروضة\nالمنطقة: القص
- يم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-08 17:00 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة المنصة الأولى للمزادات\n
- المزاد: مزاد الوسم\nسعر الافتتاح: 535\,000 ر.س
- \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/944737c1-
- 6714-4927-8c3d-6165b5bed856\nمرصد المزادات: https://alwahhabi.
- com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
- حة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/944737c1-6714-4927-8c3d-6165b5b
- ed856
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 616
-  م² – الروضة، القصيم
-TRIGGER;VALUE=DATE-TIME:20261208T130000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-a6bb82e4-ab75-4e3d-9f82-4c0e97b7a0de@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T162000
-SUMMARY:فيلا 725 م² – السعادة، القصيم
-LOCATION:القصيم، السعادة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 725 
- م²\nالموقع: القصيم، السعادة\nالمنطقة: الق
- صيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-08 16:20 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة المنصة الأولى للمزادات\
- nالمزاد: مزاد الوسم\nسعر الافتتاح: 327\,000 ر.
- س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/a6bb82e
- 4-ab75-4e3d-9f82-4c0e97b7a0de\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/a6bb82e4-ab75-4e3d-9f82-4c0e97b
- 7a0de
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-bbf85620-3099-4ee1-bfce-93e6add3f8a2@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T160000
-SUMMARY:فيلا 266 م² – الصالحية، القصيم
-LOCATION:القصيم، الصالحية
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 266 
- م²\nالموقع: القصيم، الصالحية\nالمنطقة: ال
- قصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-08 16:00 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة المنصة الأولى للمزادا
- ت\nالمزاد: مزاد الوسم\nسعر الافتتاح: 362\,000 
- ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/bbf8
- 5620-3099-4ee1-bfce-93e6add3f8a2\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/bbf85620-3099-4ee1-bfce-93e6add
- 3f8a2
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-ed4d751e-5b94-4f7d-bb69-b804c707383c@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T172000
-SUMMARY:فيلا 2\,050 م² – حي ابانات، القصيم
-LOCATION:القصيم، حي ابانات
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 2\,05
- 0 م²\nالموقع: القصيم، حي ابانات\nالمنطقة: ا
- لقصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-08 17:20 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: شركة المنصة الأولى للمزاد
- ات\nالمزاد: مزاد الوسم\nسعر الافتتاح: 221\,000
-  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/ed4
- d751e-5b94-4f7d-bb69-b804c707383c\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/ed4d751e-5b94-4f7d-bb69-b804c70
- 7383c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 2\,
- 050 م² – حي ابانات، القصيم
-TRIGGER;VALUE=DATE-TIME:20261208T132000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-f35af71f-3c0d-4d8d-9784-c8f32aaf59fd@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T161000
-SUMMARY:فيلا 500 م² – الملك فهد، القصيم
-LOCATION:القصيم، الملك فهد
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 500 
- م²\nالموقع: القصيم، الملك فهد\nالمنطقة: ال
- قصيم\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-08 16:10 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة المنصة الأولى للمزادا
- ت\nالمزاد: مزاد الوسم\nسعر الافتتاح: 595\,000 
- ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/f35a
- f71f-3c0d-4d8d-9784-c8f32aaf59fd\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f35af71f-3c0d-4d8d-9784-c8f32aa
- f59fd
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

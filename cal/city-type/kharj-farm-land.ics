@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-5850a02a-c83c-4659-aa29-be2437dcd974@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T180000
 SUMMARY:أرض زراعية ومزارع 11\,066 م² – حي الرحما
@@ -43,42 +43,11 @@ URL:https://auctions.infath.gov.sa/auctions/5850a02a-c83c-4659-aa29-be2437d
  cd974
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 11\,066 م² – حي الرحمانية غرب ال
- هياثم، الخرج
-TRIGGER;VALUE=DATE-TIME:20261208T140000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-f6c9bb77-3358-4236-87f8-158fb7858d93@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T160000
-SUMMARY:أرض زراعية ومزارع 350\,450 م² – حي السهب
- اء، الخرج
-LOCATION:الخرج، حي السهباء
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 350\,450 م²\
- nالموقع: الخرج، حي السهباء\nالمنطقة: الري
- اض\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-08 16:00 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة المحافظ الذهبية العقاري
- ة شركة شخص واحد\nالمزاد: صفوة الخرج\nسعر ا
- لافتتاح: 2\,900\,000 ر.س\nصفحة المزاد: https://auctions
- .infath.gov.sa/auctions/f6c9bb77-3358-4236-87f8-158fb7858d93\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f6c9bb77-3358-4236-87f8-158fb78
- 58d93
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48337@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261217T200000
 SUMMARY:أرض زراعية ومزارع 50\,000 م² – حي السهبا

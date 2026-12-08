@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-74767e29-90c8-476b-8ab0-7b6df1808ae4@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261206T100000
 DTEND;TZID=Asia/Riyadh:20261208T174000
 SUMMARY:أرض تجارية 28\,734 م² – حي النخيل، بريدة
@@ -34,7 +34,7 @@ DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
  لمنصة: إنفاذ\nالشركة: مكتب ابراهيم عبدالع
  زيز ابراهيم القرعاوي للتطوير والاستثمار
   العقاري\nالمزاد: مزاد عبق بريدة\nسعر الاف
- تتاح: 8\,450\,000 ر.س\nعدد المزايدين: 1\nصفحة الم
+ تتاح: 8\,450\,000 ر.س\nعدد المزايدين: 2\nصفحة الم
  زاد: https://auctions.infath.gov.sa/auctions/74767e29-90c8-476b-8ab0-7b
  6df1808ae4\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
  \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
@@ -43,17 +43,11 @@ URL:https://auctions.infath.gov.sa/auctions/74767e29-90c8-476b-8ab0-7b6df18
  08ae4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 28\,734 م² – حي النخيل، بريدة
-TRIGGER;VALUE=DATE-TIME:20261208T134000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16160@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261213T080000
 DTEND;TZID=Asia/Riyadh:20261217T190000
 SUMMARY:أرض تجارية 827 م² – الشفاء، بريدة

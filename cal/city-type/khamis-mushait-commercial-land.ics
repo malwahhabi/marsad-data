@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض تجارية في خميس مشيط - مح
  مد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
- ة في خميس مشيط.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,28 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-476b9243-9fdb-40a0-82b3-fc9ec078d82f@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T153500
-SUMMARY:أرض تجارية 596 م² – المعمورة، خميس مشي
- ط
-LOCATION:خميس مشيط، المعمورة
-DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 596 
- م²\nالموقع: خميس مشيط، المعمورة\nالمنطقة: 
- عسير\nالافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-08 15:35 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة تحالف نمو\nالمزاد: مزاد
-  صفوة الخميس\nسعر الافتتاح: 840\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/476b9243-9fdb-40a0-8
- 2b3-fc9ec078d82f\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/476b9243-9fdb-40a0-82b3-fc9ec07
- 8d82f
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

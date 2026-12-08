@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في خميس م
  شيط - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في خميس مشيط.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,28 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-f1f00000-1253-4606-bbb7-c9952e6b04c6@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T155000
-SUMMARY:أرض زراعية ومزارع 59\,113 م² – الجبل، خم
- يس مشيط
-LOCATION:خميس مشيط، الجبل
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 59\,113 م²\n
- الموقع: خميس مشيط، الجبل\nالمنطقة: عسير\nا
- لافتتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-08 15:50 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: شركة تحالف نمو\nالمزاد: مزاد صفوة ا
- لخميس\nسعر الافتتاح: 11\,000\,000 ر.س\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/f1f00000-1253-4606-bbb7-c995
- 2e6b04c6\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f1f00000-1253-4606-bbb7-c9952e6
- b04c6
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

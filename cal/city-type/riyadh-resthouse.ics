@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:wasalt-5984290@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:استراحة 3\,570 م² – حي الرمال، الرياض
@@ -44,6 +44,34 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
  ة 3\,570 م² – حي الرمال، الرياض
 TRIGGER;VALUE=DATE-TIME:20261213T151000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-87a5936d-b8d1-4e69-8c71-3dad64b74883@alwahhabi.com
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T163400
+SUMMARY:استراحة – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: استراحة\nالموقع: الرياض
+ \nالمنطقة: الرياض\nالافتتاح: 2026-12-10 12:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-14 16:34 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: قباء المدينة\nس
+ عر الافتتاح: 520\,000 ر.س\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/87a5936d-b8d1-4e69-8c71-3dad64b74883\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/87a5936d-b8d1-4e69-8c71-3dad64b
+ 74883
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة – الرياض
+TRIGGER;VALUE=DATE-TIME:20261214T123400Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

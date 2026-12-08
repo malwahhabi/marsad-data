@@ -20,61 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-2675512b-3b3d-4018-9d30-0d46650a2ceb@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T160500
-SUMMARY:فيلا 708 م² – خميس مشيط
-LOCATION:خميس مشيط
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 708 
- م²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالاف
- تتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق: 2026
- -12-08 16:05 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
- كة: شركة تحالف نمو\nالمزاد: مزاد صفوة الخم
- يس\nسعر الافتتاح: 515\,000 ر.س\nصفحة المزاد: http
- s://auctions.infath.gov.sa/auctions/2675512b-3b3d-4018-9d30-0d46650a2ceb\n
- مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
- ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
- قرار.
-URL:https://auctions.infath.gov.sa/auctions/2675512b-3b3d-4018-9d30-0d46650
- a2ceb
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-cba1532b-1f1c-4ff5-8ef5-d596c71c577f@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T100000
-DTEND;TZID=Asia/Riyadh:20261208T163500
-SUMMARY:فيلا 630 م² – خميس مشيط
-LOCATION:خميس مشيط
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 630 
- م²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالاف
- تتاح: 2026-12-06 10:00 (توقيت الرياض)\nالإغلاق: 2026
- -12-08 16:35 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
- كة: شركة تحالف نمو\nالمزاد: مزاد صفوة الخم
- يس\nسعر الافتتاح: 1\,400\,000 ر.س\nصفحة المزاد: h
- ttps://auctions.infath.gov.sa/auctions/cba1532b-1f1c-4ff5-8ef5-d596c71c577
- f\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/cba1532b-1f1c-4ff5-8ef5-d596c71
- c577f
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 630
-  م² – خميس مشيط
-TRIGGER;VALUE=DATE-TIME:20261208T123500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-f08c0058-4eaf-4969-9e30-7eba5e7fbd52@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261213T100000
 DTEND;TZID=Asia/Riyadh:20261215T150500
 SUMMARY:فيلا 600 م² – الأسواق، خميس مشيط
@@ -102,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-916e4232-2289-4e26-a1aa-85d112833a4b@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T160000
 SUMMARY:فيلا 392 م² – الفتح، خميس مشيط
@@ -132,8 +80,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d8e97608-075d-49d6-85cf-70239772f5a2@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
+DTSTAMP:20261208T143100Z
+LAST-MODIFIED:20261208T143100Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T162000
 SUMMARY:فيلا 560 م² – شمال التضامن، خميس مشيط

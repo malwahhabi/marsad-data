@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في النعيرية - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
- لنعيرية.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-0ef4636a-aaf4-4e6f-8a41-de22498348d0@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T110000
-DTEND;TZID=Asia/Riyadh:20261208T172000
-SUMMARY:فيلا 1\,596 م² – النعيرية
-LOCATION:النعيرية
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,59
- 6 م²\nالموقع: النعيرية\nالمنطقة: المنطقة ا
- لشرقية\nالافتتاح: 2026-12-06 11:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-08 17:20 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: شركة شبكة الاصول العقاري
- ة\nالمزاد: نخب الشرق\nسعر الافتتاح: 740\,000 ر.
- س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/0ef4636
- a-aaf4-4e6f-8a41-de22498348d0\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/0ef4636a-aaf4-4e6f-8a41-de22498
- 348d0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
- 596 م² – النعيرية
-TRIGGER;VALUE=DATE-TIME:20261208T132000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

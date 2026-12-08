@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات الباحة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في الباحة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,57 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-7073abc7-3ce5-4951-83f1-2b2ade47af24@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T093000
-DTEND;TZID=Asia/Riyadh:20261208T170000
-SUMMARY:أرض سكنية 4\,143 م² – حي بني مشهور، البا
- حة
-LOCATION:الباحة، حي بني مشهور
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 4\,143 
- م²\nالموقع: الباحة، حي بني مشهور\nالمنطقة:
-  الباحة\nالافتتاح: 2026-12-06 09:30 (توقيت الرياض
- )\nالإغلاق: 2026-12-08 17:00 (توقيت الرياض)\nالمنص
- ة: إنفاذ\nالشركة: شركة ختم العقارية\nالمزا
- د: ضواحي الباحة\nسعر الافتتاح: 1\,150\,000 ر.س\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/7073abc7-3c
- e5-4951-83f1-2b2ade47af24\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/7073abc7-3ce5-4951-83f1-2b2ade4
- 7af24
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 4\,143 م² – حي بني مشهور، الباحة
-TRIGGER;VALUE=DATE-TIME:20261208T130000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-d6621b76-716c-4d5f-ba57-60a3c4dfc674@alwahhabi.com
-DTSTAMP:20261208T122600Z
-LAST-MODIFIED:20261208T122600Z
-DTSTART;TZID=Asia/Riyadh:20261206T093000
-DTEND;TZID=Asia/Riyadh:20261208T161000
-SUMMARY:عمارة 600 م² – حي السوق، الباحة
-LOCATION:الباحة، حي السوق
-DESCRIPTION:نوع العقار: عمارة\nالمساحة: 600 م²\nال
- موقع: الباحة، حي السوق\nالمنطقة: الباحة\nا
- لافتتاح: 2026-12-06 09:30 (توقيت الرياض)\nالإغلاق
- : 2026-12-08 16:10 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: شركة ختم العقارية\nالمزاد: ضواحي ا
- لباحة\nسعر الافتتاح: 2\,650\,000 ر.س\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/d6621b76-716c-4d5f-ba57-60a3
- c4dfc674\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d6621b76-716c-4d5f-ba57-60a3c4d
- fc674
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
