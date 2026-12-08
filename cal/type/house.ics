@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-65823@alwahhabi.com
-DTSTAMP:20261208T163400Z
-LAST-MODIFIED:20261208T163400Z
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
 DTSTART;TZID=Asia/Riyadh:20261205T100000
 DTEND;TZID=Asia/Riyadh:20261209T201000
 SUMMARY:بيت 178 م² – حي الأصيفرين، المدينة الم
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-676d8424-76a2-48f4-b285-8f0e107f93d9@alwahhabi.com
-DTSTAMP:20261208T163400Z
-LAST-MODIFIED:20261208T163400Z
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
 DTSTART;TZID=Asia/Riyadh:20261205T130000
 DTEND;TZID=Asia/Riyadh:20261209T172000
 SUMMARY:بيت 691 م² – حي السيل الكبير، مكة المك
@@ -80,8 +80,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b1a2c986-0802-45b4-b4bf-f1352a8fd9e5@alwahhabi.com
-DTSTAMP:20261208T163400Z
-LAST-MODIFIED:20261208T163400Z
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
 DTSTART;TZID=Asia/Riyadh:20261205T130000
 DTEND;TZID=Asia/Riyadh:20261209T170500
 SUMMARY:بيت 163 م² – حي المعابدة، مكة المكرمة
@@ -109,8 +109,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-020f8565-318c-4d63-a990-d617b6c0c6a4@alwahhabi.com
-DTSTAMP:20261208T163400Z
-LAST-MODIFIED:20261208T163400Z
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
 DTSTART;TZID=Asia/Riyadh:20261210T100000
 DTEND;TZID=Asia/Riyadh:20261214T173000
 SUMMARY:بيت 1\,796 م² – الشملي
@@ -138,8 +138,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-19d7c0be-caca-41e7-ab6b-cea00fbc6f69@alwahhabi.com
-DTSTAMP:20261208T163400Z
-LAST-MODIFIED:20261208T163400Z
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T190500
 SUMMARY:بيت 966 م² – الكلابية، الأحساء
@@ -167,8 +167,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c93d977c-aaa3-4b63-aa7f-81ca29627e50@alwahhabi.com
-DTSTAMP:20261208T163400Z
-LAST-MODIFIED:20261208T163400Z
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T174000
 SUMMARY:بيت 300 م² – ابو موسى الاشعري، حفر الب
@@ -197,8 +197,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c9f2d95a-1148-4697-aa22-48a281c7bb95@alwahhabi.com
-DTSTAMP:20261208T163400Z
-LAST-MODIFIED:20261208T163400Z
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
 DTSTART;TZID=Asia/Riyadh:20261215T130000
 DTEND;TZID=Asia/Riyadh:20261217T162000
 SUMMARY:بيت 2\,500 م² – حي الخمره، تربة
@@ -222,6 +222,64 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 2\,50
  0 م² – حي الخمره، تربة
 TRIGGER;VALUE=DATE-TIME:20261217T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1285e465-9d43-40bb-bdfd-a95c1bbc0fe7@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T171000
+SUMMARY:بيت 276 م² – حي الوسيطة، الأحساء
+LOCATION:الأحساء، حي الوسيطة
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 276 م²\
+ nالموقع: الأحساء، حي الوسيطة\nالمنطقة: ال
+ منطقة الشرقية\nالافتتاح: 2026-12-27 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-29 17:10 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: مكتب دار المساح لل
+ عقارات\nالمزاد: جوهرة الأحساء\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/1285e465-9d43-40bb-bdfd-a95c1b
+ bc0fe7\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1285e465-9d43-40bb-bdfd-a95c1bb
+ c0fe7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 276 
+ م² – حي الوسيطة، الأحساء
+TRIGGER;VALUE=DATE-TIME:20261229T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8f0e7fe8-cb36-4755-a181-119272dc24eb@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T164000
+SUMMARY:بيت 66 م² – حي الناصرية، الأحساء
+LOCATION:الأحساء، حي الناصرية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 66 م²\n
+ الموقع: الأحساء، حي الناصرية\nالمنطقة: ال
+ منطقة الشرقية\nالافتتاح: 2026-12-27 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-29 16:40 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: مكتب دار المساح لل
+ عقارات\nالمزاد: جوهرة الأحساء\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/8f0e7fe8-cb36-4755-a181-119272
+ dc24eb\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8f0e7fe8-cb36-4755-a181-119272d
+ c24eb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 66 م
+ ² – حي الناصرية، الأحساء
+TRIGGER;VALUE=DATE-TIME:20261229T124000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

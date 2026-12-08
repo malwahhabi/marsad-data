@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-65822@alwahhabi.com
-DTSTAMP:20261208T163400Z
-LAST-MODIFIED:20261208T163400Z
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
 DTSTART;TZID=Asia/Riyadh:20261205T100000
 DTEND;TZID=Asia/Riyadh:20261209T200000
 SUMMARY:عمارة 750 م² – حي الملك فهد، المدينة ا
@@ -47,6 +47,128 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
  50 م² – حي الملك فهد، المدينة المنورة
 TRIGGER;VALUE=DATE-TIME:20261209T160000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1164576b-cf10-4d77-b75f-3b4da6debc0c@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T163600
+SUMMARY:عمارة 284 م² – شظاة، المدينة المنورة
+LOCATION:المدينة المنورة، شظاة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 284
+  م²\nالموقع: المدينة المنورة، شظاة\nالمنط
+ قة: المدينة المنورة\nالافتتاح: 2026-12-10 12:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-14 16:36 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة بن سعي
+ دان للخدمات العقارية شركة شخص واحد\nالمز
+ اد: قباء المدينة\nسعر الافتتاح: 685\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/1164576b-cf10
+ -4d77-b75f-3b4da6debc0c\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1164576b-cf10-4d77-b75f-3b4da6d
+ ebc0c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ 84 م² – شظاة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261214T123600Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-48a5a0bc-ebf7-492e-ab5b-c11dfec32f5f@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T165800
+SUMMARY:عمارة 1\,727 م² – العريض، المدينة المنو
+ رة
+LOCATION:المدينة المنورة، العريض
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 1\,
+ 727 م²\nالموقع: المدينة المنورة، العريض\nال
+ منطقة: المدينة المنورة\nالافتتاح: 2026-12-10 12
+ :00 (توقيت الرياض)\nالإغلاق: 2026-12-14 16:58 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة بن س
+ عيدان للخدمات العقارية شركة شخص واحد\nال
+ مزاد: قباء المدينة\nسعر الافتتاح: 8\,500\,000 ر
+ .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/48a5a0
+ bc-ebf7-492e-ab5b-c11dfec32f5f\nمرصد المزادات: https://alwahha
+ bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/48a5a0bc-ebf7-492e-ab5b-c11dfec
+ 32f5f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,727 م² – العريض، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261214T125800Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6256b036-b944-400b-920e-e168db1b1637@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T165400
+SUMMARY:عمارة 793 م² – الروابي، المدينة المنو
+ رة
+LOCATION:المدينة المنورة، الروابي
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 793
+  م²\nالموقع: المدينة المنورة، الروابي\nال
+ منطقة: المدينة المنورة\nالافتتاح: 2026-12-10 12
+ :00 (توقيت الرياض)\nالإغلاق: 2026-12-14 16:54 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة بن س
+ عيدان للخدمات العقارية شركة شخص واحد\nال
+ مزاد: قباء المدينة\nسعر الافتتاح: 2\,150\,000 ر
+ .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/6256b0
+ 36-b944-400b-920e-e168db1b1637\nمرصد المزادات: https://alwahha
+ bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6256b036-b944-400b-920e-e168db1
+ b1637
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 93 م² – الروابي، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261214T125400Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c927056a-700b-492f-8f9b-7ce3da33e1c5@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T165000
+SUMMARY:عمارة 800 م² – نبلاء، المدينة المنورة
+LOCATION:المدينة المنورة، نبلاء
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 800
+  م²\nالموقع: المدينة المنورة، نبلاء\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-10 12:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-14 16:50 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة بن سعي
+ دان للخدمات العقارية شركة شخص واحد\nالمز
+ اد: قباء المدينة\nسعر الافتتاح: 1\,350\,000 ر.س\
+ nصفحة المزاد: https://auctions.infath.gov.sa/auctions/c927056a-7
+ 00b-492f-8f9b-7ce3da33e1c5\nمرصد المزادات: https://alwahhabi.c
+ om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c927056a-700b-492f-8f9b-7ce3da3
+ 3e1c5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 8
+ 00 م² – نبلاء، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261214T125000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

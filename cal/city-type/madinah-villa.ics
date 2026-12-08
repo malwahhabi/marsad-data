@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في المدينة المنورة - م
  حمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لمدينة المنورة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,96 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-2907a201-28cb-4eaa-9ad8-8d3444a48180@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T165600
+SUMMARY:فيلا 1\,430 م² – الملك فهد، المدينة الم
+ نورة
+LOCATION:المدينة المنورة، الملك فهد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,43
+ 0 م²\nالموقع: المدينة المنورة، الملك فهد\n
+ المنطقة: المدينة المنورة\nالافتتاح: 2026-12-1
+ 0 12:00 (توقيت الرياض)\nالإغلاق: 2026-12-14 16:56 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة ب
+ ن سعيدان للخدمات العقارية شركة شخص واحد\n
+ المزاد: قباء المدينة\nسعر الافتتاح: 2\,250\,00
+ 0 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/29
+ 07a201-28cb-4eaa-9ad8-8d3444a48180\nمرصد المزادات: https://alw
+ ahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2907a201-28cb-4eaa-9ad8-8d3444a
+ 48180
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 430 م² – الملك فهد، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261214T125600Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-32cf054c-c135-4704-827b-8e1cab537ca7@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T164000
+SUMMARY:فيلا 600 م² – ابو كبير، المدينة المنور
+ ة
+LOCATION:المدينة المنورة، ابو كبير
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالموقع: المدينة المنورة، ابو كبير\nال
+ منطقة: المدينة المنورة\nالافتتاح: 2026-12-10 12
+ :00 (توقيت الرياض)\nالإغلاق: 2026-12-14 16:40 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة بن س
+ عيدان للخدمات العقارية شركة شخص واحد\nال
+ مزاد: قباء المدينة\nسعر الافتتاح: 1\,200\,000 ر
+ .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/32cf05
+ 4c-c135-4704-827b-8e1cab537ca7\nمرصد المزادات: https://alwahha
+ bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/32cf054c-c135-4704-827b-8e1cab5
+ 37ca7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م² – ابو كبير، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261214T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b8904eca-1790-4351-95d2-23b22b5775c4@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T163200
+SUMMARY:فيلا 400 م² – المطار، المدينة المنورة
+LOCATION:المدينة المنورة، المطار
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: المدينة المنورة، المطار\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-10 12:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-14 16:32 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة بن سعي
+ دان للخدمات العقارية شركة شخص واحد\nالمز
+ اد: قباء المدينة\nسعر الافتتاح: 460\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/b8904eca-1790
+ -4351-95d2-23b22b5775c4\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b8904eca-1790-4351-95d2-23b22b5
+ 775c4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
+  م² – المطار، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261214T123200Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

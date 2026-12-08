@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محل ومعرض في المدينة المنو
  رة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
+  في المدينة المنورة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,35 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-b5474691-4b31-488e-b286-d18a937a62f5@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T165200
+SUMMARY:محل ومعرض 4\,694 م² – القبيبة، المدينة 
+ المنورة
+LOCATION:المدينة المنورة، القبيبة
+DESCRIPTION:نوع العقار: ورشة ورش\nالمساحة: 4\,694 م
+ ²\nالموقع: المدينة المنورة، القبيبة\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-10 12:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-14 16:52 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة بن سعي
+ دان للخدمات العقارية شركة شخص واحد\nالمز
+ اد: قباء المدينة\nسعر الافتتاح: 3\,400\,000 ر.س\
+ nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b5474691-4
+ b31-488e-b286-d18a937a62f5\nمرصد المزادات: https://alwahhabi.c
+ om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b5474691-4b31-488e-b286-d18a937
+ a62f5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 4\,694 م² – القبيبة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261214T125200Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

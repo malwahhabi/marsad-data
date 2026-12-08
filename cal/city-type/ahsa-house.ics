@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-19d7c0be-caca-41e7-ab6b-cea00fbc6f69@alwahhabi.com
-DTSTAMP:20261208T163400Z
-LAST-MODIFIED:20261208T163400Z
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T190500
 SUMMARY:بيت 966 م² – الكلابية، الأحساء
@@ -46,6 +46,64 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 966 
  م² – الكلابية، الأحساء
 TRIGGER;VALUE=DATE-TIME:20261216T150500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1285e465-9d43-40bb-bdfd-a95c1bbc0fe7@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T171000
+SUMMARY:بيت 276 م² – حي الوسيطة، الأحساء
+LOCATION:الأحساء، حي الوسيطة
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 276 م²\
+ nالموقع: الأحساء، حي الوسيطة\nالمنطقة: ال
+ منطقة الشرقية\nالافتتاح: 2026-12-27 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-29 17:10 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: مكتب دار المساح لل
+ عقارات\nالمزاد: جوهرة الأحساء\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/1285e465-9d43-40bb-bdfd-a95c1b
+ bc0fe7\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1285e465-9d43-40bb-bdfd-a95c1bb
+ c0fe7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 276 
+ م² – حي الوسيطة، الأحساء
+TRIGGER;VALUE=DATE-TIME:20261229T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8f0e7fe8-cb36-4755-a181-119272dc24eb@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T164000
+SUMMARY:بيت 66 م² – حي الناصرية، الأحساء
+LOCATION:الأحساء، حي الناصرية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 66 م²\n
+ الموقع: الأحساء، حي الناصرية\nالمنطقة: ال
+ منطقة الشرقية\nالافتتاح: 2026-12-27 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-29 16:40 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: مكتب دار المساح لل
+ عقارات\nالمزاد: جوهرة الأحساء\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/8f0e7fe8-cb36-4755-a181-119272
+ dc24eb\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8f0e7fe8-cb36-4755-a181-119272d
+ c24eb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 66 م
+ ² – حي الناصرية، الأحساء
+TRIGGER;VALUE=DATE-TIME:20261229T124000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

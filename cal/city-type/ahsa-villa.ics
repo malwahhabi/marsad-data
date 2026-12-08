@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-8192fd56-f457-4ef2-9e1c-6500b4841284@alwahhabi.com
-DTSTAMP:20261208T163400Z
-LAST-MODIFIED:20261208T163400Z
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T202000
 SUMMARY:فيلا 200 م² – حي العزيزية الثانية، الأ
@@ -51,8 +51,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a14d8692-492d-49dd-892f-cfab5c9fb767@alwahhabi.com
-DTSTAMP:20261208T163400Z
-LAST-MODIFIED:20261208T163400Z
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T201000
 SUMMARY:فيلا 402 م² – حي النسيم بمدينة الهفوف،
@@ -82,8 +82,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a5a18b5a-eee8-48d6-a519-9818dc82e5f8@alwahhabi.com
-DTSTAMP:20261208T163400Z
-LAST-MODIFIED:20261208T163400Z
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T203000
 SUMMARY:فيلا 244 م² – المنصورة، الأحساء
@@ -107,6 +107,64 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 244
   م² – المنصورة، الأحساء
 TRIGGER;VALUE=DATE-TIME:20261216T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4cb1acd5-8164-443e-8961-b25a9f4a97b3@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T170000
+SUMMARY:فيلا 500 م² – حي الراشدية، الأحساء
+LOCATION:الأحساء، حي الراشدية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 500 
+ م²\nالموقع: الأحساء، حي الراشدية\nالمنطقة
+ : المنطقة الشرقية\nالافتتاح: 2026-12-27 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-29 17:00 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالشركة: مكتب دار المس
+ اح للعقارات\nالمزاد: جوهرة الأحساء\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/4cb1acd5-8164-443e-8
+ 961-b25a9f4a97b3\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4cb1acd5-8164-443e-8961-b25a9f4
+ a97b3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 500
+  م² – حي الراشدية، الأحساء
+TRIGGER;VALUE=DATE-TIME:20261229T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-69cd50fc-20f9-49ef-8d3c-d30fe53a8711@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T172000
+SUMMARY:فيلا 343 م² – حي الرقيقة، الأحساء
+LOCATION:الأحساء، حي الرقيقة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 343 
+ م²\nالموقع: الأحساء، حي الرقيقة\nالمنطقة: 
+ المنطقة الشرقية\nالافتتاح: 2026-12-27 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-29 17:20 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالشركة: مكتب دار المسا
+ ح للعقارات\nالمزاد: جوهرة الأحساء\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/69cd50fc-20f9-49ef-8d3
+ c-d30fe53a8711\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/69cd50fc-20f9-49ef-8d3c-d30fe53
+ a8711
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 343
+  م² – حي الرقيقة، الأحساء
+TRIGGER;VALUE=DATE-TIME:20261229T132000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

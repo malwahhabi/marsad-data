@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في المدي
  نة المنورة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في المدينة المنورة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,164 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-13df4fcf-9e5d-4370-a2cb-8a75135b5902@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T170200
+SUMMARY:أرض زراعية ومزارع 9\,229 م² – الجمعة، ا
+ لمدينة المنورة
+LOCATION:المدينة المنورة، الجمعة
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 9\,229 م²\n
+ الموقع: المدينة المنورة، الجمعة\nالمنطقة
+ : المدينة المنورة\nالافتتاح: 2026-12-10 12:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-14 17:02 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالشركة: شركة بن سعيدا
+ ن للخدمات العقارية شركة شخص واحد\nالمزاد:
+  قباء المدينة\nسعر الافتتاح: 13\,000\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/13df4fcf-9e5d
+ -4370-a2cb-8a75135b5902\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/13df4fcf-9e5d-4370-a2cb-8a75135
+ b5902
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 9\,229 م² – الجمعة، المدينة الم
+ نورة
+TRIGGER;VALUE=DATE-TIME:20261214T130200Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1b9cc1f8-0565-4d5b-9577-95a29775e4a1@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T163000
+SUMMARY:أرض زراعية ومزارع 51\,131 م² – الصويدرة
+ ، المدينة المنورة
+LOCATION:المدينة المنورة، الصويدرة
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 51\,1
+ 31 م²\nالموقع: المدينة المنورة، الصويدرة\n
+ المنطقة: المدينة المنورة\nالافتتاح: 2026-12-1
+ 0 12:00 (توقيت الرياض)\nالإغلاق: 2026-12-14 16:30 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة ب
+ ن سعيدان للخدمات العقارية شركة شخص واحد\n
+ المزاد: قباء المدينة\nسعر الافتتاح: 220\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/1b9c
+ c1f8-0565-4d5b-9577-95a29775e4a1\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1b9cc1f8-0565-4d5b-9577-95a2977
+ 5e4a1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 51\,131 م² – الصويدرة، المدينة 
+ المنورة
+TRIGGER;VALUE=DATE-TIME:20261214T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9c86e8d3-5a1b-41df-b4ea-3c666a1a7dd6@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T170000
+SUMMARY:أرض زراعية ومزارع 190\,750 م² – الجصة، ا
+ لمدينة المنورة
+LOCATION:المدينة المنورة، الجصة
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 190\,
+ 750 م²\nالموقع: المدينة المنورة، الجصة\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2026-12-10 12:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-14 17:00 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: شركة بن سع
+ يدان للخدمات العقارية شركة شخص واحد\nالم
+ زاد: قباء المدينة\nسعر الافتتاح: 26\,000\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/9c86e8d
+ 3-5a1b-41df-b4ea-3c666a1a7dd6\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9c86e8d3-5a1b-41df-b4ea-3c666a1
+ a7dd6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 190\,750 م² – الجصة، المدينة الم
+ نورة
+TRIGGER;VALUE=DATE-TIME:20261214T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b3ad9785-1003-4385-84e0-fa77a2590ae1@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T164200
+SUMMARY:أرض زراعية ومزارع 71\,160 م² – ابيار الم
+ اشي، المدينة المنورة
+LOCATION:المدينة المنورة، ابيار الماشي
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 71\,1
+ 60 م²\nالموقع: المدينة المنورة، ابيار الما
+ شي\nالمنطقة: المدينة المنورة\nالافتتاح: 202
+ 6-12-10 12:00 (توقيت الرياض)\nالإغلاق: 2026-12-14 16:42 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
+ ة بن سعيدان للخدمات العقارية شركة شخص وا
+ حد\nالمزاد: قباء المدينة\nسعر الافتتاح: 1\,1
+ 00\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/b3ad9785-1003-4385-84e0-fa77a2590ae1\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b3ad9785-1003-4385-84e0-fa77a25
+ 90ae1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 71\,160 م² – ابيار الماشي، المد
+ ينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261214T124200Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e0f5c321-bbf4-44d8-ae5c-fe8f767ae0a9@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T170500
+SUMMARY:أرض زراعية ومزارع 276\,123 م² – الجصة، ا
+ لمدينة المنورة
+LOCATION:المدينة المنورة، الجصة
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 276\,
+ 123 م²\nالموقع: المدينة المنورة، الجصة\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2026-12-10 12:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-14 17:05 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: شركة بن سع
+ يدان للخدمات العقارية شركة شخص واحد\nالم
+ زاد: قباء المدينة\nسعر الافتتاح: 30\,500\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/e0f5c32
+ 1-bbf4-44d8-ae5c-fe8f767ae0a9\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e0f5c321-bbf4-44d8-ae5c-fe8f767
+ ae0a9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 276\,123 م² – الجصة، المدينة الم
+ نورة
+TRIGGER;VALUE=DATE-TIME:20261214T130500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

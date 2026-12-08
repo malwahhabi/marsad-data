@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-65824@alwahhabi.com
-DTSTAMP:20261208T163400Z
-LAST-MODIFIED:20261208T163400Z
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
 DTSTART;TZID=Asia/Riyadh:20261205T100000
 DTEND;TZID=Asia/Riyadh:20261209T202000
 SUMMARY:أرض سكنية 375 م² – حي المطار، المدينة 
@@ -46,6 +46,99 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
  نية 375 م² – حي المطار، المدينة المنورة
 TRIGGER;VALUE=DATE-TIME:20261209T162000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-96c26c42-4d21-4fed-9aef-4089ce6ad4c4@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T164800
+SUMMARY:أرض سكنية 607 م² – المغيسلة، المدينة ا
+ لمنورة
+LOCATION:المدينة المنورة، المغيسلة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 607 م
+ ²\nالموقع: المدينة المنورة، المغيسلة\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2026-12-10 12:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-14 16:48 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: شركة بن سع
+ يدان للخدمات العقارية شركة شخص واحد\nالم
+ زاد: قباء المدينة\nسعر الافتتاح: 1\,050\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/96c26c4
+ 2-4d21-4fed-9aef-4089ce6ad4c4\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/96c26c42-4d21-4fed-9aef-4089ce6
+ ad4c4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 607 م² – المغيسلة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261214T124800Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cc84ef2e-2f12-4546-933e-6afb1df5b51a@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T164400
+SUMMARY:أرض سكنية 371 م² – الجمعة، المدينة الم
+ نورة
+LOCATION:المدينة المنورة، الجمعة
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 371 م²\nالمو
+ قع: المدينة المنورة، الجمعة\nالمنطقة: الم
+ دينة المنورة\nالافتتاح: 2026-12-10 12:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-14 16:44 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: شركة بن سعيدان للخ
+ دمات العقارية شركة شخص واحد\nالمزاد: قباء
+  المدينة\nسعر الافتتاح: 1\,500\,000 ر.س\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/cc84ef2e-2f12-4546-933e-
+ 6afb1df5b51a\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cc84ef2e-2f12-4546-933e-6afb1df
+ 5b51a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 371 م² – الجمعة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261214T124400Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ef18c64b-2c3b-4b55-9cff-c0ee8feea394@alwahhabi.com
+DTSTAMP:20261208T190900Z
+LAST-MODIFIED:20261208T190900Z
+DTSTART;TZID=Asia/Riyadh:20261210T120000
+DTEND;TZID=Asia/Riyadh:20261214T164600
+SUMMARY:أرض سكنية 579 م² – الإسكان، المدينة ال
+ منورة
+LOCATION:المدينة المنورة، الإسكان
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 579 م
+ ²\nالموقع: المدينة المنورة، الإسكان\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-10 12:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-14 16:46 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة بن سعي
+ دان للخدمات العقارية شركة شخص واحد\nالمز
+ اد: قباء المدينة\nسعر الافتتاح: 1\,150\,000 ر.س\
+ nصفحة المزاد: https://auctions.infath.gov.sa/auctions/ef18c64b-2
+ c3b-4b55-9cff-c0ee8feea394\nمرصد المزادات: https://alwahhabi.c
+ om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ef18c64b-2c3b-4b55-9cff-c0ee8fe
+ ea394
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 579 م² – الإسكان، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261214T124600Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
