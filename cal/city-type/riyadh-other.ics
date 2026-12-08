@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48247@alwahhabi.com
-DTSTAMP:20261208T081900Z
-LAST-MODIFIED:20261208T081900Z
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
 DTSTART;TZID=Asia/Riyadh:20261129T110000
 DTEND;TZID=Asia/Riyadh:20261210T194500
 SUMMARY:أخرى 12\,489 م² – الرياض
@@ -45,6 +45,224 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 12\
  ,489 م² – الرياض
 TRIGGER;VALUE=DATE-TIME:20261210T154500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1285e465-9d43-40bb-bdfd-a95c1bbc0fe7@alwahhabi.com
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T171000
+SUMMARY:أخرى – حي الوسيطة، الرياض
+LOCATION:الرياض، حي الوسيطة
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي الوسيطة\nالمنطقة: الرياض\nالافتتاح: 2026-12
+ -27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29 17:10 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: جوهرة
+  الأحساء\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/1285e465-9d43-40bb-bdfd-a95c1bbc0fe7\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1285e465-9d43-40bb-bdfd-a95c1bb
+ c0fe7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي الوسيطة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4cb1acd5-8164-443e-8961-b25a9f4a97b3@alwahhabi.com
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T170000
+SUMMARY:أخرى – حي الراشدية، الرياض
+LOCATION:الرياض، حي الراشدية
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي الراشدية\nالمنطقة: الرياض\nالافتتاح: 2026-
+ 12-27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29 17:00 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: جوهر
+ ة الأحساء\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/4cb1acd5-8164-443e-8961-b25a9f4a97b3\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4cb1acd5-8164-443e-8961-b25a9f4
+ a97b3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي الراشدية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6df69a4e-f0b4-4fd7-872b-f4f069455739@alwahhabi.com
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T160000
+SUMMARY:أخرى – حي الحمراء، الرياض
+LOCATION:الرياض، حي الحمراء
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي الحمراء\nالمنطقة: الرياض\nالافتتاح: 2026-12
+ -27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29 16:00 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: جوهرة
+  الأحساء\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/6df69a4e-f0b4-4fd7-872b-f4f069455739\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6df69a4e-f0b4-4fd7-872b-f4f0694
+ 55739
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي الحمراء، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7f5810ee-ee30-4187-beb4-caac11f87ac9@alwahhabi.com
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T161000
+SUMMARY:أخرى – حي الكلابية، الرياض
+LOCATION:الرياض، حي الكلابية
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي الكلابية\nالمنطقة: الرياض\nالافتتاح: 2026-
+ 12-27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29 16:10 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: جوهر
+ ة الأحساء\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/7f5810ee-ee30-4187-beb4-caac11f87ac9\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7f5810ee-ee30-4187-beb4-caac11f
+ 87ac9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي الكلابية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8f0e7fe8-cb36-4755-a181-119272dc24eb@alwahhabi.com
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T164000
+SUMMARY:أخرى – حي الناصرية، الرياض
+LOCATION:الرياض، حي الناصرية
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي الناصرية\nالمنطقة: الرياض\nالافتتاح: 2026-
+ 12-27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29 16:40 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: جوهر
+ ة الأحساء\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/8f0e7fe8-cb36-4755-a181-119272dc24eb\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8f0e7fe8-cb36-4755-a181-119272d
+ c24eb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي الناصرية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b9cbf176-289a-4ef9-92e5-8e7bef6f7937@alwahhabi.com
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T162000
+SUMMARY:أخرى – حي منسوبي التعليم الثاني، الر
+ ياض
+LOCATION:الرياض، حي منسوبي التعليم الثاني
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي منسوبي التعليم الثاني\nالمنطقة: الرياض\
+ nالافتتاح: 2026-12-27 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-29 16:20 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: جوهرة الأحساء\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/b9cbf176-289a-4ef9-92e5-8e7bef6f7937\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/b9cbf176-289a-4ef9-92e5-8e7bef6
+ f7937
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي منسوبي التعليم الثاني، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-bc4c8fb6-4226-4e1b-b052-b408d7365f35@alwahhabi.com
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T163000
+SUMMARY:أخرى – حي الحمراء الاول، الرياض
+LOCATION:الرياض، حي الحمراء الاول
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي الحمراء الاول\nالمنطقة: الرياض\nالافتتا
+ ح: 2026-12-27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29
+  16:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: 
+ جوهرة الأحساء\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/bc4c8fb6-4226-4e1b-b052-b408d7365f35\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/bc4c8fb6-4226-4e1b-b052-b408d73
+ 65f35
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي الحمراء الاول، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-feca4a55-c685-4f97-92ea-0da5b2924d1f@alwahhabi.com
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T165000
+SUMMARY:أخرى – حي النزهة، الرياض
+LOCATION:الرياض، حي النزهة
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي النزهة\nالمنطقة: الرياض\nالافتتاح: 2026-12-2
+ 7 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29 16:50 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالمزاد: جوهرة 
+ الأحساء\nصفحة المزاد: https://auctions.infath.gov.sa/auct
+ ions/feca4a55-c685-4f97-92ea-0da5b2924d1f\nمرصد المزادات: http
+ s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/feca4a55-c685-4f97-92ea-0da5b29
+ 24d1f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي النزهة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T125000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T11:19+03:00",
+  "generated_at": "2026-12-08T13:22+03:00",
   "base": "https://malwahhabi.github.io/marsad-data/",
   "all": "auctions.ics",
   "feeds": [
@@ -7,16 +7,16 @@
       "id": "all",
       "path": "auctions.ics",
       "name": "مزادات العقار - محمد الوهابي",
-      "n": 1000,
-      "bytes": 1380433
+      "n": 1015,
+      "bytes": 1399588
     },
     {
       "id": "city:الرياض",
       "city": "الرياض",
       "path": "cal/city/riyadh.ics",
       "name": "مزادات الرياض - محمد الوهابي",
-      "n": 363,
-      "bytes": 476994
+      "n": 378,
+      "bytes": 495831
     },
     {
       "id": "city:جدة",
@@ -48,7 +48,7 @@
       "path": "cal/city/buraydah.ics",
       "name": "مزادات بريدة - محمد الوهابي",
       "n": 30,
-      "bytes": 44520
+      "bytes": 44553
     },
     {
       "id": "city:الدمام",
@@ -64,7 +64,7 @@
       "path": "cal/city/ahsa.ics",
       "name": "مزادات الأحساء - محمد الوهابي",
       "n": 28,
-      "bytes": 42215
+      "bytes": 42392
     },
     {
       "id": "city:خميس مشيط",
@@ -88,7 +88,7 @@
       "path": "cal/city/al-qsym.ics",
       "name": "مزادات القصيم - محمد الوهابي",
       "n": 21,
-      "bytes": 30296
+      "bytes": 30404
     },
     {
       "id": "city:تبوك",
@@ -823,16 +823,16 @@
       "type": "أرض سكنية",
       "path": "cal/type/residential-land.ics",
       "name": "مزادات أرض سكنية - محمد الوهابي",
-      "n": 438,
-      "bytes": 589193
+      "n": 441,
+      "bytes": 592928
     },
     {
       "id": "type:فيلا",
       "type": "فيلا",
       "path": "cal/type/villa.ics",
       "name": "مزادات فيلا - محمد الوهابي",
-      "n": 201,
-      "bytes": 283755
+      "n": 202,
+      "bytes": 285156
     },
     {
       "id": "type:عمارة",
@@ -848,7 +848,7 @@
       "path": "cal/type/farm-land.ics",
       "name": "مزادات أرض زراعية ومزارع - محمد الوهابي",
       "n": 73,
-      "bytes": 105696
+      "bytes": 105837
     },
     {
       "id": "type:شقة",
@@ -864,7 +864,7 @@
       "path": "cal/type/commercial-land.ics",
       "name": "مزادات أرض تجارية - محمد الوهابي",
       "n": 57,
-      "bytes": 80848
+      "bytes": 80881
     },
     {
       "id": "type:محل ومعرض",
@@ -875,6 +875,14 @@
       "bytes": 26133
     },
     {
+      "id": "type:دور",
+      "type": "دور",
+      "path": "cal/type/floor.ics",
+      "name": "مزادات دور - محمد الوهابي",
+      "n": 14,
+      "bytes": 19409
+    },
+    {
       "id": "type:بيت",
       "type": "بيت",
       "path": "cal/type/house.ics",
@@ -883,12 +891,12 @@
       "bytes": 19196
     },
     {
-      "id": "type:دور",
-      "type": "دور",
-      "path": "cal/type/floor.ics",
-      "name": "مزادات دور - محمد الوهابي",
+      "id": "type:أخرى",
+      "type": "أخرى",
+      "path": "cal/type/other.ics",
+      "name": "مزادات أخرى - محمد الوهابي",
       "n": 11,
-      "bytes": 15702
+      "bytes": 14767
     },
     {
       "id": "type:استراحة",
@@ -915,14 +923,6 @@
       "bytes": 8962
     },
     {
-      "id": "type:أخرى",
-      "type": "أخرى",
-      "path": "cal/type/other.ics",
-      "name": "مزادات أخرى - محمد الوهابي",
-      "n": 3,
-      "bytes": 4629
-    },
-    {
       "id": "type:قصر",
       "type": "قصر",
       "path": "cal/type/palace.ics",
@@ -943,16 +943,16 @@
       "type": "__land",
       "path": "cal/type/all-lands.ics",
       "name": "مزادات الأراضي - محمد الوهابي",
-      "n": 568,
-      "bytes": 774589
+      "n": 571,
+      "bytes": 778498
     },
     {
       "id": "type:__bld",
       "type": "__bld",
       "path": "cal/type/buildings.ics",
       "name": "مزادات المباني والوحدات - محمد الوهابي",
-      "n": 429,
-      "bytes": 602280
+      "n": 433,
+      "bytes": 607388
     },
     {
       "id": "city-type:الرياض|أرض سكنية",
@@ -960,8 +960,8 @@
       "type": "أرض سكنية",
       "path": "cal/city-type/riyadh-residential-land.ics",
       "name": "مزادات أرض سكنية في الرياض - محمد الوهابي",
-      "n": 269,
-      "bytes": 347133
+      "n": 272,
+      "bytes": 350868
     },
     {
       "id": "city-type:الرياض|فيلا",
@@ -969,8 +969,8 @@
       "type": "فيلا",
       "path": "cal/city-type/riyadh-villa.ics",
       "name": "مزادات فيلا في الرياض - محمد الوهابي",
-      "n": 32,
-      "bytes": 45504
+      "n": 33,
+      "bytes": 46761
     },
     {
       "id": "city-type:الرياض|أرض تجارية",
@@ -1126,6 +1126,15 @@
       "bytes": 14620
     },
     {
+      "id": "city-type:الرياض|أخرى",
+      "city": "الرياض",
+      "type": "أخرى",
+      "path": "cal/city-type/riyadh-other.ics",
+      "name": "مزادات أخرى في الرياض - محمد الوهابي",
+      "n": 9,
+      "bytes": 11945
+    },
+    {
       "id": "city-type:بريدة|فيلا",
       "city": "بريدة",
       "type": "فيلا",
@@ -1177,7 +1186,7 @@
       "path": "cal/city-type/ahsa-farm-land.ics",
       "name": "مزادات أرض زراعية ومزارع في الأحساء - محمد الوهابي",
       "n": 6,
-      "bytes": 9423
+      "bytes": 9456
     },
     {
       "id": "city-type:الأحساء|فيلا",
@@ -1186,7 +1195,7 @@
       "path": "cal/city-type/ahsa-villa.ics",
       "name": "مزادات فيلا في الأحساء - محمد الوهابي",
       "n": 6,
-      "bytes": 9138
+      "bytes": 9282
     },
     {
       "id": "city-type:الدرعية|أرض زراعية ومزارع",
@@ -1196,6 +1205,15 @@
       "name": "مزادات أرض زراعية ومزارع في الدرعية - محمد الوهابي",
       "n": 6,
       "bytes": 8597
+    },
+    {
+      "id": "city-type:الرياض|دور",
+      "city": "الرياض",
+      "type": "دور",
+      "path": "cal/city-type/riyadh-floor.ics",
+      "name": "مزادات دور في الرياض - محمد الوهابي",
+      "n": 6,
+      "bytes": 8300
     },
     {
       "id": "city-type:الرياض|محل ومعرض",
@@ -1222,7 +1240,7 @@
       "path": "cal/city-type/al-qsym-farm-land.ics",
       "name": "مزادات أرض زراعية ومزارع في القصيم - محمد الوهابي",
       "n": 6,
-      "bytes": 9578
+      "bytes": 9686
     },
     {
       "id": "city-type:تثليث|فيلا",
@@ -1403,15 +1421,6 @@
       "name": "مزادات أرض زراعية ومزارع في الخرج - محمد الوهابي",
       "n": 3,
       "bytes": 5081
-    },
-    {
-      "id": "city-type:الرياض|دور",
-      "city": "الرياض",
-      "type": "دور",
-      "path": "cal/city-type/riyadh-floor.ics",
-      "name": "مزادات دور في الرياض - محمد الوهابي",
-      "n": 3,
-      "bytes": 4593
     },
     {
       "id": "city-type:الطائف|أرض سكنية",
@@ -1717,7 +1726,7 @@
       "path": "cal/city-type/buraydah-commercial-land.ics",
       "name": "مزادات أرض تجارية في بريدة - محمد الوهابي",
       "n": 2,
-      "bytes": 3320
+      "bytes": 3353
     },
     {
       "id": "city-type:بريدة|شقة",
@@ -2285,15 +2294,6 @@
       "name": "مزادات فيلا في الرس حي المطار - محمد الوهابي",
       "n": 1,
       "bytes": 2051
-    },
-    {
-      "id": "city-type:الرياض|أخرى",
-      "city": "الرياض",
-      "type": "أخرى",
-      "path": "cal/city-type/riyadh-other.ics",
-      "name": "مزادات أخرى في الرياض - محمد الوهابي",
-      "n": 1,
-      "bytes": 1807
     },
     {
       "id": "city-type:الرياض|أرض زراعية ومزارع",
@@ -3110,8 +3110,8 @@
       "src": "infath",
       "path": "cal/src/infath.ics",
       "name": "مزادات إنفاذ - محمد الوهابي",
-      "n": 628,
-      "bytes": 897882
+      "n": 637,
+      "bytes": 909595
     },
     {
       "id": "src:saudiauctions",
@@ -3142,8 +3142,8 @@
       "src": "wasalt",
       "path": "cal/src/wasalt.ics",
       "name": "مزادات وصلت - محمد الوهابي",
-      "n": 6,
-      "bytes": 8101
+      "n": 12,
+      "bytes": 15543
     },
     {
       "id": "src:dar",

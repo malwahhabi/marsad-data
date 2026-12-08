@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:wasalt-6028756@alwahhabi.com
-DTSTAMP:20261208T081900Z
-LAST-MODIFIED:20261208T081900Z
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
 DTSTART;TZID=Asia/Riyadh:20261205T100000
 DTEND;TZID=Asia/Riyadh:20261208T163000
 SUMMARY:فيلا 734 م² – الجبيل
@@ -47,8 +47,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-5982815@alwahhabi.com
-DTSTAMP:20261208T081900Z
-LAST-MODIFIED:20261208T081900Z
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:محل ومعرض 2\,071 م² – حي المشاعل، الريا
@@ -75,8 +75,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-5983850@alwahhabi.com
-DTSTAMP:20261208T081900Z
-LAST-MODIFIED:20261208T081900Z
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:فيلا 830 م² – حي الملز، الرياض
@@ -102,8 +102,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-5984290@alwahhabi.com
-DTSTAMP:20261208T081900Z
-LAST-MODIFIED:20261208T081900Z
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:استراحة 3\,570 م² – حي الرمال، الرياض
@@ -129,8 +129,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6036603@alwahhabi.com
-DTSTAMP:20261208T081900Z
-LAST-MODIFIED:20261208T081900Z
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
 DTSTART;TZID=Asia/Riyadh:20261212T101000
 DTEND;TZID=Asia/Riyadh:20261217T160000
 SUMMARY:عمارة 736 م² – حي المهدية، الرياض
@@ -155,9 +155,171 @@ TRIGGER;VALUE=DATE-TIME:20261217T120000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:wasalt-6046472@alwahhabi.com
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
+DTSTART;TZID=Asia/Riyadh:20261214T160000
+DTEND;TZID=Asia/Riyadh:20261216T165000
+SUMMARY:دور 292 م² – حي الروابي، الرياض
+LOCATION:الرياض، حي الروابي
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 292 م²\
+ nالموقع: الرياض، حي الروابي\nالافتتاح: 2026-
+ 12-14 16:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 16:50 (
+ توقيت الرياض)\nالمنصة: وصلت\nالشركة: نمو ا
+ لاطلال العقارية\nالمزاد: مزاد سرايا الري
+ اض\nصفحة المزاد: https://auction.wasalt.sa/auction-group/1219\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auction.wasalt.sa/auction-group/1219
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 292 
+ م² – حي الروابي، الرياض
+TRIGGER;VALUE=DATE-TIME:20261216T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wasalt-6053084@alwahhabi.com
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
+DTSTART;TZID=Asia/Riyadh:20261214T160000
+DTEND;TZID=Asia/Riyadh:20261216T165000
+SUMMARY:دور 263 م² – حي الروابي، الرياض
+LOCATION:الرياض، حي الروابي
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 263 م²\
+ nالموقع: الرياض، حي الروابي\nالافتتاح: 2026-
+ 12-14 16:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 16:50 (
+ توقيت الرياض)\nالمنصة: وصلت\nالشركة: نمو ا
+ لاطلال العقارية\nالمزاد: مزاد سرايا الري
+ اض\nصفحة المزاد: https://auction.wasalt.sa/auction-group/1219\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auction.wasalt.sa/auction-group/1219
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 263 
+ م² – حي الروابي، الرياض
+TRIGGER;VALUE=DATE-TIME:20261216T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wasalt-6053088@alwahhabi.com
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
+DTSTART;TZID=Asia/Riyadh:20261214T160000
+DTEND;TZID=Asia/Riyadh:20261216T165000
+SUMMARY:دور 408 م² – حي الملك فيصل، الرياض
+LOCATION:الرياض، حي الملك فيصل
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 408 م²\
+ nالموقع: الرياض، حي الملك فيصل\nالافتتاح: 
+ 2026-12-14 16:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 16:
+ 50 (توقيت الرياض)\nالمنصة: وصلت\nالشركة: نمو
+  الاطلال العقارية\nالمزاد: مزاد سرايا الر
+ ياض\nصفحة المزاد: https://auction.wasalt.sa/auction-group/121
+ 9\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auction.wasalt.sa/auction-group/1219
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 408 
+ م² – حي الملك فيصل، الرياض
+TRIGGER;VALUE=DATE-TIME:20261216T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wasalt-6053089@alwahhabi.com
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
+DTSTART;TZID=Asia/Riyadh:20261214T160000
+DTEND;TZID=Asia/Riyadh:20261216T165000
+SUMMARY:أرض سكنية 360 م² – حي النرجس، الرياض
+LOCATION:الرياض، حي النرجس
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 360 م
+ ²\nالموقع: الرياض، حي النرجس\nالافتتاح: 2026
+ -12-14 16:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 16:50 (
+ توقيت الرياض)\nالمنصة: وصلت\nالشركة: نمو ا
+ لاطلال العقارية\nالمزاد: مزاد سرايا الري
+ اض\nصفحة المزاد: https://auction.wasalt.sa/auction-group/1219\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auction.wasalt.sa/auction-group/1219
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 360 م² – حي النرجس، الرياض
+TRIGGER;VALUE=DATE-TIME:20261216T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wasalt-6053090@alwahhabi.com
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
+DTSTART;TZID=Asia/Riyadh:20261214T160000
+DTEND;TZID=Asia/Riyadh:20261216T165000
+SUMMARY:أرض سكنية 360 م² – حي النرجس، الرياض
+LOCATION:الرياض، حي النرجس
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 360 م
+ ²\nالموقع: الرياض، حي النرجس\nالافتتاح: 2026
+ -12-14 16:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 16:50 (
+ توقيت الرياض)\nالمنصة: وصلت\nالشركة: نمو ا
+ لاطلال العقارية\nالمزاد: مزاد سرايا الري
+ اض\nصفحة المزاد: https://auction.wasalt.sa/auction-group/1219\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auction.wasalt.sa/auction-group/1219
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 360 م² – حي النرجس، الرياض
+TRIGGER;VALUE=DATE-TIME:20261216T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:wasalt-6053091@alwahhabi.com
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
+DTSTART;TZID=Asia/Riyadh:20261214T160000
+DTEND;TZID=Asia/Riyadh:20261216T165000
+SUMMARY:أرض سكنية 360 م² – حي النرجس، الرياض
+LOCATION:الرياض، حي النرجس
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 360 م
+ ²\nالموقع: الرياض، حي النرجس\nالافتتاح: 2026
+ -12-14 16:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 16:50 (
+ توقيت الرياض)\nالمنصة: وصلت\nالشركة: نمو ا
+ لاطلال العقارية\nالمزاد: مزاد سرايا الري
+ اض\nصفحة المزاد: https://auction.wasalt.sa/auction-group/1219\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auction.wasalt.sa/auction-group/1219
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 360 م² – حي النرجس، الرياض
+TRIGGER;VALUE=DATE-TIME:20261216T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wasalt-5942713@alwahhabi.com
-DTSTAMP:20261208T081900Z
-LAST-MODIFIED:20261208T081900Z
+DTSTAMP:20261208T102200Z
+LAST-MODIFIED:20261208T102200Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261224T180000
 SUMMARY:محل ومعرض 12\,794 م² – حي ام السلم جنوب، 
