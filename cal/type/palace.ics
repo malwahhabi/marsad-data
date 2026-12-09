@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48328@alwahhabi.com
-DTSTAMP:20261209T100300Z
-LAST-MODIFIED:20261209T100300Z
+DTSTAMP:20261209T120600Z
+LAST-MODIFIED:20261209T120600Z
 DTSTART;TZID=Asia/Riyadh:20261213T090000
 DTEND;TZID=Asia/Riyadh:20261215T170000
 SUMMARY:قصر 2\,501 م² – الرياض
@@ -48,22 +48,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-71c9cb34-2396-4a60-b1b1-5adc65aa5c40@alwahhabi.com
-DTSTAMP:20261209T100300Z
-LAST-MODIFIED:20261209T100300Z
+DTSTAMP:20261209T120600Z
+LAST-MODIFIED:20261209T120600Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T172000
-SUMMARY:قصر 4\,871 م² – جدة
-LOCATION:جدة
+SUMMARY:قصر 4\,871 م² – حي المحمدية، جدة
+LOCATION:جدة، حي المحمدية
 DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 4\,87
- 1 م²\nالموقع: جدة\nالمنطقة: مكة المكرمة\nال
- افتتاح: 2026-12-15 12:00 (توقيت الرياض)\nالإغلاق: 
- 2026-12-17 17:20 (توقيت الرياض)\nالمنصة: إنفاذ\nال
- شركة: شركة درة سهيل العقارية\nالمزاد: روا
- فد مكة\nسعر الافتتاح: 8\,350\,000 ر.س\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/71c9cb34-2396-4a60-b1b1-5adc
- 65aa5c40\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
+ 1 م²\nالموقع: جدة، حي المحمدية\nالمنطقة: مك
+ ة المكرمة\nالافتتاح: 2026-12-15 12:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-17 17:20 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: شركة درة سهيل العقاري
+ ة\nالمزاد: روافد مكة\nسعر الافتتاح: 8\,350\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/71c9
+ cb34-2396-4a60-b1b1-5adc65aa5c40\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/71c9cb34-2396-4a60-b1b1-5adc65a
  a5c40
 STATUS:CONFIRMED
@@ -71,7 +71,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: قصر 4\,87
- 1 م² – جدة
+ 1 م² – حي المحمدية، جدة
 TRIGGER;VALUE=DATE-TIME:20261217T132000Z
 END:VALARM
 END:VEVENT
