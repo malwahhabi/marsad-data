@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في الطائف - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات شقة الجارية والقادمة في ال
- طائف.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,48 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:mobasher-66232@alwahhabi.com
-DTSTAMP:20261209T162600Z
-LAST-MODIFIED:20261209T162600Z
-DTSTART;TZID=Asia/Riyadh:20261207T130000
-DTEND;TZID=Asia/Riyadh:20261209T193000
-SUMMARY:شقة 170 م² – حي القيم، الطائف
-LOCATION:الطائف، حي القيم
-DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 170 م
- ²\nالموقع: الطائف، حي القيم\nالمنطقة: مكة 
- المكرمة\nالافتتاح: 2026-12-07 13:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-09 19:30 (توقيت الرياض)\nالمن
- صة: مباشر\nالشركة: شركة عقار واحد\nالمزاد: 
- ابعاد المملكة\nسعر الافتتاح: 450\,000 ر.س\nصفح
- ة المزاد: https://mobasher.sa/auctions/t-container-details/5634\nم
- رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
- ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
- رار.
-URL:https://mobasher.sa/auctions/t-container-details/5634
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mobasher-66233@alwahhabi.com
-DTSTAMP:20261209T162600Z
-LAST-MODIFIED:20261209T162600Z
-DTSTART;TZID=Asia/Riyadh:20261207T130000
-DTEND;TZID=Asia/Riyadh:20261209T193500
-SUMMARY:شقة 210 م² – حي القمرية، الطائف
-LOCATION:الطائف، حي القمرية
-DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 210 م
- ²\nالموقع: الطائف، حي القمرية\nالمنطقة: مك
- ة المكرمة\nالافتتاح: 2026-12-07 13:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-09 19:35 (توقيت الرياض)\nالم
- نصة: مباشر\nالشركة: شركة عقار واحد\nالمزاد
- : ابعاد المملكة\nسعر الافتتاح: 500\,000 ر.س\nصف
- حة المزاد: https://mobasher.sa/auctions/t-container-details/5634\n
- مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
- ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
- قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5634
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

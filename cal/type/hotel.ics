@@ -19,40 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-79fb772e-2c7d-4509-91da-15a01f2003ea@alwahhabi.com
-DTSTAMP:20261209T162600Z
-LAST-MODIFIED:20261209T162600Z
-DTSTART;TZID=Asia/Riyadh:20261207T160000
-DTEND;TZID=Asia/Riyadh:20261209T203000
-SUMMARY:فندق 1\,760 م² – حي الحمراء، جدة
-LOCATION:جدة، حي الحمراء
-DESCRIPTION:نوع العقار: فندق\nالمساحة: 1\,760 م²\nا
- لموقع: جدة، حي الحمراء\nالمنطقة: مكة المك
- رمة\nالافتتاح: 2026-12-07 16:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-09 20:30 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة طيبة الخير للتنمية المح
- دودة\nالمزاد: ثروات جدة\nسعر الافتتاح: 16\,00
- 0\,000 ر.س\nعدد المزايدات: 1\nعدد المزايدين: 3\n
- أعلى مزايدة: 16\,000\,000 ر.س\nصفحة المزاد: https://
- auctions.infath.gov.sa/auctions/79fb772e-2c7d-4509-91da-15a01f2003ea\nمر
- صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
-  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
-URL:https://auctions.infath.gov.sa/auctions/79fb772e-2c7d-4509-91da-15a01f2
- 003ea
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 1\,
- 760 م² – حي الحمراء، جدة
-TRIGGER;VALUE=DATE-TIME:20261209T163000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-3cf09bdb-2480-4ae4-ba7a-000b888431a6@alwahhabi.com
-DTSTAMP:20261209T162600Z
-LAST-MODIFIED:20261209T162600Z
+DTSTAMP:20261209T183000Z
+LAST-MODIFIED:20261209T183000Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T204000
 SUMMARY:فندق 484 م² – مكة المكرمة
@@ -80,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a435e67c-5a85-49f5-8464-29799ce3a2d8@alwahhabi.com
-DTSTAMP:20261209T162600Z
-LAST-MODIFIED:20261209T162600Z
+DTSTAMP:20261209T183000Z
+LAST-MODIFIED:20261209T183000Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T184000
 SUMMARY:فندق 1\,648 م² – حي الششه، مكة المكرمة
@@ -109,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e2d4179a-7e85-4f5b-af4b-eb4fa09ebdb0@alwahhabi.com
-DTSTAMP:20261209T162600Z
-LAST-MODIFIED:20261209T162600Z
+DTSTAMP:20261209T183000Z
+LAST-MODIFIED:20261209T183000Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T192000
 SUMMARY:فندق 1\,801 م² – حي محلة المسفلة كدى، مك
@@ -139,8 +108,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-0fdd6252-c7c3-4c9e-911d-f91852d8780a@alwahhabi.com
-DTSTAMP:20261209T162600Z
-LAST-MODIFIED:20261209T162600Z
+DTSTAMP:20261209T183000Z
+LAST-MODIFIED:20261209T183000Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T171000
 SUMMARY:فندق 194 م² – العابدية، مكة المكرمة
@@ -169,8 +138,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-195b4e6c-8a22-475e-86e4-007393d8d40a@alwahhabi.com
-DTSTAMP:20261209T162600Z
-LAST-MODIFIED:20261209T162600Z
+DTSTAMP:20261209T183000Z
+LAST-MODIFIED:20261209T183000Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T165000
 SUMMARY:فندق 400 م² – جدة
@@ -194,6 +163,33 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 400
   م² – جدة
 TRIGGER;VALUE=DATE-TIME:20261217T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5696059d-9260-41e4-9c04-27bb3b220260@alwahhabi.com
+DTSTAMP:20261209T183000Z
+LAST-MODIFIED:20261209T183000Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T210000
+SUMMARY:فندق – حي السوق، الخبر
+LOCATION:الخبر، حي السوق
+DESCRIPTION:نوع العقار: فندق\nالموقع: الخبر، حي 
+ السوق\nالمنطقة: المنطقة الشرقية\nالافتتا
+ ح: 2026-12-27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29
+  21:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: 
+ ركائز الشرقية\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/5696059d-9260-41e4-9c04-27bb3b220260\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5696059d-9260-41e4-9c04-27bb3b2
+ 20260
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق –
+  حي السوق، الخبر
+TRIGGER;VALUE=DATE-TIME:20261229T170000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

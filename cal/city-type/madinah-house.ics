@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في المدينة المنورة - مح
  مد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات بيت الجارية والقادمة في ال
- مدينة المنورة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:mobasher-65823@alwahhabi.com
-DTSTAMP:20261209T162600Z
-LAST-MODIFIED:20261209T162600Z
-DTSTART;TZID=Asia/Riyadh:20261205T100000
-DTEND;TZID=Asia/Riyadh:20261209T201000
-SUMMARY:بيت 178 م² – حي الأصيفرين، المدينة الم
- نورة
-LOCATION:المدينة المنورة، حي الأصيفرين
-DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 178 م²\
- nالموقع: المدينة المنورة، حي الأصيفرين\nا
- لمنطقة: المدينة المنورة\nالافتتاح: 2026-12-05 
- 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-09 20:10 (توق
- يت الرياض)\nالمنصة: مباشر\nالشركة: الغانم 
- للعقار والمزادات العلنية\nالمزاد: مزاد ط
- يبة\nسعر الافتتاح: 300\,000 ر.س\nصفحة المزاد: ht
- tps://mobasher.sa/auctions/t-container-details/5606\nمرصد المزاد
- ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
- ية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5606
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
