@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-2a90ccca-3b9e-49a9-89af-8cfaa3b2d45c@alwahhabi.com
-DTSTAMP:20261209T141300Z
-LAST-MODIFIED:20261209T141300Z
+DTSTAMP:20261209T162600Z
+LAST-MODIFIED:20261209T162600Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T162000
 SUMMARY:فيلا 720 م² – حي أجا، حائل
@@ -46,33 +46,6 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 720
   م² – حي أجا، حائل
 TRIGGER;VALUE=DATE-TIME:20261210T122000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mobasher-66229@alwahhabi.com
-DTSTAMP:20261209T141300Z
-LAST-MODIFIED:20261209T141300Z
-DTSTART;TZID=Asia/Riyadh:20261207T130000
-DTEND;TZID=Asia/Riyadh:20261209T191500
-SUMMARY:فيلا 319 م² – حي النفل، حائل
-LOCATION:حائل، حي النفل
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 319 
- م²\nالموقع: حائل، حي النفل\nالمنطقة: حائل\n
- الافتتاح: 2026-12-07 13:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-09 19:15 (توقيت الرياض)\nالمنصة: مباشر\n
- الشركة: شركة عقار واحد\nالمزاد: ابعاد الم
- ملكة\nسعر الافتتاح: 520\,000 ر.س\nصفحة المزاد: 
- https://mobasher.sa/auctions/t-container-details/5634\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5634
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 319
-  م² – حي النفل، حائل
-TRIGGER;VALUE=DATE-TIME:20261209T151500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

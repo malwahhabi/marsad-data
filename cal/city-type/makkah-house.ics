@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في مكة المكرمة - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات بيت الجارية والقادمة في مك
- ة المكرمة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,30 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-676d8424-76a2-48f4-b285-8f0e107f93d9@alwahhabi.com
-DTSTAMP:20261209T141300Z
-LAST-MODIFIED:20261209T141300Z
-DTSTART;TZID=Asia/Riyadh:20261205T130000
-DTEND;TZID=Asia/Riyadh:20261209T172000
-SUMMARY:بيت 691 م² – حي السيل الكبير، مكة المك
- رمة
-LOCATION:مكة المكرمة، حي السيل الكبير
-DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 691 م²\
- nالموقع: مكة المكرمة، حي السيل الكبير\nال
- منطقة: مكة المكرمة\nالافتتاح: 2026-12-05 13:00 (ت
- وقيت الرياض)\nالإغلاق: 2026-12-09 17:20 (توقيت ال
- رياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة خياركم
-  الافضل للعقارات\nالمزاد: وجهات مكة\nسعر ا
- لافتتاح: 174\,500 ر.س\nعدد المزايدات: 2\nعدد ال
- مزايدين: 3\nأعلى مزايدة: 175\,500 ر.س\nصفحة الم
- زاد: https://auctions.infath.gov.sa/auctions/676d8424-76a2-48f4-b285-8f
- 0e107f93d9\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/676d8424-76a2-48f4-b285-8f0e107
- f93d9
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

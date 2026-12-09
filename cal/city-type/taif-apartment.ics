@@ -20,37 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:mobasher-66231@alwahhabi.com
-DTSTAMP:20261209T141300Z
-LAST-MODIFIED:20261209T141300Z
-DTSTART;TZID=Asia/Riyadh:20261207T130000
-DTEND;TZID=Asia/Riyadh:20261209T192500
-SUMMARY:شقة 177 م² – حي القيم، الطائف
-LOCATION:الطائف، حي القيم
-DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 177 م
- ²\nالموقع: الطائف، حي القيم\nالمنطقة: مكة 
- المكرمة\nالافتتاح: 2026-12-07 13:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-09 19:25 (توقيت الرياض)\nالمن
- صة: مباشر\nالشركة: شركة عقار واحد\nالمزاد: 
- ابعاد المملكة\nسعر الافتتاح: 365\,000 ر.س\nصفح
- ة المزاد: https://mobasher.sa/auctions/t-container-details/5634\nم
- رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
- ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
- رار.
-URL:https://mobasher.sa/auctions/t-container-details/5634
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 177 
- م² – حي القيم، الطائف
-TRIGGER;VALUE=DATE-TIME:20261209T152500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:mobasher-66232@alwahhabi.com
-DTSTAMP:20261209T141300Z
-LAST-MODIFIED:20261209T141300Z
+DTSTAMP:20261209T162600Z
+LAST-MODIFIED:20261209T162600Z
 DTSTART;TZID=Asia/Riyadh:20261207T130000
 DTEND;TZID=Asia/Riyadh:20261209T193000
 SUMMARY:شقة 170 م² – حي القيم، الطائف
@@ -68,17 +40,11 @@ DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 170 م
 URL:https://mobasher.sa/auctions/t-container-details/5634
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 170 
- م² – حي القيم، الطائف
-TRIGGER;VALUE=DATE-TIME:20261209T153000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66233@alwahhabi.com
-DTSTAMP:20261209T141300Z
-LAST-MODIFIED:20261209T141300Z
+DTSTAMP:20261209T162600Z
+LAST-MODIFIED:20261209T162600Z
 DTSTART;TZID=Asia/Riyadh:20261207T130000
 DTEND;TZID=Asia/Riyadh:20261209T193500
 SUMMARY:شقة 210 م² – حي القمرية، الطائف
@@ -96,11 +62,5 @@ DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 210 م
 URL:https://mobasher.sa/auctions/t-container-details/5634
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 210 
- م² – حي القمرية، الطائف
-TRIGGER;VALUE=DATE-TIME:20261209T153500Z
-END:VALARM
 END:VEVENT
 END:VCALENDAR

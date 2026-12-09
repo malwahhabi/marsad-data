@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في الشقيق - محمد ا
  لوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في الشقيق.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:mobasher-66225@alwahhabi.com
-DTSTAMP:20261209T141300Z
-LAST-MODIFIED:20261209T141300Z
-DTSTART;TZID=Asia/Riyadh:20261207T130000
-DTEND;TZID=Asia/Riyadh:20261209T190000
-SUMMARY:أرض سكنية 700 م² – الشقيق
-LOCATION:الشقيق
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 700 م
- ²\nالموقع: الشقيق\nالمنطقة: حائل\nالافتتاح
- : 2026-12-07 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-09 1
- 9:00 (توقيت الرياض)\nالمنصة: مباشر\nالشركة: ش
- ركة عقار واحد\nالمزاد: ابعاد المملكة\nسعر 
- الافتتاح: 65\,000 ر.س\nصفحة المزاد: https://mobasher.s
- a/auctions/t-container-details/5634\nمرصد المزادات: https://al
- wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5634
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 700 م² – الشقيق
-TRIGGER;VALUE=DATE-TIME:20261209T150000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

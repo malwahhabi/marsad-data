@@ -19,65 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:mobasher-66226@alwahhabi.com
-DTSTAMP:20261209T141300Z
-LAST-MODIFIED:20261209T141300Z
-DTSTART;TZID=Asia/Riyadh:20261207T130000
-DTEND;TZID=Asia/Riyadh:20261209T190500
-SUMMARY:أرض سكنية 640 م² – حي خباش، نجران
-LOCATION:نجران، حي خباش
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 640 م
- ²\nالموقع: نجران، حي خباش\nالمنطقة: نجران\n
- الافتتاح: 2026-12-07 13:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-09 19:05 (توقيت الرياض)\nالمنصة: مباشر\n
- الشركة: شركة عقار واحد\nالمزاد: ابعاد الم
- ملكة\nسعر الافتتاح: 110\,000 ر.س\nصفحة المزاد: 
- https://mobasher.sa/auctions/t-container-details/5634\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5634
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 640 م² – حي خباش، نجران
-TRIGGER;VALUE=DATE-TIME:20261209T150500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mobasher-66228@alwahhabi.com
-DTSTAMP:20261209T141300Z
-LAST-MODIFIED:20261209T141300Z
-DTSTART;TZID=Asia/Riyadh:20261207T130000
-DTEND;TZID=Asia/Riyadh:20261209T191000
-SUMMARY:أرض سكنية 1\,120 م² – حي شرق المطار، نجر
- ان
-LOCATION:نجران، حي شرق المطار
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,120 
- م²\nالموقع: نجران، حي شرق المطار\nالمنطقة:
-  نجران\nالافتتاح: 2026-12-07 13:00 (توقيت الرياض)\
- nالإغلاق: 2026-12-09 19:10 (توقيت الرياض)\nالمنصة:
-  مباشر\nالشركة: شركة عقار واحد\nالمزاد: اب
- عاد المملكة\nسعر الافتتاح: 250\,000 ر.س\nعدد ا
- لمزايدين: 1\nصفحة المزاد: https://mobasher.sa/auctions/t
- -container-details/5634\nمرصد المزادات: https://alwahhabi.com/
- mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5634
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 1\,120 م² – حي شرق المطار، نجران
-TRIGGER;VALUE=DATE-TIME:20261209T151000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-3042493e-7f17-4417-9e8d-3497ab76f8a4@alwahhabi.com
-DTSTAMP:20261209T141300Z
-LAST-MODIFIED:20261209T141300Z
+DTSTAMP:20261209T162600Z
+LAST-MODIFIED:20261209T162600Z
 DTSTART;TZID=Asia/Riyadh:20261208T100000
 DTEND;TZID=Asia/Riyadh:20261210T174000
 SUMMARY:أرض سكنية 380 م² – الفهد، نجران
@@ -106,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-6d80a1d8-296e-48a8-88e3-7f2f67c24c1c@alwahhabi.com
-DTSTAMP:20261209T141300Z
-LAST-MODIFIED:20261209T141300Z
+DTSTAMP:20261209T162600Z
+LAST-MODIFIED:20261209T162600Z
 DTSTART;TZID=Asia/Riyadh:20261208T100000
 DTEND;TZID=Asia/Riyadh:20261210T171000
 SUMMARY:فيلا 800 م² – الروضة، نجران
@@ -135,8 +79,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e0349d79-a771-4e5e-b57b-c807ca5aaeb4@alwahhabi.com
-DTSTAMP:20261209T141300Z
-LAST-MODIFIED:20261209T141300Z
+DTSTAMP:20261209T162600Z
+LAST-MODIFIED:20261209T162600Z
 DTSTART;TZID=Asia/Riyadh:20261208T100000
 DTEND;TZID=Asia/Riyadh:20261210T172000
 SUMMARY:فيلا 775 م² – نجران
