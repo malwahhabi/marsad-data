@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في غير محددة - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات بيت الجارية والقادمة في غي
+ ر محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,58 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-0f12211e-bc0a-48e6-842a-e7d841deca5a@alwahhabi.com
+DTSTAMP:20261209T141300Z
+LAST-MODIFIED:20261209T141300Z
+DTSTART;TZID=Asia/Riyadh:20261215T110000
+DTEND;TZID=Asia/Riyadh:20261217T171500
+SUMMARY:بيت 360 م² – حي السلمية
+LOCATION:حي السلمية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 360 م²\
+ nالموقع: حي السلمية\nالافتتاح: 2026-12-15 11:00 (ت
+ وقيت الرياض)\nالإغلاق: 2026-12-17 17:15 (توقيت ال
+ رياض)\nالمنصة: إنفاذ\nالمزاد: مسرة\nسعر الا
+ فتتاح: 122\,000 ر.س\nصفحة المزاد: https://auctions.infath
+ .gov.sa/auctions/0f12211e-bc0a-48e6-842a-e7d841deca5a\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0f12211e-bc0a-48e6-842a-e7d841d
+ eca5a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 360 
+ م² – حي السلمية
+TRIGGER;VALUE=DATE-TIME:20261217T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-75d5c7b6-8705-47a8-a720-6da2825b5335@alwahhabi.com
+DTSTAMP:20261209T141300Z
+LAST-MODIFIED:20261209T141300Z
+DTSTART;TZID=Asia/Riyadh:20261215T110000
+DTEND;TZID=Asia/Riyadh:20261217T173000
+SUMMARY:بيت – حي الديرة
+LOCATION:حي الديرة
+DESCRIPTION:نوع العقار: بيت سكني\nالموقع: حي الد
+ يرة\nالافتتاح: 2026-12-15 11:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-17 17:30 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالمزاد: مسرة\nسعر الافتتاح: 147\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/75d5c7b6-87
+ 05-47a8-a720-6da2825b5335\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/75d5c7b6-8705-47a8-a720-6da2825
+ b5335
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت – 
+ حي الديرة
+TRIGGER;VALUE=DATE-TIME:20261217T133000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

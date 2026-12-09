@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-65823@alwahhabi.com
-DTSTAMP:20261209T120600Z
-LAST-MODIFIED:20261209T120600Z
+DTSTAMP:20261209T141300Z
+LAST-MODIFIED:20261209T141300Z
 DTSTART;TZID=Asia/Riyadh:20261205T100000
 DTEND;TZID=Asia/Riyadh:20261209T201000
 SUMMARY:بيت 178 م² – حي الأصيفرين، المدينة الم
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-676d8424-76a2-48f4-b285-8f0e107f93d9@alwahhabi.com
-DTSTAMP:20261209T120600Z
-LAST-MODIFIED:20261209T120600Z
+DTSTAMP:20261209T141300Z
+LAST-MODIFIED:20261209T141300Z
 DTSTART;TZID=Asia/Riyadh:20261205T130000
 DTEND;TZID=Asia/Riyadh:20261209T172000
 SUMMARY:بيت 691 م² – حي السيل الكبير، مكة المك
@@ -62,8 +62,8 @@ DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 691 م²\
  وقيت الرياض)\nالإغلاق: 2026-12-09 17:20 (توقيت ال
  رياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة خياركم
   الافضل للعقارات\nالمزاد: وجهات مكة\nسعر ا
- لافتتاح: 174\,500 ر.س\nعدد المزايدات: 1\nعدد ال
- مزايدين: 2\nأعلى مزايدة: 174\,500 ر.س\nصفحة الم
+ لافتتاح: 174\,500 ر.س\nعدد المزايدات: 2\nعدد ال
+ مزايدين: 3\nأعلى مزايدة: 175\,500 ر.س\nصفحة الم
  زاد: https://auctions.infath.gov.sa/auctions/676d8424-76a2-48f4-b285-8f
  0e107f93d9\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
  \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
@@ -72,46 +72,11 @@ URL:https://auctions.infath.gov.sa/auctions/676d8424-76a2-48f4-b285-8f0e107
  f93d9
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 691 
- م² – حي السيل الكبير، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261209T132000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-b1a2c986-0802-45b4-b4bf-f1352a8fd9e5@alwahhabi.com
-DTSTAMP:20261209T120600Z
-LAST-MODIFIED:20261209T120600Z
-DTSTART;TZID=Asia/Riyadh:20261205T130000
-DTEND;TZID=Asia/Riyadh:20261209T170500
-SUMMARY:بيت 163 م² – حي المعابدة، مكة المكرمة
-LOCATION:مكة المكرمة، حي المعابدة
-DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 163 م²\
- nالموقع: مكة المكرمة، حي المعابدة\nالمنطق
- ة: مكة المكرمة\nالافتتاح: 2026-12-05 13:00 (توقيت 
- الرياض)\nالإغلاق: 2026-12-09 17:05 (توقيت الرياض)\
- nالمنصة: إنفاذ\nالشركة: مؤسسة خياركم الاف
- ضل للعقارات\nالمزاد: وجهات مكة\nسعر الافت
- تاح: 283\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov
- .sa/auctions/b1a2c986-0802-45b4-b4bf-f1352a8fd9e5\nمرصد المزادا
- ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
- ة. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/b1a2c986-0802-45b4-b4bf-f1352a8
- fd9e5
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 163 
- م² – حي المعابدة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261209T130500Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-020f8565-318c-4d63-a990-d617b6c0c6a4@alwahhabi.com
-DTSTAMP:20261209T120600Z
-LAST-MODIFIED:20261209T120600Z
+DTSTAMP:20261209T141300Z
+LAST-MODIFIED:20261209T141300Z
 DTSTART;TZID=Asia/Riyadh:20261210T100000
 DTEND;TZID=Asia/Riyadh:20261214T173000
 SUMMARY:بيت 1\,796 م² – الشملي
@@ -139,8 +104,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-19d7c0be-caca-41e7-ab6b-cea00fbc6f69@alwahhabi.com
-DTSTAMP:20261209T120600Z
-LAST-MODIFIED:20261209T120600Z
+DTSTAMP:20261209T141300Z
+LAST-MODIFIED:20261209T141300Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T190500
 SUMMARY:بيت 966 م² – الكلابية، الأحساء
@@ -168,8 +133,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c93d977c-aaa3-4b63-aa7f-81ca29627e50@alwahhabi.com
-DTSTAMP:20261209T120600Z
-LAST-MODIFIED:20261209T120600Z
+DTSTAMP:20261209T141300Z
+LAST-MODIFIED:20261209T141300Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T174000
 SUMMARY:بيت 300 م² – ابو موسى الاشعري، حفر الب
@@ -197,9 +162,63 @@ TRIGGER;VALUE=DATE-TIME:20261216T134000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-0f12211e-bc0a-48e6-842a-e7d841deca5a@alwahhabi.com
+DTSTAMP:20261209T141300Z
+LAST-MODIFIED:20261209T141300Z
+DTSTART;TZID=Asia/Riyadh:20261215T110000
+DTEND;TZID=Asia/Riyadh:20261217T171500
+SUMMARY:بيت 360 م² – حي السلمية
+LOCATION:حي السلمية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 360 م²\
+ nالموقع: حي السلمية\nالافتتاح: 2026-12-15 11:00 (ت
+ وقيت الرياض)\nالإغلاق: 2026-12-17 17:15 (توقيت ال
+ رياض)\nالمنصة: إنفاذ\nالمزاد: مسرة\nسعر الا
+ فتتاح: 122\,000 ر.س\nصفحة المزاد: https://auctions.infath
+ .gov.sa/auctions/0f12211e-bc0a-48e6-842a-e7d841deca5a\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0f12211e-bc0a-48e6-842a-e7d841d
+ eca5a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 360 
+ م² – حي السلمية
+TRIGGER;VALUE=DATE-TIME:20261217T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-75d5c7b6-8705-47a8-a720-6da2825b5335@alwahhabi.com
+DTSTAMP:20261209T141300Z
+LAST-MODIFIED:20261209T141300Z
+DTSTART;TZID=Asia/Riyadh:20261215T110000
+DTEND;TZID=Asia/Riyadh:20261217T173000
+SUMMARY:بيت – حي الديرة
+LOCATION:حي الديرة
+DESCRIPTION:نوع العقار: بيت سكني\nالموقع: حي الد
+ يرة\nالافتتاح: 2026-12-15 11:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-17 17:30 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالمزاد: مسرة\nسعر الافتتاح: 147\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/75d5c7b6-87
+ 05-47a8-a720-6da2825b5335\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/75d5c7b6-8705-47a8-a720-6da2825
+ b5335
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت – 
+ حي الديرة
+TRIGGER;VALUE=DATE-TIME:20261217T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-c9f2d95a-1148-4697-aa22-48a281c7bb95@alwahhabi.com
-DTSTAMP:20261209T120600Z
-LAST-MODIFIED:20261209T120600Z
+DTSTAMP:20261209T141300Z
+LAST-MODIFIED:20261209T141300Z
 DTSTART;TZID=Asia/Riyadh:20261215T130000
 DTEND;TZID=Asia/Riyadh:20261217T162000
 SUMMARY:بيت 2\,500 م² – حي الخمره، تربة
@@ -227,8 +246,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-1285e465-9d43-40bb-bdfd-a95c1bbc0fe7@alwahhabi.com
-DTSTAMP:20261209T120600Z
-LAST-MODIFIED:20261209T120600Z
+DTSTAMP:20261209T141300Z
+LAST-MODIFIED:20261209T141300Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T171000
 SUMMARY:بيت 276 م² – حي الوسيطة، الأحساء
@@ -256,8 +275,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-8f0e7fe8-cb36-4755-a181-119272dc24eb@alwahhabi.com
-DTSTAMP:20261209T120600Z
-LAST-MODIFIED:20261209T120600Z
+DTSTAMP:20261209T141300Z
+LAST-MODIFIED:20261209T141300Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T164000
 SUMMARY:بيت 66 م² – حي الناصرية، الأحساء

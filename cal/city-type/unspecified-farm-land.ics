@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في غير مح
  ددة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في غير محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,58 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-40f178b6-6bed-4140-a567-b6a9a4e5b760@alwahhabi.com
+DTSTAMP:20261209T141300Z
+LAST-MODIFIED:20261209T141300Z
+DTSTART;TZID=Asia/Riyadh:20261215T110000
+DTEND;TZID=Asia/Riyadh:20261217T172000
+SUMMARY:أرض زراعية ومزارع 1\,790\,000 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 1\,79
+ 0\,000 م²\nالافتتاح: 2026-12-15 11:00 (توقيت الرياض)\
+ nالإغلاق: 2026-12-17 17:20 (توقيت الرياض)\nالمنصة:
+  إنفاذ\nالمزاد: مسرة\nسعر الافتتاح: 3\,850\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/40f1
+ 78b6-6bed-4140-a567-b6a9a4e5b760\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/40f178b6-6bed-4140-a567-b6a9a4e
+ 5b760
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 1\,790\,000 م²
+TRIGGER;VALUE=DATE-TIME:20261217T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e1916acd-1b33-48f7-a45a-7b0eaabc7d14@alwahhabi.com
+DTSTAMP:20261209T141300Z
+LAST-MODIFIED:20261209T141300Z
+DTSTART;TZID=Asia/Riyadh:20261215T110000
+DTEND;TZID=Asia/Riyadh:20261217T173500
+SUMMARY:أرض زراعية ومزارع
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: مزرعة\nالافتتاح: 2026-12-15 1
+ 1:00 (توقيت الرياض)\nالإغلاق: 2026-12-17 17:35 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالمزاد: مسرة\nسعر
+  الافتتاح: 19\,500\,000 ر.س\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/e1916acd-1b33-48f7-a45a-7b0eaabc7d14\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/e1916acd-1b33-48f7-a45a-7b0eaab
+ c7d14
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع
+TRIGGER;VALUE=DATE-TIME:20261217T133500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
