@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T22:36+03:00",
+  "generated_at": "2026-12-11T00:39+03:00",
   "base": "https://malwahhabi.github.io/marsad-data/",
   "all": "auctions.ics",
   "feeds": [
@@ -7,8 +7,8 @@
       "id": "all",
       "path": "auctions.ics",
       "name": "مزادات العقار - محمد الوهابي",
-      "n": 706,
-      "bytes": 979664
+      "n": 705,
+      "bytes": 978326
     },
     {
       "id": "city:الرياض",
@@ -23,8 +23,8 @@
       "city": "جدة",
       "path": "cal/city/jeddah.ics",
       "name": "مزادات جدة - محمد الوهابي",
-      "n": 136,
-      "bytes": 185277
+      "n": 135,
+      "bytes": 183879
     },
     {
       "id": "city:الطائف",
@@ -48,7 +48,7 @@
       "path": "cal/city/ahsa.ics",
       "name": "مزادات الأحساء - محمد الوهابي",
       "n": 29,
-      "bytes": 43471
+      "bytes": 43501
     },
     {
       "id": "city:الدمام",
@@ -184,7 +184,7 @@
       "path": "cal/city/khamis-mushait.ics",
       "name": "مزادات خميس مشيط - محمد الوهابي",
       "n": 6,
-      "bytes": 9176
+      "bytes": 9206
     },
     {
       "id": "city:محايل",
@@ -688,7 +688,7 @@
       "path": "cal/type/residential-land.ics",
       "name": "مزادات أرض سكنية - محمد الوهابي",
       "n": 239,
-      "bytes": 330042
+      "bytes": 330072
     },
     {
       "id": "type:فيلا",
@@ -696,7 +696,7 @@
       "path": "cal/type/villa.ics",
       "name": "مزادات فيلا - محمد الوهابي",
       "n": 143,
-      "bytes": 200918
+      "bytes": 200948
     },
     {
       "id": "type:عمارة",
@@ -727,8 +727,8 @@
       "type": "شقة",
       "path": "cal/type/apartment.ics",
       "name": "مزادات شقة - محمد الوهابي",
-      "n": 46,
-      "bytes": 62245
+      "n": 45,
+      "bytes": 60847
     },
     {
       "id": "type:بيت",
@@ -808,15 +808,15 @@
       "path": "cal/type/all-lands.ics",
       "name": "مزادات الأراضي - محمد الوهابي",
       "n": 360,
-      "bytes": 500383
+      "bytes": 500413
     },
     {
       "id": "type:__bld",
       "type": "__bld",
       "path": "cal/type/buildings.ics",
       "name": "مزادات المباني والوحدات - محمد الوهابي",
-      "n": 342,
-      "bytes": 474452
+      "n": 341,
+      "bytes": 473084
     },
     {
       "id": "city-type:الرياض|أرض سكنية",
@@ -855,15 +855,6 @@
       "bytes": 31557
     },
     {
-      "id": "city-type:جدة|شقة",
-      "city": "جدة",
-      "type": "شقة",
-      "path": "cal/city-type/jeddah-apartment.ics",
-      "name": "مزادات شقة في جدة - محمد الوهابي",
-      "n": 21,
-      "bytes": 27764
-    },
-    {
       "id": "city-type:جدة|فيلا",
       "city": "جدة",
       "type": "فيلا",
@@ -871,6 +862,15 @@
       "name": "مزادات فيلا في جدة - محمد الوهابي",
       "n": 21,
       "bytes": 29121
+    },
+    {
+      "id": "city-type:جدة|شقة",
+      "city": "جدة",
+      "type": "شقة",
+      "path": "cal/city-type/jeddah-apartment.ics",
+      "name": "مزادات شقة في جدة - محمد الوهابي",
+      "n": 20,
+      "bytes": 26366
     },
     {
       "id": "city-type:الرياض|عمارة",
@@ -897,7 +897,7 @@
       "path": "cal/city-type/ahsa-residential-land.ics",
       "name": "مزادات أرض سكنية في الأحساء - محمد الوهابي",
       "n": 15,
-      "bytes": 23573
+      "bytes": 23603
     },
     {
       "id": "city-type:الطائف|عمارة",
@@ -1329,7 +1329,7 @@
       "path": "cal/city-type/khamis-mushait-villa.ics",
       "name": "مزادات فيلا في خميس مشيط - محمد الوهابي",
       "n": 3,
-      "bytes": 4873
+      "bytes": 4903
     },
     {
       "id": "city-type:سكاكا|عمارة",
@@ -2641,8 +2641,8 @@
       "src": "infath",
       "path": "cal/src/infath.ics",
       "name": "مزادات إنفاذ - محمد الوهابي",
-      "n": 572,
-      "bytes": 801357
+      "n": 571,
+      "bytes": 800019
     },
     {
       "id": "src:mobasher",
@@ -4822,9 +4822,9 @@
     "بريدة|أرض تجارية": "cal/city-type/buraydah-commercial-land.ics",
     "الرياض|قصر": "cal/city-type/riyadh-palace.ics",
     "جدة|فيلا": "cal/city-type/jeddah-villa.ics",
-    "جدة|شقة": "cal/city-type/jeddah-apartment.ics",
     "أبها|أرض سكنية": "cal/city-type/abha-residential-land.ics",
     "الدمام|أرض سكنية": "cal/city-type/dammam-residential-land.ics",
+    "جدة|شقة": "cal/city-type/jeddah-apartment.ics",
     "أبها|شقة": "cal/city-type/abha-apartment.ics",
     "بلقرن|أرض سكنية": "cal/city-type/blqrn-residential-land.ics",
     "تثليث|أرض سكنية": "cal/city-type/tathlith-residential-land.ics",
