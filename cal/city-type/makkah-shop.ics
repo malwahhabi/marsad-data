@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محل ومعرض في مكة المكرمة - م
  حمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
+  في مكة المكرمة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:saudiauctions-48415@alwahhabi.com
+DTSTAMP:20261210T111800Z
+LAST-MODIFIED:20261210T111800Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261224T180000
+SUMMARY:محل ومعرض 2\,000 م² – مكة المكرمة
+LOCATION:مكة المكرمة
+DESCRIPTION:نوع العقار: محل ومعرض\nالمساحة: 2\,000 
+ م²\nالموقع: مكة المكرمة\nالافتتاح: 2026-12-20 10
+ :00 (توقيت الرياض)\nالإغلاق: 2026-12-24 18:00 (توقي
+ ت الرياض)\nالمنصة: السعودية للمزادات\nالش
+ ركة: شركة ائتلاف الخبرات للمزادات\nالمزا
+ د: مزاد بوابة الوسيق\nسعر الافتتاح: 4\,450\,000
+  ر.س\nصفحة المزاد: https://auctions.com.sa/auction_live/33918\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.com.sa/auction_live/33918
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 2\,000 م² – مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261224T140000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

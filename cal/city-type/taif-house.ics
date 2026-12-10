@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في الطائف - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات بيت الجارية والقادمة في ال
+ طائف.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,31 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-7ebf0271-b0fa-4224-b46d-b79fa9275afd@alwahhabi.com
+DTSTAMP:20261210T111800Z
+LAST-MODIFIED:20261210T111800Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T172000
+SUMMARY:بيت – حي الواسط، الطائف
+LOCATION:الطائف، حي الواسط
+DESCRIPTION:نوع العقار: بيت شعبي\nالموقع: الطائ
+ ف، حي الواسط\nالمنطقة: مكة المكرمة\nالافت
+ تاح: 2026-12-28 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-30 17:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزا
+ د: مزاد رسيم الطائف\nصفحة المزاد: https://auction
+ s.infath.gov.sa/auctions/7ebf0271-b0fa-4224-b46d-b79fa9275afd\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7ebf0271-b0fa-4224-b46d-b79fa92
+ 75afd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت – 
+ حي الواسط، الطائف
+TRIGGER;VALUE=DATE-TIME:20261230T132000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

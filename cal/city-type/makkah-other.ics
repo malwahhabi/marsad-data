@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أخرى في مكة المكرمة - محمد ا
  لوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أخرى الجارية والقادمة في م
+ كة المكرمة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,31 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:saudiauctions-48419@alwahhabi.com
+DTSTAMP:20261210T111800Z
+LAST-MODIFIED:20261210T111800Z
+DTSTART;TZID=Asia/Riyadh:20261222T100000
+DTEND;TZID=Asia/Riyadh:20261224T181000
+SUMMARY:أخرى 600 م² – مكة المكرمة
+LOCATION:مكة المكرمة
+DESCRIPTION:نوع العقار: أخرى\nالمساحة: 600 م²\nالم
+ وقع: مكة المكرمة\nالافتتاح: 2026-12-22 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-24 18:10 (توقيت الري
+ اض)\nالمنصة: السعودية للمزادات\nالشركة: شر
+ كة ائتلاف الخبرات للمزادات\nالمزاد: مزاد 
+ اصايل مكة\nسعر الافتتاح: 1\,500\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.com.sa/auction_live/33923\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33923
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 600
+  م² – مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261224T141000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

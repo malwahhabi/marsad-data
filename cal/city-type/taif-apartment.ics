@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في الطائف - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات شقة الجارية والقادمة في ال
+ طائف.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,60 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-46601896-2b61-449a-a29e-77339e187c7a@alwahhabi.com
+DTSTAMP:20261210T111800Z
+LAST-MODIFIED:20261210T111800Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T174000
+SUMMARY:شقة – القطبية الغربية، الطائف
+LOCATION:الطائف، القطبية الغربية
+DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: الطا
+ ئف، القطبية الغربية\nالمنطقة: مكة المكرم
+ ة\nالافتتاح: 2026-12-28 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-30 17:40 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مزاد رسيم الطائف\nصفحة المزاد: h
+ ttps://auctions.infath.gov.sa/auctions/46601896-2b61-449a-a29e-77339e187c7
+ a\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/46601896-2b61-449a-a29e-77339e1
+ 87c7a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
+ القطبية الغربية، الطائف
+TRIGGER;VALUE=DATE-TIME:20261230T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-54eddbf7-fddc-432b-9001-70c21b7eab10@alwahhabi.com
+DTSTAMP:20261210T111800Z
+LAST-MODIFIED:20261210T111800Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T173000
+SUMMARY:شقة – حي القطبية الغربية، الطائف
+LOCATION:الطائف، حي القطبية الغربية
+DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: الطا
+ ئف، حي القطبية الغربية\nالمنطقة: مكة المك
+ رمة\nالافتتاح: 2026-12-28 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-30 17:30 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالمزاد: مزاد رسيم الطائف\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/54eddbf7-fddc-432b-9001-70c21b
+ 7eab10\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/54eddbf7-fddc-432b-9001-70c21b7
+ eab10
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
+ حي القطبية الغربية، الطائف
+TRIGGER;VALUE=DATE-TIME:20261230T133000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
