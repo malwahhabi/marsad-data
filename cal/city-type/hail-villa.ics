@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في حائل - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ح
- ائل.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,34 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-2a90ccca-3b9e-49a9-89af-8cfaa3b2d45c@alwahhabi.com
-DTSTAMP:20261210T111800Z
-LAST-MODIFIED:20261210T111800Z
-DTSTART;TZID=Asia/Riyadh:20261207T100000
-DTEND;TZID=Asia/Riyadh:20261210T162000
-SUMMARY:فيلا 720 م² – حي أجا، حائل
-LOCATION:حائل، حي أجا
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 720 
- م²\nالموقع: حائل، حي أجا\nالمنطقة: حائل\nال
- افتتاح: 2026-12-07 10:00 (توقيت الرياض)\nالإغلاق: 
- 2026-12-10 16:20 (توقيت الرياض)\nالمنصة: إنفاذ\nال
- شركة: شركة فلوات للاستثمارات\nالمزاد: جان
- ين حائل\nسعر الافتتاح: 715\,000 ر.س\nعدد المزا
- يدات: 2\nعدد المزايدين: 3\nأعلى مزايدة: 720\,000
-  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/2a9
- 0ccca-3b9e-49a9-89af-8cfaa3b2d45c\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/2a90ccca-3b9e-49a9-89af-8cfaa3b
- 2d45c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 720
-  م² – حي أجا، حائل
-TRIGGER;VALUE=DATE-TIME:20261210T122000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

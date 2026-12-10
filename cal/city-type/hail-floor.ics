@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-9430dfee-ac11-46d2-85fe-823e741dc8d3@alwahhabi.com
-DTSTAMP:20261210T111800Z
-LAST-MODIFIED:20261210T111800Z
+DTSTAMP:20261210T132200Z
+LAST-MODIFIED:20261210T132200Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T164000
 SUMMARY:دور 696 م² – حي الخزامى، حائل
@@ -32,7 +32,7 @@ DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 696 م²\
  ق: 2026-12-10 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\n
  الشركة: شركة فلوات للاستثمارات\nالمزاد: ج
  انين حائل\nسعر الافتتاح: 383\,000 ر.س\nعدد الم
- زايدات: 4\nعدد المزايدين: 4\nأعلى مزايدة: 392\
+ زايدات: 7\nعدد المزايدين: 6\nأعلى مزايدة: 401\
  ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
  /9430dfee-ac11-46d2-85fe-823e741dc8d3\nمرصد المزادات: https://
  alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
@@ -41,11 +41,5 @@ URL:https://auctions.infath.gov.sa/auctions/9430dfee-ac11-46d2-85fe-823e741
  dc8d3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 696 
- م² – حي الخزامى، حائل
-TRIGGER;VALUE=DATE-TIME:20261210T124000Z
-END:VALARM
 END:VEVENT
 END:VCALENDAR

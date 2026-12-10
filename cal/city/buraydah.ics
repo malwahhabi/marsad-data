@@ -19,66 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:mobasher-66474@alwahhabi.com
-DTSTAMP:20261210T111800Z
-LAST-MODIFIED:20261210T111800Z
-DTSTART;TZID=Asia/Riyadh:20261208T000000
-DTEND;TZID=Asia/Riyadh:20261210T161000
-SUMMARY:فيلا 600 م² – حي الشروق، بريدة
-LOCATION:بريدة، حي الشروق
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
- م²\nالموقع: بريدة، حي الشروق\nالمنطقة: الق
- صيم\nالافتتاح: 2026-12-08 00:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-10 16:10 (توقيت الرياض)\nالمنصة: مب
- اشر\nالشركة: شركة سلين العقارية\nالمزاد: م
- زاد أرياف القصيم\nسعر الافتتاح: 950\,000 ر.س\n
- صفحة المزاد: https://mobasher.sa/auctions/t-container-details/56
- 64\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5664
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
-  م² – حي الشروق، بريدة
-TRIGGER;VALUE=DATE-TIME:20261210T121000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mobasher-66475@alwahhabi.com
-DTSTAMP:20261210T111800Z
-LAST-MODIFIED:20261210T111800Z
-DTSTART;TZID=Asia/Riyadh:20261208T000000
-DTEND;TZID=Asia/Riyadh:20261210T162000
-SUMMARY:أرض سكنية 1\,447 م² – حي المليداء، بريد
- ة
-LOCATION:بريدة، حي المليداء
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,447 
- م²\nالموقع: بريدة، حي المليداء\nالمنطقة: ا
- لقصيم\nالافتتاح: 2026-12-08 00:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-10 16:20 (توقيت الرياض)\nالمنصة: 
- مباشر\nالشركة: شركة سلين العقارية\nالمزاد
- : مزاد أرياف القصيم\nسعر الافتتاح: 350\,000 ر.
- س\nصفحة المزاد: https://mobasher.sa/auctions/t-container-detail
- s/5664\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5664
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 1\,447 م² – حي المليداء، بريدة
-TRIGGER;VALUE=DATE-TIME:20261210T122000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-1b770036-4ac0-4ea7-8cc4-453b6e2ad5af@alwahhabi.com
-DTSTAMP:20261210T111800Z
-LAST-MODIFIED:20261210T111800Z
+DTSTAMP:20261210T132200Z
+LAST-MODIFIED:20261210T132200Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T171000
 SUMMARY:فيلا 417 م² – السالمية، بريدة
@@ -106,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-33c1c384-cdd2-4b2e-8b37-fb012cf75c56@alwahhabi.com
-DTSTAMP:20261210T111800Z
-LAST-MODIFIED:20261210T111800Z
+DTSTAMP:20261210T132200Z
+LAST-MODIFIED:20261210T132200Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T175000
 SUMMARY:فيلا 635 م² – السالمية، بريدة
@@ -135,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-58d303c5-fd5b-4b37-aec3-de079828afb0@alwahhabi.com
-DTSTAMP:20261210T111800Z
-LAST-MODIFIED:20261210T111800Z
+DTSTAMP:20261210T132200Z
+LAST-MODIFIED:20261210T132200Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T161000
 SUMMARY:استراحة 528 م² – الحي الأخضر، بريدة
@@ -164,8 +107,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-87ce30a6-ac76-42c2-9a98-b4f0c683d0c2@alwahhabi.com
-DTSTAMP:20261210T111800Z
-LAST-MODIFIED:20261210T111800Z
+DTSTAMP:20261210T132200Z
+LAST-MODIFIED:20261210T132200Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T170000
 SUMMARY:فيلا 660 م² – الزيتونة، بريدة
@@ -193,8 +136,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b322c33e-456e-498b-b634-f4c9be173a0f@alwahhabi.com
-DTSTAMP:20261210T111800Z
-LAST-MODIFIED:20261210T111800Z
+DTSTAMP:20261210T132200Z
+LAST-MODIFIED:20261210T132200Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T173000
 SUMMARY:استراحة 1\,420 م² – المنتزه الغربى، بري
@@ -223,8 +166,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d22fb27e-a024-490e-b2d4-fc507231f797@alwahhabi.com
-DTSTAMP:20261210T111800Z
-LAST-MODIFIED:20261210T111800Z
+DTSTAMP:20261210T132200Z
+LAST-MODIFIED:20261210T132200Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T174000
 SUMMARY:فيلا 690 م² – الصفراء، بريدة
@@ -252,8 +195,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16160@alwahhabi.com
-DTSTAMP:20261210T111800Z
-LAST-MODIFIED:20261210T111800Z
+DTSTAMP:20261210T132200Z
+LAST-MODIFIED:20261210T132200Z
 DTSTART;TZID=Asia/Riyadh:20261213T080000
 DTEND;TZID=Asia/Riyadh:20261217T190000
 SUMMARY:أرض تجارية 827 م² – الشفاء، بريدة
