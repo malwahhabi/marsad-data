@@ -20,9 +20,37 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-c2fd9d5d-1788-4a26-b318-f174645815e4@alwahhabi.com
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
+DTSTART;TZID=Asia/Riyadh:20261222T120000
+DTEND;TZID=Asia/Riyadh:20261224T175000
+SUMMARY:شقة 133 م² – حي الحلقة الغربية، الطائف
+LOCATION:الطائف، حي الحلقة الغربية
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 133 م
+ ²\nالموقع: الطائف، حي الحلقة الغربية\nالم
+ نطقة: مكة المكرمة\nالافتتاح: 2026-12-22 12:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-24 17:50 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالمزاد: مكامن الطائف\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/c2fd9d5d-17
+ 88-4a26-b318-f174645815e4\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c2fd9d5d-1788-4a26-b318-f174645
+ 815e4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 133 
+ م² – حي الحلقة الغربية، الطائف
+TRIGGER;VALUE=DATE-TIME:20261224T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-46601896-2b61-449a-a29e-77339e187c7a@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T174000
 SUMMARY:شقة – القطبية الغربية، الطائف
@@ -49,8 +77,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-54eddbf7-fddc-432b-9001-70c21b7eab10@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T173000
 SUMMARY:شقة – حي القطبية الغربية، الطائف

@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-66346@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261213T000000
 DTEND;TZID=Asia/Riyadh:20261216T165000
 SUMMARY:أرض سكنية 709 م² – حي السداد، الطائف
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a6da171d-37ba-495e-8ca1-57c7c18b70e3@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T202000
 SUMMARY:أرض سكنية 26\,634 م² – حي الهدا، الطائف
@@ -77,9 +77,150 @@ TRIGGER;VALUE=DATE-TIME:20261216T162000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-2ab6f5ea-c1e1-4730-9a5f-3f5efc890b20@alwahhabi.com
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
+DTSTART;TZID=Asia/Riyadh:20261222T120000
+DTEND;TZID=Asia/Riyadh:20261224T160000
+SUMMARY:أرض سكنية 11\,709 م² – حي القيم، الطائف
+LOCATION:الطائف، حي القيم
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 11\,709
+  م²\nالموقع: الطائف، حي القيم\nالمنطقة: مك
+ ة المكرمة\nالافتتاح: 2026-12-22 12:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-24 16:00 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالمزاد: مكامن الطائف\nصفحة الم
+ زاد: https://auctions.infath.gov.sa/auctions/2ab6f5ea-c1e1-4730-9a5f-3f
+ 5efc890b20\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2ab6f5ea-c1e1-4730-9a5f-3f5efc8
+ 90b20
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 11\,709 م² – حي القيم، الطائف
+TRIGGER;VALUE=DATE-TIME:20261224T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4297a798-83af-467c-8130-761c14cb8dbe@alwahhabi.com
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
+DTSTART;TZID=Asia/Riyadh:20261222T120000
+DTEND;TZID=Asia/Riyadh:20261224T180000
+SUMMARY:أرض سكنية 2\,881 م² – حي الهدا، الطائف
+LOCATION:الطائف، حي الهدا
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,881 
+ م²\nالموقع: الطائف، حي الهدا\nالمنطقة: مكة
+  المكرمة\nالافتتاح: 2026-12-22 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-24 18:00 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالمزاد: مكامن الطائف\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/4297a798-83af-467c-8130-761c
+ 14cb8dbe\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4297a798-83af-467c-8130-761c14c
+ b8dbe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 2\,881 م² – حي الهدا، الطائف
+TRIGGER;VALUE=DATE-TIME:20261224T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4eb00cbb-e623-4e0b-9b6e-9912592fe3f3@alwahhabi.com
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
+DTSTART;TZID=Asia/Riyadh:20261222T120000
+DTEND;TZID=Asia/Riyadh:20261224T190000
+SUMMARY:أرض سكنية 757 م² – حي الشواحطة، الطائف
+LOCATION:الطائف، حي الشواحطة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 757 م
+ ²\nالموقع: الطائف، حي الشواحطة\nالمنطقة: م
+ كة المكرمة\nالافتتاح: 2026-12-22 12:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-24 19:00 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالمزاد: مكامن الطائف\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/4eb00cbb-e623-4e0b-9b6e-
+ 9912592fe3f3\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4eb00cbb-e623-4e0b-9b6e-9912592
+ fe3f3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 757 م² – حي الشواحطة، الطائف
+TRIGGER;VALUE=DATE-TIME:20261224T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-aacda32a-20da-44f4-8980-1f4e3187f51a@alwahhabi.com
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
+DTSTART;TZID=Asia/Riyadh:20261222T120000
+DTEND;TZID=Asia/Riyadh:20261224T182000
+SUMMARY:أرض سكنية 495 م² – حي القلت، الطائف
+LOCATION:الطائف، حي القلت
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 495 م
+ ²\nالموقع: الطائف، حي القلت\nالمنطقة: مكة 
+ المكرمة\nالافتتاح: 2026-12-22 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-24 18:20 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالمزاد: مكامن الطائف\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/aacda32a-20da-44f4-8980-1f4e
+ 3187f51a\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/aacda32a-20da-44f4-8980-1f4e318
+ 7f51a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 495 م² – حي القلت، الطائف
+TRIGGER;VALUE=DATE-TIME:20261224T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-edc7fa0b-f88d-4920-b593-b59f63a94c31@alwahhabi.com
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
+DTSTART;TZID=Asia/Riyadh:20261222T120000
+DTEND;TZID=Asia/Riyadh:20261224T171000
+SUMMARY:أرض سكنية 1\,041 م² – حي وادي جليل، الطا
+ ئف
+LOCATION:الطائف، حي وادي جليل
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,041 
+ م²\nالموقع: الطائف، حي وادي جليل\nالمنطقة:
+  مكة المكرمة\nالافتتاح: 2026-12-22 12:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-24 17:10 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالمزاد: مكامن الطائف\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/edc7fa0b-f88d-4920-b
+ 593-b59f63a94c31\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/edc7fa0b-f88d-4920-b593-b59f63a
+ 94c31
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,041 م² – حي وادي جليل، الطائف
+TRIGGER;VALUE=DATE-TIME:20261224T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-1a782fb0-9e02-4b65-bf0d-3ff83f60655c@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T162000
 SUMMARY:أرض سكنية – حي الرحبة، الطائف
@@ -105,8 +246,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-62bc6b35-ff76-4ffb-8f28-9b02dce9ab5b@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T164000
 SUMMARY:أرض سكنية – حي الرحبة، الطائف
@@ -132,8 +273,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7e1df146-b095-4a32-b2c3-452b183bc8ee@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T160000
 SUMMARY:أرض سكنية – حي مسرة، الطائف
@@ -159,8 +300,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-8232d3e7-19eb-40f9-8241-4faa070c33dd@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T165000
 SUMMARY:أرض سكنية – الطائف
@@ -186,8 +327,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ce1cbf00-09c2-4560-9fb8-046e3c1ab8f9@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T161000
 SUMMARY:أرض سكنية – حي القديرة، الطائف
@@ -214,8 +355,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f5847e7e-47a0-4f73-9417-2899c9abcb14@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T163000
 SUMMARY:أرض سكنية – حي الرحبة، الطائف

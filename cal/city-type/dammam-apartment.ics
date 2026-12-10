@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-0c310cb9-9822-479e-a6c9-c818d132120a@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T194500
 SUMMARY:شقة 190 م² – الشعلة، الدمام
@@ -41,17 +41,11 @@ URL:https://auctions.infath.gov.sa/auctions/0c310cb9-9822-479e-a6c9-c818d13
  2120a
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 190 
- م² – الشعلة، الدمام
-TRIGGER;VALUE=DATE-TIME:20261210T154500Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-213348cb-bab6-4cba-823f-169b1a9cf4de@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T193500
 SUMMARY:شقة 175 م² – النور، الدمام
@@ -70,17 +64,11 @@ URL:https://auctions.infath.gov.sa/auctions/213348cb-bab6-4cba-823f-169b1a9
  cf4de
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 175 
- م² – النور، الدمام
-TRIGGER;VALUE=DATE-TIME:20261210T153500Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-4b157e61-85e7-4605-a3c5-22b3a034a8bb@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T195000
 SUMMARY:شقة 132 م² – بدر، الدمام
@@ -91,25 +79,20 @@ DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 132 م
  \nالإغلاق: 2026-12-10 19:50 (توقيت الرياض)\nالمنصة
  : إنفاذ\nالشركة: مؤسسة أفق الأصول العقاري
  ة\nالمزاد: مكاسب الشرقية\nسعر الافتتاح: 232\
- ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
- /4b157e61-85e7-4605-a3c5-22b3a034a8bb\nمرصد المزادات: https://
- alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
+ ,000 ر.س\nعدد المزايدات: 1\nعدد المزايدين: 1\nأ
+ على مزايدة: 232\,000 ر.س\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/4b157e61-85e7-4605-a3c5-22b3a034a8bb\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/4b157e61-85e7-4605-a3c5-22b3a03
  4a8bb
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 132 
- م² – بدر، الدمام
-TRIGGER;VALUE=DATE-TIME:20261210T155000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-8221d74b-8aae-4939-85b0-b05febedf05d@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261207T100000
 DTEND;TZID=Asia/Riyadh:20261210T195500
 SUMMARY:شقة 185 م² – النور، الدمام
@@ -128,11 +111,5 @@ URL:https://auctions.infath.gov.sa/auctions/8221d74b-8aae-4939-85b0-b05febe
  df05d
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 185 
- م² – النور، الدمام
-TRIGGER;VALUE=DATE-TIME:20261210T155500Z
-END:VALARM
 END:VEVENT
 END:VCALENDAR

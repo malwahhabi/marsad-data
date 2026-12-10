@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في حائل - 
  محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في حائل.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,52 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-ee5d00e0-331a-405b-9990-9c2c24694a5e@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
-DTSTART;TZID=Asia/Riyadh:20261207T100000
-DTEND;TZID=Asia/Riyadh:20261210T165000
-SUMMARY:أرض زراعية ومزارع 775\,407 م² – الخطة، ح
- ائل
-LOCATION:حائل، الخطة
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 775\,
- 407 م²\nالموقع: حائل، الخطة\nالمنطقة: حائل\n
- الافتتاح: 2026-12-07 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-10 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: شركة فلوات للاستثمارات\nالمزاد: ج
- انين حائل\nسعر الافتتاح: 3\,700\,000 ر.س\nعدد ال
- مزايدين: 1\nصفحة المزاد: https://auctions.infath.gov.sa/a
- uctions/ee5d00e0-331a-405b-9990-9c2c24694a5e\nمرصد المزادات: h
- ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/ee5d00e0-331a-405b-9990-9c2c246
- 94a5e
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-eef86679-6976-4a48-8a0a-ac5db0496218@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
-DTSTART;TZID=Asia/Riyadh:20261207T100000
-DTEND;TZID=Asia/Riyadh:20261210T170000
-SUMMARY:أرض زراعية ومزارع 1\,886\,400 م² – حي الخو
- ير، حائل
-LOCATION:حائل، حي الخوير
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 1\,88
- 6\,400 م²\nالموقع: حائل، حي الخوير\nالمنطقة: 
- حائل\nالافتتاح: 2026-12-07 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-10 17:00 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة فلوات للاستثمارات\nالم
- زاد: جانين حائل\nسعر الافتتاح: 1\,500\,000 ر.س\n
- عدد المزايدين: 1\nصفحة المزاد: https://auctions.infa
- th.gov.sa/auctions/eef86679-6976-4a48-8a0a-ac5db0496218\nمرصد المز
- ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
- حظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/eef86679-6976-4a48-8a0a-ac5db04
- 96218
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

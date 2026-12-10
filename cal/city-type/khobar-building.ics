@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في الخبر - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
- الخبر.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,35 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-eafd9a4c-6001-41a4-a3f9-f0774b319bc4@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
-DTSTART;TZID=Asia/Riyadh:20261207T100000
-DTEND;TZID=Asia/Riyadh:20261210T185500
-SUMMARY:عمارة 326 م² – الثقبة، الخبر
-LOCATION:الخبر، الثقبة
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 326
-  م²\nالموقع: الخبر، الثقبة\nالمنطقة: المنط
- قة الشرقية\nالافتتاح: 2026-12-07 10:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-10 18:55 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: مؤسسة أفق الأصول الع
- قارية\nالمزاد: مكاسب الشرقية\nسعر الافتتا
- ح: 1\,050\,000 ر.س\nعدد المزايدات: 1\nعدد المزايد
- ين: 2\nأعلى مزايدة: 1\,050\,000 ر.س\nصفحة المزاد: 
- https://auctions.infath.gov.sa/auctions/eafd9a4c-6001-41a4-a3f9-f0774b319b
- c4\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/eafd9a4c-6001-41a4-a3f9-f0774b3
- 19bc4
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
- 26 م² – الثقبة، الخبر
-TRIGGER;VALUE=DATE-TIME:20261210T145500Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

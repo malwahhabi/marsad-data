@@ -20,9 +20,93 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-430c734e-f893-4147-9a1f-948763db1798@alwahhabi.com
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
+DTSTART;TZID=Asia/Riyadh:20261222T120000
+DTEND;TZID=Asia/Riyadh:20261224T174000
+SUMMARY:بيت 214 م² – حي الشرقية، الطائف
+LOCATION:الطائف، حي الشرقية
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 214 م²\
+ nالموقع: الطائف، حي الشرقية\nالمنطقة: مكة 
+ المكرمة\nالافتتاح: 2026-12-22 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-24 17:40 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالمزاد: مكامن الطائف\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/430c734e-f893-4147-9a1f-9487
+ 63db1798\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/430c734e-f893-4147-9a1f-948763d
+ b1798
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 214 
+ م² – حي الشرقية، الطائف
+TRIGGER;VALUE=DATE-TIME:20261224T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-94293eb0-423c-401b-9d3a-aaa011343416@alwahhabi.com
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
+DTSTART;TZID=Asia/Riyadh:20261222T120000
+DTEND;TZID=Asia/Riyadh:20261224T181000
+SUMMARY:بيت 818 م² – حي المعترض، الطائف
+LOCATION:الطائف، حي المعترض
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 818 م²\
+ nالموقع: الطائف، حي المعترض\nالمنطقة: مكة 
+ المكرمة\nالافتتاح: 2026-12-22 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-24 18:10 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالمزاد: مكامن الطائف\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/94293eb0-423c-401b-9d3a-aaa0
+ 11343416\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/94293eb0-423c-401b-9d3a-aaa0113
+ 43416
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 818 
+ م² – حي المعترض، الطائف
+TRIGGER;VALUE=DATE-TIME:20261224T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9ce77f2d-4e1a-4dea-9665-51eb8141ca3f@alwahhabi.com
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
+DTSTART;TZID=Asia/Riyadh:20261222T120000
+DTEND;TZID=Asia/Riyadh:20261224T164000
+SUMMARY:بيت 73 م² – حي الشرقية، الطائف
+LOCATION:الطائف، حي الشرقية
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 73 م²\n
+ الموقع: الطائف، حي الشرقية\nالمنطقة: مكة 
+ المكرمة\nالافتتاح: 2026-12-22 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-24 16:40 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالمزاد: مكامن الطائف\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/9ce77f2d-4e1a-4dea-9665-51eb
+ 8141ca3f\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9ce77f2d-4e1a-4dea-9665-51eb814
+ 1ca3f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 73 م
+ ² – حي الشرقية، الطائف
+TRIGGER;VALUE=DATE-TIME:20261224T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-7ebf0271-b0fa-4224-b46d-b79fa9275afd@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T172000
 SUMMARY:بيت – حي الواسط، الطائف

@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات دور في حائل - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات دور الجارية والقادمة في حا
- ئل.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,28 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-9430dfee-ac11-46d2-85fe-823e741dc8d3@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
-DTSTART;TZID=Asia/Riyadh:20261207T100000
-DTEND;TZID=Asia/Riyadh:20261210T164000
-SUMMARY:دور 696 م² – حي الخزامى، حائل
-LOCATION:حائل، حي الخزامى
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 696 م²\
- nالموقع: حائل، حي الخزامى\nالمنطقة: حائل\n
- الافتتاح: 2026-12-07 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-10 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: شركة فلوات للاستثمارات\nالمزاد: ج
- انين حائل\nسعر الافتتاح: 383\,000 ر.س\nعدد الم
- زايدات: 7\nعدد المزايدين: 6\nأعلى مزايدة: 401\
- ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
- /9430dfee-ac11-46d2-85fe-823e741dc8d3\nمرصد المزادات: https://
- alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/9430dfee-ac11-46d2-85fe-823e741
- dc8d3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

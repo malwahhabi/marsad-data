@@ -19,62 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-9430dfee-ac11-46d2-85fe-823e741dc8d3@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
-DTSTART;TZID=Asia/Riyadh:20261207T100000
-DTEND;TZID=Asia/Riyadh:20261210T164000
-SUMMARY:دور 696 م² – حي الخزامى، حائل
-LOCATION:حائل، حي الخزامى
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 696 م²\
- nالموقع: حائل، حي الخزامى\nالمنطقة: حائل\n
- الافتتاح: 2026-12-07 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-10 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: شركة فلوات للاستثمارات\nالمزاد: ج
- انين حائل\nسعر الافتتاح: 383\,000 ر.س\nعدد الم
- زايدات: 7\nعدد المزايدين: 6\nأعلى مزايدة: 401\
- ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
- /9430dfee-ac11-46d2-85fe-823e741dc8d3\nمرصد المزادات: https://
- alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/9430dfee-ac11-46d2-85fe-823e741
- dc8d3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-d280f513-c730-427d-a4e1-a9fe3d4fcb67@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
-DTSTART;TZID=Asia/Riyadh:20261208T100000
-DTEND;TZID=Asia/Riyadh:20261210T174000
-SUMMARY:دور 612 م² – حي المنتزه، تبوك
-LOCATION:تبوك، حي المنتزه
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 612 م²\
- nالموقع: تبوك، حي المنتزه\nالمنطقة: تبوك\n
- الافتتاح: 2026-12-08 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-10 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: شركة اعمال الحجازية التجارية\nال
- مزاد: تبوك وتيما\nسعر الافتتاح: 194\,000 ر.س\nص
- فحة المزاد: https://auctions.infath.gov.sa/auctions/d280f513-c730
- -427d-a4e1-a9fe3d4fcb67\nمرصد المزادات: https://alwahhabi.com/
- mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d280f513-c730-427d-a4e1-a9fe3d4
- fcb67
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 612 
- م² – حي المنتزه، تبوك
-TRIGGER;VALUE=DATE-TIME:20261210T134000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-90b16d56-ecc4-46ef-97b8-d61e49469634@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261211T100000
 DTEND;TZID=Asia/Riyadh:20261213T205000
 SUMMARY:دور 745 م² – الخالدية، تبوك
@@ -102,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-cf3d2836-6327-4e05-989c-020820dfdf06@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261211T100000
 DTEND;TZID=Asia/Riyadh:20261213T203000
 SUMMARY:دور 630 م² – حي القادسية الأول، تبوك
@@ -131,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c08d3f01-a6d4-4c7a-bd85-b3dcffe32bbc@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261214T182000
 SUMMARY:دور 600 م² – حي الروضة، طريب
@@ -160,8 +107,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-40197294-4f66-4f2c-9cfa-a3ca97917858@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261213T080000
 DTEND;TZID=Asia/Riyadh:20261215T200000
 SUMMARY:دور 140 م² – حي المونسية، الرياض
@@ -190,8 +137,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-44b3dbee-91b3-4c88-8e75-e490d525241d@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T170000
 SUMMARY:دور 1\,015 م² – سكاكا
@@ -219,8 +166,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6046472@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261214T160000
 DTEND;TZID=Asia/Riyadh:20261216T165000
 SUMMARY:دور 292 م² – حي الروابي، الرياض
@@ -246,8 +193,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6053084@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261214T160000
 DTEND;TZID=Asia/Riyadh:20261216T165000
 SUMMARY:دور 263 م² – حي الروابي، الرياض
@@ -273,8 +220,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6053088@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261214T160000
 DTEND;TZID=Asia/Riyadh:20261216T165000
 SUMMARY:دور 228 م² – حي الملك فيصل، الرياض
@@ -300,8 +247,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b7d9089d-84eb-4f91-b912-c1723a11fe8e@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T175000
 SUMMARY:دور 728 م² – جعرانة، مكة المكرمة
@@ -325,6 +272,62 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 728 
  م² – جعرانة، مكة المكرمة
 TRIGGER;VALUE=DATE-TIME:20261217T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3a6d6d68-153c-496f-a82a-75610f90fddf@alwahhabi.com
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
+DTSTART;TZID=Asia/Riyadh:20261222T120000
+DTEND;TZID=Asia/Riyadh:20261224T184000
+SUMMARY:دور 225 م² – حي سلطانة، الطائف
+LOCATION:الطائف، حي سلطانة
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 225 م²\
+ nالموقع: الطائف، حي سلطانة\nالمنطقة: مكة ا
+ لمكرمة\nالافتتاح: 2026-12-22 12:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-24 18:40 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالمزاد: مكامن الطائف\nصفحة المزاد
+ : https://auctions.infath.gov.sa/auctions/3a6d6d68-153c-496f-a82a-75610f90
+ fddf\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3a6d6d68-153c-496f-a82a-75610f9
+ 0fddf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 225 
+ م² – حي سلطانة، الطائف
+TRIGGER;VALUE=DATE-TIME:20261224T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-aa34c4ed-f900-44dd-86f7-5303fc1a5535@alwahhabi.com
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
+DTSTART;TZID=Asia/Riyadh:20261222T120000
+DTEND;TZID=Asia/Riyadh:20261224T185000
+SUMMARY:دور 205 م² – حي سلطانة، الطائف
+LOCATION:الطائف، حي سلطانة
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 205 م²\
+ nالموقع: الطائف، حي سلطانة\nالمنطقة: مكة ا
+ لمكرمة\nالافتتاح: 2026-12-22 12:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-24 18:50 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالمزاد: مكامن الطائف\nصفحة المزاد
+ : https://auctions.infath.gov.sa/auctions/aa34c4ed-f900-44dd-86f7-5303fc1a
+ 5535\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/aa34c4ed-f900-44dd-86f7-5303fc1
+ a5535
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 205 
+ م² – حي سلطانة، الطائف
+TRIGGER;VALUE=DATE-TIME:20261224T145000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

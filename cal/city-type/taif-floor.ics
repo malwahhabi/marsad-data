@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات دور في الطائف - محمد الوهاب
+ ي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات دور الجارية والقادمة في ال
+ طائف.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-3a6d6d68-153c-496f-a82a-75610f90fddf@alwahhabi.com
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
+DTSTART;TZID=Asia/Riyadh:20261222T120000
+DTEND;TZID=Asia/Riyadh:20261224T184000
+SUMMARY:دور 225 م² – حي سلطانة، الطائف
+LOCATION:الطائف، حي سلطانة
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 225 م²\
+ nالموقع: الطائف، حي سلطانة\nالمنطقة: مكة ا
+ لمكرمة\nالافتتاح: 2026-12-22 12:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-24 18:40 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالمزاد: مكامن الطائف\nصفحة المزاد
+ : https://auctions.infath.gov.sa/auctions/3a6d6d68-153c-496f-a82a-75610f90
+ fddf\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3a6d6d68-153c-496f-a82a-75610f9
+ 0fddf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 225 
+ م² – حي سلطانة، الطائف
+TRIGGER;VALUE=DATE-TIME:20261224T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-aa34c4ed-f900-44dd-86f7-5303fc1a5535@alwahhabi.com
+DTSTAMP:20261210T161500Z
+LAST-MODIFIED:20261210T161500Z
+DTSTART;TZID=Asia/Riyadh:20261222T120000
+DTEND;TZID=Asia/Riyadh:20261224T185000
+SUMMARY:دور 205 م² – حي سلطانة، الطائف
+LOCATION:الطائف، حي سلطانة
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 205 م²\
+ nالموقع: الطائف، حي سلطانة\nالمنطقة: مكة ا
+ لمكرمة\nالافتتاح: 2026-12-22 12:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-24 18:50 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالمزاد: مكامن الطائف\nصفحة المزاد
+ : https://auctions.infath.gov.sa/auctions/aa34c4ed-f900-44dd-86f7-5303fc1a
+ 5535\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/aa34c4ed-f900-44dd-86f7-5303fc1
+ a5535
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 205 
+ م² – حي سلطانة، الطائف
+TRIGGER;VALUE=DATE-TIME:20261224T145000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

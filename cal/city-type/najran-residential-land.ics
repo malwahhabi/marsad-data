@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في نجران - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في نجران.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,34 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-3042493e-7f17-4417-9e8d-3497ab76f8a4@alwahhabi.com
-DTSTAMP:20261210T132200Z
-LAST-MODIFIED:20261210T132200Z
-DTSTART;TZID=Asia/Riyadh:20261208T100000
-DTEND;TZID=Asia/Riyadh:20261210T174000
-SUMMARY:أرض سكنية 380 م² – الفهد، نجران
-LOCATION:نجران، الفهد
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 380 م
- ²\nالموقع: نجران، الفهد\nالمنطقة: نجران\nا
- لافتتاح: 2026-12-08 10:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-10 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: شركة ركز العقارية شركة شخص واحد\nا
- لمزاد: نوادر نجران\nسعر الافتتاح: 324\,000 ر.س
- \nعدد المزايدات: 2\nعدد المزايدين: 1\nأعلى م
- زايدة: 327\,000 ر.س\nصفحة المزاد: https://auctions.infath
- .gov.sa/auctions/3042493e-7f17-4417-9e8d-3497ab76f8a4\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/3042493e-7f17-4417-9e8d-3497ab7
- 6f8a4
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 380 م² – الفهد، نجران
-TRIGGER;VALUE=DATE-TIME:20261210T134000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR
