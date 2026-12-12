@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T14:09+03:00",
+  "generated_at": "2026-12-12T16:40+03:00",
   "base": "https://malwahhabi.github.io/marsad-data/",
   "all": "auctions.ics",
   "feeds": [
@@ -7,8 +7,8 @@
       "id": "all",
       "path": "auctions.ics",
       "name": "مزادات العقار - محمد الوهابي",
-      "n": 705,
-      "bytes": 995946
+      "n": 710,
+      "bytes": 1003318
     },
     {
       "id": "city:الرياض",
@@ -24,7 +24,7 @@
       "path": "cal/city/jeddah.ics",
       "name": "مزادات جدة - محمد الوهابي",
       "n": 134,
-      "bytes": 189038
+      "bytes": 189113
     },
     {
       "id": "city:الطائف",
@@ -51,20 +51,20 @@
       "bytes": 43501
     },
     {
+      "id": "city:المدينة المنورة",
+      "city": "المدينة المنورة",
+      "path": "cal/city/madinah.ics",
+      "name": "مزادات المدينة المنورة - محمد الوهابي",
+      "n": 24,
+      "bytes": 37165
+    },
+    {
       "id": "city:الدمام",
       "city": "الدمام",
       "path": "cal/city/dammam.ics",
       "name": "مزادات الدمام - محمد الوهابي",
       "n": 21,
       "bytes": 30589
-    },
-    {
-      "id": "city:المدينة المنورة",
-      "city": "المدينة المنورة",
-      "path": "cal/city/madinah.ics",
-      "name": "مزادات المدينة المنورة - محمد الوهابي",
-      "n": 19,
-      "bytes": 29940
     },
     {
       "id": "city:حفر الباطن",
@@ -152,7 +152,7 @@
       "path": "cal/city/bisha.ics",
       "name": "مزادات بيشة - محمد الوهابي",
       "n": 7,
-      "bytes": 9994
+      "bytes": 10066
     },
     {
       "id": "city:البكيرية",
@@ -736,7 +736,7 @@
       "path": "cal/type/building.ics",
       "name": "مزادات عمارة - محمد الوهابي",
       "n": 88,
-      "bytes": 124230
+      "bytes": 124377
     },
     {
       "id": "type:أرض زراعية ومزارع",
@@ -759,8 +759,8 @@
       "type": "شقة",
       "path": "cal/type/apartment.ics",
       "name": "مزادات شقة - محمد الوهابي",
-      "n": 45,
-      "bytes": 62338
+      "n": 50,
+      "bytes": 69563
     },
     {
       "id": "type:بيت",
@@ -847,8 +847,8 @@
       "type": "__bld",
       "path": "cal/type/buildings.ics",
       "name": "مزادات المباني والوحدات - محمد الوهابي",
-      "n": 342,
-      "bytes": 479822
+      "n": 347,
+      "bytes": 487194
     },
     {
       "id": "city-type:الرياض|أرض سكنية",
@@ -974,7 +974,7 @@
       "path": "cal/city-type/jeddah-building.ics",
       "name": "مزادات عمارة في جدة - محمد الوهابي",
       "n": 8,
-      "bytes": 11542
+      "bytes": 11617
     },
     {
       "id": "city-type:حائل|أرض سكنية",
@@ -1083,6 +1083,15 @@
       "name": "مزادات أرض زراعية ومزارع في المدينة المنورة - محمد الوهابي",
       "n": 5,
       "bytes": 8639
+    },
+    {
+      "id": "city-type:المدينة المنورة|شقة",
+      "city": "المدينة المنورة",
+      "type": "شقة",
+      "path": "cal/city-type/madinah-apartment.ics",
+      "name": "مزادات شقة في المدينة المنورة - محمد الوهابي",
+      "n": 5,
+      "bytes": 7798
     },
     {
       "id": "city-type:حفر الباطن|فيلا",
@@ -1532,7 +1541,7 @@
       "path": "cal/city-type/bisha-building.ics",
       "name": "مزادات عمارة في بيشة - محمد الوهابي",
       "n": 2,
-      "bytes": 3325
+      "bytes": 3397
     },
     {
       "id": "city-type:بيشة|فيلا",
@@ -2709,8 +2718,8 @@
       "src": "infath",
       "path": "cal/src/infath.ics",
       "name": "مزادات إنفاذ - محمد الوهابي",
-      "n": 571,
-      "bytes": 817595
+      "n": 576,
+      "bytes": 824967
     },
     {
       "id": "src:mobasher",
@@ -4985,6 +4994,7 @@
     "القويعية|فيلا": "cal/city-type/al-qwyaya-villa.ics",
     "حفر الباطن|بيت": "cal/city-type/hafr-albatin-house.ics",
     "الدرعية|أرض زراعية ومزارع": "cal/city-type/diriyah-farm-land.ics",
+    "المدينة المنورة|شقة": "cal/city-type/madinah-apartment.ics",
     "الجلة وتبراك|أرض زراعية ومزارع": "cal/city-type/al-jla-wtbrak-farm-land.ics",
     "الخرج|بيت": "cal/city-type/kharj-house.ics",
     "الخرج|فيلا": "cal/city-type/kharj-villa.ics",
