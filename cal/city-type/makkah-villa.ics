@@ -20,37 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-1b62497d-3d10-4acc-b99d-49af21ff41b4@alwahhabi.com
-DTSTAMP:20261212T180900Z
-LAST-MODIFIED:20261212T180900Z
-DTSTART;TZID=Asia/Riyadh:20261213T100000
-DTEND;TZID=Asia/Riyadh:20261215T162000
-SUMMARY:فيلا – حي الفلاح، مكة المكرمة
-LOCATION:مكة المكرمة، حي الفلاح
-DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: مكة 
- المكرمة، حي الفلاح\nالمنطقة: مكة المكرمة\
- nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-15 16:20 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالمزاد: مهاد جدة\nسعر الافتتاح: 1\,200\,000 ر.
- س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/1b62497
- d-3d10-4acc-b99d-49af21ff41b4\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/1b62497d-3d10-4acc-b99d-49af21f
- f41b4
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
-  حي الفلاح، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261215T122000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-4875ff80-6a8d-4e87-a33f-27b55352cd51@alwahhabi.com
-DTSTAMP:20261212T180900Z
-LAST-MODIFIED:20261212T180900Z
+DTSTAMP:20261212T201100Z
+LAST-MODIFIED:20261212T201100Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T173000
 SUMMARY:فيلا 525 م² – حي بطحاء قريش، مكة المكر
@@ -79,8 +51,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7c13069c-0b1e-49b6-8b17-fa8e900c7bdf@alwahhabi.com
-DTSTAMP:20261212T180900Z
-LAST-MODIFIED:20261212T180900Z
+DTSTAMP:20261212T201100Z
+LAST-MODIFIED:20261212T201100Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T173500
 SUMMARY:فيلا 300 م² – مخطط ولي العهد للمنح رقم
