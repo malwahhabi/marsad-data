@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-d580cf59-1571-455d-b20c-54a2bd6de165@alwahhabi.com
-DTSTAMP:20261212T134000Z
-LAST-MODIFIED:20261212T134000Z
+DTSTAMP:20261212T160600Z
+LAST-MODIFIED:20261212T160600Z
 DTSTART;TZID=Asia/Riyadh:20261210T120000
 DTEND;TZID=Asia/Riyadh:20261214T163800
 SUMMARY:أرض تجارية 553 م² – الدويخلة، المدينة 
@@ -48,6 +48,36 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
  ارية 553 م² – الدويخلة، المدينة المنورة
 TRIGGER;VALUE=DATE-TIME:20261214T123800Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c2a95ac6-29bd-4145-8834-4cd6e17049a6@alwahhabi.com
+DTSTAMP:20261212T160600Z
+LAST-MODIFIED:20261212T160600Z
+DTSTART;TZID=Asia/Riyadh:20261215T100000
+DTEND;TZID=Asia/Riyadh:20261217T160500
+SUMMARY:أرض تجارية 1\,530 م² – الدفاع، المدينة 
+ المنورة
+LOCATION:المدينة المنورة، الدفاع
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 1\,53
+ 0 م²\nالموقع: المدينة المنورة، الدفاع\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2026-12-15 10:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-17 16:05 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: سيَام المد
+ ينة المنورة\nسعر الافتتاح: 3\,150\,000 ر.س\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/c2a95ac6-29bd-414
+ 5-8834-4cd6e17049a6\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c2a95ac6-29bd-4145-8834-4cd6e17
+ 049a6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 1\,530 م² – الدفاع، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261217T120500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

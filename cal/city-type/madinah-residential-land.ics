@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-96c26c42-4d21-4fed-9aef-4089ce6ad4c4@alwahhabi.com
-DTSTAMP:20261212T134000Z
-LAST-MODIFIED:20261212T134000Z
+DTSTAMP:20261212T160600Z
+LAST-MODIFIED:20261212T160600Z
 DTSTART;TZID=Asia/Riyadh:20261210T120000
 DTEND;TZID=Asia/Riyadh:20261214T164800
 SUMMARY:أرض سكنية 607 م² – المغيسلة، المدينة ا
@@ -52,8 +52,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-cc84ef2e-2f12-4546-933e-6afb1df5b51a@alwahhabi.com
-DTSTAMP:20261212T134000Z
-LAST-MODIFIED:20261212T134000Z
+DTSTAMP:20261212T160600Z
+LAST-MODIFIED:20261212T160600Z
 DTSTART;TZID=Asia/Riyadh:20261210T120000
 DTEND;TZID=Asia/Riyadh:20261214T164400
 SUMMARY:أرض سكنية 371 م² – الجمعة، المدينة الم
@@ -83,8 +83,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ef18c64b-2c3b-4b55-9cff-c0ee8feea394@alwahhabi.com
-DTSTAMP:20261212T134000Z
-LAST-MODIFIED:20261212T134000Z
+DTSTAMP:20261212T160600Z
+LAST-MODIFIED:20261212T160600Z
 DTSTART;TZID=Asia/Riyadh:20261210T120000
 DTEND;TZID=Asia/Riyadh:20261214T164600
 SUMMARY:أرض سكنية 579 م² – الإسكان، المدينة ال
@@ -110,6 +110,306 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
  نية 579 م² – الإسكان، المدينة المنورة
 TRIGGER;VALUE=DATE-TIME:20261214T124600Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-0e6a9199-533e-41b8-991c-d167e3a04118@alwahhabi.com
+DTSTAMP:20261212T160600Z
+LAST-MODIFIED:20261212T160600Z
+DTSTART;TZID=Asia/Riyadh:20261215T100000
+DTEND;TZID=Asia/Riyadh:20261217T164000
+SUMMARY:أرض سكنية 631 م² – الشهداء، المدينة ال
+ منورة
+LOCATION:المدينة المنورة، الشهداء
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 631 م
+ ²\nالموقع: المدينة المنورة، الشهداء\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-15 10:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-17 16:40 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: سيَام المدي
+ نة المنورة\nسعر الافتتاح: 1\,300\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/0e6a9199-533e-41b8-9
+ 91c-d167e3a04118\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0e6a9199-533e-41b8-991c-d167e3a
+ 04118
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 631 م² – الشهداء، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261217T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3eed5909-869c-4f9c-8097-4de4b8ac910c@alwahhabi.com
+DTSTAMP:20261212T160600Z
+LAST-MODIFIED:20261212T160600Z
+DTSTART;TZID=Asia/Riyadh:20261215T100000
+DTEND;TZID=Asia/Riyadh:20261217T163500
+SUMMARY:أرض سكنية 800 م² – العاقول، المدينة ال
+ منورة
+LOCATION:المدينة المنورة، العاقول
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 800 م
+ ²\nالموقع: المدينة المنورة، العاقول\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-15 10:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-17 16:35 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: سيَام المدي
+ نة المنورة\nسعر الافتتاح: 940\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/3eed5909-869c-4f9c-809
+ 7-4de4b8ac910c\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3eed5909-869c-4f9c-8097-4de4b8a
+ c910c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 800 م² – العاقول، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261217T123500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4b7df2a3-ab83-43a4-8e58-d3ce86aac75a@alwahhabi.com
+DTSTAMP:20261212T160600Z
+LAST-MODIFIED:20261212T160600Z
+DTSTART;TZID=Asia/Riyadh:20261215T100000
+DTEND;TZID=Asia/Riyadh:20261217T163000
+SUMMARY:أرض سكنية 900 م² – الدفاع، المدينة الم
+ نورة
+LOCATION:المدينة المنورة، الدفاع
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 900 م
+ ²\nالموقع: المدينة المنورة، الدفاع\nالمنط
+ قة: المدينة المنورة\nالافتتاح: 2026-12-15 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-17 16:30 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: سيَام المدي
+ نة المنورة\nسعر الافتتاح: 1\,050\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/4b7df2a3-ab83-43a4-8
+ e58-d3ce86aac75a\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4b7df2a3-ab83-43a4-8e58-d3ce86a
+ ac75a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 900 م² – الدفاع، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261217T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8a7c0a75-a66e-4471-80f7-0068edd9ae69@alwahhabi.com
+DTSTAMP:20261212T160600Z
+LAST-MODIFIED:20261212T160600Z
+DTSTART;TZID=Asia/Riyadh:20261215T100000
+DTEND;TZID=Asia/Riyadh:20261217T162000
+SUMMARY:أرض سكنية 1\,237 م² – الدفاع، المدينة ا
+ لمنورة
+LOCATION:المدينة المنورة، الدفاع
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,237 
+ م²\nالموقع: المدينة المنورة، الدفاع\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-15 10:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-17 16:20 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: سيَام المدي
+ نة المنورة\nسعر الافتتاح: 1\,450\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/8a7c0a75-a66e-4471-8
+ 0f7-0068edd9ae69\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8a7c0a75-a66e-4471-80f7-0068edd
+ 9ae69
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,237 م² – الدفاع، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261217T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a10057f1-9e88-4d2b-afee-383dec0bb30e@alwahhabi.com
+DTSTAMP:20261212T160600Z
+LAST-MODIFIED:20261212T160600Z
+DTSTART;TZID=Asia/Riyadh:20261215T100000
+DTEND;TZID=Asia/Riyadh:20261217T161000
+SUMMARY:أرض سكنية 1\,322 م² – الدفاع، المدينة ا
+ لمنورة
+LOCATION:المدينة المنورة، الدفاع
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,322 
+ م²\nالموقع: المدينة المنورة، الدفاع\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-15 10:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-17 16:10 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: سيَام المدي
+ نة المنورة\nسعر الافتتاح: 2\,350\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/a10057f1-9e88-4d2b-a
+ fee-383dec0bb30e\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a10057f1-9e88-4d2b-afee-383dec0
+ bb30e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,322 م² – الدفاع، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261217T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c958c22e-f712-4dd6-a8ea-718e5ac375cd@alwahhabi.com
+DTSTAMP:20261212T160600Z
+LAST-MODIFIED:20261212T160600Z
+DTSTART;TZID=Asia/Riyadh:20261215T100000
+DTEND;TZID=Asia/Riyadh:20261217T165500
+SUMMARY:أرض سكنية 559 م² – الشهداء، المدينة ال
+ منورة
+LOCATION:المدينة المنورة، الشهداء
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 559 م
+ ²\nالموقع: المدينة المنورة، الشهداء\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-15 10:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-17 16:55 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: سيَام المدي
+ نة المنورة\nسعر الافتتاح: 1\,150\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/c958c22e-f712-4dd6-a
+ 8ea-718e5ac375cd\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c958c22e-f712-4dd6-a8ea-718e5ac
+ 375cd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 559 م² – الشهداء، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261217T125500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d53e91d6-a744-45a6-ae05-8b1932c8b87b@alwahhabi.com
+DTSTAMP:20261212T160600Z
+LAST-MODIFIED:20261212T160600Z
+DTSTART;TZID=Asia/Riyadh:20261215T100000
+DTEND;TZID=Asia/Riyadh:20261217T165000
+SUMMARY:أرض سكنية 566 م² – الشهداء، المدينة ال
+ منورة
+LOCATION:المدينة المنورة، الشهداء
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 566 م
+ ²\nالموقع: المدينة المنورة، الشهداء\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-15 10:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-17 16:50 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: سيَام المدي
+ نة المنورة\nسعر الافتتاح: 1\,300\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/d53e91d6-a744-45a6-a
+ e05-8b1932c8b87b\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d53e91d6-a744-45a6-ae05-8b1932c
+ 8b87b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 566 م² – الشهداء، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261217T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-dc259a76-60fe-48fe-b3b5-f4e5b0da20e8@alwahhabi.com
+DTSTAMP:20261212T160600Z
+LAST-MODIFIED:20261212T160600Z
+DTSTART;TZID=Asia/Riyadh:20261215T100000
+DTEND;TZID=Asia/Riyadh:20261217T161500
+SUMMARY:أرض سكنية 1\,269 م² – الدفاع، المدينة ا
+ لمنورة
+LOCATION:المدينة المنورة، الدفاع
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,269 
+ م²\nالموقع: المدينة المنورة، الدفاع\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-15 10:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-17 16:15 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: سيَام المدي
+ نة المنورة\nسعر الافتتاح: 2\,800\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/dc259a76-60fe-48fe-b
+ 3b5-f4e5b0da20e8\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/dc259a76-60fe-48fe-b3b5-f4e5b0d
+ a20e8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,269 م² – الدفاع، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261217T121500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e14b60c8-1a6d-4e6c-a033-9e471df179ca@alwahhabi.com
+DTSTAMP:20261212T160600Z
+LAST-MODIFIED:20261212T160600Z
+DTSTART;TZID=Asia/Riyadh:20261215T100000
+DTEND;TZID=Asia/Riyadh:20261217T164500
+SUMMARY:أرض سكنية 590 م² – الشهداء، المدينة ال
+ منورة
+LOCATION:المدينة المنورة، الشهداء
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 590 م
+ ²\nالموقع: المدينة المنورة، الشهداء\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-15 10:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-17 16:45 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: سيَام المدي
+ نة المنورة\nسعر الافتتاح: 1\,250\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/e14b60c8-1a6d-4e6c-a
+ 033-9e471df179ca\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e14b60c8-1a6d-4e6c-a033-9e471df
+ 179ca
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 590 م² – الشهداء، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261217T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e8c8d3bd-93f7-443b-acea-2e5811d19da4@alwahhabi.com
+DTSTAMP:20261212T160600Z
+LAST-MODIFIED:20261212T160600Z
+DTSTART;TZID=Asia/Riyadh:20261215T100000
+DTEND;TZID=Asia/Riyadh:20261217T162500
+SUMMARY:أرض سكنية 1\,064 م² – الدفاع، المدينة ا
+ لمنورة
+LOCATION:المدينة المنورة، الدفاع
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,064 
+ م²\nالموقع: المدينة المنورة، الدفاع\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-15 10:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-17 16:25 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: سيَام المدي
+ نة المنورة\nسعر الافتتاح: 1\,700\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/e8c8d3bd-93f7-443b-a
+ cea-2e5811d19da4\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e8c8d3bd-93f7-443b-acea-2e5811d
+ 19da4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,064 م² – الدفاع، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261217T122500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
