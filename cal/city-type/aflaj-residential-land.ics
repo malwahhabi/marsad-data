@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في الأفلاج - محمد 
  الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في الأفلاج.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,62 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-91bb5477-bcce-41f1-8a48-f5e92ff07224@alwahhabi.com
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
+DTSTART;TZID=Asia/Riyadh:20261215T110000
+DTEND;TZID=Asia/Riyadh:20261217T170500
+SUMMARY:أرض سكنية 660 م² – حي النهضة، الأفلاج
+LOCATION:الأفلاج، حي النهضة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 660 م
+ ²\nالموقع: الأفلاج، حي النهضة\nالمنطقة: ال
+ رياض\nالافتتاح: 2026-12-15 11:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-17 17:05 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مؤسسة مشعل عبدالله محمد الز
+ بن للتجارة\nالمزاد: مسرة\nسعر الافتتاح: 59\,
+ 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ 91bb5477-bcce-41f1-8a48-f5e92ff07224\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/91bb5477-bcce-41f1-8a48-f5e92ff
+ 07224
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 660 م² – حي النهضة، الأفلاج
+TRIGGER;VALUE=DATE-TIME:20261217T130500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9853b4ef-91a4-4804-a67c-d7efcd4b24f5@alwahhabi.com
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
+DTSTART;TZID=Asia/Riyadh:20261215T110000
+DTEND;TZID=Asia/Riyadh:20261217T170000
+SUMMARY:أرض سكنية 630 م² – حي الهدار، الأفلاج
+LOCATION:الأفلاج، حي الهدار
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 630 م
+ ²\nالموقع: الأفلاج، حي الهدار\nالمنطقة: ال
+ رياض\nالافتتاح: 2026-12-15 11:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-17 17:00 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مؤسسة مشعل عبدالله محمد الز
+ بن للتجارة\nالمزاد: مسرة\nسعر الافتتاح: 47\,
+ 500 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ 9853b4ef-91a4-4804-a67c-d7efcd4b24f5\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9853b4ef-91a4-4804-a67c-d7efcd4
+ b24f5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 630 م² – حي الهدار، الأفلاج
+TRIGGER;VALUE=DATE-TIME:20261217T130000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

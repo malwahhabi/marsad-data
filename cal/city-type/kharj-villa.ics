@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في الخرج - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لخرج.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-186e26b5-0316-4416-8c07-497e258810b5@alwahhabi.com
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
+DTSTART;TZID=Asia/Riyadh:20261215T110000
+DTEND;TZID=Asia/Riyadh:20261217T171000
+SUMMARY:فيلا 630 م² – حي الريحان، الخرج
+LOCATION:الخرج، حي الريحان
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 630 
+ م²\nالموقع: الخرج، حي الريحان\nالمنطقة: ال
+ رياض\nالافتتاح: 2026-12-15 11:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-17 17:10 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مؤسسة مشعل عبدالله محمد الز
+ بن للتجارة\nالمزاد: مسرة\nسعر الافتتاح: 205\
+ ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /186e26b5-0316-4416-8c07-497e258810b5\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/186e26b5-0316-4416-8c07-497e258
+ 810b5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 630
+  م² – حي الريحان، الخرج
+TRIGGER;VALUE=DATE-TIME:20261217T131000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أخرى في الرياض - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أخرى الجارية والقادمة في ا
- لرياض.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-219c718c-697c-41d1-9d01-cab414d30d46@alwahhabi.com
-DTSTAMP:20261212T070000Z
-LAST-MODIFIED:20261212T070000Z
-DTSTART;TZID=Asia/Riyadh:20261228T100000
-DTEND;TZID=Asia/Riyadh:20261230T164000
-SUMMARY:أخرى 775 م² – حي النزهة، الرياض
-LOCATION:الرياض، حي النزهة
-DESCRIPTION:نوع العقار: أخرى\nالمساحة: 775 م²\nالم
- وقع: الرياض، حي النزهة\nالمنطقة: الرياض\nا
- لافتتاح: 2026-12-28 10:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-30 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لمزاد: مزاد ركائز\nصفحة المزاد: https://auctions.i
- nfath.gov.sa/auctions/219c718c-697c-41d1-9d01-cab414d30d46\nمرصد ال
- مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
-  لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/219c718c-697c-41d1-9d01-cab414d
- 30d46
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 775
-  م² – حي النزهة، الرياض
-TRIGGER;VALUE=DATE-TIME:20261230T124000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

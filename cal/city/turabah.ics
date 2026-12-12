@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-c51b6879-b7d9-4b8f-ab69-572e3f01b29e@alwahhabi.com
-DTSTAMP:20261212T070000Z
-LAST-MODIFIED:20261212T070000Z
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
 DTSTART;TZID=Asia/Riyadh:20261215T130000
 DTEND;TZID=Asia/Riyadh:20261217T160000
 SUMMARY:أرض سكنية 400 م² – حي النسيم، تربة
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c9f2d95a-1148-4697-aa22-48a281c7bb95@alwahhabi.com
-DTSTAMP:20261212T070000Z
-LAST-MODIFIED:20261212T070000Z
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
 DTSTART;TZID=Asia/Riyadh:20261215T130000
 DTEND;TZID=Asia/Riyadh:20261217T162000
 SUMMARY:بيت 2\,500 م² – حي الخمره، تربة
@@ -78,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d8ab1488-5759-482c-97ec-179e92e0ef98@alwahhabi.com
-DTSTAMP:20261212T070000Z
-LAST-MODIFIED:20261212T070000Z
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
 DTSTART;TZID=Asia/Riyadh:20261215T130000
 DTEND;TZID=Asia/Riyadh:20261217T161000
 SUMMARY:أرض زراعية ومزارع 30\,900 م² – حي الغراب
@@ -104,6 +104,36 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
  اعية ومزارع 30\,900 م² – حي الغرابة، تربة
 TRIGGER;VALUE=DATE-TIME:20261217T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8232d3e7-19eb-40f9-8241-4faa070c33dd@alwahhabi.com
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T165000
+SUMMARY:أرض سكنية 8\,265 م² – ضاحية القويعية، ت
+ ربة
+LOCATION:تربة، ضاحية القويعية
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 8\,265 م²\nال
+ موقع: تربة، ضاحية القويعية\nالمنطقة: مكة 
+ المكرمة\nالافتتاح: 2026-12-28 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-30 16:50 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مؤسسة روابط العاصمة ال
+ عقارية\nالمزاد: مزاد رسيم الطائف\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/8232d3e7-19eb-40f9-8241-
+ 4faa070c33dd\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8232d3e7-19eb-40f9-8241-4faa070
+ c33dd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 8\,265 م² – ضاحية القويعية، تربة
+TRIGGER;VALUE=DATE-TIME:20261230T125000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

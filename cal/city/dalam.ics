@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات الدلم - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في الدلم.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-75d5c7b6-8705-47a8-a720-6da2825b5335@alwahhabi.com
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
+DTSTART;TZID=Asia/Riyadh:20261215T110000
+DTEND;TZID=Asia/Riyadh:20261217T173000
+SUMMARY:بيت 627 م² – حي الديرة، الدلم
+LOCATION:الدلم، حي الديرة
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 627 م²\
+ nالموقع: الدلم، حي الديرة\nالمنطقة: الريا
+ ض\nالافتتاح: 2026-12-15 11:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-17 17:30 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مؤسسة مشعل عبدالله محمد الزبن 
+ للتجارة\nالمزاد: مسرة\nسعر الافتتاح: 147\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/75d5
+ c7b6-8705-47a8-a720-6da2825b5335\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/75d5c7b6-8705-47a8-a720-6da2825
+ b5335
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 627 
+ م² – حي الديرة، الدلم
+TRIGGER;VALUE=DATE-TIME:20261217T133000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

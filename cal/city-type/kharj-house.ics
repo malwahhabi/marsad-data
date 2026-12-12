@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في الخرج - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات بيت الجارية والقادمة في ال
+ خرج.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-0f12211e-bc0a-48e6-842a-e7d841deca5a@alwahhabi.com
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
+DTSTART;TZID=Asia/Riyadh:20261215T110000
+DTEND;TZID=Asia/Riyadh:20261217T171500
+SUMMARY:بيت 360 م² – حي السلمية، الخرج
+LOCATION:الخرج، حي السلمية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 360 م²\
+ nالموقع: الخرج، حي السلمية\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-15 11:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-17 17:15 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: مؤسسة مشعل عبدالله محمد الزبن
+  للتجارة\nالمزاد: مسرة\nسعر الافتتاح: 122\,000
+  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/0f1
+ 2211e-bc0a-48e6-842a-e7d841deca5a\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0f12211e-bc0a-48e6-842a-e7d841d
+ eca5a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 360 
+ م² – حي السلمية، الخرج
+TRIGGER;VALUE=DATE-TIME:20261217T131500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

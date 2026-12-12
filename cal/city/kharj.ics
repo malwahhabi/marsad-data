@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48337@alwahhabi.com
-DTSTAMP:20261212T070000Z
-LAST-MODIFIED:20261212T070000Z
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261217T200000
 SUMMARY:أرض زراعية ومزارع 50\,000 م² – حي السهبا
@@ -48,9 +48,128 @@ TRIGGER;VALUE=DATE-TIME:20261217T160000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-0f12211e-bc0a-48e6-842a-e7d841deca5a@alwahhabi.com
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
+DTSTART;TZID=Asia/Riyadh:20261215T110000
+DTEND;TZID=Asia/Riyadh:20261217T171500
+SUMMARY:بيت 360 م² – حي السلمية، الخرج
+LOCATION:الخرج، حي السلمية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 360 م²\
+ nالموقع: الخرج، حي السلمية\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-15 11:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-17 17:15 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: مؤسسة مشعل عبدالله محمد الزبن
+  للتجارة\nالمزاد: مسرة\nسعر الافتتاح: 122\,000
+  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/0f1
+ 2211e-bc0a-48e6-842a-e7d841deca5a\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0f12211e-bc0a-48e6-842a-e7d841d
+ eca5a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 360 
+ م² – حي السلمية، الخرج
+TRIGGER;VALUE=DATE-TIME:20261217T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-186e26b5-0316-4416-8c07-497e258810b5@alwahhabi.com
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
+DTSTART;TZID=Asia/Riyadh:20261215T110000
+DTEND;TZID=Asia/Riyadh:20261217T171000
+SUMMARY:فيلا 630 م² – حي الريحان، الخرج
+LOCATION:الخرج، حي الريحان
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 630 
+ م²\nالموقع: الخرج، حي الريحان\nالمنطقة: ال
+ رياض\nالافتتاح: 2026-12-15 11:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-17 17:10 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مؤسسة مشعل عبدالله محمد الز
+ بن للتجارة\nالمزاد: مسرة\nسعر الافتتاح: 205\
+ ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /186e26b5-0316-4416-8c07-497e258810b5\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/186e26b5-0316-4416-8c07-497e258
+ 810b5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 630
+  م² – حي الريحان، الخرج
+TRIGGER;VALUE=DATE-TIME:20261217T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-469b3969-8b1c-44a1-b853-5e53295abfb6@alwahhabi.com
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
+DTSTART;TZID=Asia/Riyadh:20261215T110000
+DTEND;TZID=Asia/Riyadh:20261217T172500
+SUMMARY:أرض تجارية 739 م² – حي الفيصلية سكني ت
+ جاري، الخرج
+LOCATION:الخرج، حي الفيصلية سكني تجاري
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 739 م²\nالموقع: الخرج، حي الفيصلية سكني 
+ تجاري\nالمنطقة: الرياض\nالافتتاح: 2026-12-15 11:
+ 00 (توقيت الرياض)\nالإغلاق: 2026-12-17 17:25 (توقيت
+  الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مشع
+ ل عبدالله محمد الزبن للتجارة\nالمزاد: مسر
+ ة\nسعر الافتتاح: 1\,200\,000 ر.س\nصفحة المزاد: htt
+ ps://auctions.infath.gov.sa/auctions/469b3969-8b1c-44a1-b853-5e53295abfb6\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/469b3969-8b1c-44a1-b853-5e53295
+ abfb6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 739 م² – حي الفيصلية سكني تجاري، الخر
+ ج
+TRIGGER;VALUE=DATE-TIME:20261217T132500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e1916acd-1b33-48f7-a45a-7b0eaabc7d14@alwahhabi.com
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
+DTSTART;TZID=Asia/Riyadh:20261215T110000
+DTEND;TZID=Asia/Riyadh:20261217T173500
+SUMMARY:أرض زراعية ومزارع 122\,500 م² – الخرج
+LOCATION:الخرج
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 122\,500 م²\
+ nالموقع: الخرج\nالمنطقة: الرياض\nالافتتاح:
+  2026-12-15 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-17 17
+ :35 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: م
+ ؤسسة مشعل عبدالله محمد الزبن للتجارة\nال
+ مزاد: مسرة\nسعر الافتتاح: 19\,500\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/e1916acd-1b33-48f7-a
+ 45a-7b0eaabc7d14\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e1916acd-1b33-48f7-a45a-7b0eaab
+ c7d14
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 122\,500 م² – الخرج
+TRIGGER;VALUE=DATE-TIME:20261217T133500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:saudiauctions-48339@alwahhabi.com
-DTSTAMP:20261212T070000Z
-LAST-MODIFIED:20261212T070000Z
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261223T180000
 SUMMARY:أخرى 10\,000 م² – حي القطار، الخرج

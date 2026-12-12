@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات رنية - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في رنية.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-ab945350-156c-46ba-8efd-4cc697f6d376@alwahhabi.com
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T180000
+SUMMARY:فيلا 396 م² – حي الوزران، رنية
+LOCATION:رنية، حي الوزران
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 396 
+ م²\nالموقع: رنية، حي الوزران\nالمنطقة: مكة
+  المكرمة\nالافتتاح: 2026-12-28 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-30 18:00 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مؤسسة روابط العاصمة ال
+ عقارية\nالمزاد: مزاد رسيم الطائف\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/ab945350-156c-46ba-8efd-
+ 4cc697f6d376\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ab945350-156c-46ba-8efd-4cc697f
+ 6d376
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 396
+  م² – حي الوزران، رنية
+TRIGGER;VALUE=DATE-TIME:20261230T140000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

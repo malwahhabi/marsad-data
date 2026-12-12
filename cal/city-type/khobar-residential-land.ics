@@ -20,50 +20,23 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-01aa241e-7c32-44eb-bfcb-09a9ecf5498c@alwahhabi.com
-DTSTAMP:20261212T070000Z
-LAST-MODIFIED:20261212T070000Z
-DTSTART;TZID=Asia/Riyadh:20261227T100000
-DTEND;TZID=Asia/Riyadh:20261229T180000
-SUMMARY:أرض سكنية – حي الأمانة، الخبر
-LOCATION:الخبر، حي الأمانة
-DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: الخب
- ر، حي الأمانة\nالمنطقة: المنطقة الشرقية\n
- الافتتاح: 2026-12-27 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-29 18:00 (توقيت الرياض)\nالمنصة: إنفاذ\n
- المزاد: ركائز الشرقية\nصفحة المزاد: https://au
- ctions.infath.gov.sa/auctions/01aa241e-7c32-44eb-bfcb-09a9ecf5498c\nمرص
- د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
- ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
-URL:https://auctions.infath.gov.sa/auctions/01aa241e-7c32-44eb-bfcb-09a9ecf
- 5498c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية – حي الأمانة، الخبر
-TRIGGER;VALUE=DATE-TIME:20261229T140000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-150bc1c5-8dbc-4c72-8685-f924bdb148ef@alwahhabi.com
-DTSTAMP:20261212T070000Z
-LAST-MODIFIED:20261212T070000Z
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T200000
-SUMMARY:أرض سكنية – حي العقيق، الخبر
+SUMMARY:أرض سكنية 10\,000 م² – حي العقيق، الخبر
 LOCATION:الخبر، حي العقيق
-DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: الخب
- ر، حي العقيق\nالمنطقة: المنطقة الشرقية\nا
- لافتتاح: 2026-12-27 10:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-29 20:00 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لمزاد: ركائز الشرقية\nصفحة المزاد: https://auct
- ions.infath.gov.sa/auctions/150bc1c5-8dbc-4c72-8685-f924bdb148ef\nمرصد
-  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
- يست لحظية. تأكد من صفحة المزاد قبل أي قرا
- ر.
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 10\,000
+  م²\nالموقع: الخبر، حي العقيق\nالمنطقة: ال
+ منطقة الشرقية\nالافتتاح: 2026-12-27 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-29 20:00 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: مؤسسة ضاحية المسا
+ كن العقارية\nالمزاد: ركائز الشرقية\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/150bc1c5-8dbc-4c72-8
+ 685-f924bdb148ef\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/150bc1c5-8dbc-4c72-8685-f924bdb
  148ef
 STATUS:CONFIRMED
@@ -71,14 +44,14 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية – حي العقيق، الخبر
+ نية 10\,000 م² – حي العقيق، الخبر
 TRIGGER;VALUE=DATE-TIME:20261229T160000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66682@alwahhabi.com
-DTSTAMP:20261212T070000Z
-LAST-MODIFIED:20261212T070000Z
+DTSTAMP:20261212T090300Z
+LAST-MODIFIED:20261212T090300Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T201500
 SUMMARY:أرض سكنية 400 م² – حي الشراع، الخبر

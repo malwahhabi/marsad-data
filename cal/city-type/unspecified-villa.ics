@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في غير محددة - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في غ
- ير محددة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-186e26b5-0316-4416-8c07-497e258810b5@alwahhabi.com
-DTSTAMP:20261212T070000Z
-LAST-MODIFIED:20261212T070000Z
-DTSTART;TZID=Asia/Riyadh:20261215T110000
-DTEND;TZID=Asia/Riyadh:20261217T171000
-SUMMARY:فيلا 630 م² – حي الريحان
-LOCATION:حي الريحان
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 630 
- م²\nالموقع: حي الريحان\nالافتتاح: 2026-12-15 11:0
- 0 (توقيت الرياض)\nالإغلاق: 2026-12-17 17:10 (توقيت 
- الرياض)\nالمنصة: إنفاذ\nالمزاد: مسرة\nسعر ا
- لافتتاح: 205\,000 ر.س\nصفحة المزاد: https://auctions.in
- fath.gov.sa/auctions/186e26b5-0316-4416-8c07-497e258810b5\nمرصد الم
- زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
- لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/186e26b5-0316-4416-8c07-497e258
- 810b5
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 630
-  م² – حي الريحان
-TRIGGER;VALUE=DATE-TIME:20261217T131000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR
