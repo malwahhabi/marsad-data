@@ -21,23 +21,23 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-0ae68767-c49b-4d81-a172-31a3d44d046d@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T193000
-SUMMARY:أرض سكنية 952 م² – حي مهيضة، الاسياح ح
- ي مهيضة
+SUMMARY:أرض سكنية – حي مهيضة، الاسياح حي مهي
+ ضة
 LOCATION:الاسياح حي مهيضة، حي مهيضة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 952 م
- ²\nالموقع: الاسياح حي مهيضة، حي مهيضة\nالم
- نطقة: القصيم\nالافتتاح: 2026-12-13 11:00 (توقيت ا
- لرياض)\nالإغلاق: 2026-12-16 19:30 (توقيت الرياض)\n
- المنصة: إنفاذ\nالشركة: شركة رواد المقاييس
-  للخدمات العقارية\nالمزاد: رواد القصيم\nس
- عر الافتتاح: 74\,500 ر.س\nصفحة المزاد: https://aucti
- ons.infath.gov.sa/auctions/0ae68767-c49b-4d81-a172-31a3d44d046d\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: الاس
+ ياح حي مهيضة، حي مهيضة\nالمنطقة: مكة المك
+ رمة\nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-16 19:30 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة رواد المقاييس للخدمات ا
+ لعقارية\nالمزاد: رواد القصيم\nسعر الافتتا
+ ح: 74\,500 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/0ae68767-c49b-4d81-a172-31a3d44d046d\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/0ae68767-c49b-4d81-a172-31a3d44
  d046d
 STATUS:CONFIRMED
@@ -45,7 +45,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 952 م² – حي مهيضة، الاسياح حي مهيضة
+ نية – حي مهيضة، الاسياح حي مهيضة
 TRIGGER;VALUE=DATE-TIME:20261216T153000Z
 END:VALARM
 END:VEVENT

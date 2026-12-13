@@ -20,37 +20,37 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-f08c0058-4eaf-4969-9e30-7eba5e7fbd52@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T100000
 DTEND;TZID=Asia/Riyadh:20261215T150500
-SUMMARY:فيلا 600 م² – الأسواق، خميس مشيط
+SUMMARY:فيلا – الأسواق، خميس مشيط
 LOCATION:خميس مشيط، الأسواق
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
- م²\nالموقع: خميس مشيط، الأسواق\nالمنطقة: ع
- سير\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-15 15:05 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة يازي للاستثمار\nالمزاد: 
- سحاب عسير\nسعر الافتتاح: 416\,000 ر.س\nعدد الم
- زايدين: 1\nصفحة المزاد: https://auctions.infath.gov.sa/auc
- tions/f08c0058-4eaf-4969-9e30-7eba5e7fbd52\nمرصد المزادات: htt
- ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
- كد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: خمي
+ س مشيط، الأسواق\nالافتتاح: 2026-12-13 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-15 15:05 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: مؤسسة يازي للاس
+ تثمار\nالمزاد: سحاب عسير\nسعر الافتتاح: 416\
+ ,000 ر.س\nعدد المزايدين: 1\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/f08c0058-4eaf-4969-9e30-7eba5e7fbd52\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
 URL:https://auctions.infath.gov.sa/auctions/f08c0058-4eaf-4969-9e30-7eba5e7
  fbd52
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
-  م² – الأسواق، خميس مشيط
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الأسواق، خميس مشيط
 TRIGGER;VALUE=DATE-TIME:20261215T110500Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-70bd3c30-1712-4eac-95c9-f7aa5ff80bae@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T090000
 DTEND;TZID=Asia/Riyadh:20261222T175000
 SUMMARY:شقة 193 م² – النسيم، خميس مشيط
@@ -78,9 +78,125 @@ TRIGGER;VALUE=DATE-TIME:20261222T135000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-18d483ab-170e-4eab-a2fd-4f2d8cd3b1ad@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T161000
+SUMMARY:فيلا 400 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالاف
+ تتاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-22 16:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: شركة تارا للتطوير والاستثمار العقاري
+  شخص واحد قابضة\nالمزاد: ثروات الجنوب\nسعر
+  الافتتاح: 153\,500 ر.س\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/18d483ab-170e-4eab-a2fd-4f2d8cd3b1ad\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/18d483ab-170e-4eab-a2fd-4f2d8cd
+ 3b1ad
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
+  م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20261222T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1dc82746-9a25-4be4-b9ea-87d3231f0e7f@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T173000
+SUMMARY:أرض سكنية 721 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 721 م
+ ²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالافت
+ تاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-22 17:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة تارا للتطوير والاستثمار العقاري 
+ شخص واحد قابضة\nالمزاد: ثروات الجنوب\nسعر 
+ الافتتاح: 555\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/1dc82746-9a25-4be4-b9ea-87d3231f0e7f\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1dc82746-9a25-4be4-b9ea-87d3231
+ f0e7f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 721 م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20261222T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-23394b6a-19c7-40c6-bd42-5897145d374b@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T165000
+SUMMARY:فيلا 770 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 770 
+ م²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالاف
+ تتاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-22 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: شركة تارا للتطوير والاستثمار العقاري
+  شخص واحد قابضة\nالمزاد: ثروات الجنوب\nسعر
+  الافتتاح: 198\,000 ر.س\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/23394b6a-19c7-40c6-bd42-5897145d374b\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/23394b6a-19c7-40c6-bd42-5897145
+ d374b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 770
+  م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20261222T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6b15ec79-844c-49e7-920c-1867ee4ab554@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T171000
+SUMMARY:شقة 267 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 267 م
+ ²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالافت
+ تاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-22 17:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة تارا للتطوير والاستثمار العقاري 
+ شخص واحد قابضة\nالمزاد: ثروات الجنوب\nسعر 
+ الافتتاح: 438\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/6b15ec79-844c-49e7-920c-1867ee4ab554\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6b15ec79-844c-49e7-920c-1867ee4
+ ab554
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 267 
+ م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20261222T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-6d34c4d1-0d3d-4e01-8f30-da083d683548@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T172000
 SUMMARY:شقة 221 م² – خميس مشيط
@@ -108,8 +224,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-916e4232-2289-4e26-a1aa-85d112833a4b@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T160000
 SUMMARY:فيلا 392 م² – الفتح، خميس مشيط
@@ -137,9 +253,96 @@ TRIGGER;VALUE=DATE-TIME:20261222T120000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-92801c6e-9f09-416c-a3d3-fd0ec407d049@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T170000
+SUMMARY:فيلا 900 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 900 
+ م²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالاف
+ تتاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-22 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: شركة تارا للتطوير والاستثمار العقاري
+  شخص واحد قابضة\nالمزاد: ثروات الجنوب\nسعر
+  الافتتاح: 1\,150\,000 ر.س\nصفحة المزاد: https://aucti
+ ons.infath.gov.sa/auctions/92801c6e-9f09-416c-a3d3-fd0ec407d049\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/92801c6e-9f09-416c-a3d3-fd0ec40
+ 7d049
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 900
+  م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20261222T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9b4175e1-cfdc-4725-80d1-ae2d7853653b@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T164000
+SUMMARY:فيلا 765 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 765 
+ م²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالاف
+ تتاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-22 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: شركة تارا للتطوير والاستثمار العقاري
+  شخص واحد قابضة\nالمزاد: ثروات الجنوب\nسعر
+  الافتتاح: 291\,000 ر.س\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/9b4175e1-cfdc-4725-80d1-ae2d7853653b\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9b4175e1-cfdc-4725-80d1-ae2d785
+ 3653b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 765
+  م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20261222T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9c29a455-b444-4df5-95da-4a2d021877aa@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T180000
+SUMMARY:فيلا 800 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 800 
+ م²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالاف
+ تتاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-22 18:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: شركة تارا للتطوير والاستثمار العقاري
+  شخص واحد قابضة\nالمزاد: ثروات الجنوب\nسعر
+  الافتتاح: 273\,000 ر.س\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/9c29a455-b444-4df5-95da-4a2d021877aa\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9c29a455-b444-4df5-95da-4a2d021
+ 877aa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 800
+  م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20261222T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-d8e97608-075d-49d6-85cf-70239772f5a2@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T162000
 SUMMARY:فيلا 560 م² – شمال التضامن، خميس مشيط
@@ -167,24 +370,82 @@ TRIGGER;VALUE=DATE-TIME:20261222T122000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-e5c96172-ced6-4cdf-8cc4-ff354b94f114@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T174000
+SUMMARY:شقة 183 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 183 م
+ ²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالافت
+ تاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-22 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة تارا للتطوير والاستثمار العقاري 
+ شخص واحد قابضة\nالمزاد: ثروات الجنوب\nسعر 
+ الافتتاح: 338\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/e5c96172-ced6-4cdf-8cc4-ff354b94f114\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e5c96172-ced6-4cdf-8cc4-ff354b9
+ 4f114
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 183 
+ م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20261222T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fb848a9d-63a4-4538-8f58-fc9e078a1821@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T163000
+SUMMARY:فيلا 596 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 596 
+ م²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالاف
+ تتاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-22 16:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: شركة تارا للتطوير والاستثمار العقاري
+  شخص واحد قابضة\nالمزاد: ثروات الجنوب\nسعر
+  الافتتاح: 221\,000 ر.س\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/fb848a9d-63a4-4538-8f58-fc9e078a1821\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fb848a9d-63a4-4538-8f58-fc9e078
+ a1821
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 596
+  م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20261222T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-8b56f86f-23ca-42c9-b872-3e57a75dd60b@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261222T100000
 DTEND;TZID=Asia/Riyadh:20261224T182000
 SUMMARY:شقة 230 م² – حي الحملات العسكرية، خميس
   مشيط
 LOCATION:خميس مشيط، حي الحملات العسكرية
-DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 230 م
- ²\nالموقع: خميس مشيط، حي الحملات العسكرية
- \nالمنطقة: عسير\nالافتتاح: 2026-12-22 10:00 (توقيت
-  الرياض)\nالإغلاق: 2026-12-24 18:20 (توقيت الرياض)
- \nالمنصة: إنفاذ\nالشركة: شركة كنوز مكة الم
- حدودة\nالمزاد: مزاد كنوز عسير\nسعر الافتت
- اح: 363\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.s
- a/auctions/8b56f86f-23ca-42c9-b872-3e57a75dd60b\nمرصد المزادات
- : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
-  تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: شقة\nالمساحة: 230 م²\nالمو
+ قع: خميس مشيط، حي الحملات العسكرية\nالمنط
+ قة: مكة المكرمة\nالافتتاح: 2026-12-22 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-24 18:20 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: شركة كنوز مكة ال
+ محدودة\nالمزاد: مزاد كنوز عسير\nسعر الافت
+ تاح: 363\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/8b56f86f-23ca-42c9-b872-3e57a75dd60b\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/8b56f86f-23ca-42c9-b872-3e57a75
  dd60b
 STATUS:CONFIRMED

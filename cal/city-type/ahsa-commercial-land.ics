@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض تجارية في الأحساء - محم
  د الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
- ة في الأحساء.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,34 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-feca4a55-c685-4f97-92ea-0da5b2924d1f@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
-DTSTART;TZID=Asia/Riyadh:20261227T100000
-DTEND;TZID=Asia/Riyadh:20261229T165000
-SUMMARY:أرض تجارية 34\,485 م² – حي النزهة، الأحس
- اء
-LOCATION:الأحساء، حي النزهة
-DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
- حة: 34\,485 م²\nالموقع: الأحساء، حي النزهة\nال
- منطقة: المنطقة الشرقية\nالافتتاح: 2026-12-27 10
- :00 (توقيت الرياض)\nالإغلاق: 2026-12-29 16:50 (توقي
- ت الرياض)\nالمنصة: إنفاذ\nالشركة: مكتب دار 
- المساح للعقارات\nالمزاد: جوهرة الأحساء\nص
- فحة المزاد: https://auctions.infath.gov.sa/auctions/feca4a55-c685
- -4f97-92ea-0da5b2924d1f\nمرصد المزادات: https://alwahhabi.com/
- mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/feca4a55-c685-4f97-92ea-0da5b29
- 24d1f
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 34\,485 م² – حي النزهة، الأحساء
-TRIGGER;VALUE=DATE-TIME:20261229T125000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

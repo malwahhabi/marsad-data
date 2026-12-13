@@ -21,24 +21,23 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-87a5936d-b8d1-4e69-8c71-3dad64b74883@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261210T120000
 DTEND;TZID=Asia/Riyadh:20261214T163400
-SUMMARY:استراحة 237 م² – بني ظفر، المدينة المن
- ورة
+SUMMARY:استراحة – بني ظفر، المدينة المنورة
 LOCATION:المدينة المنورة، بني ظفر
-DESCRIPTION:نوع العقار: استراحة\nالمساحة: 237 م²\n
- الموقع: المدينة المنورة، بني ظفر\nالمنطق
- ة: المدينة المنورة\nالافتتاح: 2026-12-10 12:00 (ت
- وقيت الرياض)\nالإغلاق: 2026-12-14 16:34 (توقيت ال
- رياض)\nالمنصة: إنفاذ\nالشركة: شركة بن سعيد
- ان للخدمات العقارية شركة شخص واحد\nالمزا
- د: قباء المدينة\nسعر الافتتاح: 520\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/87a5936d-b8d1-4
- e69-8c71-3dad64b74883\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: استراحة\nالموقع: المدين
+ ة المنورة، بني ظفر\nالمنطقة: المدينة المن
+ ورة\nالافتتاح: 2026-12-10 12:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-14 16:34 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة بن سعيدان للخدمات العقا
+ رية شركة شخص واحد\nالمزاد: قباء المدينة\nس
+ عر الافتتاح: 520\,000 ر.س\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/87a5936d-b8d1-4e69-8c71-3dad64b74883\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
 URL:https://auctions.infath.gov.sa/auctions/87a5936d-b8d1-4e69-8c71-3dad64b
  74883
 STATUS:CONFIRMED
@@ -46,7 +45,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 237 م² – بني ظفر، المدينة المنورة
+ ة – بني ظفر، المدينة المنورة
 TRIGGER;VALUE=DATE-TIME:20261214T123400Z
 END:VALARM
 END:VEVENT

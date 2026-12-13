@@ -21,31 +21,30 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-4e77007d-6960-4d88-8d9a-4d19c3f0d6bf@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T194000
-SUMMARY:فيلا 700 م² – المروج، المذنب حي المروج
-LOCATION:المذنب حي المروج، المروج
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 700 
- م²\nالموقع: المذنب حي المروج، المروج\nالم
- نطقة: القصيم\nالافتتاح: 2026-12-13 11:00 (توقيت ا
- لرياض)\nالإغلاق: 2026-12-16 19:40 (توقيت الرياض)\n
- المنصة: إنفاذ\nالشركة: شركة رواد المقاييس
-  للخدمات العقارية\nالمزاد: رواد القصيم\nس
- عر الافتتاح: 251\,000 ر.س\nصفحة المزاد: https://auct
- ions.infath.gov.sa/auctions/4e77007d-6960-4d88-8d9a-4d19c3f0d6bf\nمرصد
-  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
- يست لحظية. تأكد من صفحة المزاد قبل أي قرا
- ر.
+SUMMARY:فيلا – حي المروج، المذنب حي المروج
+LOCATION:المذنب حي المروج، حي المروج
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الم
+ ذنب حي المروج، حي المروج\nالمنطقة: مكة ال
+ مكرمة\nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-16 19:40 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة رواد المقاييس للخدما
+ ت العقارية\nالمزاد: رواد القصيم\nسعر الاف
+ تتاح: 251\,000 ر.س\nصفحة المزاد: https://auctions.infath.g
+ ov.sa/auctions/4e77007d-6960-4d88-8d9a-4d19c3f0d6bf\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/4e77007d-6960-4d88-8d9a-4d19c3f
  0d6bf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 700
-  م² – المروج، المذنب حي المروج
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي المروج، المذنب حي المروج
 TRIGGER;VALUE=DATE-TIME:20261216T154000Z
 END:VALARM
 END:VEVENT

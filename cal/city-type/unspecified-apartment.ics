@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في غير محددة - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات شقة الجارية والقادمة في غي
+ ر محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,84 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-47b3bd11-c7b8-487d-81bd-e400759899bb@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T162000
+SUMMARY:شقة – الروشن
+LOCATION:الروشن
+DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: الرو
+ شن\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-15 16:20 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: مؤسسة يازي للاستثمار\nالمزاد: 
+ سحاب عسير\nسعر الافتتاح: 267\,000 ر.س\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/47b3bd11-c7b8-487d-81bd-
+ e400759899bb\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/47b3bd11-c7b8-487d-81bd-e400759
+ 899bb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
+ الروشن
+TRIGGER;VALUE=DATE-TIME:20261215T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9f70d45f-baa8-46ee-b60e-0fb7681ae558@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T163000
+SUMMARY:شقة
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: شقة سكنية\nالافتتاح: 2026-
+ 12-13 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 16:30 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسس
+ ة يازي للاستثمار\nالمزاد: سحاب عسير\nسعر ا
+ لافتتاح: 367\,000 ر.س\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/9f70d45f-baa8-46ee-b60e-0fb7681ae558\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9f70d45f-baa8-46ee-b60e-0fb7681
+ ae558
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة
+TRIGGER;VALUE=DATE-TIME:20261215T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-de8e6390-94a7-4e67-8913-d5605d608344@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T164000
+SUMMARY:شقة
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: شقة سكنية\nالافتتاح: 2026-
+ 12-13 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 16:40 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسس
+ ة يازي للاستثمار\nالمزاد: سحاب عسير\nسعر ا
+ لافتتاح: 249\,000 ر.س\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/de8e6390-94a7-4e67-8913-d5605d608344\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/de8e6390-94a7-4e67-8913-d5605d6
+ 08344
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة
+TRIGGER;VALUE=DATE-TIME:20261215T124000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

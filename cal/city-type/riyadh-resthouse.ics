@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:wasalt-5984290@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:استراحة 3\,570 م² – حي الرمال، الرياض
@@ -44,6 +44,35 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
  ة 3\,570 م² – حي الرمال، الرياض
 TRIGGER;VALUE=DATE-TIME:20261213T151000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4dfda93d-6aa6-45a2-90d1-1e1e7e8c0145@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T182000
+SUMMARY:استراحة – الفويلق، الرياض
+LOCATION:الرياض، الفويلق
+DESCRIPTION:نوع العقار: استراحة\nالموقع: الرياض
+ ، الفويلق\nالمنطقة: الرياض\nالافتتاح: 2026-12
+ -12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 18:20 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة 
+ صفقة الأولى للمزادات\nالمزاد: فرص القصيم\
+ nسعر الافتتاح: 146\,500 ر.س\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/4dfda93d-6aa6-45a2-90d1-1e1e7e8c0145\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/4dfda93d-6aa6-45a2-90d1-1e1e7e8
+ c0145
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة – الفويلق، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T142000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

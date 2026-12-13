@@ -21,23 +21,23 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-2236186b-ea8f-44df-bd8f-f9fb6f044c68@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T202000
 SUMMARY:أرض سكنية 7\,602 م² – التنعيم، مكة المك
  رمة
 LOCATION:مكة المكرمة، التنعيم
 DESCRIPTION:نوع العقار: أرض\nالمساحة: 7\,602 م²\nال
- موقع: مكة المكرمة، التنعيم\nالمنطقة: مكة 
- المكرمة\nالافتتاح: 2026-12-13 13:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-16 20:20 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالشركة: شركة السعدون العقارية\n
- المزاد: مزاد بروج مكة\nسعر الافتتاح: 3\,000\,0
- 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/2
- 236186b-ea8f-44df-bd8f-f9fb6f044c68\nمرصد المزادات: https://al
- wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
+ موقع: مكة المكرمة، التنعيم\nالافتتاح: 2026-1
+ 2-13 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 20:20 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة 
+ السعدون العقارية\nالمزاد: مزاد بروج مكة\n
+ سعر الافتتاح: 3\,000\,000 ر.س\nصفحة المزاد: https:/
+ /auctions.infath.gov.sa/auctions/2236186b-ea8f-44df-bd8f-f9fb6f044c68\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
 URL:https://auctions.infath.gov.sa/auctions/2236186b-ea8f-44df-bd8f-f9fb6f0
  44c68
 STATUS:CONFIRMED
@@ -50,24 +50,54 @@ TRIGGER;VALUE=DATE-TIME:20261216T162000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-63b42bab-1434-48ac-9e41-c07047c4e66e@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261213T130000
+DTEND;TZID=Asia/Riyadh:20261216T200000
+SUMMARY:أرض سكنية 973\,235 م² – الثنية، مكة المك
+ رمة
+LOCATION:مكة المكرمة، الثنية
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 973\,235 م²\nا
+ لموقع: مكة المكرمة، الثنية\nالافتتاح: 2026-1
+ 2-13 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 20:00 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة 
+ السعدون العقارية\nالمزاد: مزاد بروج مكة\n
+ سعر الافتتاح: 66\,500\,000 ر.س\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/63b42bab-1434-48ac-9e41-c07047c4e66e\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/63b42bab-1434-48ac-9e41-c07047c
+ 4e66e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 973\,235 م² – الثنية، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261216T160000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-df488e3d-aae5-49c7-901f-a3356749f38e@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T193000
 SUMMARY:أرض سكنية 4\,721 م² – التنعيم، مكة المك
  رمة
 LOCATION:مكة المكرمة، التنعيم
 DESCRIPTION:نوع العقار: أرض\nالمساحة: 4\,721 م²\nال
- موقع: مكة المكرمة، التنعيم\nالمنطقة: مكة 
- المكرمة\nالافتتاح: 2026-12-13 13:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-16 19:30 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالشركة: شركة السعدون العقارية\n
- المزاد: مزاد بروج مكة\nسعر الافتتاح: 2\,850\,0
- 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d
- f488e3d-aae5-49c7-901f-a3356749f38e\nمرصد المزادات: https://al
- wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
+ موقع: مكة المكرمة، التنعيم\nالافتتاح: 2026-1
+ 2-13 13:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 19:30 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة 
+ السعدون العقارية\nالمزاد: مزاد بروج مكة\n
+ سعر الافتتاح: 2\,850\,000 ر.س\nصفحة المزاد: https:/
+ /auctions.infath.gov.sa/auctions/df488e3d-aae5-49c7-901f-a3356749f38e\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
 URL:https://auctions.infath.gov.sa/auctions/df488e3d-aae5-49c7-901f-a335674
  9f38e
 STATUS:CONFIRMED
@@ -81,22 +111,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3aea0f8b-31c8-4391-9aa8-e97ee690f378@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T174000
 SUMMARY:أرض سكنية 1\,015 م² – مكة المكرمة
 LOCATION:مكة المكرمة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,015 
- م²\nالموقع: مكة المكرمة\nالمنطقة: مكة المك
- رمة\nالافتتاح: 2026-12-15 12:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-17 17:40 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة درة سهيل العقارية\nالمز
- اد: روافد مكة\nسعر الافتتاح: 202\,000 ر.س\nصفحة
-  المزاد: https://auctions.infath.gov.sa/auctions/3aea0f8b-31c8-4391-
- 9aa8-e97ee690f378\nمرصد المزادات: https://alwahhabi.com/mazada
- t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 1\,015 م²\nال
+ موقع: مكة المكرمة\nالمنطقة: الرياض\nالافت
+ تاح: 2026-12-15 12:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-17 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة درة سهيل العقارية\nالمزاد: روافد م
+ كة\nسعر الافتتاح: 202\,000 ر.س\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/3aea0f8b-31c8-4391-9aa8-e97ee690f378\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
 URL:https://auctions.infath.gov.sa/auctions/3aea0f8b-31c8-4391-9aa8-e97ee69
  0f378
 STATUS:CONFIRMED
@@ -110,23 +140,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-42a9c31c-74e2-4a51-9877-0414aef733c3@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T175500
 SUMMARY:أرض سكنية 81 م² – الاندلس، مكة المكرم
  ة
 LOCATION:مكة المكرمة، الاندلس
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 81 م²
- \nالموقع: مكة المكرمة، الاندلس\nالمنطقة: م
- كة المكرمة\nالافتتاح: 2026-12-15 12:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-17 17:55 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: شركة درة سهيل العقار
- ية\nالمزاد: روافد مكة\nسعر الافتتاح: 270\,000 
- ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/42a9
- c31c-74e2-4a51-9877-0414aef733c3\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
+ \nالموقع: مكة المكرمة، الاندلس\nالمنطقة: ا
+ لرياض\nالافتتاح: 2026-12-15 12:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-17 17:55 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة درة سهيل العقارية\nال
+ مزاد: روافد مكة\nسعر الافتتاح: 270\,000 ر.س\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/42a9c31c-74e2-4
+ a51-9877-0414aef733c3\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/42a9c31c-74e2-4a51-9877-0414aef
  733c3
 STATUS:CONFIRMED
@@ -140,8 +170,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-be78bc49-e4d7-4133-b1da-91651d4d4c42@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T174500
 SUMMARY:أرض سكنية 1\,507 م² – العوالي، مكة المك
@@ -149,14 +179,14 @@ SUMMARY:أرض سكنية 1\,507 م² – العوالي، مكة المك
 LOCATION:مكة المكرمة، العوالي
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,507 
  م²\nالموقع: مكة المكرمة، العوالي\nالمنطقة
- : مكة المكرمة\nالافتتاح: 2026-12-15 12:00 (توقيت ا
- لرياض)\nالإغلاق: 2026-12-17 17:45 (توقيت الرياض)\n
- المنصة: إنفاذ\nالشركة: شركة درة سهيل العق
- ارية\nالمزاد: روافد مكة\nسعر الافتتاح: 795\,0
- 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b
- e78bc49-e4d7-4133-b1da-91651d4d4c42\nمرصد المزادات: https://al
- wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
+ : الرياض\nالافتتاح: 2026-12-15 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-17 17:45 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة درة سهيل العقارية\
+ nالمزاد: روافد مكة\nسعر الافتتاح: 795\,000 ر.س\
+ nصفحة المزاد: https://auctions.infath.gov.sa/auctions/be78bc49-e
+ 4d7-4133-b1da-91651d4d4c42\nمرصد المزادات: https://alwahhabi.c
+ om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/be78bc49-e4d7-4133-b1da-91651d4
  d4c42
 STATUS:CONFIRMED

@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في غير محددة - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في غ
+ ير محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,717 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-0b8c89ee-bdaf-4a77-9af2-98de8c03855a@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T173000
+SUMMARY:فيلا – حي الخالدية
+LOCATION:حي الخالدية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي ا
+ لخالدية\nالافتتاح: 2026-12-12 09:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-15 17:30 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مؤسسة ابراهيم عبدالله 
+ براهيم القرعاوي العقارية\nالمزاد: رواسي 
+ الجوف\nسعر الافتتاح: 418\,000 ر.س\nصفحة المزاد
+ : https://auctions.infath.gov.sa/auctions/0b8c89ee-bdaf-4a77-9af2-98de8c03
+ 855a\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0b8c89ee-bdaf-4a77-9af2-98de8c0
+ 3855a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الخالدية
+TRIGGER;VALUE=DATE-TIME:20261215T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-11c9658f-1217-4157-8ed1-ba32f9b2b47e@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T171000
+SUMMARY:فيلا – حي الربوة
+LOCATION:حي الربوة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي ا
+ لربوة\nالافتتاح: 2026-12-12 09:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-15 17:10 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: مؤسسة ابراهيم عبدالله برا
+ هيم القرعاوي العقارية\nالمزاد: رواسي الج
+ وف\nسعر الافتتاح: 242\,000 ر.س\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/11c9658f-1217-4157-8ed1-ba32f9b2b47e\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/11c9658f-1217-4157-8ed1-ba32f9b
+ 2b47e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الربوة
+TRIGGER;VALUE=DATE-TIME:20261215T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3ca4e12c-fcd2-4cb9-9f4b-b72235db99ec@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T162000
+SUMMARY:فيلا – حي الواحة
+LOCATION:حي الواحة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي ا
+ لواحة\nالافتتاح: 2026-12-12 09:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-15 16:20 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: مؤسسة ابراهيم عبدالله برا
+ هيم القرعاوي العقارية\nالمزاد: رواسي الج
+ وف\nسعر الافتتاح: 408\,000 ر.س\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/3ca4e12c-fcd2-4cb9-9f4b-b72235db99ec\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/3ca4e12c-fcd2-4cb9-9f4b-b72235d
+ b99ec
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الواحة
+TRIGGER;VALUE=DATE-TIME:20261215T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7d76664e-baf2-43eb-8adb-d502e6bf097f@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T160000
+SUMMARY:فيلا – حي المحمدية
+LOCATION:حي المحمدية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي ا
+ لمحمدية\nالافتتاح: 2026-12-12 09:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-15 16:00 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مؤسسة ابراهيم عبدالله 
+ براهيم القرعاوي العقارية\nالمزاد: رواسي 
+ الجوف\nسعر الافتتاح: 154\,000 ر.س\nصفحة المزاد
+ : https://auctions.infath.gov.sa/auctions/7d76664e-baf2-43eb-8adb-d502e6bf
+ 097f\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7d76664e-baf2-43eb-8adb-d502e6b
+ f097f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي المحمدية
+TRIGGER;VALUE=DATE-TIME:20261215T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-bee257d2-c28a-4ef4-9fbb-28e812f36fce@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T165000
+SUMMARY:فيلا – الامير عبدالاله بن عبدالعزيز
+LOCATION:الامير عبدالاله بن عبدالعزيز
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الا
+ مير عبدالاله بن عبدالعزيز\nالافتتاح: 2026-12
+ -12 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 16:50 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة
+  ابراهيم عبدالله براهيم القرعاوي العقار
+ ية\nالمزاد: رواسي الجوف\nسعر الافتتاح: 384\,0
+ 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b
+ ee257d2-c28a-4ef4-9fbb-28e812f36fce\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/bee257d2-c28a-4ef4-9fbb-28e812f
+ 36fce
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الامير عبدالاله بن عبدالعزيز
+TRIGGER;VALUE=DATE-TIME:20261215T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-bf5dcaba-4bb0-4842-ac0d-b63e30a8bad1@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T170000
+SUMMARY:فيلا – حي العيساوية
+LOCATION:حي العيساوية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي ا
+ لعيساوية\nالافتتاح: 2026-12-12 09:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-15 17:00 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: مؤسسة ابراهيم عبدالله
+  براهيم القرعاوي العقارية\nالمزاد: رواسي 
+ الجوف\nسعر الافتتاح: 225\,000 ر.س\nصفحة المزاد
+ : https://auctions.infath.gov.sa/auctions/bf5dcaba-4bb0-4842-ac0d-b63e30a8
+ bad1\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/bf5dcaba-4bb0-4842-ac0d-b63e30a
+ 8bad1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي العيساوية
+TRIGGER;VALUE=DATE-TIME:20261215T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c03b2edf-c341-4292-8d82-628de32543f5@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T090000
+DTEND;TZID=Asia/Riyadh:20261215T172000
+SUMMARY:فيلا – حي المحمدية
+LOCATION:حي المحمدية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي ا
+ لمحمدية\nالافتتاح: 2026-12-12 09:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-15 17:20 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مؤسسة ابراهيم عبدالله 
+ براهيم القرعاوي العقارية\nالمزاد: رواسي 
+ الجوف\nسعر الافتتاح: 282\,000 ر.س\nعدد المزايد
+ ين: 1\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/c0
+ 3b2edf-c341-4292-8d82-628de32543f5\nمرصد المزادات: https://alw
+ ahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c03b2edf-c341-4292-8d82-628de32
+ 543f5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي المحمدية
+TRIGGER;VALUE=DATE-TIME:20261215T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-00e9f353-2c3d-45ba-a8ae-453ac99d1c6f@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261214T180000
+SUMMARY:فيلا – حي المعشور
+LOCATION:حي المعشور
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي ا
+ لمعشور\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-14 18:00 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: مؤسسة نجوم الشمال العقار
+ ية\nالمزاد: ربيع عسير\nسعر الافتتاح: 302\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/00e9
+ f353-2c3d-45ba-a8ae-453ac99d1c6f\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/00e9f353-2c3d-45ba-a8ae-453ac99
+ d1c6f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي المعشور
+TRIGGER;VALUE=DATE-TIME:20261214T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-109522eb-e485-4fc2-8b69-e6c659fa6b7e@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261214T170000
+SUMMARY:فيلا – حي سبجة
+LOCATION:حي سبجة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي س
+ بجة\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-14 17:00 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: مؤسسة نجوم الشمال العقارية\n
+ المزاد: ربيع عسير\nسعر الافتتاح: 655\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/109522eb-e4
+ 85-4fc2-8b69-e6c659fa6b7e\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/109522eb-e485-4fc2-8b69-e6c659f
+ a6b7e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي سبجة
+TRIGGER;VALUE=DATE-TIME:20261214T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-60581a21-908b-4f74-8e26-d27f43c89d55@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261214T181000
+SUMMARY:فيلا – حي سبت تنومة في تنومة
+LOCATION:حي سبت تنومة في تنومة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي س
+ بت تنومة في تنومة\nالافتتاح: 2026-12-12 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-14 18:10 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة نجوم ال
+ شمال العقارية\nالمزاد: ربيع عسير\nسعر الا
+ فتتاح: 311\,000 ر.س\nعدد المزايدات: 3\nعدد المز
+ ايدين: 4\nأعلى مزايدة: 320\,000 ر.س\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/60581a21-908b-4f74-8e26-d27f43
+ c89d55\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/60581a21-908b-4f74-8e26-d27f43c
+ 89d55
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي سبت تنومة في تنومة
+TRIGGER;VALUE=DATE-TIME:20261214T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-93a78bc0-3112-409a-89b6-2a0d932dca49@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261214T172000
+SUMMARY:فيلا – حي الفيض
+LOCATION:حي الفيض
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي ا
+ لفيض\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-14 17:20 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مؤسسة نجوم الشمال العقارية\
+ nالمزاد: ربيع عسير\nسعر الافتتاح: 555\,000 ر.س\
+ nصفحة المزاد: https://auctions.infath.gov.sa/auctions/93a78bc0-3
+ 112-409a-89b6-2a0d932dca49\nمرصد المزادات: https://alwahhabi.c
+ om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/93a78bc0-3112-409a-89b6-2a0d932
+ dca49
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الفيض
+TRIGGER;VALUE=DATE-TIME:20261214T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3b556215-c538-4f06-9f66-4b4e0f4d14ed@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T164500
+SUMMARY:فيلا
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالافتتاح: 202
+ 6-12-13 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 16:45 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤس
+ سة يازي للاستثمار\nالمزاد: سحاب عسير\nسعر 
+ الافتتاح: 439\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/3b556215-c538-4f06-9f66-4b4e0f4d14ed\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3b556215-c538-4f06-9f66-4b4e0f4
+ d14ed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا
+TRIGGER;VALUE=DATE-TIME:20261215T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b7e6ce25-f2d6-4ef0-b93a-63cd00e1f7e5@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T150000
+SUMMARY:فيلا – الملك فهد
+LOCATION:الملك فهد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الم
+ لك فهد\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\
+ nالإغلاق: 2026-12-15 15:00 (توقيت الرياض)\nالمنصة:
+  إنفاذ\nالشركة: مؤسسة يازي للاستثمار\nالم
+ زاد: سحاب عسير\nسعر الافتتاح: 242\,000 ر.س\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/b7e6ce25-f2d6-4ef
+ 0-b93a-63cd00e1f7e5\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b7e6ce25-f2d6-4ef0-b93a-63cd00e
+ 1f7e5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الملك فهد
+TRIGGER;VALUE=DATE-TIME:20261215T110000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d8eda107-aba8-4f65-a79a-ebfca8a063a9@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T154000
+SUMMARY:فيلا – الحيلة الغربي
+LOCATION:الحيلة الغربي
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الح
+ يلة الغربي\nالافتتاح: 2026-12-13 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-15 15:40 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: مؤسسة يازي للاستثمار
+ \nالمزاد: سحاب عسير\nسعر الافتتاح: 745\,000 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d8eda107-
+ aba8-4f65-a79a-ebfca8a063a9\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d8eda107-aba8-4f65-a79a-ebfca8a
+ 063a9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الحيلة الغربي
+TRIGGER;VALUE=DATE-TIME:20261215T114000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-110d5f68-afe6-4c57-b107-6f1f9c0cdcd6@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T171500
+SUMMARY:فيلا – حي النخيل
+LOCATION:حي النخيل
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي ا
+ لنخيل\nالمنطقة: الحدود الشمالية\nالافتتا
+ ح: 2026-12-14 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-16
+  17:15 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ مؤسسة سهم التعاون للخدمات العقارية\nالمز
+ اد: علياء الحدود الشمالية\nسعر الافتتاح: 1
+ 32\,500 ر.س\nعدد المزايدين: 1\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/110d5f68-afe6-4c57-b107-6f1f9c0cdcd6\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/110d5f68-afe6-4c57-b107-6f1f9c0
+ cdcd6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي النخيل
+TRIGGER;VALUE=DATE-TIME:20261216T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-12c2c720-41ce-45b3-8a37-824f1659cb8b@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T173000
+SUMMARY:فيلا 420 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 420 
+ م²\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-16 17:30 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة فرصة كاش العقارية شخص وا
+ حد\nالمزاد: ديار نجد\nسعر الافتتاح: 284\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/12c2c72
+ 0-41ce-45b3-8a37-824f1659cb8b\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/12c2c720-41ce-45b3-8a37-824f165
+ 9cb8b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 420
+  م²
+TRIGGER;VALUE=DATE-TIME:20261216T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-22767eed-cc26-4850-b66b-d9551d4f04f8@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T173000
+SUMMARY:فيلا – حي بدنة
+LOCATION:حي بدنة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي ب
+ دنة\nالمنطقة: الحدود الشمالية\nالافتتاح: 2
+ 026-12-14 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 17:3
+ 0 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤ
+ سسة سهم التعاون للخدمات العقارية\nالمزاد
+ : علياء الحدود الشمالية\nسعر الافتتاح: 545\,
+ 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ 22767eed-cc26-4850-b66b-d9551d4f04f8\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/22767eed-cc26-4850-b66b-d9551d4
+ f04f8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي بدنة
+TRIGGER;VALUE=DATE-TIME:20261216T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4479994b-5a12-409c-9dca-a2788ced3a8b@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T161000
+SUMMARY:فيلا 315 م² – الحزم
+LOCATION:الحزم
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 315 
+ م²\nالموقع: الحزم\nالافتتاح: 2026-12-14 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-16 16:10 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالشركة: شركة فرصة كاش ا
+ لعقارية شخص واحد\nالمزاد: ديار نجد\nسعر ال
+ افتتاح: 210\,000 ر.س\nصفحة المزاد: https://auctions.infa
+ th.gov.sa/auctions/4479994b-5a12-409c-9dca-a2788ced3a8b\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4479994b-5a12-409c-9dca-a2788ce
+ d3a8b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 315
+  م² – الحزم
+TRIGGER;VALUE=DATE-TIME:20261216T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-82837bb3-724f-487b-8f65-5b978858669a@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T180000
+SUMMARY:فيلا – حي الروابي
+LOCATION:حي الروابي
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي ا
+ لروابي\nالمنطقة: الحدود الشمالية\nالافتت
+ اح: 2026-12-14 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 16 18:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة سهم التعاون للخدمات العقارية\nالم
+ زاد: علياء الحدود الشمالية\nسعر الافتتاح:
+  615\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/82837bb3-724f-487b-8f65-5b978858669a\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/82837bb3-724f-487b-8f65-5b97885
+ 8669a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الروابي
+TRIGGER;VALUE=DATE-TIME:20261216T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-856d43e2-d575-4cde-ba87-62bf5881aeaf@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T180000
+SUMMARY:فيلا 430 م² – النهضة
+LOCATION:النهضة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 430 
+ م²\nالموقع: النهضة\nالافتتاح: 2026-12-14 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-16 18:00 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالشركة: شركة فرصة كاش 
+ العقارية شخص واحد\nالمزاد: ديار نجد\nسعر ا
+ لافتتاح: 248\,000 ر.س\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/856d43e2-d575-4cde-ba87-62bf5881aeaf\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/856d43e2-d575-4cde-ba87-62bf588
+ 1aeaf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 430
+  م² – النهضة
+TRIGGER;VALUE=DATE-TIME:20261216T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b2cb25db-ed32-41e7-a39a-03ef0318382a@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T160000
+SUMMARY:فيلا 837 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 837 
+ م²\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-16 16:00 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة فرصة كاش العقارية شخص وا
+ حد\nالمزاد: ديار نجد\nسعر الافتتاح: 575\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b2cb25d
+ b-ed32-41e7-a39a-03ef0318382a\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b2cb25db-ed32-41e7-a39a-03ef031
+ 8382a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 837
+  م²
+TRIGGER;VALUE=DATE-TIME:20261216T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cc0b7ebf-3bf4-4516-8bd7-a7d4635bf72f@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T171000
+SUMMARY:فيلا 300 م² – الشلال
+LOCATION:الشلال
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 300 
+ م²\nالموقع: الشلال\nالافتتاح: 2026-12-14 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-16 17:10 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالشركة: شركة فرصة كاش 
+ العقارية شخص واحد\nالمزاد: ديار نجد\nسعر ا
+ لافتتاح: 327\,000 ر.س\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/cc0b7ebf-3bf4-4516-8bd7-a7d4635bf72f\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cc0b7ebf-3bf4-4516-8bd7-a7d4635
+ bf72f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 300
+  م² – الشلال
+TRIGGER;VALUE=DATE-TIME:20261216T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d9a660e7-1a4b-4025-9578-611f132c6671@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T172000
+SUMMARY:فيلا – الملك فهد
+LOCATION:الملك فهد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الم
+ لك فهد\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\
+ nالإغلاق: 2026-12-16 17:20 (توقيت الرياض)\nالمنصة:
+  إنفاذ\nالشركة: شركة فرصة كاش العقارية شخ
+ ص واحد\nالمزاد: ديار نجد\nسعر الافتتاح: 443\,
+ 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ d9a660e7-1a4b-4025-9578-611f132c6671\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d9a660e7-1a4b-4025-9578-611f132
+ c6671
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الملك فهد
+TRIGGER;VALUE=DATE-TIME:20261216T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-df9d1022-600e-42a5-be6c-1b3c8a2a57c4@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T174500
+SUMMARY:فيلا – حي غرناطة الشرقي
+LOCATION:حي غرناطة الشرقي
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي غ
+ رناطة الشرقي\nالمنطقة: الحدود الشمالية\nا
+ لافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-16 17:45 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: مؤسسة سهم التعاون للخدمات العقاري
+ ة\nالمزاد: علياء الحدود الشمالية\nسعر الا
+ فتتاح: 163\,000 ر.س\nصفحة المزاد: https://auctions.infath
+ .gov.sa/auctions/df9d1022-600e-42a5-be6c-1b3c8a2a57c4\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/df9d1022-600e-42a5-be6c-1b3c8a2
+ a57c4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي غرناطة الشرقي
+TRIGGER;VALUE=DATE-TIME:20261216T134500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-186e26b5-0316-4416-8c07-497e258810b5@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261215T110000
+DTEND;TZID=Asia/Riyadh:20261217T171000
+SUMMARY:فيلا 630 م² – حي الريحان
+LOCATION:حي الريحان
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 630 
+ م²\nالموقع: حي الريحان\nالافتتاح: 2026-12-15 11:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-17 17:10 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مشعل
+  عبدالله محمد الزبن للتجارة\nالمزاد: مسرة
+ \nسعر الافتتاح: 205\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/186e26b5-0316-4416-8c07-497e258810b5\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/186e26b5-0316-4416-8c07-497e258
+ 810b5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 630
+  م² – حي الريحان
+TRIGGER;VALUE=DATE-TIME:20261217T131000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

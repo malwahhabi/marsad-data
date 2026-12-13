@@ -21,32 +21,31 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-3b743db6-e088-4f7d-9c1e-83e7190a92c1@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T201000
-SUMMARY:فيلا 600 م² – الجامعة، البدائع حي الجا
- معة
-LOCATION:البدائع حي الجامعة، الجامعة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
- م²\nالموقع: البدائع حي الجامعة، الجامعة\n
- المنطقة: القصيم\nالافتتاح: 2026-12-13 11:00 (توقي
- ت الرياض)\nالإغلاق: 2026-12-16 20:10 (توقيت الريا
- ض)\nالمنصة: إنفاذ\nالشركة: شركة رواد المقا
- ييس للخدمات العقارية\nالمزاد: رواد القصي
- م\nسعر الافتتاح: 148\,000 ر.س\nصفحة المزاد: https:
- //auctions.infath.gov.sa/auctions/3b743db6-e088-4f7d-9c1e-83e7190a92c1\nم
- رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
- ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
- رار.
+SUMMARY:فيلا – حي الجامعة، البدائع حي الجامع
+ ة
+LOCATION:البدائع حي الجامعة، حي الجامعة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الب
+ دائع حي الجامعة، حي الجامعة\nالمنطقة: مكة
+  المكرمة\nالافتتاح: 2026-12-13 11:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-16 20:10 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة رواد المقاييس للخ
+ دمات العقارية\nالمزاد: رواد القصيم\nسعر ا
+ لافتتاح: 148\,000 ر.س\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/3b743db6-e088-4f7d-9c1e-83e7190a92c1\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/3b743db6-e088-4f7d-9c1e-83e7190
  a92c1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
-  م² – الجامعة، البدائع حي الجامعة
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الجامعة، البدائع حي الجامعة
 TRIGGER;VALUE=DATE-TIME:20261216T161000Z
 END:VALARM
 END:VEVENT

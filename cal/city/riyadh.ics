@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:wasalt-5982815@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:محل ومعرض 2\,071 م² – حي المشاعل، الريا
@@ -48,8 +48,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-5983850@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:فيلا 830 م² – حي الملز، الرياض
@@ -75,8 +75,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-5984290@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:استراحة 3\,570 م² – حي الرمال، الرياض
@@ -102,8 +102,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48011@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T163000
 SUMMARY:محل ومعرض 600 م² – حي بدر، الرياض
@@ -129,8 +129,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48012@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T163000
 SUMMARY:محل ومعرض 600 م² – حي بدر، الرياض
@@ -156,8 +156,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48013@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T163000
 SUMMARY:عمارة 2\,284 م² – حي بدر، الرياض
@@ -183,9 +183,468 @@ TRIGGER;VALUE=DATE-TIME:20261215T123000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-1b770036-4ac0-4ea7-8cc4-453b6e2ad5af@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T171000
+SUMMARY:فيلا – السالمية، الرياض
+LOCATION:الرياض، السالمية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض، السالمية\nالمنطقة: الرياض\nالافتتاح:
+  2026-12-12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 17
+ :10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
+ ركة صفقة الأولى للمزادات\nالمزاد: فرص الق
+ صيم\nسعر الافتتاح: 494\,000 ر.س\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/1b770036-4ac0-4ea7-8cc4-453b6e2ad5af
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1b770036-4ac0-4ea7-8cc4-453b6e2
+ ad5af
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  السالمية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-33c1c384-cdd2-4b2e-8b37-fb012cf75c56@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T175000
+SUMMARY:فيلا – السالمية، الرياض
+LOCATION:الرياض، السالمية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض، السالمية\nالمنطقة: الرياض\nالافتتاح:
+  2026-12-12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 17
+ :50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
+ ركة صفقة الأولى للمزادات\nالمزاد: فرص الق
+ صيم\nسعر الافتتاح: 403\,000 ر.س\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/33c1c384-cdd2-4b2e-8b37-fb012cf75c56
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/33c1c384-cdd2-4b2e-8b37-fb012cf
+ 75c56
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  السالمية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-34317472-d7c0-42dd-9d7a-197307459620@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T165000
+SUMMARY:فيلا – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض\nالمنطقة: الرياض\nالافتتاح: 2026-12-12 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-15 16:50 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة صفقة ا
+ لأولى للمزادات\nالمزاد: فرص القصيم\nسعر ا
+ لافتتاح: 257\,000 ر.س\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/34317472-d7c0-42dd-9d7a-197307459620\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/34317472-d7c0-42dd-9d7a-1973074
+ 59620
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4a84a10f-7379-45c5-8422-4a42d08030d8@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T163000
+SUMMARY:فيلا – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض\nالمنطقة: الرياض\nالافتتاح: 2026-12-12 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-15 16:30 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة صفقة ا
+ لأولى للمزادات\nالمزاد: فرص القصيم\nسعر ا
+ لافتتاح: 250\,000 ر.س\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/4a84a10f-7379-45c5-8422-4a42d08030d8\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4a84a10f-7379-45c5-8422-4a42d08
+ 030d8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4dfda93d-6aa6-45a2-90d1-1e1e7e8c0145@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T182000
+SUMMARY:استراحة – الفويلق، الرياض
+LOCATION:الرياض، الفويلق
+DESCRIPTION:نوع العقار: استراحة\nالموقع: الرياض
+ ، الفويلق\nالمنطقة: الرياض\nالافتتاح: 2026-12
+ -12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 18:20 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة 
+ صفقة الأولى للمزادات\nالمزاد: فرص القصيم\
+ nسعر الافتتاح: 146\,500 ر.س\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/4dfda93d-6aa6-45a2-90d1-1e1e7e8c0145\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/4dfda93d-6aa6-45a2-90d1-1e1e7e8
+ c0145
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة – الفويلق، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-58d303c5-fd5b-4b37-aec3-de079828afb0@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T161000
+SUMMARY:أخرى – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض\nال
+ منطقة: الرياض\nالافتتاح: 2026-12-12 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-15 16:10 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: شركة صفقة الأولى ل
+ لمزادات\nالمزاد: فرص القصيم\nسعر الافتتاح
+ : 425\,000 ر.س\nعدد المزايدين: 1\nصفحة المزاد: htt
+ ps://auctions.infath.gov.sa/auctions/58d303c5-fd5b-4b37-aec3-de079828afb0\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/58d303c5-fd5b-4b37-aec3-de07982
+ 8afb0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5acd32e9-6526-4353-953c-0c53a6f1c726@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T180000
+SUMMARY:فيلا – الخليج، الرياض
+LOCATION:الرياض، الخليج
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض، الخليج\nالمنطقة: الرياض\nالافتتاح: 202
+ 6-12-12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 18:00 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
+ ة صفقة الأولى للمزادات\nالمزاد: فرص القصي
+ م\nسعر الافتتاح: 595\,000 ر.س\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/5acd32e9-6526-4353-953c-0c53a6f1c726\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/5acd32e9-6526-4353-953c-0c53a6f
+ 1c726
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الخليج، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-789099e1-e78e-451a-86e6-b1bc86e142b7@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T172000
+SUMMARY:أرض سكنية – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: الري
+ اض\nالمنطقة: الرياض\nالافتتاح: 2026-12-12 10:00 (ت
+ وقيت الرياض)\nالإغلاق: 2026-12-15 17:20 (توقيت ال
+ رياض)\nالمنصة: إنفاذ\nالشركة: شركة صفقة ال
+ أولى للمزادات\nالمزاد: فرص القصيم\nسعر ال
+ افتتاح: 710\,000 ر.س\nصفحة المزاد: https://auctions.infa
+ th.gov.sa/auctions/789099e1-e78e-451a-86e6-b1bc86e142b7\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/789099e1-e78e-451a-86e6-b1bc86e
+ 142b7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-87ce30a6-ac76-42c2-9a98-b4f0c683d0c2@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T170000
+SUMMARY:فيلا – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض\nالمنطقة: الرياض\nالافتتاح: 2026-12-12 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-15 17:00 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة صفقة ا
+ لأولى للمزادات\nالمزاد: فرص القصيم\nسعر ا
+ لافتتاح: 630\,000 ر.س\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/87ce30a6-ac76-42c2-9a98-b4f0c683d0c2\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/87ce30a6-ac76-42c2-9a98-b4f0c68
+ 3d0c2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b322c33e-456e-498b-b634-f4c9be173a0f@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T173000
+SUMMARY:أخرى – المنتزه الغربى، الرياض
+LOCATION:الرياض، المنتزه الغربى
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ا
+ لمنتزه الغربى\nالمنطقة: الرياض\nالافتتاح:
+  2026-12-12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 17
+ :30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
+ ركة صفقة الأولى للمزادات\nالمزاد: فرص الق
+ صيم\nسعر الافتتاح: 1\,400\,000 ر.س\nصفحة المزاد:
+  https://auctions.infath.gov.sa/auctions/b322c33e-456e-498b-b634-f4c9be173
+ a0f\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b322c33e-456e-498b-b634-f4c9be1
+ 73a0f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  المنتزه الغربى، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-bd97f32f-15f0-4ec6-9131-cbcf25af4984@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T183000
+SUMMARY:أرض زراعية ومزارع – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: مزرعة\nالموقع: الرياض\nا
+ لمنطقة: الرياض\nالافتتاح: 2026-12-12 10:00 (توقيت
+  الرياض)\nالإغلاق: 2026-12-15 18:30 (توقيت الرياض)
+ \nالمنصة: إنفاذ\nالشركة: شركة صفقة الأولى 
+ للمزادات\nالمزاد: فرص القصيم\nسعر الافتتا
+ ح: 4\,900\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/bd97f32f-15f0-4ec6-9131-cbcf25af4984\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/bd97f32f-15f0-4ec6-9131-cbcf25a
+ f4984
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c818af82-5302-4cd8-be8c-f4fd8b8571e7@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T162000
+SUMMARY:أرض زراعية ومزارع – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمو
+ قع: الرياض\nالمنطقة: الرياض\nالافتتاح: 2026-1
+ 2-12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 16:20 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة 
+ صفقة الأولى للمزادات\nالمزاد: فرص القصيم\
+ nسعر الافتتاح: 2\,300\,000 ر.س\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/c818af82-5302-4cd8-be8c-f4fd8b8571e7\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/c818af82-5302-4cd8-be8c-f4fd8b8
+ 571e7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ccb43a33-7569-4025-b394-765a40d53872@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T181000
+SUMMARY:أرض زراعية ومزارع – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمو
+ قع: الرياض\nالمنطقة: الرياض\nالافتتاح: 2026-1
+ 2-12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 18:10 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة 
+ صفقة الأولى للمزادات\nالمزاد: فرص القصيم\
+ nسعر الافتتاح: 1\,350\,000 ر.س\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/ccb43a33-7569-4025-b394-765a40d53872\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/ccb43a33-7569-4025-b394-765a40d
+ 53872
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d22fb27e-a024-490e-b2d4-fc507231f797@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T174000
+SUMMARY:فيلا – الصفراء، الرياض
+LOCATION:الرياض، الصفراء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض، الصفراء\nالمنطقة: الرياض\nالافتتاح: 2
+ 026-12-12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 17:4
+ 0 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة صفقة الأولى للمزادات\nالمزاد: فرص القص
+ يم\nسعر الافتتاح: 630\,000 ر.س\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/d22fb27e-a024-490e-b2d4-fc507231f797\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/d22fb27e-a024-490e-b2d4-fc50723
+ 1f797
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الصفراء، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d3f91c21-7ac0-40c0-958d-577b455551a4@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T160000
+SUMMARY:عمارة – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: عمارة\nالموقع: الرياض\nا
+ لمنطقة: الرياض\nالافتتاح: 2026-12-12 10:00 (توقيت
+  الرياض)\nالإغلاق: 2026-12-15 16:00 (توقيت الرياض)
+ \nالمنصة: إنفاذ\nالشركة: شركة صفقة الأولى 
+ للمزادات\nالمزاد: فرص القصيم\nسعر الافتتا
+ ح: 383\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/d3f91c21-7ac0-40c0-958d-577b455551a4\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d3f91c21-7ac0-40c0-958d-577b455
+ 551a4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d5240b41-e866-491d-bb19-05bb70318f9c@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261215T164000
+SUMMARY:أرض زراعية ومزارع – شرق الهلالية، ال
+ رياض
+LOCATION:الرياض، شرق الهلالية
+DESCRIPTION:نوع العقار: مزرعة\nالموقع: الرياض، 
+ شرق الهلالية\nالمنطقة: الرياض\nالافتتاح: 2
+ 026-12-12 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 16:4
+ 0 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة صفقة الأولى للمزادات\nالمزاد: فرص القص
+ يم\nسعر الافتتاح: 1\,000\,000 ر.س\nصفحة المزاد: h
+ ttps://auctions.infath.gov.sa/auctions/d5240b41-e866-491d-bb19-05bb70318f9
+ c\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d5240b41-e866-491d-bb19-05bb703
+ 18f9c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – شرق الهلالية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261215T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wasalt-6036603@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261212T101000
 DTEND;TZID=Asia/Riyadh:20261217T160000
 SUMMARY:عمارة 736 م² – حي المهدية، الرياض
@@ -211,8 +670,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66619@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261212T120000
 DTEND;TZID=Asia/Riyadh:20261214T160000
 SUMMARY:عمارة 1\,000 م² – حي الوادي، الرياض
@@ -239,8 +698,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66620@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261212T120000
 DTEND;TZID=Asia/Riyadh:20261214T161500
 SUMMARY:عمارة 910 م² – حي الفلاح، الرياض
@@ -267,8 +726,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66621@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261212T120000
 DTEND;TZID=Asia/Riyadh:20261214T163000
 SUMMARY:عمارة 900 م² – حي اليرموك، الرياض
@@ -295,8 +754,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66622@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261212T120000
 DTEND;TZID=Asia/Riyadh:20261214T164500
 SUMMARY:محل ومعرض 1\,174 م² – حي الصناعية، الري
@@ -324,8 +783,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66623@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261212T120000
 DTEND;TZID=Asia/Riyadh:20261214T170000
 SUMMARY:عمارة 1\,050 م² – حي اليرموك، الرياض
@@ -352,8 +811,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66624@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261212T120000
 DTEND;TZID=Asia/Riyadh:20261214T171500
 SUMMARY:عمارة 1\,050 م² – حي اليرموك، الرياض
@@ -380,8 +839,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66625@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261212T120000
 DTEND;TZID=Asia/Riyadh:20261214T173000
 SUMMARY:عمارة 1\,900 م² – حي الوادي، الرياض
@@ -408,8 +867,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66357@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T000000
 DTEND;TZID=Asia/Riyadh:20261217T170000
 SUMMARY:أرض تجارية 3\,178 م² – حي ظهرة البديعة، 
@@ -437,8 +896,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-0d2231b3-b9ce-4222-9fcb-ef962af0f75f@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T080000
 DTEND;TZID=Asia/Riyadh:20261215T205000
 SUMMARY:فيلا 498 م² – حي السعادة، الرياض
@@ -466,37 +925,37 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-0d935319-c0ae-460f-a746-2a878664eaef@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T080000
 DTEND;TZID=Asia/Riyadh:20261215T210000
-SUMMARY:فيلا 2\,391 م² – حي النهضة، الرياض
+SUMMARY:أخرى – حي النهضة، الرياض
 LOCATION:الرياض، حي النهضة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 2\,39
- 1 م²\nالموقع: الرياض، حي النهضة\nالمنطقة: ا
- لرياض\nالافتتاح: 2026-12-13 08:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-15 21:00 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: مؤسسة شفره الرقميه للخدما
- ت العقارية\nالمزاد: بيارق الرياض\nسعر الا
- فتتاح: 6\,500\,000 ر.س\nصفحة المزاد: https://auctions.inf
- ath.gov.sa/auctions/0d935319-c0ae-460f-a746-2a878664eaef\nمرصد الم
- زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
- لحظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي النهضة\nالمنطقة: الرياض\nالافتتاح: 2026-12-1
+ 3 08:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 21:00 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ شفره الرقميه للخدمات العقارية\nالمزاد: ب
+ يارق الرياض\nسعر الافتتاح: 6\,500\,000 ر.س\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/0d935319-c0ae-460
+ f-a746-2a878664eaef\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/0d935319-c0ae-460f-a746-2a87866
  4eaef
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 2\,
- 391 م² – حي النهضة، الرياض
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي النهضة، الرياض
 TRIGGER;VALUE=DATE-TIME:20261215T170000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-140b046c-b846-4aa3-a242-02113d2f5c85@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T080000
 DTEND;TZID=Asia/Riyadh:20261215T193000
 SUMMARY:فيلا 625 م² – حي الشهداء، الرياض
@@ -525,37 +984,37 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2b770fd3-1540-43e3-bd04-c67d7bac572f@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T080000
 DTEND;TZID=Asia/Riyadh:20261215T192000
-SUMMARY:فيلا 3\,150 م² – حي المونسية، الرياض
+SUMMARY:أخرى 3\,150 م² – حي المونسية، الرياض
 LOCATION:الرياض، حي المونسية
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 3\,15
- 0 م²\nالموقع: الرياض، حي المونسية\nالمنطقة
- : الرياض\nالافتتاح: 2026-12-13 08:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-15 19:20 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالشركة: مؤسسة شفره الرقميه للخ
- دمات العقارية\nالمزاد: بيارق الرياض\nسعر 
- الافتتاح: 12\,500\,000 ر.س\nصفحة المزاد: https://aucti
- ons.infath.gov.sa/auctions/2b770fd3-1540-43e3-bd04-c67d7bac572f\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أخرى\nالمساحة: 3\,150 م²\nا
+ لموقع: الرياض، حي المونسية\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-13 08:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-15 19:20 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: مؤسسة شفره الرقميه للخدمات ال
+ عقارية\nالمزاد: بيارق الرياض\nسعر الافتتا
+ ح: 12\,500\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/2b770fd3-1540-43e3-bd04-c67d7bac572f\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/2b770fd3-1540-43e3-bd04-c67d7ba
  c572f
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 3\,
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 3\,
  150 م² – حي المونسية، الرياض
 TRIGGER;VALUE=DATE-TIME:20261215T152000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-40197294-4f66-4f2c-9cfa-a3ca97917858@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T080000
 DTEND;TZID=Asia/Riyadh:20261215T200000
 SUMMARY:دور 140 م² – حي المونسية، الرياض
@@ -584,8 +1043,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-6d3dc255-a3f0-4e1e-9b79-ca021e660f25@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T080000
 DTEND;TZID=Asia/Riyadh:20261215T201000
 SUMMARY:فيلا 350 م² – حي النظيم، الرياض
@@ -614,8 +1073,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-72305500-609b-40d2-ae5f-b5a012eb83ca@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T080000
 DTEND;TZID=Asia/Riyadh:20261215T194000
 SUMMARY:فيلا 420 م² – حي النسيم الشرقي، الرياض
@@ -644,8 +1103,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-726237bb-ee99-4c12-aebc-2984a12d1dcd@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T080000
 DTEND;TZID=Asia/Riyadh:20261215T203000
 SUMMARY:فيلا 1\,000 م² – حي الفيحاء، الرياض
@@ -673,8 +1132,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a6f96c1d-4d83-45e7-af1f-d3a3b8767bd2@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T080000
 DTEND;TZID=Asia/Riyadh:20261215T204000
 SUMMARY:فيلا 450 م² – حي الرمال، الرياض
@@ -702,8 +1161,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-baf57c02-bf25-4f0b-8cde-38379bada78e@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T080000
 DTEND;TZID=Asia/Riyadh:20261215T195000
 SUMMARY:فيلا 500 م² – حي الروابي، الرياض
@@ -732,8 +1191,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-bdbb4364-2473-4878-b2d2-9c81d4c4dd84@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T080000
 DTEND;TZID=Asia/Riyadh:20261215T202000
 SUMMARY:أرض سكنية 775 م² – حي العلا، الرياض
@@ -761,8 +1220,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48328@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261213T090000
 DTEND;TZID=Asia/Riyadh:20261215T170000
 SUMMARY:قصر 2\,501 م² – الرياض
@@ -789,8 +1248,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3da66ce1-6056-4818-9b7a-92475ad46b18@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T162000
 SUMMARY:فيلا 750 م² – حي المغرزات، الرياض
@@ -819,8 +1278,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-46e376ab-87cc-46eb-8449-478b2ba5d071@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T164000
 SUMMARY:فيلا 420 م² – حي الياسمين، الرياض
@@ -848,8 +1307,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-59cf76fa-9d3e-46d8-a006-2091b188d0b6@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T170000
 SUMMARY:فيلا 625 م² – حي الازدهار، الرياض
@@ -877,22 +1336,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-acb78794-25e6-4707-ba98-aabb10dc3ffd@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T172000
 SUMMARY:أرض سكنية 10\,440 م² – حي العارض، الرياض
 LOCATION:الرياض، حي العارض
-DESCRIPTION:نوع العقار: أرض\nالمساحة: 10\,440 م²\nال
- موقع: الرياض، حي العارض\nالمنطقة: الرياض\n
- الافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-16 17:20 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: شركة جنات للاستثمار العقاري\nالم
- زاد: اصيل الرياض\nسعر الافتتاح: 45\,000\,000 ر.س
- \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/acb78794-
- 25e6-4707-ba98-aabb10dc3ffd\nمرصد المزادات: https://alwahhabi.
- com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
- حة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 10\,440
+  م²\nالموقع: الرياض، حي العارض\nالمنطقة: ا
+ لرياض\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-16 17:20 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة جنات للاستثمار العقا
+ ري\nالمزاد: اصيل الرياض\nسعر الافتتاح: 45\,00
+ 0\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/acb78794-25e6-4707-ba98-aabb10dc3ffd\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/acb78794-25e6-4707-ba98-aabb10d
  c3ffd
 STATUS:CONFIRMED
@@ -905,9 +1364,39 @@ TRIGGER;VALUE=DATE-TIME:20261216T132000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-d876f9d9-a87e-481b-af6b-a70d93f20b78@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261214T100000
+DTEND;TZID=Asia/Riyadh:20261216T174000
+SUMMARY:أرض زراعية ومزارع 305\,180 م² – حي الوصي
+ ل، الرياض
+LOCATION:الرياض، حي الوصيل
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 305\,180 م²\
+ nالموقع: الرياض، حي الوصيل\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-16 17:40 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة جنات للاستثمار العقاري\n
+ المزاد: اصيل الرياض\nسعر الافتتاح: 120\,000\,00
+ 0 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d8
+ 76f9d9-a87e-481b-af6b-a70d93f20b78\nمرصد المزادات: https://alw
+ ahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d876f9d9-a87e-481b-af6b-a70d93f
+ 20b78
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 305\,180 م² – حي الوصيل، الرياض
+TRIGGER;VALUE=DATE-TIME:20261216T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-db75336a-ae41-4ee1-9110-89a8526c2691@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T160000
 SUMMARY:فيلا 800 م² – حي الغدير، الرياض
@@ -936,8 +1425,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:zayid-041B3465-75AB-46F9-F6A1-08DF507527CF@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261217T181500
 SUMMARY:أرض سكنية 1\,875 م² – حي الملك عبدالعزي
@@ -967,8 +1456,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:zayid-C8C2A76C-80C9-4301-F6A0-08DF507527CF@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261217T181500
 SUMMARY:أرض تجارية 3\,541 م² – حي إشبيلية، الري
@@ -995,22 +1484,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-16393e6a-c03e-44c3-b356-69f565c051b0@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T160000
-SUMMARY:أرض سكنية 900 م² – العزيزية، الرياض
+SUMMARY:أرض سكنية – العزيزية، الرياض
 LOCATION:الرياض، العزيزية
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 900 م
- ²\nالموقع: الرياض، العزيزية\nالمنطقة: الر
- ياض\nالافتتاح: 2026-12-14 12:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-16 16:00 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة عالم المساومة العقارية\
- nالمزاد: اصول الرياض\nسعر الافتتاح: 1\,500\,000
-  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/163
- 93e6a-c03e-44c3-b356-69f565c051b0\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: الري
+ اض، العزيزية\nالافتتاح: 2026-12-14 12:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-16 16:00 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: شركة عالم المساومة
+  العقارية\nالمزاد: اصول الرياض\nسعر الافت
+ تاح: 1\,500\,000 ر.س\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/16393e6a-c03e-44c3-b356-69f565c051b0\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/16393e6a-c03e-44c3-b356-69f565c
  051b0
 STATUS:CONFIRMED
@@ -1018,28 +1506,28 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 900 م² – العزيزية، الرياض
+ نية – العزيزية، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T120000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-1ad16308-d4d7-4732-a00a-5d84a65196a3@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T162000
-SUMMARY:أرض تجارية 1\,370 م² – الدفاع، الرياض
+SUMMARY:أرض تجارية – الدفاع، الرياض
 LOCATION:الرياض، الدفاع
-DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 1\,37
- 0 م²\nالموقع: الرياض، الدفاع\nالمنطقة: الر
- ياض\nالافتتاح: 2026-12-14 12:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-16 16:20 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة عالم المساومة العقارية\
- nالمزاد: اصول الرياض\nسعر الافتتاح: 1\,300\,000
-  ر.س\nعدد المزايدين: 2\nصفحة المزاد: https://aucti
- ons.infath.gov.sa/auctions/1ad16308-d4d7-4732-a00a-5d84a65196a3\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض تجارية\nالموقع: الر
+ ياض، الدفاع\nالافتتاح: 2026-12-14 12:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-16 16:20 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: شركة عالم المساومة 
+ العقارية\nالمزاد: اصول الرياض\nسعر الافتت
+ اح: 1\,300\,000 ر.س\nعدد المزايدين: 2\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/1ad16308-d4d7-4732-a00a-5d84a6
+ 5196a3\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/1ad16308-d4d7-4732-a00a-5d84a65
  196a3
 STATUS:CONFIRMED
@@ -1047,86 +1535,83 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 1\,370 م² – الدفاع، الرياض
+ ارية – الدفاع، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T122000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-26afcc5f-1781-4e35-8e03-f907b510b8df@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T163000
-SUMMARY:فيلا 480 م² – بدر، الرياض
+SUMMARY:فيلا – بدر، الرياض
 LOCATION:الرياض، بدر
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 480 
- م²\nالموقع: الرياض، بدر\nالمنطقة: الرياض\n
- الافتتاح: 2026-12-14 12:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-16 16:30 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: شركة عالم المساومة العقارية\nالم
- زاد: اصول الرياض\nسعر الافتتاح: 985\,000 ر.س\nص
- فحة المزاد: https://auctions.infath.gov.sa/auctions/26afcc5f-1781
- -4e35-8e03-f907b510b8df\nمرصد المزادات: https://alwahhabi.com/
- mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض، بدر\nالافتتاح: 2026-12-14 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-16 16:30 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة عالم المساومة الع
+ قارية\nالمزاد: اصول الرياض\nسعر الافتتاح: 
+ 985\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auct
+ ions/26afcc5f-1781-4e35-8e03-f907b510b8df\nمرصد المزادات: http
+ s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/26afcc5f-1781-4e35-8e03-f907b51
  0b8df
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 480
-  م² – بدر، الرياض
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  بدر، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T123000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2bcf2f87-d431-437b-8411-5c69969b5663@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T165000
-SUMMARY:فيلا 714 م² – المربع، الرياض
+SUMMARY:فيلا – المربع، الرياض
 LOCATION:الرياض، المربع
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 714 
- م²\nالموقع: الرياض، المربع\nالمنطقة: الري
- اض\nالافتتاح: 2026-12-14 12:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-16 16:50 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة عالم المساومة العقارية\n
- المزاد: اصول الرياض\nسعر الافتتاح: 2\,200\,000 
- ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/2bcf
- 2f87-d431-437b-8411-5c69969b5663\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض، المربع\nالافتتاح: 2026-12-14 12:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-16 16:50 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: شركة عالم المساومة 
+ العقارية\nالمزاد: اصول الرياض\nسعر الافتت
+ اح: 2\,200\,000 ر.س\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/2bcf2f87-d431-437b-8411-5c69969b5663\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/2bcf2f87-d431-437b-8411-5c69969
  b5663
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 714
-  م² – المربع، الرياض
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  المربع، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T125000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2c9af451-de90-49ba-883c-6fba6ba9e060@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T164000
-SUMMARY:أرض سكنية 900 م² – العزيزية، الرياض
+SUMMARY:أرض سكنية – العزيزية، الرياض
 LOCATION:الرياض، العزيزية
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 900 م
- ²\nالموقع: الرياض، العزيزية\nالمنطقة: الر
- ياض\nالافتتاح: 2026-12-14 12:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-16 16:40 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة عالم المساومة العقارية\
- nالمزاد: اصول الرياض\nسعر الافتتاح: 1\,650\,000
-  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/2c9
- af451-de90-49ba-883c-6fba6ba9e060\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: الري
+ اض، العزيزية\nالافتتاح: 2026-12-14 12:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-16 16:40 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: شركة عالم المساومة
+  العقارية\nالمزاد: اصول الرياض\nسعر الافت
+ تاح: 1\,650\,000 ر.س\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/2c9af451-de90-49ba-883c-6fba6ba9e060\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/2c9af451-de90-49ba-883c-6fba6ba
  9e060
 STATUS:CONFIRMED
@@ -1134,57 +1619,56 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 900 م² – العزيزية، الرياض
+ نية – العزيزية، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T124000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-42d659fd-008f-41dd-90b6-60b3cac2ad6d@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T155000
-SUMMARY:فيلا 555 م² – الشفا، الرياض
+SUMMARY:فيلا – الشفا، الرياض
 LOCATION:الرياض، الشفا
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 555 
- م²\nالموقع: الرياض، الشفا\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-14 12:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-16 15:50 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: شركة عالم المساومة العقارية\nا
- لمزاد: اصول الرياض\nسعر الافتتاح: 1\,300\,000 ر
- .س\nعدد المزايدين: 1\nصفحة المزاد: https://auctions
- .infath.gov.sa/auctions/42d659fd-008f-41dd-90b6-60b3cac2ad6d\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض، الشفا\nالافتتاح: 2026-12-14 12:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-16 15:50 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: شركة عالم المساومة ا
+ لعقارية\nالمزاد: اصول الرياض\nسعر الافتتا
+ ح: 1\,300\,000 ر.س\nعدد المزايدين: 1\nصفحة المزاد
+ : https://auctions.infath.gov.sa/auctions/42d659fd-008f-41dd-90b6-60b3cac2
+ ad6d\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/42d659fd-008f-41dd-90b6-60b3cac
  2ad6d
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 555
-  م² – الشفا، الرياض
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الشفا، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T115000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-4c883cc1-96ef-45a3-9b01-b69e87ae7b4a@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T170000
-SUMMARY:أرض سكنية 896 م² – العزيزية، الرياض
+SUMMARY:أرض سكنية – العزيزية، الرياض
 LOCATION:الرياض، العزيزية
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 896 م
- ²\nالموقع: الرياض، العزيزية\nالمنطقة: الر
- ياض\nالافتتاح: 2026-12-14 12:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-16 17:00 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة عالم المساومة العقارية\
- nالمزاد: اصول الرياض\nسعر الافتتاح: 1\,600\,000
-  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/4c8
- 83cc1-96ef-45a3-9b01-b69e87ae7b4a\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: الري
+ اض، العزيزية\nالافتتاح: 2026-12-14 12:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-16 17:00 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: شركة عالم المساومة
+  العقارية\nالمزاد: اصول الرياض\nسعر الافت
+ تاح: 1\,600\,000 ر.س\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/4c883cc1-96ef-45a3-9b01-b69e87ae7b4a\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/4c883cc1-96ef-45a3-9b01-b69e87a
  e7b4a
 STATUS:CONFIRMED
@@ -1192,28 +1676,27 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 896 م² – العزيزية، الرياض
+ نية – العزيزية، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T130000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-6a0f2585-b927-4646-bbad-5d4425d0f80e@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T175000
-SUMMARY:أرض تجارية 1\,428 م² – الغنامية، الرياض
+SUMMARY:أرض تجارية – الغنامية، الرياض
 LOCATION:الرياض، الغنامية
-DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
- حة: 1\,428 م²\nالموقع: الرياض، الغنامية\nالمن
- طقة: الرياض\nالافتتاح: 2026-12-14 12:00 (توقيت ال
- رياض)\nالإغلاق: 2026-12-16 17:50 (توقيت الرياض)\nا
- لمنصة: إنفاذ\nالشركة: شركة عالم المساومة 
- العقارية\nالمزاد: اصول الرياض\nسعر الافتت
- اح: 1\,650\,000 ر.س\nصفحة المزاد: https://auctions.infath.go
- v.sa/auctions/6a0f2585-b927-4646-bbad-5d4425d0f80e\nمرصد المزاد
- ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
- ية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض تجارية\nالموقع: الر
+ ياض، الغنامية\nالافتتاح: 2026-12-14 12:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-16 17:50 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: شركة عالم المساوم
+ ة العقارية\nالمزاد: اصول الرياض\nسعر الاف
+ تتاح: 1\,650\,000 ر.س\nصفحة المزاد: https://auctions.infat
+ h.gov.sa/auctions/6a0f2585-b927-4646-bbad-5d4425d0f80e\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/6a0f2585-b927-4646-bbad-5d4425d
  0f80e
 STATUS:CONFIRMED
@@ -1221,57 +1704,55 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 1\,428 م² – الغنامية، الرياض
+ ارية – الغنامية، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T135000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-6a8931a8-70fb-4360-92da-24a53b31c88f@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T174000
-SUMMARY:عمارة 1\,200 م² – بدر، الرياض
+SUMMARY:عمارة – بدر، الرياض
 LOCATION:الرياض، بدر
 DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
- ساحة: 1\,200 م²\nالموقع: الرياض، بدر\nالمنطقة
- : الرياض\nالافتتاح: 2026-12-14 12:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-16 17:40 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالشركة: شركة عالم المساومة الع
- قارية\nالمزاد: اصول الرياض\nسعر الافتتاح: 
- 4\,300\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/a
- uctions/6a8931a8-70fb-4360-92da-24a53b31c88f\nمرصد المزادات: h
- ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
+ وقع: الرياض، بدر\nالافتتاح: 2026-12-14 12:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-16 17:40 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالشركة: شركة عالم المس
+ اومة العقارية\nالمزاد: اصول الرياض\nسعر ا
+ لافتتاح: 4\,300\,000 ر.س\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/6a8931a8-70fb-4360-92da-24a53b31c88f\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/6a8931a8-70fb-4360-92da-24a53b3
  1c88f
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
- \,200 م² – بدر، الرياض
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – بدر، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T134000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7a51600f-85a6-4fb8-b1c2-5754643aaacf@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T154000
-SUMMARY:أرض سكنية 630 م² – العزيزية، الرياض
+SUMMARY:أرض سكنية – العزيزية، الرياض
 LOCATION:الرياض، العزيزية
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 630 م
- ²\nالموقع: الرياض، العزيزية\nالمنطقة: الر
- ياض\nالافتتاح: 2026-12-14 12:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-16 15:40 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة عالم المساومة العقارية\
- nالمزاد: اصول الرياض\nسعر الافتتاح: 1\,150\,000
-  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/7a5
- 1600f-85a6-4fb8-b1c2-5754643aaacf\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: الري
+ اض، العزيزية\nالافتتاح: 2026-12-14 12:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-16 15:40 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: شركة عالم المساومة
+  العقارية\nالمزاد: اصول الرياض\nسعر الافت
+ تاح: 1\,150\,000 ر.س\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/7a51600f-85a6-4fb8-b1c2-5754643aaacf\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/7a51600f-85a6-4fb8-b1c2-5754643
  aaacf
 STATUS:CONFIRMED
@@ -1279,29 +1760,29 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 630 م² – العزيزية، الرياض
+ نية – العزيزية، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T114000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7d302252-160f-4678-936b-94f87dd433b4@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T182000
-SUMMARY:محل ومعرض 1\,174 م² – الصناعية القديمة،
-  الرياض
+SUMMARY:محل ومعرض – الصناعية القديمة، الريا
+ ض
 LOCATION:الرياض، الصناعية القديمة
-DESCRIPTION:نوع العقار: ورشة تجاري\nالمساحة: 1\,17
- 4 م²\nالموقع: الرياض، الصناعية القديمة\nال
- منطقة: الرياض\nالافتتاح: 2026-12-14 12:00 (توقيت 
- الرياض)\nالإغلاق: 2026-12-16 18:20 (توقيت الرياض)\
- nالمنصة: إنفاذ\nالشركة: شركة عالم المساوم
- ة العقارية\nالمزاد: اصول الرياض\nسعر الاف
- تتاح: 3\,750\,000 ر.س\nصفحة المزاد: https://auctions.infat
- h.gov.sa/auctions/7d302252-160f-4678-936b-94f87dd433b4\nمرصد المز
- ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
- حظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: محل ومعرض\nالموقع: الري
+ اض، الصناعية القديمة\nالافتتاح: 2026-12-14 12:00
+  (توقيت الرياض)\nالإغلاق: 2026-12-16 18:20 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: شركة عالم 
+ المساومة العقارية\nالمزاد: اصول الرياض\nس
+ عر الافتتاح: 3\,750\,000 ر.س\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/7d302252-160f-4678-936b-94f87dd433b4\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
 URL:https://auctions.infath.gov.sa/auctions/7d302252-160f-4678-936b-94f87dd
  433b4
 STATUS:CONFIRMED
@@ -1309,28 +1790,28 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
- عرض 1\,174 م² – الصناعية القديمة، الرياض
+ عرض – الصناعية القديمة، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T142000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a6a13cb5-b15a-4481-8839-f6ece425a048@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T181000
-SUMMARY:أرض تجارية 1\,335 م² – الدفاع، الرياض
+SUMMARY:أرض تجارية – الدفاع، الرياض
 LOCATION:الرياض، الدفاع
-DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 1\,33
- 5 م²\nالموقع: الرياض، الدفاع\nالمنطقة: الر
- ياض\nالافتتاح: 2026-12-14 12:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-16 18:10 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة عالم المساومة العقارية\
- nالمزاد: اصول الرياض\nسعر الافتتاح: 1\,300\,000
-  ر.س\nعدد المزايدين: 2\nصفحة المزاد: https://aucti
- ons.infath.gov.sa/auctions/a6a13cb5-b15a-4481-8839-f6ece425a048\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض تجارية\nالموقع: الر
+ ياض، الدفاع\nالافتتاح: 2026-12-14 12:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-16 18:10 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: شركة عالم المساومة 
+ العقارية\nالمزاد: اصول الرياض\nسعر الافتت
+ اح: 1\,300\,000 ر.س\nعدد المزايدين: 2\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/a6a13cb5-b15a-4481-8839-f6ece4
+ 25a048\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/a6a13cb5-b15a-4481-8839-f6ece42
  5a048
 STATUS:CONFIRMED
@@ -1338,101 +1819,98 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 1\,335 م² – الدفاع، الرياض
+ ارية – الدفاع، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T141000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e682c702-4641-4427-9234-fc7e8a9884f6@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T161000
-SUMMARY:فيلا 750 م² – الشفا، الرياض
+SUMMARY:فيلا – الشفا، الرياض
 LOCATION:الرياض، الشفا
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 750 
- م²\nالموقع: الرياض، الشفا\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-14 12:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-16 16:10 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: شركة عالم المساومة العقارية\nا
- لمزاد: اصول الرياض\nسعر الافتتاح: 1\,450\,000 ر
- .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/e682c7
- 02-4641-4427-9234-fc7e8a9884f6\nمرصد المزادات: https://alwahha
- bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض، الشفا\nالافتتاح: 2026-12-14 12:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-16 16:10 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: شركة عالم المساومة ا
+ لعقارية\nالمزاد: اصول الرياض\nسعر الافتتا
+ ح: 1\,450\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/e682c702-4641-4427-9234-fc7e8a9884f6\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/e682c702-4641-4427-9234-fc7e8a9
  884f6
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 750
-  م² – الشفا، الرياض
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الشفا، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T121000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ea393683-b455-4bdd-b4b8-d61c182be538@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T153000
-SUMMARY:فيلا 248 م² – الشميسي، الرياض
+SUMMARY:فيلا – الشميسي، الرياض
 LOCATION:الرياض، الشميسي
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 248 
- م²\nالموقع: الرياض، الشميسي\nالمنطقة: الر
- ياض\nالافتتاح: 2026-12-14 12:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-16 15:30 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة عالم المساومة العقارية\
- nالمزاد: اصول الرياض\nسعر الافتتاح: 1\,150\,000
-  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/ea3
- 93683-b455-4bdd-b4b8-d61c182be538\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض، الشميسي\nالافتتاح: 2026-12-14 12:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-16 15:30 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: شركة عالم المساومة
+  العقارية\nالمزاد: اصول الرياض\nسعر الافت
+ تاح: 1\,150\,000 ر.س\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/ea393683-b455-4bdd-b4b8-d61c182be538\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/ea393683-b455-4bdd-b4b8-d61c182
  be538
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 248
-  م² – الشميسي، الرياض
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الشميسي، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T113000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f413c584-5570-482f-b7b5-4681cfb3e71d@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T180000
-SUMMARY:أرض تجارية 1\,268 م² – المربع، الرياض
+SUMMARY:أرض سكنية – المربع، الرياض
 LOCATION:الرياض، المربع
-DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
- حة: 1\,268 م²\nالموقع: الرياض، المربع\nالمنطق
- ة: الرياض\nالافتتاح: 2026-12-14 12:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-16 18:00 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: شركة عالم المساومة ال
- عقارية\nالمزاد: اصول الرياض\nسعر الافتتاح
- : 6\,350\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa
- /auctions/f413c584-5570-482f-b7b5-4681cfb3e71d\nمرصد المزادات:
-  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
- تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: الري
+ اض، المربع\nالافتتاح: 2026-12-14 12:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-16 18:00 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: شركة عالم المساومة ا
+ لعقارية\nالمزاد: اصول الرياض\nسعر الافتتا
+ ح: 6\,350\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/f413c584-5570-482f-b7b5-4681cfb3e71d\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/f413c584-5570-482f-b7b5-4681cfb
  3e71d
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 1\,268 م² – المربع، الرياض
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – المربع، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T140000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6046472@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T160000
 DTEND;TZID=Asia/Riyadh:20261216T165000
 SUMMARY:دور 292 م² – حي الروابي، الرياض
@@ -1458,8 +1936,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6053084@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T160000
 DTEND;TZID=Asia/Riyadh:20261216T165000
 SUMMARY:دور 263 م² – حي الروابي، الرياض
@@ -1485,8 +1963,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6053088@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T160000
 DTEND;TZID=Asia/Riyadh:20261216T165000
 SUMMARY:دور 228 م² – حي الملك فيصل، الرياض
@@ -1512,8 +1990,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6053089@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T160000
 DTEND;TZID=Asia/Riyadh:20261216T165000
 SUMMARY:أرض سكنية 360 م² – حي النرجس، الرياض
@@ -1539,8 +2017,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6053090@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T160000
 DTEND;TZID=Asia/Riyadh:20261216T165000
 SUMMARY:أرض سكنية 360 م² – حي النرجس، الرياض
@@ -1566,8 +2044,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6053091@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261214T160000
 DTEND;TZID=Asia/Riyadh:20261216T165000
 SUMMARY:أرض سكنية 360 م² – حي النرجس، الرياض
@@ -1593,8 +2071,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-45bf4f1f-5507-4280-b183-f345822fa4ff@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261219T100000
 DTEND;TZID=Asia/Riyadh:20261221T143000
 SUMMARY:فيلا – حي شبرا، الرياض
@@ -1621,22 +2099,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-53c404c1-4324-469e-b196-3738c5d5b0ac@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261219T100000
 DTEND;TZID=Asia/Riyadh:20261221T160000
-SUMMARY:أرض سكنية 900 م² – ظهرة لبن، الرياض
-LOCATION:الرياض، ظهرة لبن
+SUMMARY:أرض سكنية 900 م² – حي ظهرة لبن، الرياض
+LOCATION:الرياض، حي ظهرة لبن
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 900 م
- ²\nالموقع: الرياض، ظهرة لبن\nالمنطقة: الري
- اض\nالافتتاح: 2026-12-19 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-21 16:00 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة خلد العقارية\nالمزاد: غرب
-  الرياض\nسعر الافتتاح: 1\,750\,000 ر.س\nصفحة الم
- زاد: https://auctions.infath.gov.sa/auctions/53c404c1-4324-469e-b196-37
- 38c5d5b0ac\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
+ ²\nالموقع: الرياض، حي ظهرة لبن\nالمنطقة: ا
+ لرياض\nالافتتاح: 2026-12-19 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-21 16:00 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة خلد العقارية\nالمزاد: 
+ غرب الرياض\nسعر الافتتاح: 1\,750\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/53c404c1-4324-469e-b
+ 196-3738c5d5b0ac\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/53c404c1-4324-469e-b196-3738c5d
  5b0ac
 STATUS:CONFIRMED
@@ -1644,14 +2122,14 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 900 م² – ظهرة لبن، الرياض
+ نية 900 م² – حي ظهرة لبن، الرياض
 TRIGGER;VALUE=DATE-TIME:20261221T120000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-53d247a7-65db-4f5d-b0af-99d9fe720cf6@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261219T100000
 DTEND;TZID=Asia/Riyadh:20261221T141000
 SUMMARY:فيلا 400 م² – حي الزهرة، الرياض
@@ -1679,8 +2157,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-57b6f306-4b7e-420d-aaae-fffb6ed5129d@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261219T100000
 DTEND;TZID=Asia/Riyadh:20261221T142000
 SUMMARY:فيلا 600 م² – حي ظهرة لبن، الرياض
@@ -1708,38 +2186,37 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-75271e4d-1541-47c5-bd1d-916b8767445f@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261219T100000
 DTEND;TZID=Asia/Riyadh:20261221T154000
-SUMMARY:فيلا 560 م² – حي أم الحمام الغربي، الر
- ياض
+SUMMARY:فيلا – حي أم الحمام الغربي، الرياض
 LOCATION:الرياض، حي أم الحمام الغربي
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 560 
- م²\nالموقع: الرياض، حي أم الحمام الغربي\nا
- لمنطقة: الرياض\nالافتتاح: 2026-12-19 10:00 (توقيت
-  الرياض)\nالإغلاق: 2026-12-21 15:40 (توقيت الرياض)
- \nالمنصة: إنفاذ\nالشركة: شركة خلد العقارية
- \nالمزاد: غرب الرياض\nسعر الافتتاح: 2\,050\,000 
- ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/7527
- 1e4d-1541-47c5-bd1d-916b8767445f\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض، حي أم الحمام الغربي\nالمنطقة: الرياض
+ \nالافتتاح: 2026-12-19 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-21 15:40 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة خلد العقارية\nالمزاد: غرب ا
+ لرياض\nسعر الافتتاح: 2\,050\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/75271e4d-1541-47c5-bd1d-916b
+ 8767445f\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/75271e4d-1541-47c5-bd1d-916b876
  7445f
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 560
-  م² – حي أم الحمام الغربي، الرياض
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي أم الحمام الغربي، الرياض
 TRIGGER;VALUE=DATE-TIME:20261221T114000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7aebda07-ad29-4ee0-b246-940c0f235cbc@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261219T100000
 DTEND;TZID=Asia/Riyadh:20261221T153000
 SUMMARY:فيلا 408 م² – حي السويدي، الرياض
@@ -1766,9 +2243,38 @@ TRIGGER;VALUE=DATE-TIME:20261221T113000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-8404d0cc-bdc9-4b22-84d7-41bac65e8755@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261219T100000
+DTEND;TZID=Asia/Riyadh:20261221T152000
+SUMMARY:فيلا 560 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 560 
+ م²\nالموقع: الرياض\nالمنطقة: الرياض\nالافت
+ تاح: 2026-12-19 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-21 15:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة خلد العقارية\nالمزاد: غرب الرياض\n
+ سعر الافتتاح: 620\,000 ر.س\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/8404d0cc-bdc9-4b22-84d7-41bac65e8755\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/8404d0cc-bdc9-4b22-84d7-41bac65
+ e8755
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 560
+  م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20261221T112000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-8fd5f229-c077-4dc6-99bc-203c7eae7747@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261219T100000
 DTEND;TZID=Asia/Riyadh:20261221T150000
 SUMMARY:فيلا 256 م² – حي السويدي، الرياض
@@ -1796,22 +2302,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-966c241a-edd0-4170-8750-c56793968bfd@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261219T100000
 DTEND;TZID=Asia/Riyadh:20261221T155000
-SUMMARY:أرض سكنية 900 م² – ظهرة لبن، الرياض
-LOCATION:الرياض، ظهرة لبن
+SUMMARY:أرض سكنية 900 م² – حي ظهرة لبن، الرياض
+LOCATION:الرياض، حي ظهرة لبن
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 900 م
- ²\nالموقع: الرياض، ظهرة لبن\nالمنطقة: الري
- اض\nالافتتاح: 2026-12-19 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-21 15:50 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة خلد العقارية\nالمزاد: غرب
-  الرياض\nسعر الافتتاح: 1\,750\,000 ر.س\nصفحة الم
- زاد: https://auctions.infath.gov.sa/auctions/966c241a-edd0-4170-8750-c5
- 6793968bfd\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
+ ²\nالموقع: الرياض، حي ظهرة لبن\nالمنطقة: ا
+ لرياض\nالافتتاح: 2026-12-19 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-21 15:50 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة خلد العقارية\nالمزاد: 
+ غرب الرياض\nسعر الافتتاح: 1\,750\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/966c241a-edd0-4170-8
+ 750-c56793968bfd\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/966c241a-edd0-4170-8750-c567939
  68bfd
 STATUS:CONFIRMED
@@ -1819,28 +2325,27 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 900 م² – ظهرة لبن، الرياض
+ نية 900 م² – حي ظهرة لبن، الرياض
 TRIGGER;VALUE=DATE-TIME:20261221T115000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-daf2fa50-467c-4dca-bb92-3ba99e21708e@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261219T100000
 DTEND;TZID=Asia/Riyadh:20261221T144000
-SUMMARY:أرض سكنية 400 م² – حي ظهرة لبن، الرياض
+SUMMARY:أرض سكنية – حي ظهرة لبن، الرياض
 LOCATION:الرياض، حي ظهرة لبن
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 400 م
- ²\nالموقع: الرياض، حي ظهرة لبن\nالمنطقة: ا
- لرياض\nالافتتاح: 2026-12-19 10:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-21 14:40 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: شركة خلد العقارية\nالمزاد: 
- غرب الرياض\nسعر الافتتاح: 950\,000 ر.س\nصفحة ا
- لمزاد: https://auctions.infath.gov.sa/auctions/daf2fa50-467c-4dca-bb9
- 2-3ba99e21708e\nمرصد المزادات: https://alwahhabi.com/mazadat-l
- ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
- اد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: الري
+ اض، حي ظهرة لبن\nالمنطقة: الرياض\nالافتتا
+ ح: 2026-12-19 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-21
+  14:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ شركة خلد العقارية\nالمزاد: غرب الرياض\nسع
+ ر الافتتاح: 950\,000 ر.س\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/daf2fa50-467c-4dca-bb92-3ba99e21708e\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/daf2fa50-467c-4dca-bb92-3ba99e2
  1708e
 STATUS:CONFIRMED
@@ -1848,14 +2353,14 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 400 م² – حي ظهرة لبن، الرياض
+ نية – حي ظهرة لبن، الرياض
 TRIGGER;VALUE=DATE-TIME:20261221T104000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e319907d-8dc3-4518-8f33-64c1eb5bc8e1@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261219T100000
 DTEND;TZID=Asia/Riyadh:20261221T151000
 SUMMARY:فيلا 600 م² – حي طويق، الرياض
@@ -1883,37 +2388,36 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-fe5c2113-6b8b-49c1-9865-b86681113d6e@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261219T100000
 DTEND;TZID=Asia/Riyadh:20261221T145000
-SUMMARY:فيلا 519 م² – حي نمار، الرياض
+SUMMARY:فيلا – حي نمار، الرياض
 LOCATION:الرياض، حي نمار
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 519 
- م²\nالموقع: الرياض، حي نمار\nالمنطقة: الري
- اض\nالافتتاح: 2026-12-19 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-21 14:50 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة خلد العقارية\nالمزاد: غرب
-  الرياض\nسعر الافتتاح: 815\,000 ر.س\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/fe5c2113-6b8b-49c1-9865-b866
- 81113d6e\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض، حي نمار\nالمنطقة: الرياض\nالافتتاح: 20
+ 26-12-19 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-21 14:50
+  (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
+ ة خلد العقارية\nالمزاد: غرب الرياض\nسعر ال
+ افتتاح: 815\,000 ر.س\nصفحة المزاد: https://auctions.infa
+ th.gov.sa/auctions/fe5c2113-6b8b-49c1-9865-b86681113d6e\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/fe5c2113-6b8b-49c1-9865-b866811
  13d6e
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 519
-  م² – حي نمار، الرياض
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي نمار، الرياض
 TRIGGER;VALUE=DATE-TIME:20261221T105000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66564@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T170000
 SUMMARY:أرض سكنية 664 م² – حي النرجس، الرياض
@@ -1940,8 +2444,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66565@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T171500
 SUMMARY:أرض سكنية 664 م² – حي النرجس، الرياض
@@ -1968,8 +2472,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66566@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T173000
 SUMMARY:أرض سكنية 713 م² – حي النرجس، الرياض
@@ -1996,8 +2500,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-46216@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T041000
 SUMMARY:أرض سكنية 653 م² – حي عرقة، الرياض
@@ -2024,8 +2528,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48342@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261223T180000
 SUMMARY:أرض سكنية 2\,000 م² – حي بدر، الرياض
@@ -2052,8 +2556,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48343@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261223T180000
 SUMMARY:أرض سكنية 4\,000 م² – حي بدر، الرياض
@@ -2080,8 +2584,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48344@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261223T180000
 SUMMARY:شقة 161 م² – حي العزيزية، الرياض
@@ -2108,8 +2612,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48387@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261223T180000
 SUMMARY:أرض تجارية 3\,813 م² – حي الغنامية، الر
@@ -2137,8 +2641,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48388@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261223T180000
 SUMMARY:أرض سكنية 4\,000 م² – حي بدر، الرياض
@@ -2165,8 +2669,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48410@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T041000
 SUMMARY:أرض تجارية 9\,624 م² – حي الدار، الرياض
@@ -2193,13 +2697,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-11f97f57-70a6-4e54-92ae-298dbad771f0@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T110000
 DTEND;TZID=Asia/Riyadh:20261224T163000
-SUMMARY:أرض سكنية 44\,281 م² – حي العارض، الرياض
+SUMMARY:أرض سكنية 44\,284 م² – حي العارض، الرياض
 LOCATION:الرياض، حي العارض
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 44\,281
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 44\,284
   م²\nالموقع: الرياض، حي العارض\nالمنطقة: ا
  لرياض\nالافتتاح: 2026-12-20 11:00 (توقيت الرياض)\n
  الإغلاق: 2026-12-24 16:30 (توقيت الرياض)\nالمنصة: 
@@ -2216,14 +2720,14 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 44\,281 م² – حي العارض، الرياض
+ نية 44\,284 م² – حي العارض، الرياض
 TRIGGER;VALUE=DATE-TIME:20261224T123000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-149ab6f1-e4dd-49ea-a251-02e1f6e74ec7@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T110000
 DTEND;TZID=Asia/Riyadh:20261224T170000
 SUMMARY:أرض سكنية 59\,943 م² – حي العارض، الرياض
@@ -2251,8 +2755,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66665@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T120000
 DTEND;TZID=Asia/Riyadh:20261222T160000
 SUMMARY:أرض زراعية ومزارع 6\,000 م² – حي العمار
@@ -2280,8 +2784,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66666@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T120000
 DTEND;TZID=Asia/Riyadh:20261222T161500
 SUMMARY:أرض تجارية 1\,974 م² – حي الفاروق، الري
@@ -2309,8 +2813,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66667@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T120000
 DTEND;TZID=Asia/Riyadh:20261222T163000
 SUMMARY:عمارة 910 م² – حي الفلاح، الرياض
@@ -2337,8 +2841,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66668@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T120000
 DTEND;TZID=Asia/Riyadh:20261222T164500
 SUMMARY:عمارة 750 م² – حي اليرموك، الرياض
@@ -2365,8 +2869,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66669@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T120000
 DTEND;TZID=Asia/Riyadh:20261222T170000
 SUMMARY:عمارة 1\,200 م² – حي الندوة، الرياض
@@ -2393,8 +2897,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66670@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T120000
 DTEND;TZID=Asia/Riyadh:20261222T171500
 SUMMARY:عمارة 1\,240 م² – حي الندوة، الرياض
@@ -2421,8 +2925,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66671@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261220T120000
 DTEND;TZID=Asia/Riyadh:20261222T173000
 SUMMARY:محطة وقود 19\,551 م² – حي ( العلا)، الريا
@@ -2450,8 +2954,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16132@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض تجارية 10\,235 م² – حي العارض، الريا
@@ -2478,8 +2982,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16133@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض تجارية 10\,000 م² – حي العارض، الريا
@@ -2506,8 +3010,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16134@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض تجارية 10\,000 م² – حي العارض، الريا
@@ -2534,8 +3038,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16135@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض تجارية 10\,000 م² – حي العارض، الريا
@@ -2562,8 +3066,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16136@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض تجارية 3\,507 م² – حي العارض، الريا
@@ -2590,8 +3094,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16137@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض تجارية 3\,218 م² – حي العارض، الريا
@@ -2618,8 +3122,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16138@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض تجارية 3\,218 م² – حي العارض، الريا
@@ -2646,8 +3150,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16139@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض تجارية 3\,219 م² – حي العارض، الريا
@@ -2674,8 +3178,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16140@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض تجارية 3\,219 م² – حي العارض، الريا
@@ -2702,8 +3206,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16141@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض سكنية 1\,200 م² – حي العارض، الرياض
@@ -2729,8 +3233,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16142@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض سكنية 996 م² – حي العارض، الرياض
@@ -2756,8 +3260,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16143@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض سكنية 1\,275 م² – حي العارض، الرياض
@@ -2783,8 +3287,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16144@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض سكنية 1\,150 م² – حي العارض، الرياض
@@ -2810,8 +3314,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16145@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض سكنية 1\,275 م² – حي العارض، الرياض
@@ -2837,8 +3341,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16146@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض سكنية 1\,150 م² – حي العارض، الرياض
@@ -2864,8 +3368,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16147@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض سكنية 1\,150 م² – حي العارض، الرياض
@@ -2891,8 +3395,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16148@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261221T160000
 DTEND;TZID=Asia/Riyadh:20261221T235900
 SUMMARY:أرض سكنية 1\,275 م² – حي العارض، الرياض
@@ -2918,8 +3422,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16200@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261224T100000
 DTEND;TZID=Asia/Riyadh:20261227T160000
 SUMMARY:أرض تجارية 5\,828 م² – حي قرطبة، الرياض
@@ -2945,8 +3449,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16201@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261224T100000
 DTEND;TZID=Asia/Riyadh:20261227T163000
 SUMMARY:أرض سكنية 3\,180 م² – حي الملقا، الرياض
@@ -2972,24 +3476,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-013c5284-c17c-4b36-812c-ba87a7f2201a@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:أرض سكنية 2\,328 م² – حي ضاحية نمار، الر
  ياض
 LOCATION:الرياض، حي ضاحية نمار
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,328 
- م²\nالموقع: الرياض، حي ضاحية نمار\nالمنطق
- ة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 17:00 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة مكتب بدر علي الح
- بيب العقاري\nالمزاد: مزاد أراضي الرياض ال
- ثاني\nسعر الافتتاح: 1\,200\,000 ر.س\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/013c5284-c17c-4b36-812c-ba87a7
- f2201a\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
+ م²\nالموقع: الرياض، حي ضاحية نمار\nالافتت
+ اح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بدر علي الحبيب العقاري\nالمز
+ اد: مزاد أراضي الرياض الثاني\nسعر الافتتا
+ ح: 1\,200\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/013c5284-c17c-4b36-812c-ba87a7f2201a\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/013c5284-c17c-4b36-812c-ba87a7f
  2201a
 STATUS:CONFIRMED
@@ -3003,24 +3506,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-08137d30-aa1c-42b1-8911-6da960696869@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T163600
 SUMMARY:أرض سكنية 2\,215 م² – حي ضاحية نمار، الر
  ياض
 LOCATION:الرياض، حي ضاحية نمار
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,215 
- م²\nالموقع: الرياض، حي ضاحية نمار\nالمنطق
- ة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 16:36 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة مكتب بدر علي الح
- بيب العقاري\nالمزاد: مزاد أراضي الرياض ال
- ثاني\nسعر الافتتاح: 945\,000 ر.س\nصفحة المزاد: 
- https://auctions.infath.gov.sa/auctions/08137d30-aa1c-42b1-8911-6da9606968
- 69\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
+ م²\nالموقع: الرياض، حي ضاحية نمار\nالافتت
+ اح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 16:36 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بدر علي الحبيب العقاري\nالمز
+ اد: مزاد أراضي الرياض الثاني\nسعر الافتتا
+ ح: 945\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/08137d30-aa1c-42b1-8911-6da960696869\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/08137d30-aa1c-42b1-8911-6da9606
  96869
 STATUS:CONFIRMED
@@ -3034,24 +3536,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-0e61a6bf-bfcb-4050-a42e-dc8f723ce0a3@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T163900
 SUMMARY:أرض سكنية 750 م² – حي ضاحية نمار، الري
  اض
 LOCATION:الرياض، حي ضاحية نمار
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 750 م
- ²\nالموقع: الرياض، حي ضاحية نمار\nالمنطقة:
-  الرياض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض
- )\nالإغلاق: 2026-12-31 16:39 (توقيت الرياض)\nالمنص
- ة: إنفاذ\nالشركة: مؤسسة مكتب بدر علي الحبي
- ب العقاري\nالمزاد: مزاد أراضي الرياض الثا
- ني\nسعر الافتتاح: 685\,000 ر.س\nصفحة المزاد: http
- s://auctions.infath.gov.sa/auctions/0e61a6bf-bfcb-4050-a42e-dc8f723ce0a3\n
- مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
- ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
- قرار.
+ ²\nالموقع: الرياض، حي ضاحية نمار\nالافتتا
+ ح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31
+  16:39 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ مؤسسة مكتب بدر علي الحبيب العقاري\nالمزا
+ د: مزاد أراضي الرياض الثاني\nسعر الافتتاح
+ : 685\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/au
+ ctions/0e61a6bf-bfcb-4050-a42e-dc8f723ce0a3\nمرصد المزادات: ht
+ tps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/0e61a6bf-bfcb-4050-a42e-dc8f723
  ce0a3
 STATUS:CONFIRMED
@@ -3065,22 +3566,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-0fef220a-862c-4102-82e5-6cec22a40c8d@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T182600
 SUMMARY:أرض سكنية 400 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 400 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 18:26 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 260\,000 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/0fef220a-862c-4102-82e5-6cec22a40c8d\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 18:26 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 260\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/0fef
+ 220a-862c-4102-82e5-6cec22a40c8d\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/0fef220a-862c-4102-82e5-6cec22a
  40c8d
 STATUS:CONFIRMED
@@ -3094,22 +3595,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-1741a97a-8dda-4cfc-b8eb-2090264e406c@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T173800
 SUMMARY:أرض سكنية 425 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 425 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 17:38 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 184\,500 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/1741a97a-8dda-4cfc-b8eb-2090264e406c\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:38 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 184\,500 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/1741
+ a97a-8dda-4cfc-b8eb-2090264e406c\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/1741a97a-8dda-4cfc-b8eb-2090264
  e406c
 STATUS:CONFIRMED
@@ -3123,22 +3624,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-1e97ea65-d392-46be-aa35-7e702bf995ef@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T161500
-SUMMARY:أرض سكنية 23\,938 م² – هيت، الرياض
-LOCATION:الرياض، هيت
+SUMMARY:أرض سكنية 23\,938 م² – حي هيت، الرياض
+LOCATION:الرياض، حي هيت
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 23\,938
-  م²\nالموقع: الرياض، هيت\nالمنطقة: الرياض\n
- الافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-31 16:15 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: مؤسسة مكتب بدر علي الحبيب العقار
- ي\nالمزاد: مزاد أراضي الرياض الثاني\nسعر ا
- لافتتاح: 8\,700\,000 ر.س\nصفحة المزاد: https://auctions
- .infath.gov.sa/auctions/1e97ea65-d392-46be-aa35-7e702bf995ef\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+  م²\nالموقع: الرياض، حي هيت\nالافتتاح: 2026-12
+ -25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 16:15 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة
+  مكتب بدر علي الحبيب العقاري\nالمزاد: مزا
+ د أراضي الرياض الثاني\nسعر الافتتاح: 8\,700\,
+ 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ 1e97ea65-d392-46be-aa35-7e702bf995ef\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/1e97ea65-d392-46be-aa35-7e702bf
  995ef
 STATUS:CONFIRMED
@@ -3146,30 +3647,29 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 23\,938 م² – هيت، الرياض
+ نية 23\,938 م² – حي هيت، الرياض
 TRIGGER;VALUE=DATE-TIME:20261231T121500Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-1f619942-2316-4237-8c95-85c7b0d9044f@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T164500
 SUMMARY:أرض سكنية 2\,025 م² – حي ضاحية نمار، الر
  ياض
 LOCATION:الرياض، حي ضاحية نمار
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,025 
- م²\nالموقع: الرياض، حي ضاحية نمار\nالمنطق
- ة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 16:45 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة مكتب بدر علي الح
- بيب العقاري\nالمزاد: مزاد أراضي الرياض ال
- ثاني\nسعر الافتتاح: 1\,150\,000 ر.س\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/1f619942-2316-4237-8c95-85c7b0
- d9044f\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
+ م²\nالموقع: الرياض، حي ضاحية نمار\nالافتت
+ اح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 16:45 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بدر علي الحبيب العقاري\nالمز
+ اد: مزاد أراضي الرياض الثاني\nسعر الافتتا
+ ح: 1\,150\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/1f619942-2316-4237-8c95-85c7b0d9044f\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/1f619942-2316-4237-8c95-85c7b0d
  9044f
 STATUS:CONFIRMED
@@ -3183,22 +3683,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-26127901-7714-4ccb-93aa-de23363dade1@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T173500
 SUMMARY:أرض سكنية 400 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 400 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 17:35 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 169\,000 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/26127901-7714-4ccb-93aa-de23363dade1\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:35 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 169\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/2612
+ 7901-7714-4ccb-93aa-de23363dade1\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/26127901-7714-4ccb-93aa-de23363
  dade1
 STATUS:CONFIRMED
@@ -3212,22 +3712,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-26d4aaeb-5597-4c0f-af45-4ae8800fd63e@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T180800
 SUMMARY:أرض سكنية 439 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 439 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 18:08 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 165\,500 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/26d4aaeb-5597-4c0f-af45-4ae8800fd63e\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 18:08 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 165\,500 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/26d4
+ aaeb-5597-4c0f-af45-4ae8800fd63e\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/26d4aaeb-5597-4c0f-af45-4ae8800
  fd63e
 STATUS:CONFIRMED
@@ -3241,24 +3741,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2d0e2b15-3313-4a84-b037-4a8f9fce45de@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T165400
 SUMMARY:أرض سكنية 2\,238 م² – حي ضاحية نمار، الر
  ياض
 LOCATION:الرياض، حي ضاحية نمار
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,238 
- م²\nالموقع: الرياض، حي ضاحية نمار\nالمنطق
- ة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 16:54 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة مكتب بدر علي الح
- بيب العقاري\nالمزاد: مزاد أراضي الرياض ال
- ثاني\nسعر الافتتاح: 1\,000\,000 ر.س\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/2d0e2b15-3313-4a84-b037-4a8f9f
- ce45de\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
+ م²\nالموقع: الرياض، حي ضاحية نمار\nالافتت
+ اح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 16:54 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بدر علي الحبيب العقاري\nالمز
+ اد: مزاد أراضي الرياض الثاني\nسعر الافتتا
+ ح: 1\,000\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/2d0e2b15-3313-4a84-b037-4a8f9fce45de\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/2d0e2b15-3313-4a84-b037-4a8f9fc
  e45de
 STATUS:CONFIRMED
@@ -3272,24 +3771,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-352950a2-3b8e-40f6-bd67-e5df6bf2dfd1@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T165700
 SUMMARY:أرض سكنية 2\,238 م² – حي ضاحية نمار، الر
  ياض
 LOCATION:الرياض، حي ضاحية نمار
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,238 
- م²\nالموقع: الرياض، حي ضاحية نمار\nالمنطق
- ة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 16:57 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة مكتب بدر علي الح
- بيب العقاري\nالمزاد: مزاد أراضي الرياض ال
- ثاني\nسعر الافتتاح: 1\,100\,000 ر.س\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/352950a2-3b8e-40f6-bd67-e5df6b
- f2dfd1\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
+ م²\nالموقع: الرياض، حي ضاحية نمار\nالافتت
+ اح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 16:57 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بدر علي الحبيب العقاري\nالمز
+ اد: مزاد أراضي الرياض الثاني\nسعر الافتتا
+ ح: 1\,100\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/352950a2-3b8e-40f6-bd67-e5df6bf2dfd1\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/352950a2-3b8e-40f6-bd67-e5df6bf
  2dfd1
 STATUS:CONFIRMED
@@ -3303,22 +3801,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-35555cdf-7999-4dbc-a953-094d23cfccfd@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T175300
 SUMMARY:أرض سكنية 525 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 525 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 17:53 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 292\,000 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/35555cdf-7999-4dbc-a953-094d23cfccfd\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:53 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 292\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3555
+ 5cdf-7999-4dbc-a953-094d23cfccfd\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/35555cdf-7999-4dbc-a953-094d23c
  fccfd
 STATUS:CONFIRMED
@@ -3332,22 +3830,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3a40afbf-3763-409d-86e6-7a1602fa7382@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T174100
 SUMMARY:أرض سكنية 420 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 420 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 17:41 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 205\,000 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/3a40afbf-3763-409d-86e6-7a1602fa7382\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:41 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 205\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3a40
+ afbf-3763-409d-86e6-7a1602fa7382\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/3a40afbf-3763-409d-86e6-7a1602f
  a7382
 STATUS:CONFIRMED
@@ -3361,22 +3859,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3f0d5170-5344-4064-8bf3-41dbf5398fa6@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T174400
 SUMMARY:أرض سكنية 475 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 475 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 17:44 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 196\,000 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/3f0d5170-5344-4064-8bf3-41dbf5398fa6\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:44 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 196\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3f0d
+ 5170-5344-4064-8bf3-41dbf5398fa6\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/3f0d5170-5344-4064-8bf3-41dbf53
  98fa6
 STATUS:CONFIRMED
@@ -3390,24 +3888,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-423f4167-6f28-409e-9d72-3780b87ae26f@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T165100
 SUMMARY:أرض سكنية 2\,340 م² – حي ضاحية نمار، الر
  ياض
 LOCATION:الرياض، حي ضاحية نمار
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,340 
- م²\nالموقع: الرياض، حي ضاحية نمار\nالمنطق
- ة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 16:51 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة مكتب بدر علي الح
- بيب العقاري\nالمزاد: مزاد أراضي الرياض ال
- ثاني\nسعر الافتتاح: 1\,150\,000 ر.س\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/423f4167-6f28-409e-9d72-3780b8
- 7ae26f\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
+ م²\nالموقع: الرياض، حي ضاحية نمار\nالافتت
+ اح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 16:51 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بدر علي الحبيب العقاري\nالمز
+ اد: مزاد أراضي الرياض الثاني\nسعر الافتتا
+ ح: 1\,150\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/423f4167-6f28-409e-9d72-3780b87ae26f\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/423f4167-6f28-409e-9d72-3780b87
  ae26f
 STATUS:CONFIRMED
@@ -3421,24 +3918,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-4bbe7c5b-8322-48e8-bb38-f94af4363bdb@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T164200
 SUMMARY:أرض سكنية 2\,160 م² – حي ضاحية نمار، الر
  ياض
 LOCATION:الرياض، حي ضاحية نمار
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,160 
- م²\nالموقع: الرياض، حي ضاحية نمار\nالمنطق
- ة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 16:42 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة مكتب بدر علي الح
- بيب العقاري\nالمزاد: مزاد أراضي الرياض ال
- ثاني\nسعر الافتتاح: 1\,050\,000 ر.س\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/4bbe7c5b-8322-48e8-bb38-f94af4
- 363bdb\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
+ م²\nالموقع: الرياض، حي ضاحية نمار\nالافتت
+ اح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 16:42 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بدر علي الحبيب العقاري\nالمز
+ اد: مزاد أراضي الرياض الثاني\nسعر الافتتا
+ ح: 1\,050\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/4bbe7c5b-8322-48e8-bb38-f94af4363bdb\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/4bbe7c5b-8322-48e8-bb38-f94af43
  63bdb
 STATUS:CONFIRMED
@@ -3452,24 +3948,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-52a8a34a-30ef-456a-b39e-7c2314470175@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T163300
 SUMMARY:أرض سكنية 2\,200 م² – حي ضاحية نمار، الر
  ياض
 LOCATION:الرياض، حي ضاحية نمار
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,200 
- م²\nالموقع: الرياض، حي ضاحية نمار\nالمنطق
- ة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 16:33 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة مكتب بدر علي الح
- بيب العقاري\nالمزاد: مزاد أراضي الرياض ال
- ثاني\nسعر الافتتاح: 915\,000 ر.س\nصفحة المزاد: 
- https://auctions.infath.gov.sa/auctions/52a8a34a-30ef-456a-b39e-7c23144701
- 75\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
+ م²\nالموقع: الرياض، حي ضاحية نمار\nالافتت
+ اح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 16:33 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بدر علي الحبيب العقاري\nالمز
+ اد: مزاد أراضي الرياض الثاني\nسعر الافتتا
+ ح: 915\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/52a8a34a-30ef-456a-b39e-7c2314470175\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/52a8a34a-30ef-456a-b39e-7c23144
  70175
 STATUS:CONFIRMED
@@ -3483,22 +3978,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-5e3734b3-ace9-40d1-b8b4-6f619038b203@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T160900
-SUMMARY:أرض سكنية 20\,700 م² – هيت، الرياض
-LOCATION:الرياض، هيت
+SUMMARY:أرض سكنية 20\,700 م² – حي هيت، الرياض
+LOCATION:الرياض، حي هيت
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 20\,700
-  م²\nالموقع: الرياض، هيت\nالمنطقة: الرياض\n
- الافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-31 16:09 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: مؤسسة مكتب بدر علي الحبيب العقار
- ي\nالمزاد: مزاد أراضي الرياض الثاني\nسعر ا
- لافتتاح: 7\,750\,000 ر.س\nصفحة المزاد: https://auctions
- .infath.gov.sa/auctions/5e3734b3-ace9-40d1-b8b4-6f619038b203\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+  م²\nالموقع: الرياض، حي هيت\nالافتتاح: 2026-12
+ -25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 16:09 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة
+  مكتب بدر علي الحبيب العقاري\nالمزاد: مزا
+ د أراضي الرياض الثاني\nسعر الافتتاح: 7\,750\,
+ 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ 5e3734b3-ace9-40d1-b8b4-6f619038b203\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/5e3734b3-ace9-40d1-b8b4-6f61903
  8b203
 STATUS:CONFIRMED
@@ -3506,28 +4001,28 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 20\,700 م² – هيت، الرياض
+ نية 20\,700 م² – حي هيت، الرياض
 TRIGGER;VALUE=DATE-TIME:20261231T120900Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-627a6dbd-b83a-4b44-9596-fa2f5af1c59a@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T174700
 SUMMARY:أرض سكنية 450 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 450 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 17:47 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 283\,000 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/627a6dbd-b83a-4b44-9596-fa2f5af1c59a\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:47 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 283\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/627a
+ 6dbd-b83a-4b44-9596-fa2f5af1c59a\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/627a6dbd-b83a-4b44-9596-fa2f5af
  1c59a
 STATUS:CONFIRMED
@@ -3541,24 +4036,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-628c32b4-be95-499d-91f4-457074e04162@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T163000
 SUMMARY:أرض سكنية 2\,228 م² – حي ضاحية نمار، الر
  ياض
 LOCATION:الرياض، حي ضاحية نمار
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,228 
- م²\nالموقع: الرياض، حي ضاحية نمار\nالمنطق
- ة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 16:30 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة مكتب بدر علي الح
- بيب العقاري\nالمزاد: مزاد أراضي الرياض ال
- ثاني\nسعر الافتتاح: 905\,000 ر.س\nصفحة المزاد: 
- https://auctions.infath.gov.sa/auctions/628c32b4-be95-499d-91f4-457074e041
- 62\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
+ م²\nالموقع: الرياض، حي ضاحية نمار\nالافتت
+ اح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 16:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بدر علي الحبيب العقاري\nالمز
+ اد: مزاد أراضي الرياض الثاني\nسعر الافتتا
+ ح: 905\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/628c32b4-be95-499d-91f4-457074e04162\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/628c32b4-be95-499d-91f4-457074e
  04162
 STATUS:CONFIRMED
@@ -3572,24 +4066,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-69e84d99-31aa-4365-ae14-92795b5c90a4@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T170300
 SUMMARY:أرض سكنية 2\,250 م² – حي ضاحية نمار، الر
  ياض
 LOCATION:الرياض، حي ضاحية نمار
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,250 
- م²\nالموقع: الرياض، حي ضاحية نمار\nالمنطق
- ة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 17:03 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة مكتب بدر علي الح
- بيب العقاري\nالمزاد: مزاد أراضي الرياض ال
- ثاني\nسعر الافتتاح: 1\,300\,000 ر.س\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/69e84d99-31aa-4365-ae14-92795b
- 5c90a4\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
+ م²\nالموقع: الرياض، حي ضاحية نمار\nالافتت
+ اح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 17:03 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بدر علي الحبيب العقاري\nالمز
+ اد: مزاد أراضي الرياض الثاني\nسعر الافتتا
+ ح: 1\,300\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/69e84d99-31aa-4365-ae14-92795b5c90a4\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/69e84d99-31aa-4365-ae14-92795b5
  c90a4
 STATUS:CONFIRMED
@@ -3603,22 +4096,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-6b1f10d6-e90e-4321-a9f9-ea6fec329229@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T175600
 SUMMARY:أرض سكنية 400 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 400 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 17:56 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 156\,000 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/6b1f10d6-e90e-4321-a9f9-ea6fec329229\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:56 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 156\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/6b1f
+ 10d6-e90e-4321-a9f9-ea6fec329229\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/6b1f10d6-e90e-4321-a9f9-ea6fec3
  29229
 STATUS:CONFIRMED
@@ -3632,22 +4125,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7a82df16-1c67-45b7-9703-f42cd0e5e945@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T180500
 SUMMARY:أرض سكنية 438 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 438 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 18:05 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 170\,500 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/7a82df16-1c67-45b7-9703-f42cd0e5e945\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 18:05 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 170\,500 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/7a82
+ df16-1c67-45b7-9703-f42cd0e5e945\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/7a82df16-1c67-45b7-9703-f42cd0e
  5e945
 STATUS:CONFIRMED
@@ -3661,22 +4154,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7c035faf-3b30-43c7-a808-7507b30fd21f@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T160000
-SUMMARY:أرض سكنية 20\,031 م² – هيت، الرياض
-LOCATION:الرياض، هيت
+SUMMARY:أرض سكنية 20\,031 م² – حي هيت، الرياض
+LOCATION:الرياض، حي هيت
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 20\,031
-  م²\nالموقع: الرياض، هيت\nالمنطقة: الرياض\n
- الافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-31 16:00 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: مؤسسة مكتب بدر علي الحبيب العقار
- ي\nالمزاد: مزاد أراضي الرياض الثاني\nسعر ا
- لافتتاح: 7\,300\,000 ر.س\nصفحة المزاد: https://auctions
- .infath.gov.sa/auctions/7c035faf-3b30-43c7-a808-7507b30fd21f\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+  م²\nالموقع: الرياض، حي هيت\nالافتتاح: 2026-12
+ -25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 16:00 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة
+  مكتب بدر علي الحبيب العقاري\nالمزاد: مزا
+ د أراضي الرياض الثاني\nسعر الافتتاح: 7\,300\,
+ 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ 7c035faf-3b30-43c7-a808-7507b30fd21f\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/7c035faf-3b30-43c7-a808-7507b30
  fd21f
 STATUS:CONFIRMED
@@ -3684,28 +4177,28 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 20\,031 م² – هيت، الرياض
+ نية 20\,031 م² – حي هيت، الرياض
 TRIGGER;VALUE=DATE-TIME:20261231T120000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-817f9bad-1dc5-420a-ab52-dd15651da632@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T181400
 SUMMARY:أرض سكنية 390 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 390 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 18:14 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 274\,000 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/817f9bad-1dc5-420a-ab52-dd15651da632\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 18:14 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 274\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/817f
+ 9bad-1dc5-420a-ab52-dd15651da632\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/817f9bad-1dc5-420a-ab52-dd15651
  da632
 STATUS:CONFIRMED
@@ -3719,22 +4212,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-8ec4f403-df71-4bf8-892c-f899002b6ea8@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T175000
 SUMMARY:أرض سكنية 525 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 525 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 17:50 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 319\,000 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/8ec4f403-df71-4bf8-892c-f899002b6ea8\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:50 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 319\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/8ec4
+ f403-df71-4bf8-892c-f899002b6ea8\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/8ec4f403-df71-4bf8-892c-f899002
  b6ea8
 STATUS:CONFIRMED
@@ -3748,22 +4241,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-924257bf-88fd-45c1-bb65-4d77c73ea00a@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T161200
-SUMMARY:أرض سكنية 20\,700 م² – هيت، الرياض
-LOCATION:الرياض، هيت
+SUMMARY:أرض سكنية 20\,700 م² – حي هيت، الرياض
+LOCATION:الرياض، حي هيت
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 20\,700
-  م²\nالموقع: الرياض، هيت\nالمنطقة: الرياض\n
- الافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-31 16:12 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: مؤسسة مكتب بدر علي الحبيب العقار
- ي\nالمزاد: مزاد أراضي الرياض الثاني\nسعر ا
- لافتتاح: 7\,800\,000 ر.س\nصفحة المزاد: https://auctions
- .infath.gov.sa/auctions/924257bf-88fd-45c1-bb65-4d77c73ea00a\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+  م²\nالموقع: الرياض، حي هيت\nالافتتاح: 2026-12
+ -25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 16:12 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة
+  مكتب بدر علي الحبيب العقاري\nالمزاد: مزا
+ د أراضي الرياض الثاني\nسعر الافتتاح: 7\,800\,
+ 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ 924257bf-88fd-45c1-bb65-4d77c73ea00a\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/924257bf-88fd-45c1-bb65-4d77c73
  ea00a
 STATUS:CONFIRMED
@@ -3771,30 +4264,29 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 20\,700 م² – هيت، الرياض
+ نية 20\,700 م² – حي هيت، الرياض
 TRIGGER;VALUE=DATE-TIME:20261231T121200Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-94f88549-0c83-47b3-95d4-1025fdf72376@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T162400
 SUMMARY:أرض سكنية 2\,200 م² – حي ضاحية نمار، الر
  ياض
 LOCATION:الرياض، حي ضاحية نمار
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,200 
- م²\nالموقع: الرياض، حي ضاحية نمار\nالمنطق
- ة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 16:24 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة مكتب بدر علي الح
- بيب العقاري\nالمزاد: مزاد أراضي الرياض ال
- ثاني\nسعر الافتتاح: 890\,000 ر.س\nصفحة المزاد: 
- https://auctions.infath.gov.sa/auctions/94f88549-0c83-47b3-95d4-1025fdf723
- 76\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
+ م²\nالموقع: الرياض، حي ضاحية نمار\nالافتت
+ اح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 16:24 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بدر علي الحبيب العقاري\nالمز
+ اد: مزاد أراضي الرياض الثاني\nسعر الافتتا
+ ح: 890\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/94f88549-0c83-47b3-95d4-1025fdf72376\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/94f88549-0c83-47b3-95d4-1025fdf
  72376
 STATUS:CONFIRMED
@@ -3808,23 +4300,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a36b9f68-a8e0-43c3-a09a-1f258b85d5f0@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T170900
 SUMMARY:أرض تجارية 1\,458 م² – حي نمار، الرياض
 LOCATION:الرياض، حي نمار
-DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
- حة: 1\,458 م²\nالموقع: الرياض، حي نمار\nالمنط
- قة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-31 17:09 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: مؤسسة مكتب بدر علي ال
- حبيب العقاري\nالمزاد: مزاد أراضي الرياض ا
- لثاني\nسعر الافتتاح: 7\,300\,000 ر.س\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/a36b9f68-a8e0-43c3-a09a-1f25
- 8b85d5f0\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 1\,45
+ 8 م²\nالموقع: الرياض، حي نمار\nالافتتاح: 2026
+ -12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:09 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسس
+ ة مكتب بدر علي الحبيب العقاري\nالمزاد: مز
+ اد أراضي الرياض الثاني\nسعر الافتتاح: 7\,300
+ \,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
+ s/a36b9f68-a8e0-43c3-a09a-1f258b85d5f0\nمرصد المزادات: https:/
+ /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
+  من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/a36b9f68-a8e0-43c3-a09a-1f258b8
  5d5f0
 STATUS:CONFIRMED
@@ -3838,24 +4329,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a939a3c9-498c-4d7d-bf48-960eb2ec6778@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T170600
 SUMMARY:أرض سكنية 2\,250 م² – حي ضاحية نمار، الر
  ياض
 LOCATION:الرياض، حي ضاحية نمار
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,250 
- م²\nالموقع: الرياض، حي ضاحية نمار\nالمنطق
- ة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 17:06 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة مكتب بدر علي الح
- بيب العقاري\nالمزاد: مزاد أراضي الرياض ال
- ثاني\nسعر الافتتاح: 1\,500\,000 ر.س\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/a939a3c9-498c-4d7d-bf48-960eb2
- ec6778\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
+ م²\nالموقع: الرياض، حي ضاحية نمار\nالافتت
+ اح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 17:06 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بدر علي الحبيب العقاري\nالمز
+ اد: مزاد أراضي الرياض الثاني\nسعر الافتتا
+ ح: 1\,500\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/a939a3c9-498c-4d7d-bf48-960eb2ec6778\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/a939a3c9-498c-4d7d-bf48-960eb2e
  c6778
 STATUS:CONFIRMED
@@ -3869,22 +4359,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-aca10188-3a05-41f9-bf42-cc4a7d88188e@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T160300
-SUMMARY:أرض سكنية 20\,700 م² – هيت، الرياض
-LOCATION:الرياض، هيت
+SUMMARY:أرض سكنية 20\,700 م² – حي هيت، الرياض
+LOCATION:الرياض، حي هيت
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 20\,700
-  م²\nالموقع: الرياض، هيت\nالمنطقة: الرياض\n
- الافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-31 16:03 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: مؤسسة مكتب بدر علي الحبيب العقار
- ي\nالمزاد: مزاد أراضي الرياض الثاني\nسعر ا
- لافتتاح: 7\,750\,000 ر.س\nصفحة المزاد: https://auctions
- .infath.gov.sa/auctions/aca10188-3a05-41f9-bf42-cc4a7d88188e\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+  م²\nالموقع: الرياض، حي هيت\nالافتتاح: 2026-12
+ -25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 16:03 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة
+  مكتب بدر علي الحبيب العقاري\nالمزاد: مزا
+ د أراضي الرياض الثاني\nسعر الافتتاح: 7\,750\,
+ 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ aca10188-3a05-41f9-bf42-cc4a7d88188e\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/aca10188-3a05-41f9-bf42-cc4a7d8
  8188e
 STATUS:CONFIRMED
@@ -3892,29 +4382,28 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 20\,700 م² – هيت، الرياض
+ نية 20\,700 م² – حي هيت، الرياض
 TRIGGER;VALUE=DATE-TIME:20261231T120300Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b2a93987-89be-492e-b39b-d5492f7c03e0@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T171200
 SUMMARY:أرض سكنية 2\,250 م² – حي نمار، الرياض
 LOCATION:الرياض، حي نمار
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,250 
- م²\nالموقع: الرياض، حي نمار\nالمنطقة: الري
- اض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-31 17:12 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: مؤسسة مكتب بدر علي الحبيب الع
- قاري\nالمزاد: مزاد أراضي الرياض الثاني\nس
- عر الافتتاح: 1\,450\,000 ر.س\nصفحة المزاد: https://a
- uctions.infath.gov.sa/auctions/b2a93987-89be-492e-b39b-d5492f7c03e0\nمر
- صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
-  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
+ م²\nالموقع: الرياض، حي نمار\nالافتتاح: 2026-1
+ 2-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:12 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة
+  مكتب بدر علي الحبيب العقاري\nالمزاد: مزا
+ د أراضي الرياض الثاني\nسعر الافتتاح: 1\,450\,
+ 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ b2a93987-89be-492e-b39b-d5492f7c03e0\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/b2a93987-89be-492e-b39b-d5492f7
  c03e0
 STATUS:CONFIRMED
@@ -3928,22 +4417,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b4aa79ab-ee2d-4dde-a7c6-d1336c7469ce@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T180200
 SUMMARY:أرض سكنية 425 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 425 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 18:02 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 165\,500 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/b4aa79ab-ee2d-4dde-a7c6-d1336c7469ce\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 18:02 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 165\,500 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b4aa
+ 79ab-ee2d-4dde-a7c6-d1336c7469ce\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/b4aa79ab-ee2d-4dde-a7c6-d1336c7
  469ce
 STATUS:CONFIRMED
@@ -3957,22 +4446,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b6df83da-f28b-45f2-85a8-997d0af9ce91@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T182000
 SUMMARY:أرض سكنية 432 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 432 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 18:20 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 186\,000 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/b6df83da-f28b-45f2-85a8-997d0af9ce91\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 18:20 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 186\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b6df
+ 83da-f28b-45f2-85a8-997d0af9ce91\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/b6df83da-f28b-45f2-85a8-997d0af
  9ce91
 STATUS:CONFIRMED
@@ -3986,24 +4475,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b7dd4800-e97f-4c0a-a9f6-d1a04ccdbb24@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T164800
 SUMMARY:أرض سكنية 2\,061 م² – حي ضاحية نمار، الر
  ياض
 LOCATION:الرياض، حي ضاحية نمار
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,061 
- م²\nالموقع: الرياض، حي ضاحية نمار\nالمنطق
- ة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 16:48 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة مكتب بدر علي الح
- بيب العقاري\nالمزاد: مزاد أراضي الرياض ال
- ثاني\nسعر الافتتاح: 1\,150\,000 ر.س\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/b7dd4800-e97f-4c0a-a9f6-d1a04c
- cdbb24\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
+ م²\nالموقع: الرياض، حي ضاحية نمار\nالافتت
+ اح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 16:48 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بدر علي الحبيب العقاري\nالمز
+ اد: مزاد أراضي الرياض الثاني\nسعر الافتتا
+ ح: 1\,150\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/b7dd4800-e97f-4c0a-a9f6-d1a04ccdbb24\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/b7dd4800-e97f-4c0a-a9f6-d1a04cc
  dbb24
 STATUS:CONFIRMED
@@ -4017,23 +4505,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c85817c5-4ace-4fe4-a7b1-6258551eb73e@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T182300
 SUMMARY:أرض سكنية 1\,050 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,050 
- م²\nالموقع: الرياض، حي عريض\nالمنطقة: الري
- اض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-31 18:23 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: مؤسسة مكتب بدر علي الحبيب الع
- قاري\nالمزاد: مزاد أراضي الرياض الثاني\nس
- عر الافتتاح: 800\,000 ر.س\nصفحة المزاد: https://auct
- ions.infath.gov.sa/auctions/c85817c5-4ace-4fe4-a7b1-6258551eb73e\nمرصد
-  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
- يست لحظية. تأكد من صفحة المزاد قبل أي قرا
- ر.
+ م²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-1
+ 2-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 18:23 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة
+  مكتب بدر علي الحبيب العقاري\nالمزاد: مزا
+ د أراضي الرياض الثاني\nسعر الافتتاح: 800\,000
+  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/c85
+ 817c5-4ace-4fe4-a7b1-6258551eb73e\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/c85817c5-4ace-4fe4-a7b1-6258551
  eb73e
 STATUS:CONFIRMED
@@ -4047,22 +4534,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c9757bf3-5af0-4ad5-94ac-b7e20cb53ce9@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T181700
 SUMMARY:أرض سكنية 404 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 404 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 18:17 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 147\,500 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/c9757bf3-5af0-4ad5-94ac-b7e20cb53ce9\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 18:17 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 147\,500 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/c975
+ 7bf3-5af0-4ad5-94ac-b7e20cb53ce9\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/c9757bf3-5af0-4ad5-94ac-b7e20cb
  53ce9
 STATUS:CONFIRMED
@@ -4076,22 +4563,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-cc20cabc-8150-4221-a4d3-cbaff44463f5@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T175900
 SUMMARY:أرض سكنية 405 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 405 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 17:59 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 166\,000 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/cc20cabc-8150-4221-a4d3-cbaff44463f5\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:59 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 166\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/cc20
+ cabc-8150-4221-a4d3-cbaff44463f5\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/cc20cabc-8150-4221-a4d3-cbaff44
  463f5
 STATUS:CONFIRMED
@@ -4105,24 +4592,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-cda5f79f-c2b7-4790-b22d-79da8757a95b@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T162700
 SUMMARY:أرض سكنية 2\,228 م² – حي ضاحية نمار، الر
  ياض
 LOCATION:الرياض، حي ضاحية نمار
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 2\,228 
- م²\nالموقع: الرياض، حي ضاحية نمار\nالمنطق
- ة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 16:27 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة مكتب بدر علي الح
- بيب العقاري\nالمزاد: مزاد أراضي الرياض ال
- ثاني\nسعر الافتتاح: 905\,000 ر.س\nصفحة المزاد: 
- https://auctions.infath.gov.sa/auctions/cda5f79f-c2b7-4790-b22d-79da8757a9
- 5b\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
+ م²\nالموقع: الرياض، حي ضاحية نمار\nالافتت
+ اح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 16:27 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة مكتب بدر علي الحبيب العقاري\nالمز
+ اد: مزاد أراضي الرياض الثاني\nسعر الافتتا
+ ح: 905\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/cda5f79f-c2b7-4790-b22d-79da8757a95b\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/cda5f79f-c2b7-4790-b22d-79da875
  7a95b
 STATUS:CONFIRMED
@@ -4136,24 +4622,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e21c7b26-0a3f-4a9d-9f6b-68232b8adde5@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T161800
 SUMMARY:أرض تجارية 2\,228 م² – حي ضاحية نمار، ال
  رياض
 LOCATION:الرياض، حي ضاحية نمار
-DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
- حة: 2\,228 م²\nالموقع: الرياض، حي ضاحية نمار\n
- المنطقة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقي
- ت الرياض)\nالإغلاق: 2026-12-31 16:18 (توقيت الريا
- ض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مكتب بدر ع
- لي الحبيب العقاري\nالمزاد: مزاد أراضي الر
- ياض الثاني\nسعر الافتتاح: 1\,200\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/e21c7b26-0a3f-4a9d-9
- f6b-68232b8adde5\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 2\,22
+ 8 م²\nالموقع: الرياض، حي ضاحية نمار\nالافت
+ تاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-31 16:18 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: مؤسسة مكتب بدر علي الحبيب العقاري\nالم
+ زاد: مزاد أراضي الرياض الثاني\nسعر الافتت
+ اح: 1\,200\,000 ر.س\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/e21c7b26-0a3f-4a9d-9f6b-68232b8adde5\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/e21c7b26-0a3f-4a9d-9f6b-68232b8
  adde5
 STATUS:CONFIRMED
@@ -4167,22 +4652,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e8ad365a-6954-4359-b9d7-73ca5e2f9386@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T160600
-SUMMARY:أرض سكنية 20\,700 م² – هيت، الرياض
-LOCATION:الرياض، هيت
+SUMMARY:أرض سكنية 20\,700 م² – حي هيت، الرياض
+LOCATION:الرياض، حي هيت
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 20\,700
-  م²\nالموقع: الرياض، هيت\nالمنطقة: الرياض\n
- الافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-31 16:06 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: مؤسسة مكتب بدر علي الحبيب العقار
- ي\nالمزاد: مزاد أراضي الرياض الثاني\nسعر ا
- لافتتاح: 7\,750\,000 ر.س\nصفحة المزاد: https://auctions
- .infath.gov.sa/auctions/e8ad365a-6954-4359-b9d7-73ca5e2f9386\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+  م²\nالموقع: الرياض، حي هيت\nالافتتاح: 2026-12
+ -25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 16:06 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة
+  مكتب بدر علي الحبيب العقاري\nالمزاد: مزا
+ د أراضي الرياض الثاني\nسعر الافتتاح: 7\,750\,
+ 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ e8ad365a-6954-4359-b9d7-73ca5e2f9386\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/e8ad365a-6954-4359-b9d7-73ca5e2
  f9386
 STATUS:CONFIRMED
@@ -4190,28 +4675,28 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 20\,700 م² – هيت، الرياض
+ نية 20\,700 م² – حي هيت، الرياض
 TRIGGER;VALUE=DATE-TIME:20261231T120600Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-eb1e5253-b391-4368-9b7e-7afd1f1beba5@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T181100
 SUMMARY:أرض سكنية 382 م² – حي عريض، الرياض
 LOCATION:الرياض، حي عريض
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 382 م
- ²\nالموقع: الرياض، حي عريض\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 18:11 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: مؤسسة مكتب بدر علي الحبيب العق
- اري\nالمزاد: مزاد أراضي الرياض الثاني\nسع
- ر الافتتاح: 268\,000 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/eb1e5253-b391-4368-9b7e-7afd1f1beba5\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ ²\nالموقع: الرياض، حي عريض\nالافتتاح: 2026-12-
+ 25 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 18:11 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكتب بدر علي الحبيب العقاري\nالمزاد: مزاد
+  أراضي الرياض الثاني\nسعر الافتتاح: 268\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/eb1e
+ 5253-b391-4368-9b7e-7afd1f1beba5\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/eb1e5253-b391-4368-9b7e-7afd1f1
  beba5
 STATUS:CONFIRMED
@@ -4225,24 +4710,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f56c129c-0da0-4432-9f9d-4af915fbb085@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261225T100000
 DTEND;TZID=Asia/Riyadh:20261231T162100
 SUMMARY:أرض تجارية 2\,178 م² – حي ضاحية نمار، ال
  رياض
 LOCATION:الرياض، حي ضاحية نمار
-DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
- حة: 2\,178 م²\nالموقع: الرياض، حي ضاحية نمار\n
- المنطقة: الرياض\nالافتتاح: 2026-12-25 10:00 (توقي
- ت الرياض)\nالإغلاق: 2026-12-31 16:21 (توقيت الريا
- ض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مكتب بدر ع
- لي الحبيب العقاري\nالمزاد: مزاد أراضي الر
- ياض الثاني\nسعر الافتتاح: 1\,150\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/f56c129c-0da0-4432-9
- f9d-4af915fbb085\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 2\,17
+ 8 م²\nالموقع: الرياض، حي ضاحية نمار\nالافت
+ تاح: 2026-12-25 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-31 16:21 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: مؤسسة مكتب بدر علي الحبيب العقاري\nالم
+ زاد: مزاد أراضي الرياض الثاني\nسعر الافتت
+ اح: 1\,150\,000 ر.س\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/f56c129c-0da0-4432-9f9d-4af915fbb085\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/f56c129c-0da0-4432-9f9d-4af915f
  bb085
 STATUS:CONFIRMED
@@ -4255,9 +4739,262 @@ TRIGGER;VALUE=DATE-TIME:20261231T122100Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-1285e465-9d43-40bb-bdfd-a95c1bbc0fe7@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T171000
+SUMMARY:أخرى – حي الوسيطة، الرياض
+LOCATION:الرياض، حي الوسيطة
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي الوسيطة\nالمنطقة: الرياض\nالافتتاح: 2026-12
+ -27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29 17:10 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مكتب 
+ دار المساح للعقارات\nالمزاد: جوهرة الأحس
+ اء\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/1285e
+ 465-9d43-40bb-bdfd-a95c1bbc0fe7\nمرصد المزادات: https://alwahh
+ abi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1285e465-9d43-40bb-bdfd-a95c1bb
+ c0fe7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي الوسيطة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4cb1acd5-8164-443e-8961-b25a9f4a97b3@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T170000
+SUMMARY:أخرى – حي الراشدية، الرياض
+LOCATION:الرياض، حي الراشدية
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي الراشدية\nالمنطقة: الرياض\nالافتتاح: 2026-
+ 12-27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29 17:00 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مكتب
+  دار المساح للعقارات\nالمزاد: جوهرة الأحس
+ اء\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/4cb1a
+ cd5-8164-443e-8961-b25a9f4a97b3\nمرصد المزادات: https://alwahh
+ abi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4cb1acd5-8164-443e-8961-b25a9f4
+ a97b3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي الراشدية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-69cd50fc-20f9-49ef-8d3c-d30fe53a8711@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T172000
+SUMMARY:فيلا – حي الرقيقة، الرياض
+LOCATION:الرياض، حي الرقيقة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
+ ياض، حي الرقيقة\nالمنطقة: الرياض\nالافتتا
+ ح: 2026-12-27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29
+  17:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ مكتب دار المساح للعقارات\nالمزاد: جوهرة ا
+ لأحساء\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/69cd50fc-20f9-49ef-8d3c-d30fe53a8711\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/69cd50fc-20f9-49ef-8d3c-d30fe53
+ a8711
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الرقيقة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6df69a4e-f0b4-4fd7-872b-f4f069455739@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T160000
+SUMMARY:أخرى – حي الحمراء، الرياض
+LOCATION:الرياض، حي الحمراء
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي الحمراء\nالمنطقة: الرياض\nالافتتاح: 2026-12
+ -27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29 16:00 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مكتب 
+ دار المساح للعقارات\nالمزاد: جوهرة الأحس
+ اء\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/6df69
+ a4e-f0b4-4fd7-872b-f4f069455739\nمرصد المزادات: https://alwahh
+ abi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6df69a4e-f0b4-4fd7-872b-f4f0694
+ 55739
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي الحمراء، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7f5810ee-ee30-4187-beb4-caac11f87ac9@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T161000
+SUMMARY:أخرى – حي الكلابية، الرياض
+LOCATION:الرياض، حي الكلابية
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي الكلابية\nالمنطقة: الرياض\nالافتتاح: 2026-
+ 12-27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29 16:10 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مكتب
+  دار المساح للعقارات\nالمزاد: جوهرة الأحس
+ اء\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/7f581
+ 0ee-ee30-4187-beb4-caac11f87ac9\nمرصد المزادات: https://alwahh
+ abi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7f5810ee-ee30-4187-beb4-caac11f
+ 87ac9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي الكلابية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8f0e7fe8-cb36-4755-a181-119272dc24eb@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T164000
+SUMMARY:أخرى – حي الناصرية، الرياض
+LOCATION:الرياض، حي الناصرية
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي الناصرية\nالمنطقة: الرياض\nالافتتاح: 2026-
+ 12-27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29 16:40 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مكتب
+  دار المساح للعقارات\nالمزاد: جوهرة الأحس
+ اء\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/8f0e7
+ fe8-cb36-4755-a181-119272dc24eb\nمرصد المزادات: https://alwahh
+ abi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8f0e7fe8-cb36-4755-a181-119272d
+ c24eb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي الناصرية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b9cbf176-289a-4ef9-92e5-8e7bef6f7937@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T162000
+SUMMARY:أخرى – حي منسوبي التعليم الثاني، الر
+ ياض
+LOCATION:الرياض، حي منسوبي التعليم الثاني
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي منسوبي التعليم الثاني\nالمنطقة: الرياض\
+ nالافتتاح: 2026-12-27 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-29 16:20 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: مكتب دار المساح للعقارات\nالمزا
+ د: جوهرة الأحساء\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/b9cbf176-289a-4ef9-92e5-8e7bef6f7937\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b9cbf176-289a-4ef9-92e5-8e7bef6
+ f7937
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي منسوبي التعليم الثاني، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-bc4c8fb6-4226-4e1b-b052-b408d7365f35@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T163000
+SUMMARY:أخرى – حي الحمراء الاول، الرياض
+LOCATION:الرياض، حي الحمراء الاول
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي الحمراء الاول\nالمنطقة: الرياض\nالافتتا
+ ح: 2026-12-27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29
+  16:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ مكتب دار المساح للعقارات\nالمزاد: جوهرة ا
+ لأحساء\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/bc4c8fb6-4226-4e1b-b052-b408d7365f35\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/bc4c8fb6-4226-4e1b-b052-b408d73
+ 65f35
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي الحمراء الاول، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-feca4a55-c685-4f97-92ea-0da5b2924d1f@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T165000
+SUMMARY:أخرى – حي النزهة، الرياض
+LOCATION:الرياض، حي النزهة
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ح
+ ي النزهة\nالمنطقة: الرياض\nالافتتاح: 2026-12-2
+ 7 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29 16:50 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مكتب د
+ ار المساح للعقارات\nالمزاد: جوهرة الأحسا
+ ء\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/feca4a5
+ 5-c685-4f97-92ea-0da5b2924d1f\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/feca4a55-c685-4f97-92ea-0da5b29
+ 24d1f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  حي النزهة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261229T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mobasher-66895@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T160000
 SUMMARY:عمارة 1\,281 م² – حي غبيرة، الرياض
@@ -4284,8 +5021,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66896@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T161500
 SUMMARY:عمارة 840 م² – حي العزيزية، الرياض
@@ -4312,8 +5049,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66897@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T163000
 SUMMARY:مبنى 1\,260 م² – حي العزيزية، الرياض
@@ -4340,8 +5077,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66898@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T164500
 SUMMARY:محل ومعرض 1\,125 م² – حي المروة، الرياض
@@ -4368,8 +5105,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66899@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T170000
 SUMMARY:أرض تجارية 840 م² – حي العزيزية، الريا
@@ -4397,8 +5134,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66900@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T171500
 SUMMARY:عمارة 1\,090 م² – حي منفوحة، الرياض
@@ -4425,8 +5162,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66901@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T173000
 SUMMARY:عمارة 255 م² – حي منفوحة، الرياض
@@ -4453,8 +5190,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66902@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T174500
 SUMMARY:أرض سكنية 750 م² – حي المصفاة، الرياض
@@ -4481,8 +5218,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-14e06d71-d4c9-4872-a7e2-25e8fb8004a2@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T163000
 SUMMARY:فيلا 1\,080 م² – العليا، الرياض
@@ -4509,36 +5246,36 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-219c718c-697c-41d1-9d01-cab414d30d46@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T164000
-SUMMARY:فيلا 775 م² – حي النزهة، الرياض
+SUMMARY:أخرى 775 م² – حي النزهة، الرياض
 LOCATION:الرياض، حي النزهة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 775 
- م²\nالموقع: الرياض، حي النزهة\nالمنطقة: ال
- رياض\nالافتتاح: 2026-12-28 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-30 16:40 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: مؤسسة سين برج العقارية\nالم
- زاد: مزاد ركائز\nصفحة المزاد: https://auctions.infat
- h.gov.sa/auctions/219c718c-697c-41d1-9d01-cab414d30d46\nمرصد المز
- ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
- حظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أخرى\nالمساحة: 775 م²\nالم
+ وقع: الرياض، حي النزهة\nالمنطقة: الرياض\nا
+ لافتتاح: 2026-12-28 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-30 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: مؤسسة سين برج العقارية\nالمزاد: مز
+ اد ركائز\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/219c718c-697c-41d1-9d01-cab414d30d46\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/219c718c-697c-41d1-9d01-cab414d
  30d46
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 775
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 775
   م² – حي النزهة، الرياض
 TRIGGER;VALUE=DATE-TIME:20261230T124000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e72c9681-109a-4c03-9a59-5985e31ea139@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T165000
 SUMMARY:أرض سكنية 1\,000 م² – حي العقيق، الرياض
@@ -4561,6 +5298,36 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
  نية 1\,000 م² – حي العقيق، الرياض
 TRIGGER;VALUE=DATE-TIME:20261230T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f76078e9-55a8-4c55-90cf-46423f745ecf@alwahhabi.com
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T170000
+SUMMARY:أرض سكنية 900 م² – حي ظهرة العودة، الر
+ ياض
+LOCATION:الرياض، حي ظهرة العودة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 900 م
+ ²\nالموقع: الرياض، حي ظهرة العودة\nالمنطق
+ ة: الرياض\nالافتتاح: 2026-12-28 10:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-30 17:00 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: مؤسسة سين برج العقاري
+ ة\nالمزاد: مزاد ركائز\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/f76078e9-55a8-4c55-90cf-46423f745ecf\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/f76078e9-55a8-4c55-90cf-46423f7
+ 45ecf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 900 م² – حي ظهرة العودة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261230T130000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

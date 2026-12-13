@@ -20,30 +20,29 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-bbc9e116-b91f-43ad-b88b-2644805e48cb@alwahhabi.com
-DTSTAMP:20261212T201100Z
-LAST-MODIFIED:20261212T201100Z
+DTSTAMP:20261213T051500Z
+LAST-MODIFIED:20261213T051500Z
 DTSTART;TZID=Asia/Riyadh:20261211T100000
 DTEND;TZID=Asia/Riyadh:20261213T201000
-SUMMARY:فيلا 640 م² – حي الشفاء، تبوك
+SUMMARY:فيلا – حي الشفاء، تبوك
 LOCATION:تبوك، حي الشفاء
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 640 
- م²\nالموقع: تبوك، حي الشفاء\nالمنطقة: تبوك
- \nالافتتاح: 2026-12-11 10:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-13 20:10 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالشركة: شركة فريد العقارية\nالمزاد: مزاد
-  فريد تبوك\nسعر الافتتاح: 830\,000 ر.س\nصفحة ال
- مزاد: https://auctions.infath.gov.sa/auctions/bbc9e116-b91f-43ad-b88b-
- 2644805e48cb\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
- e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
- د قبل أي قرار.
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: تبو
+ ك، حي الشفاء\nالافتتاح: 2026-12-11 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-13 20:10 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: شركة فريد العقارية
+ \nالمزاد: مزاد فريد تبوك\nسعر الافتتاح: 830\,
+ 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ bbc9e116-b91f-43ad-b88b-2644805e48cb\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/bbc9e116-b91f-43ad-b88b-2644805
  e48cb
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 640
-  م² – حي الشفاء، تبوك
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الشفاء، تبوك
 TRIGGER;VALUE=DATE-TIME:20261213T161000Z
 END:VALARM
 END:VEVENT
