@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-1d989857-8038-486a-9a36-c72c162b2774@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261222T120000
 DTEND;TZID=Asia/Riyadh:20261224T193000
 SUMMARY:بيت 263 م² – حي الشهداء الشمالية، الطا
@@ -51,8 +51,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-430c734e-f893-4147-9a1f-948763db1798@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261222T120000
 DTEND;TZID=Asia/Riyadh:20261224T174000
 SUMMARY:بيت 214 م² – حي الشرقية، الطائف
@@ -80,13 +80,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-94293eb0-423c-401b-9d3a-aaa011343416@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261222T120000
 DTEND;TZID=Asia/Riyadh:20261224T181000
 SUMMARY:بيت 818 م² – حي المعترض، الطائف
 LOCATION:الطائف، حي المعترض
-DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 818 م²\
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 818 م²\
  nالموقع: الطائف، حي المعترض\nالمنطقة: مكة 
  المكرمة\nالافتتاح: 2026-12-22 12:00 (توقيت الريا
  ض)\nالإغلاق: 2026-12-24 18:10 (توقيت الرياض)\nالمن
@@ -109,8 +109,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9ce77f2d-4e1a-4dea-9665-51eb8141ca3f@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261222T120000
 DTEND;TZID=Asia/Riyadh:20261224T164000
 SUMMARY:بيت 73 م² – حي الشرقية، الطائف
@@ -138,29 +138,30 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7ebf0271-b0fa-4224-b46d-b79fa9275afd@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T172000
-SUMMARY:بيت – حي الواسط، الطائف
+SUMMARY:بيت 395 م² – حي الواسط، الطائف
 LOCATION:الطائف، حي الواسط
-DESCRIPTION:نوع العقار: بيت شعبي\nالموقع: الطائ
- ف، حي الواسط\nالمنطقة: مكة المكرمة\nالافت
- تاح: 2026-12-28 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
- 2-30 17:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
- ة: مؤسسة روابط العاصمة العقارية\nالمزاد: 
- مزاد رسيم الطائف\nصفحة المزاد: https://auctions.in
- fath.gov.sa/auctions/7ebf0271-b0fa-4224-b46d-b79fa9275afd\nمرصد الم
- زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
- لحظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 395 م²\
+ nالموقع: الطائف، حي الواسط\nالمنطقة: مكة ا
+ لمكرمة\nالافتتاح: 2026-12-28 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-30 17:20 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: مؤسسة روابط العاصمة العق
+ ارية\nالمزاد: مزاد رسيم الطائف\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/7ebf0271-b0fa-4224-b46d-b79f
+ a9275afd\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/7ebf0271-b0fa-4224-b46d-b79fa92
  75afd
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت – 
- حي الواسط، الطائف
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 395 
+ م² – حي الواسط، الطائف
 TRIGGER;VALUE=DATE-TIME:20261230T132000Z
 END:VALARM
 END:VEVENT

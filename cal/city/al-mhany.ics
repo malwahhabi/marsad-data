@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات المحاني - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في المحاني.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-6cfe1f13-2db4-4070-af92-32a9e95ea0a3@alwahhabi.com
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T175000
+SUMMARY:فيلا 660 م² – المحاني
+LOCATION:المحاني
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 660 
+ م²\nالموقع: المحاني\nالمنطقة: مكة المكرمة\
+ nالافتتاح: 2026-12-28 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-30 17:50 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: مؤسسة روابط العاصمة العقارية\nا
+ لمزاد: مزاد رسيم الطائف\nصفحة المزاد: https:/
+ /auctions.infath.gov.sa/auctions/6cfe1f13-2db4-4070-af92-32a9e95ea0a3\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/6cfe1f13-2db4-4070-af92-32a9e95
+ ea0a3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 660
+  م² – المحاني
+TRIGGER;VALUE=DATE-TIME:20261230T135000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

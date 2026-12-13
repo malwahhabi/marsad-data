@@ -20,71 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-ce84c45c-0a90-4347-b996-5d4c5ac66c63@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
-DTSTART;TZID=Asia/Riyadh:20261215T120000
-DTEND;TZID=Asia/Riyadh:20261217T171000
-SUMMARY:أخرى 1\,792 م² – حي الششة (مؤجرة)، مكة ال
- مكرمة
-LOCATION:مكة المكرمة، حي الششة (مؤجرة)
-DESCRIPTION:نوع العقار: مدرسة\nالمساحة: 1\,792 م²\n
- الموقع: مكة المكرمة، حي الششة (مؤجرة)\nالم
- نطقة: الرياض\nالافتتاح: 2026-12-15 12:00 (توقيت ا
- لرياض)\nالإغلاق: 2026-12-17 17:10 (توقيت الرياض)\n
- المنصة: إنفاذ\nالشركة: شركة درة سهيل العق
- ارية\nالمزاد: روافد مكة\nسعر الافتتاح: 4\,850
- \,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
- s/ce84c45c-0a90-4347-b996-5d4c5ac66c63\nمرصد المزادات: https:/
- /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
-  من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/ce84c45c-0a90-4347-b996-5d4c5ac
- 66c63
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 1\,
- 792 م² – حي الششة (مؤجرة)، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261217T131000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-fa9f1bda-25f7-4c8a-b94a-a82590c4f65a@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
-DTSTART;TZID=Asia/Riyadh:20261215T120000
-DTEND;TZID=Asia/Riyadh:20261217T171500
-SUMMARY:أخرى 618 م² – حي شرائع المجاهدين المقا
- م، مكة المكرمة
-LOCATION:مكة المكرمة، حي شرائع المجاهدين الم
- قام
-DESCRIPTION:نوع العقار: مدرسة\nالمساحة: 618 م²\nال
- موقع: مكة المكرمة، حي شرائع المجاهدين ال
- مقام\nالمنطقة: الرياض\nالافتتاح: 2026-12-15 12:00
-  (توقيت الرياض)\nالإغلاق: 2026-12-17 17:15 (توقيت 
- الرياض)\nالمنصة: إنفاذ\nالشركة: شركة درة س
- هيل العقارية\nالمزاد: روافد مكة\nسعر الاف
- تتاح: 2\,150\,000 ر.س\nصفحة المزاد: https://auctions.infat
- h.gov.sa/auctions/fa9f1bda-25f7-4c8a-b94a-a82590c4f65a\nمرصد المز
- ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
- حظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/fa9f1bda-25f7-4c8a-b94a-a82590c
- 4f65a
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 618
-  م² – حي شرائع المجاهدين المقام، مكة الم
- كرمة
-TRIGGER;VALUE=DATE-TIME:20261217T131500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:saudiauctions-48419@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261222T100000
 DTEND;TZID=Asia/Riyadh:20261224T181000
 SUMMARY:أخرى 600 م² – مكة المكرمة

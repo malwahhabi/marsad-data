@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محل ومعرض في غير محددة - محم
  د الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
-  في غير محددة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,61 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-b29ee270-f085-44a2-92a1-732a4a8697b9@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
-DTSTART;TZID=Asia/Riyadh:20261212T090000
-DTEND;TZID=Asia/Riyadh:20261215T164000
-SUMMARY:محل ومعرض – التحكيم
-LOCATION:التحكيم
-DESCRIPTION:نوع العقار: محلات تجارية\nالموقع: ا
- لتحكيم\nالافتتاح: 2026-12-12 09:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-15 16:40 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: مؤسسة ابراهيم عبدالله بر
- اهيم القرعاوي العقارية\nالمزاد: رواسي ال
- جوف\nسعر الافتتاح: 69\,000 ر.س\nعدد المزايدات:
-  7\nعدد المزايدين: 8\nأعلى مزايدة: 200\,000 ر.س\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/b29ee270-f0
- 85-44a2-92a1-732a4a8697b9\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/b29ee270-f085-44a2-92a1-732a4a8
- 697b9
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
- عرض – التحكيم
-TRIGGER;VALUE=DATE-TIME:20261215T124000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-b41a0807-5fe5-40fd-a6f3-fb53b3c579eb@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
-DTSTART;TZID=Asia/Riyadh:20261213T100000
-DTEND;TZID=Asia/Riyadh:20261215T152000
-SUMMARY:محل ومعرض
-LOCATION:إنفاذ
-DESCRIPTION:نوع العقار: محل ومعرض\nالافتتاح: 2026-
- 12-13 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 15:20 (
- توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسس
- ة يازي للاستثمار\nالمزاد: سحاب عسير\nسعر ا
- لافتتاح: 106\,500 ر.س\nصفحة المزاد: https://auctions.in
- fath.gov.sa/auctions/b41a0807-5fe5-40fd-a6f3-fb53b3c579eb\nمرصد الم
- زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
- لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/b41a0807-5fe5-40fd-a6f3-fb53b3c
- 579eb
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
- عرض
-TRIGGER;VALUE=DATE-TIME:20261215T112000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

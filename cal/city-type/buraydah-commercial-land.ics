@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:soum-16160@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261213T101500
 DTEND;TZID=Asia/Riyadh:20261217T190000
 SUMMARY:أرض تجارية 827 م² – الشفاء، بريدة
@@ -44,6 +44,35 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
  ارية 827 م² – الشفاء، بريدة
 TRIGGER;VALUE=DATE-TIME:20261217T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2ae18be6-c59a-4ddb-8004-c499c73b172e@alwahhabi.com
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
+DTSTART;TZID=Asia/Riyadh:20261222T090000
+DTEND;TZID=Asia/Riyadh:20261224T165000
+SUMMARY:أرض تجارية 9\,416 م² – الربوة، بريدة
+LOCATION:بريدة، الربوة
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 9\,41
+ 6 م²\nالموقع: بريدة، الربوة\nالمنطقة: القص
+ يم\nالافتتاح: 2026-12-22 09:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-24 16:50 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة مجموعة أماكن الدولية\nال
+ مزاد: جوهرة القصيم\nسعر الافتتاح: 6\,250\,000 ر
+ .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/2ae18b
+ e6-c59a-4ddb-8004-c499c73b172e\nمرصد المزادات: https://alwahha
+ bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2ae18be6-c59a-4ddb-8004-c499c73
+ b172e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 9\,416 م² – الربوة، بريدة
+TRIGGER;VALUE=DATE-TIME:20261224T125000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

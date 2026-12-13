@@ -21,22 +21,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-48c0f21a-193d-4b1c-ae84-d3961cb397cf@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T161000
-SUMMARY:أرض زراعية ومزارع 65\,000 م² – حي جنوب ا
- لخضر، بريدة
-LOCATION:بريدة، حي جنوب الخضر
+SUMMARY:أرض زراعية ومزارع 65\,000 م² – جنوب الخض
+ ر، بريدة
+LOCATION:بريدة، جنوب الخضر
 DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 65\,0
- 00 م²\nالموقع: بريدة، حي جنوب الخضر\nالمنطق
- ة: القصيم\nالافتتاح: 2026-12-27 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-29 16:10 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالمزاد: أرياف بريدة\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/48c0f21a-193d-4b1c-ae84-d396
- 1cb397cf\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
+ 00 م²\nالموقع: بريدة، جنوب الخضر\nالمنطقة: 
+ القصيم\nالافتتاح: 2026-12-27 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-29 16:10 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: شركة ترسية للمزادات\nالمز
+ اد: أرياف بريدة\nصفحة المزاد: https://auctions.infat
+ h.gov.sa/auctions/48c0f21a-193d-4b1c-ae84-d3961cb397cf\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/48c0f21a-193d-4b1c-ae84-d3961cb
  397cf
 STATUS:CONFIRMED
@@ -44,15 +44,14 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 65\,000 م² – حي جنوب الخضر، بريد
- ة
+ اعية ومزارع 65\,000 م² – جنوب الخضر، بريدة
 TRIGGER;VALUE=DATE-TIME:20261229T121000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9636a3f1-5285-4b68-80e5-5a6f7b4b7efb@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T160000
 SUMMARY:أرض زراعية ومزارع 570\,330 م² – حي الغما
@@ -62,11 +61,11 @@ DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 570\,330 م²\
  nالموقع: بريدة، حي الغماس\nالمنطقة: القصي
  م\nالافتتاح: 2026-12-27 10:00 (توقيت الرياض)\nالإغ
  لاق: 2026-12-29 16:00 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالمزاد: أرياف بريدة\nصفحة المزاد: https://au
- ctions.infath.gov.sa/auctions/9636a3f1-5285-4b68-80e5-5a6f7b4b7efb\nمرص
- د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
- ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
+ ذ\nالشركة: شركة ترسية للمزادات\nالمزاد: أر
+ ياف بريدة\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/9636a3f1-5285-4b68-80e5-5a6f7b4b7efb\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/9636a3f1-5285-4b68-80e5-5a6f7b4
  b7efb
 STATUS:CONFIRMED
@@ -80,21 +79,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ee4fce73-7bc9-4584-a747-8c6c135e8204@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T160500
-SUMMARY:أرض زراعية ومزارع – العريمضي الشمال
- ي، بريدة
+SUMMARY:أرض زراعية ومزارع 150\,759 م² – العريمضي
+  الشمالي، بريدة
 LOCATION:بريدة، العريمضي الشمالي
-DESCRIPTION:نوع العقار: مزرعة\nالموقع: بريدة، ا
- لعريمضي الشمالي\nالمنطقة: القصيم\nالافتت
- اح: 2026-12-27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
- 29 16:05 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
- : أرياف بريدة\nصفحة المزاد: https://auctions.infath.go
- v.sa/auctions/ee4fce73-7bc9-4584-a747-8c6c135e8204\nمرصد المزاد
- ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
- ية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 150\,759 م²\
+ nالموقع: بريدة، العريمضي الشمالي\nالمنطق
+ ة: القصيم\nالافتتاح: 2026-12-27 10:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-29 16:05 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: شركة ترسية للمزادات\nا
+ لمزاد: أرياف بريدة\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/ee4fce73-7bc9-4584-a747-8c6c135e8204\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/ee4fce73-7bc9-4584-a747-8c6c135
  e8204
 STATUS:CONFIRMED
@@ -102,7 +102,8 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – العريمضي الشمالي، بريدة
+ اعية ومزارع 150\,759 م² – العريمضي الشمالي، 
+ بريدة
 TRIGGER;VALUE=DATE-TIME:20261229T120500Z
 END:VALARM
 END:VEVENT

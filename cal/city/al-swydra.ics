@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات الصويدرة - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في الصويدرة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-b6ddbc11-7ce0-4922-ac97-d9dfb64eda1d@alwahhabi.com
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T163500
+SUMMARY:بيت 468 م² – الصويدرة
+LOCATION:الصويدرة
+DESCRIPTION:نوع العقار: بيت\nالمساحة: 468 م²\nالمو
+ قع: الصويدرة\nالمنطقة: المدينة المنورة\nا
+ لافتتاح: 2026-12-27 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-29 16:35 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: مؤسسة قمم ريما العقارية\nالمزاد: ه
+ نا المدينة\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/b6ddbc11-7ce0-4922-ac97-d9dfb64eda1d\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b6ddbc11-7ce0-4922-ac97-d9dfb64
+ eda1d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 468 
+ م² – الصويدرة
+TRIGGER;VALUE=DATE-TIME:20261229T123500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

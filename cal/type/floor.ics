@@ -20,36 +20,37 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-c08d3f01-a6d4-4c7a-bd85-b3dcffe32bbc@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261214T182000
-SUMMARY:دور – حي الروضة
-LOCATION:حي الروضة
-DESCRIPTION:نوع العقار: دور سكني\nالموقع: حي الر
- وضة\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-14 18:20 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: مؤسسة نجوم الشمال العقارية\n
- المزاد: ربيع عسير\nسعر الافتتاح: 227\,000 ر.س\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/c08d3f01-a6
- d4-4c7a-bd85-b3dcffe32bbc\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
+SUMMARY:دور 600 م² – حي الروضة، طريب
+LOCATION:طريب، حي الروضة
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 600 م²\
+ nالموقع: طريب، حي الروضة\nالمنطقة: عسير\nا
+ لافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-14 18:20 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: مؤسسة نجوم الشمال العقارية\nالمزا
+ د: ربيع عسير\nسعر الافتتاح: 227\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/c08d3f01-a6d4-4c7a-b
+ d85-b3dcffe32bbc\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/c08d3f01-a6d4-4c7a-bd85-b3dcffe
  32bbc
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور – 
- حي الروضة
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 600 
+ م² – حي الروضة، طريب
 TRIGGER;VALUE=DATE-TIME:20261214T142000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-40197294-4f66-4f2c-9cfa-a3ca97917858@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261213T080000
 DTEND;TZID=Asia/Riyadh:20261215T200000
 SUMMARY:دور 140 م² – حي المونسية، الرياض
@@ -78,8 +79,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-44b3dbee-91b3-4c88-8e75-e490d525241d@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T170000
 SUMMARY:دور 1\,015 م² – سكاكا
@@ -106,37 +107,9 @@ TRIGGER;VALUE=DATE-TIME:20261216T130000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-73ce5b60-dc34-40b2-8d19-96fde1ab4815@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
-DTSTART;TZID=Asia/Riyadh:20261214T100000
-DTEND;TZID=Asia/Riyadh:20261216T162000
-SUMMARY:دور 537 م²
-LOCATION:إنفاذ
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 537 م²\
- nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-16 16:20 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالشركة: شركة فرصة كاش العقارية شخص واحد\
- nالمزاد: ديار نجد\nسعر الافتتاح: 339\,000 ر.س\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/73ce5b60-dc
- 34-40b2-8d19-96fde1ab4815\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/73ce5b60-dc34-40b2-8d19-96fde1a
- b4815
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 537 
- م²
-TRIGGER;VALUE=DATE-TIME:20261216T122000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:wasalt-6046472@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261214T160000
 DTEND;TZID=Asia/Riyadh:20261216T165000
 SUMMARY:دور 292 م² – حي الروابي، الرياض
@@ -162,8 +135,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6053084@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261214T160000
 DTEND;TZID=Asia/Riyadh:20261216T165000
 SUMMARY:دور 263 م² – حي الروابي، الرياض
@@ -189,8 +162,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6053088@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261214T160000
 DTEND;TZID=Asia/Riyadh:20261216T165000
 SUMMARY:دور 228 م² – حي الملك فيصل، الرياض
@@ -216,22 +189,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b7d9089d-84eb-4f91-b912-c1723a11fe8e@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T175000
 SUMMARY:دور 728 م² – جعرانة، مكة المكرمة
 LOCATION:مكة المكرمة، جعرانة
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 728 م
- ²\nالموقع: مكة المكرمة، جعرانة\nالمنطقة: ا
- لرياض\nالافتتاح: 2026-12-15 12:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-17 17:50 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: شركة درة سهيل العقارية\nال
- مزاد: روافد مكة\nسعر الافتتاح: 505\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/b7d9089d-84eb-4
- f91-b912-c1723a11fe8e\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
+ ²\nالموقع: مكة المكرمة، جعرانة\nالمنطقة: م
+ كة المكرمة\nالافتتاح: 2026-12-15 12:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-17 17:50 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: شركة درة سهيل العقار
+ ية\nالمزاد: روافد مكة\nسعر الافتتاح: 505\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b7d9
+ 089d-84eb-4f91-b912-c1723a11fe8e\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/b7d9089d-84eb-4f91-b912-c1723a1
  1fe8e
 STATUS:CONFIRMED
@@ -245,8 +218,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3a6d6d68-153c-496f-a82a-75610f90fddf@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261222T120000
 DTEND;TZID=Asia/Riyadh:20261224T184000
 SUMMARY:دور 225 م² – حي سلطانة، الطائف
@@ -274,8 +247,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-83c66c4b-0296-4f39-9d4c-e089eacdab39@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261222T120000
 DTEND;TZID=Asia/Riyadh:20261224T192000
 SUMMARY:دور 1\,215 م² – حي الرحاب، الطائف
@@ -303,8 +276,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-aa34c4ed-f900-44dd-86f7-5303fc1a5535@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261222T120000
 DTEND;TZID=Asia/Riyadh:20261224T185000
 SUMMARY:دور 205 م² – حي سلطانة، الطائف

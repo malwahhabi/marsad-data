@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محل ومعرض في تثليث - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
+  في تثليث.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-b41a0807-5fe5-40fd-a6f3-fb53b3c579eb@alwahhabi.com
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T152000
+SUMMARY:محل ومعرض 600 م² – تثليث
+LOCATION:تثليث
+DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 6
+ 00 م²\nالموقع: تثليث\nالمنطقة: عسير\nالافتت
+ اح: 2026-12-13 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 15 15:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة يازي للاستثمار\nالمزاد: سحاب عسير\
+ nسعر الافتتاح: 106\,500 ر.س\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/b41a0807-5fe5-40fd-a6f3-fb53b3c579eb\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/b41a0807-5fe5-40fd-a6f3-fb53b3c
+ 579eb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 600 م² – تثليث
+TRIGGER;VALUE=DATE-TIME:20261215T112000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

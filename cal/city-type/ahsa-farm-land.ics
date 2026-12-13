@@ -21,22 +21,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-a0444095-826b-455c-8056-91188d263628@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T210000
 SUMMARY:أرض زراعية ومزارع 9\,567 م² – الأحساء
 LOCATION:الأحساء
-DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمس
- احة: 9\,567 م²\nالموقع: الأحساء\nالافتتاح: 2026-
- 12-14 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 21:00 (
- توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسس
- ة رسملة العقارية\nالمزاد: فرص الأحساء\nسع
- ر الافتتاح: 4\,100\,000 ر.س\nصفحة المزاد: https://auc
- tions.infath.gov.sa/auctions/a0444095-826b-455c-8056-91188d263628\nمرص
- د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
- ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 9\,56
+ 7 م²\nالموقع: الأحساء\nالمنطقة: المنطقة ال
+ شرقية\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-16 21:00 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: مؤسسة رسملة العقارية\nالمز
+ اد: فرص الأحساء\nسعر الافتتاح: 4\,100\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/a0444095-82
+ 6b-455c-8056-91188d263628\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/a0444095-826b-455c-8056-91188d2
  63628
 STATUS:CONFIRMED
@@ -46,6 +46,37 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
  اعية ومزارع 9\,567 م² – الأحساء
 TRIGGER;VALUE=DATE-TIME:20261216T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7f5810ee-ee30-4187-beb4-caac11f87ac9@alwahhabi.com
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T161000
+SUMMARY:أرض زراعية ومزارع 1\,290 م² – حي الكلاب
+ ية، الأحساء
+LOCATION:الأحساء، حي الكلابية
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 1\,29
+ 0 م²\nالموقع: الأحساء، حي الكلابية\nالمنطق
+ ة: المنطقة الشرقية\nالافتتاح: 2026-12-27 10:00 (ت
+ وقيت الرياض)\nالإغلاق: 2026-12-29 16:10 (توقيت ال
+ رياض)\nالمنصة: إنفاذ\nالشركة: مكتب دار الم
+ ساح للعقارات\nالمزاد: جوهرة الأحساء\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/7f5810ee-ee30-4187-
+ beb4-caac11f87ac9\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7f5810ee-ee30-4187-beb4-caac11f
+ 87ac9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 1\,290 م² – حي الكلابية، الأحسا
+ ء
+TRIGGER;VALUE=DATE-TIME:20261229T121000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

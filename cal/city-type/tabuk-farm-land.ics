@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في تبوك - 
  محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في تبوك.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,26 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-5f2da7c2-b33d-4a47-8af6-a99626332812@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
-DTSTART;TZID=Asia/Riyadh:20261211T100000
-DTEND;TZID=Asia/Riyadh:20261213T210000
-SUMMARY:أرض زراعية ومزارع – شمال طريق، تبوك
-LOCATION:تبوك، شمال طريق
-DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمو
- قع: تبوك، شمال طريق\nالافتتاح: 2026-12-11 10:00 (ت
- وقيت الرياض)\nالإغلاق: 2026-12-13 21:00 (توقيت ال
- رياض)\nالمنصة: إنفاذ\nالشركة: شركة فريد ال
- عقارية\nالمزاد: مزاد فريد تبوك\nسعر الافت
- تاح: 5\,200\,000 ر.س\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/5f2da7c2-b33d-4a47-8af6-a99626332812\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/5f2da7c2-b33d-4a47-8af6-a996263
- 32812
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

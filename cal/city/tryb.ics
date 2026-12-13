@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات طريب - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في طريب.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,62 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-c08d3f01-a6d4-4c7a-bd85-b3dcffe32bbc@alwahhabi.com
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
+DTSTART;TZID=Asia/Riyadh:20261212T100000
+DTEND;TZID=Asia/Riyadh:20261214T182000
+SUMMARY:دور 600 م² – حي الروضة، طريب
+LOCATION:طريب، حي الروضة
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 600 م²\
+ nالموقع: طريب، حي الروضة\nالمنطقة: عسير\nا
+ لافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-14 18:20 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: مؤسسة نجوم الشمال العقارية\nالمزا
+ د: ربيع عسير\nسعر الافتتاح: 227\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/c08d3f01-a6d4-4c7a-b
+ d85-b3dcffe32bbc\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c08d3f01-a6d4-4c7a-bd85-b3dcffe
+ 32bbc
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 600 
+ م² – حي الروضة، طريب
+TRIGGER;VALUE=DATE-TIME:20261214T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b7e6ce25-f2d6-4ef0-b93a-63cd00e1f7e5@alwahhabi.com
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T150000
+SUMMARY:فيلا 611 م² – الملك فهد، طريب
+LOCATION:طريب، الملك فهد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 611 
+ م²\nالموقع: طريب، الملك فهد\nالمنطقة: عسير
+ \nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-15 15:00 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: مؤسسة يازي للاستثمار\nالمزاد: سح
+ اب عسير\nسعر الافتتاح: 242\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/b7e6ce25-f2d6-4ef0-b93a-63cd
+ 00e1f7e5\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b7e6ce25-f2d6-4ef0-b93a-63cd00e
+ 1f7e5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 611
+  م² – الملك فهد، طريب
+TRIGGER;VALUE=DATE-TIME:20261215T110000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

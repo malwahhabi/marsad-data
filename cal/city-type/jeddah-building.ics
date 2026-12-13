@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-66345@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261213T000000
 DTEND;TZID=Asia/Riyadh:20261216T164000
 SUMMARY:عمارة 896 م² – حي الرغامة، جدة
@@ -47,9 +47,38 @@ TRIGGER;VALUE=DATE-TIME:20261216T124000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-fafba7cd-cf60-48d1-9666-f0217bec7350@alwahhabi.com
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T170500
+SUMMARY:عمارة 900 م² – حي الرياض، جدة
+LOCATION:جدة، حي الرياض
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 900 
+ م²\nالموقع: جدة، حي الرياض\nالمنطقة: مكة ا
+ لمكرمة\nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-15 17:05 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: مؤسسة ثبات القمة للخدمات 
+ العقارية\nالمزاد: مهاد جدة\nسعر الافتتاح: 
+ 2\,150\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/fafba7cd-cf60-48d1-9666-f0217bec7350\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fafba7cd-cf60-48d1-9666-f0217be
+ c7350
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 00 م² – حي الرياض، جدة
+TRIGGER;VALUE=DATE-TIME:20261215T130500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:saudiauctions-48392@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261213T100000
 DTEND;TZID=Asia/Riyadh:20261217T180000
 SUMMARY:عمارة 2\,001 م² – حي الشرفية، جدة
@@ -75,9 +104,38 @@ TRIGGER;VALUE=DATE-TIME:20261217T140000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-ce84c45c-0a90-4347-b996-5d4c5ac66c63@alwahhabi.com
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
+DTSTART;TZID=Asia/Riyadh:20261215T120000
+DTEND;TZID=Asia/Riyadh:20261217T171000
+SUMMARY:عمارة 3\,584 م² – حي الششة (مؤجرة)، جدة
+LOCATION:جدة، حي الششة (مؤجرة)
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 3\,
+ 584 م²\nالموقع: جدة، حي الششة (مؤجرة)\nالمنط
+ قة: مكة المكرمة\nالافتتاح: 2026-12-15 12:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-17 17:10 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: شركة درة سهيل ال
+ عقارية\nالمزاد: روافد مكة\nسعر الافتتاح: 4\
+ ,850\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/ce84c45c-0a90-4347-b996-5d4c5ac66c63\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ce84c45c-0a90-4347-b996-5d4c5ac
+ 66c63
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ \,584 م² – حي الششة (مؤجرة)، جدة
+TRIGGER;VALUE=DATE-TIME:20261217T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-36791ef6-5bf9-4136-8332-348b02027363@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261217T090000
 DTEND;TZID=Asia/Riyadh:20261222T164500
 SUMMARY:عمارة 675 م² – السامر، جدة
@@ -105,8 +163,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-db47c27d-36db-420c-b07d-8b282f55c4a1@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261217T090000
 DTEND;TZID=Asia/Riyadh:20261222T165000
 SUMMARY:عمارة 728 م² – النزهة، جدة
@@ -134,8 +192,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66756@alwahhabi.com
-DTSTAMP:20261213T175600Z
-LAST-MODIFIED:20261213T175600Z
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T162000
 SUMMARY:عمارة 423 م² – حي العزيزية، جدة

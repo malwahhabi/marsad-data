@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في بيشة - 
  محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في بيشة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,34 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-d8df4306-d5a9-4eb7-97ec-2b0b421e8f21@alwahhabi.com
+DTSTAMP:20261213T200700Z
+LAST-MODIFIED:20261213T200700Z
+DTSTART;TZID=Asia/Riyadh:20261213T100000
+DTEND;TZID=Asia/Riyadh:20261215T163500
+SUMMARY:أرض زراعية ومزارع 14\,493 م² – النغلية، 
+ بيشة
+LOCATION:بيشة، النغلية
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 14\,4
+ 93 م²\nالموقع: بيشة، النغلية\nالمنطقة: عسير
+ \nالافتتاح: 2026-12-13 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-15 16:35 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: مؤسسة يازي للاستثمار\nالمزاد: سح
+ اب عسير\nسعر الافتتاح: 550\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/d8df4306-d5a9-4eb7-97ec-2b0b
+ 421e8f21\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d8df4306-d5a9-4eb7-97ec-2b0b421
+ e8f21
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 14\,493 م² – النغلية، بيشة
+TRIGGER;VALUE=DATE-TIME:20261215T123500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
