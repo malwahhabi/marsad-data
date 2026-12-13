@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في المدينة المنورة - مح
  مد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات بيت الجارية والقادمة في ال
+ مدينة المنورة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,514 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-122fc4d7-6acc-444c-a414-0cb8baddd0ad@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T171500
+SUMMARY:بيت 152 م² – الاصيفرين، المدينة المنو
+ رة
+LOCATION:المدينة المنورة، الاصيفرين
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 152 م²\
+ nالموقع: المدينة المنورة، الاصيفرين\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2026-12-27 10:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-29 17:15 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: هنا المدين
+ ة\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/122fc4d
+ 7-6acc-444c-a414-0cb8baddd0ad\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/122fc4d7-6acc-444c-a414-0cb8bad
+ dd0ad
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 152 
+ م² – الاصيفرين، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1dd36171-3ef1-4872-9fde-308085d8d151@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T171000
+SUMMARY:بيت 214 م² – بني ظفر، المدينة المنورة
+LOCATION:المدينة المنورة، بني ظفر
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 214 م²\
+ nالموقع: المدينة المنورة، بني ظفر\nالمنطق
+ ة: المدينة المنورة\nالافتتاح: 2026-12-27 10:00 (ت
+ وقيت الرياض)\nالإغلاق: 2026-12-29 17:10 (توقيت ال
+ رياض)\nالمنصة: إنفاذ\nالمزاد: هنا المدينة\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/1dd36171-3e
+ f1-4872-9fde-308085d8d151\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1dd36171-3ef1-4872-9fde-308085d
+ 8d151
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 214 
+ م² – بني ظفر، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2ac8e973-bdb6-4a2a-b76f-aadcbdfbdc1e@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T170000
+SUMMARY:بيت 369 م² – وعيرة، المدينة المنورة
+LOCATION:المدينة المنورة، وعيرة
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 369 م²\
+ nالموقع: المدينة المنورة، وعيرة\nالمنطقة:
+  المدينة المنورة\nالافتتاح: 2026-12-27 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-29 17:00 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: هنا المدينة\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/2ac8e973-bdb6-4
+ a2a-b76f-aadcbdfbdc1e\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2ac8e973-bdb6-4a2a-b76f-aadcbdf
+ bdc1e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 369 
+ م² – وعيرة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-35d4e5de-2dcd-47f8-98cb-2936005c8b34@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T165500
+SUMMARY:بيت 339 م² – وعيرة، المدينة المنورة
+LOCATION:المدينة المنورة، وعيرة
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 339 م²\
+ nالموقع: المدينة المنورة، وعيرة\nالمنطقة:
+  المدينة المنورة\nالافتتاح: 2026-12-27 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-29 16:55 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: هنا المدينة\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/35d4e5de-2dcd-4
+ 7f8-98cb-2936005c8b34\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/35d4e5de-2dcd-47f8-98cb-2936005
+ c8b34
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 339 
+ م² – وعيرة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T125500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3ae6dd5e-4790-4d72-baac-e0ad6ad368db@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T170500
+SUMMARY:بيت 152 م² – الدويمة، المدينة المنورة
+LOCATION:المدينة المنورة، الدويمة
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 152 م²\
+ nالموقع: المدينة المنورة، الدويمة\nالمنط
+ قة: المدينة المنورة\nالافتتاح: 2026-12-27 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-29 17:05 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: هنا المدينة
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3ae6dd5e-
+ 4790-4d72-baac-e0ad6ad368db\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3ae6dd5e-4790-4d72-baac-e0ad6ad
+ 368db
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 152 
+ م² – الدويمة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T130500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4756bed9-7b4e-4ced-8757-36d2f7307f4a@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T174500
+SUMMARY:بيت 91 م² – الراية، المدينة المنورة
+LOCATION:المدينة المنورة، الراية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 91 م²\n
+ الموقع: المدينة المنورة، الراية\nالمنطقة
+ : المدينة المنورة\nالافتتاح: 2026-12-27 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-29 17:45 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالمزاد: هنا المدينة\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/4756bed9-7b4e
+ -4ced-8757-36d2f7307f4a\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4756bed9-7b4e-4ced-8757-36d2f73
+ 07f4a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 91 م
+ ² – الراية، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T134500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4bc92587-6584-4f7f-b298-3bfc102d75f0@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T174000
+SUMMARY:بيت 1\,259 م² – الظاهرة، المدينة المنور
+ ة
+LOCATION:المدينة المنورة، الظاهرة
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 1\,259 م
+ ²\nالموقع: المدينة المنورة، الظاهرة\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-27 10:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-29 17:40 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: هنا المدينة
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/4bc92587-
+ 6584-4f7f-b298-3bfc102d75f0\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4bc92587-6584-4f7f-b298-3bfc102
+ d75f0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 1\,25
+ 9 م² – الظاهرة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4dbba99e-c627-431e-b515-28366b804763@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T163000
+SUMMARY:بيت 394 م² – العلم، المدينة المنورة
+LOCATION:المدينة المنورة، العلم
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 394 م²\
+ nالموقع: المدينة المنورة، العلم\nالمنطقة:
+  المدينة المنورة\nالافتتاح: 2026-12-27 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-29 16:30 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: هنا المدينة\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/4dbba99e-c627-4
+ 31e-b515-28366b804763\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4dbba99e-c627-431e-b515-28366b8
+ 04763
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 394 
+ م² – العلم، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-66ed8dfa-fa43-4be3-ae09-3bb0a264b715@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T164000
+SUMMARY:بيت 329 م² – وعيرة، المدينة المنورة
+LOCATION:المدينة المنورة، وعيرة
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 329 م²\
+ nالموقع: المدينة المنورة، وعيرة\nالمنطقة:
+  المدينة المنورة\nالافتتاح: 2026-12-27 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-29 16:40 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: هنا المدينة\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/66ed8dfa-fa43-4
+ be3-ae09-3bb0a264b715\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/66ed8dfa-fa43-4be3-ae09-3bb0a26
+ 4b715
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 329 
+ م² – وعيرة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-69dac75e-0868-48bc-91d0-455a9bd03a9d@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T173000
+SUMMARY:بيت 324 م² – وعيرة، المدينة المنورة
+LOCATION:المدينة المنورة، وعيرة
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 324 م²\
+ nالموقع: المدينة المنورة، وعيرة\nالمنطقة:
+  المدينة المنورة\nالافتتاح: 2026-12-27 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-29 17:30 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: هنا المدينة\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/69dac75e-0868-4
+ 8bc-91d0-455a9bd03a9d\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/69dac75e-0868-48bc-91d0-455a9bd
+ 03a9d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 324 
+ م² – وعيرة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-94df4b02-5dee-4b0c-84b1-1a74c8cbf319@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T173500
+SUMMARY:بيت 92 م² – السقيا، المدينة المنورة
+LOCATION:المدينة المنورة، السقيا
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 92 م²\n
+ الموقع: المدينة المنورة، السقيا\nالمنطقة
+ : المدينة المنورة\nالافتتاح: 2026-12-27 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-29 17:35 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالمزاد: هنا المدينة\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/94df4b02-5dee
+ -4b0c-84b1-1a74c8cbf319\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/94df4b02-5dee-4b0c-84b1-1a74c8c
+ bf319
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 92 م
+ ² – السقيا، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T133500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-96eae3c0-28db-4f94-b725-859059ca082d@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T172000
+SUMMARY:بيت 1\,780 م² – القبلتين، المدينة المنو
+ رة
+LOCATION:المدينة المنورة، القبلتين
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 1\,780 م
+ ²\nالموقع: المدينة المنورة، القبلتين\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2026-12-27 10:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-29 17:20 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: هنا المدين
+ ة\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/96eae3c
+ 0-28db-4f94-b725-859059ca082d\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/96eae3c0-28db-4f94-b725-859059c
+ a082d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 1\,78
+ 0 م² – القبلتين، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-976b963d-c09f-4eb1-a31a-9f646c55484d@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T165000
+SUMMARY:بيت 165 م² – بني معاوية، المدينة المنو
+ رة
+LOCATION:المدينة المنورة، بني معاوية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 165 م²\
+ nالموقع: المدينة المنورة، بني معاوية\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2026-12-27 10:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-29 16:50 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: هنا المدين
+ ة\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/976b963
+ d-c09f-4eb1-a31a-9f646c55484d\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/976b963d-c09f-4eb1-a31a-9f646c5
+ 5484d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 165 
+ م² – بني معاوية، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b0bf2c02-f43c-4f0d-8c24-4f14eab1bbdb@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T175500
+SUMMARY:بيت 916 م² – الإسكان، المدينة المنورة
+LOCATION:المدينة المنورة، الإسكان
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 916 م²\
+ nالموقع: المدينة المنورة، الإسكان\nالمنط
+ قة: المدينة المنورة\nالافتتاح: 2026-12-27 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-29 17:55 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: هنا المدينة
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b0bf2c02-
+ f43c-4f0d-8c24-4f14eab1bbdb\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b0bf2c02-f43c-4f0d-8c24-4f14eab
+ 1bbdb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 916 
+ م² – الإسكان، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T135500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b6ddbc11-7ce0-4922-ac97-d9dfb64eda1d@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T163500
+SUMMARY:بيت 468 م² – الصويدرة، المدينة المنور
+ ة
+LOCATION:المدينة المنورة، الصويدرة
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 468 م²\
+ nالموقع: المدينة المنورة، الصويدرة\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-27 10:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-29 16:35 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: هنا المدينة
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b6ddbc11-
+ 7ce0-4922-ac97-d9dfb64eda1d\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b6ddbc11-7ce0-4922-ac97-d9dfb64
+ eda1d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 468 
+ م² – الصويدرة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T123500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-bc757925-df3d-41e0-a48c-cd0772e054d5@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T175000
+SUMMARY:بيت 660 م² – ابو كبير، المدينة المنورة
+LOCATION:المدينة المنورة، ابو كبير
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 660 م²\
+ nالموقع: المدينة المنورة، ابو كبير\nالمنط
+ قة: المدينة المنورة\nالافتتاح: 2026-12-27 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-29 17:50 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: هنا المدينة
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/bc757925-
+ df3d-41e0-a48c-cd0772e054d5\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/bc757925-df3d-41e0-a48c-cd0772e
+ 054d5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 660 
+ م² – ابو كبير، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d1baf2f8-e585-4a27-ac1e-40946297a030@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T164500
+SUMMARY:بيت 2\,001 م² – بني ظفر، المدينة المنور
+ ة
+LOCATION:المدينة المنورة، بني ظفر
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 2\,001 م
+ ²\nالموقع: المدينة المنورة، بني ظفر\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-27 10:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-29 16:45 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: هنا المدينة
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d1baf2f8-
+ e585-4a27-ac1e-40946297a030\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d1baf2f8-e585-4a27-ac1e-4094629
+ 7a030
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 2\,00
+ 1 م² – بني ظفر، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-edb02ec6-ba46-4774-8584-40e9a6c04f74@alwahhabi.com
+DTSTAMP:20261213T134500Z
+LAST-MODIFIED:20261213T134500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T172500
+SUMMARY:بيت 249 م² – الإسكان، المدينة المنورة
+LOCATION:المدينة المنورة، الإسكان
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 249 م²\
+ nالموقع: المدينة المنورة، الإسكان\nالمنط
+ قة: المدينة المنورة\nالافتتاح: 2026-12-27 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-29 17:25 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: هنا المدينة
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/edb02ec6-
+ ba46-4774-8584-40e9a6c04f74\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/edb02ec6-ba46-4774-8584-40e9a6c
+ 04f74
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 249 
+ م² – الإسكان، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261229T132500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:42+03:00",
+  "generated_at": "2026-12-13T16:45+03:00",
   "base": "https://malwahhabi.github.io/marsad-data/",
   "all": "auctions.ics",
   "feeds": [
@@ -7,32 +7,40 @@
       "id": "all",
       "path": "auctions.ics",
       "name": "مزادات العقار - محمد الوهابي",
-      "n": 749,
-      "bytes": 1035557
+      "n": 761,
+      "bytes": 1050792
     },
     {
       "id": "city:الرياض",
       "city": "الرياض",
       "path": "cal/city/riyadh.ics",
       "name": "مزادات الرياض - محمد الوهابي",
-      "n": 196,
-      "bytes": 267992
+      "n": 198,
+      "bytes": 270560
     },
     {
       "id": "city:جدة",
       "city": "جدة",
       "path": "cal/city/jeddah.ics",
       "name": "مزادات جدة - محمد الوهابي",
-      "n": 116,
-      "bytes": 162872
+      "n": 107,
+      "bytes": 149848
     },
     {
       "id": "city:غير محددة",
       "city": "غير محددة",
       "path": "cal/city/unspecified.ics",
       "name": "مزادات غير محددة - محمد الوهابي",
-      "n": 79,
-      "bytes": 103318
+      "n": 80,
+      "bytes": 104520
+    },
+    {
+      "id": "city:المدينة المنورة",
+      "city": "المدينة المنورة",
+      "path": "cal/city/madinah.ics",
+      "name": "مزادات المدينة المنورة - محمد الوهابي",
+      "n": 60,
+      "bytes": 89039
     },
     {
       "id": "city:مكة المكرمة",
@@ -48,15 +56,7 @@
       "path": "cal/city/taif.ics",
       "name": "مزادات الطائف - محمد الوهابي",
       "n": 55,
-      "bytes": 76702
-    },
-    {
-      "id": "city:المدينة المنورة",
-      "city": "المدينة المنورة",
-      "path": "cal/city/madinah.ics",
-      "name": "مزادات المدينة المنورة - محمد الوهابي",
-      "n": 42,
-      "bytes": 64622
+      "bytes": 76774
     },
     {
       "id": "city:الدمام",
@@ -479,8 +479,8 @@
       "type": "أرض سكنية",
       "path": "cal/type/residential-land.ics",
       "name": "مزادات أرض سكنية - محمد الوهابي",
-      "n": 255,
-      "bytes": 356329
+      "n": 256,
+      "bytes": 357518
     },
     {
       "id": "type:فيلا",
@@ -495,24 +495,16 @@
       "type": "عمارة",
       "path": "cal/type/building.ics",
       "name": "مزادات عمارة - محمد الوهابي",
-      "n": 98,
-      "bytes": 134690
+      "n": 97,
+      "bytes": 133016
     },
     {
       "id": "type:أرض زراعية ومزارع",
       "type": "أرض زراعية ومزارع",
       "path": "cal/type/farm-land.ics",
       "name": "مزادات أرض زراعية ومزارع - محمد الوهابي",
-      "n": 66,
-      "bytes": 92864
-    },
-    {
-      "id": "type:أرض تجارية",
-      "type": "أرض تجارية",
-      "path": "cal/type/commercial-land.ics",
-      "name": "مزادات أرض تجارية - محمد الوهابي",
-      "n": 57,
-      "bytes": 79477
+      "n": 65,
+      "bytes": 91318
     },
     {
       "id": "type:شقة",
@@ -521,6 +513,22 @@
       "name": "مزادات شقة - محمد الوهابي",
       "n": 55,
       "bytes": 76691
+    },
+    {
+      "id": "type:أرض تجارية",
+      "type": "أرض تجارية",
+      "path": "cal/type/commercial-land.ics",
+      "name": "مزادات أرض تجارية - محمد الوهابي",
+      "n": 53,
+      "bytes": 73831
+    },
+    {
+      "id": "type:بيت",
+      "type": "بيت",
+      "path": "cal/type/house.ics",
+      "name": "مزادات بيت - محمد الوهابي",
+      "n": 29,
+      "bytes": 39747
     },
     {
       "id": "type:أخرى",
@@ -543,16 +551,8 @@
       "type": "محل ومعرض",
       "path": "cal/type/shop.ics",
       "name": "مزادات محل ومعرض - محمد الوهابي",
-      "n": 12,
-      "bytes": 16753
-    },
-    {
-      "id": "type:بيت",
-      "type": "بيت",
-      "path": "cal/type/house.ics",
-      "name": "مزادات بيت - محمد الوهابي",
       "n": 11,
-      "bytes": 15330
+      "bytes": 15248
     },
     {
       "id": "type:مبنى",
@@ -599,16 +599,16 @@
       "type": "__land",
       "path": "cal/type/all-lands.ics",
       "name": "مزادات الأراضي - محمد الوهابي",
-      "n": 378,
-      "bytes": 527522
+      "n": 374,
+      "bytes": 521519
     },
     {
       "id": "type:__bld",
       "type": "__bld",
       "path": "cal/type/buildings.ics",
       "name": "مزادات المباني والوحدات - محمد الوهابي",
-      "n": 352,
-      "bytes": 482506
+      "n": 368,
+      "bytes": 503744
     },
     {
       "id": "city-type:الرياض|أرض سكنية",
@@ -616,8 +616,8 @@
       "type": "أرض سكنية",
       "path": "cal/city-type/riyadh-residential-land.ics",
       "name": "مزادات أرض سكنية في الرياض - محمد الوهابي",
-      "n": 80,
-      "bytes": 111238
+      "n": 81,
+      "bytes": 112517
     },
     {
       "id": "city-type:جدة|أرض سكنية",
@@ -625,8 +625,8 @@
       "type": "أرض سكنية",
       "path": "cal/city-type/jeddah-residential-land.ics",
       "name": "مزادات أرض سكنية في جدة - محمد الوهابي",
-      "n": 59,
-      "bytes": 84545
+      "n": 58,
+      "bytes": 83253
     },
     {
       "id": "city-type:الرياض|فيلا",
@@ -643,8 +643,8 @@
       "type": "أرض تجارية",
       "path": "cal/city-type/riyadh-commercial-land.ics",
       "name": "مزادات أرض تجارية في الرياض - محمد الوهابي",
-      "n": 27,
-      "bytes": 36820
+      "n": 28,
+      "bytes": 38109
     },
     {
       "id": "city-type:غير محددة|أرض سكنية",
@@ -652,8 +652,8 @@
       "type": "أرض سكنية",
       "path": "cal/city-type/unspecified-residential-land.ics",
       "name": "مزادات أرض سكنية في غير محددة - محمد الوهابي",
-      "n": 26,
-      "bytes": 34495
+      "n": 27,
+      "bytes": 35697
     },
     {
       "id": "city-type:غير محددة|فيلا",
@@ -674,13 +674,13 @@
       "bytes": 24749
     },
     {
-      "id": "city-type:جدة|أرض تجارية",
-      "city": "جدة",
-      "type": "أرض تجارية",
-      "path": "cal/city-type/jeddah-commercial-land.ics",
-      "name": "مزادات أرض تجارية في جدة - محمد الوهابي",
-      "n": 16,
-      "bytes": 23353
+      "id": "city-type:المدينة المنورة|بيت",
+      "city": "المدينة المنورة",
+      "type": "بيت",
+      "path": "cal/city-type/madinah-house.ics",
+      "name": "مزادات بيت في المدينة المنورة - محمد الوهابي",
+      "n": 18,
+      "bytes": 24990
     },
     {
       "id": "city-type:الدمام|عمارة",
@@ -773,6 +773,15 @@
       "bytes": 16029
     },
     {
+      "id": "city-type:جدة|أرض تجارية",
+      "city": "جدة",
+      "type": "أرض تجارية",
+      "path": "cal/city-type/jeddah-commercial-land.ics",
+      "name": "مزادات أرض تجارية في جدة - محمد الوهابي",
+      "n": 11,
+      "bytes": 16418
+    },
+    {
       "id": "city-type:جدة|فيلا",
       "city": "جدة",
       "type": "فيلا",
@@ -836,15 +845,6 @@
       "bytes": 10955
     },
     {
-      "id": "city-type:جدة|عمارة",
-      "city": "جدة",
-      "type": "عمارة",
-      "path": "cal/city-type/jeddah-building.ics",
-      "name": "مزادات عمارة في جدة - محمد الوهابي",
-      "n": 7,
-      "bytes": 10178
-    },
-    {
       "id": "city-type:حفر الباطن|أرض سكنية",
       "city": "حفر الباطن",
       "type": "أرض سكنية",
@@ -887,7 +887,7 @@
       "path": "cal/city-type/taif-farm-land.ics",
       "name": "مزادات أرض زراعية ومزارع في الطائف - محمد الوهابي",
       "n": 6,
-      "bytes": 9057
+      "bytes": 9129
     },
     {
       "id": "city-type:تثليث|فيلا",
@@ -897,6 +897,15 @@
       "name": "مزادات فيلا في تثليث - محمد الوهابي",
       "n": 6,
       "bytes": 8487
+    },
+    {
+      "id": "city-type:جدة|عمارة",
+      "city": "جدة",
+      "type": "عمارة",
+      "path": "cal/city-type/jeddah-building.ics",
+      "name": "مزادات عمارة في جدة - محمد الوهابي",
+      "n": 6,
+      "bytes": 8504
     },
     {
       "id": "city-type:غير محددة|أرض زراعية ومزارع",
@@ -942,15 +951,6 @@
       "name": "مزادات أرض زراعية ومزارع في المدينة المنورة - محمد الوهابي",
       "n": 5,
       "bytes": 8344
-    },
-    {
-      "id": "city-type:جدة|أرض زراعية ومزارع",
-      "city": "جدة",
-      "type": "أرض زراعية ومزارع",
-      "path": "cal/city-type/jeddah-farm-land.ics",
-      "name": "مزادات أرض زراعية ومزارع في جدة - محمد الوهابي",
-      "n": 5,
-      "bytes": 7540
     },
     {
       "id": "city-type:حفر الباطن|فيلا",
@@ -1005,6 +1005,15 @@
       "name": "مزادات دور في الرياض - محمد الوهابي",
       "n": 4,
       "bytes": 5836
+    },
+    {
+      "id": "city-type:جدة|أرض زراعية ومزارع",
+      "city": "جدة",
+      "type": "أرض زراعية ومزارع",
+      "path": "cal/city-type/jeddah-farm-land.ics",
+      "name": "مزادات أرض زراعية ومزارع في جدة - محمد الوهابي",
+      "n": 4,
+      "bytes": 5922
     },
     {
       "id": "city-type:حفر الباطن|أرض تجارية",
@@ -1248,15 +1257,6 @@
       "name": "مزادات أرض سكنية في تثليث - محمد الوهابي",
       "n": 2,
       "bytes": 3031
-    },
-    {
-      "id": "city-type:جدة|محل ومعرض",
-      "city": "جدة",
-      "type": "محل ومعرض",
-      "path": "cal/city-type/jeddah-shop.ics",
-      "name": "مزادات محل ومعرض في جدة - محمد الوهابي",
-      "n": 2,
-      "bytes": 3366
     },
     {
       "id": "city-type:حريملاء|أرض زراعية ومزارع",
@@ -1781,6 +1781,15 @@
       "bytes": 1854
     },
     {
+      "id": "city-type:جدة|محل ومعرض",
+      "city": "جدة",
+      "type": "محل ومعرض",
+      "path": "cal/city-type/jeddah-shop.ics",
+      "name": "مزادات محل ومعرض في جدة - محمد الوهابي",
+      "n": 1,
+      "bytes": 1861
+    },
+    {
       "id": "city-type:حريملاء|عمارة",
       "city": "حريملاء",
       "type": "عمارة",
@@ -2010,8 +2019,8 @@
       "src": "infath",
       "path": "cal/src/infath.ics",
       "name": "مزادات إنفاذ - محمد الوهابي",
-      "n": 595,
-      "bytes": 830092
+      "n": 607,
+      "bytes": 845327
     },
     {
       "id": "src:mobasher",
@@ -3251,16 +3260,6 @@
       "name": "مزادات محل ومعرض في حائل - محمد الوهابي",
       "n": 0,
       "bytes": 633,
-      "empty": true
-    },
-    {
-      "id": "city-type:المدينة المنورة|بيت",
-      "city": "المدينة المنورة",
-      "type": "بيت",
-      "path": "cal/city-type/madinah-house.ics",
-      "name": "مزادات بيت في المدينة المنورة - محمد الوهابي",
-      "n": 0,
-      "bytes": 643,
       "empty": true
     },
     {
@@ -4914,8 +4913,6 @@
     "المدينة المنورة|أرض سكنية": "cal/city-type/madinah-residential-land.ics",
     "المدينة المنورة|محل ومعرض": "cal/city-type/madinah-shop.ics",
     "المدينة المنورة|أرض تجارية": "cal/city-type/madinah-commercial-land.ics",
-    "جدة|أرض تجارية": "cal/city-type/jeddah-commercial-land.ics",
-    "جدة|محل ومعرض": "cal/city-type/jeddah-shop.ics",
     "جدة|أرض سكنية": "cal/city-type/jeddah-residential-land.ics",
     "جدة|عمارة": "cal/city-type/jeddah-building.ics",
     "جدة|أرض زراعية ومزارع": "cal/city-type/jeddah-farm-land.ics",
@@ -4947,6 +4944,7 @@
     "أبها|أرض سكنية": "cal/city-type/abha-residential-land.ics",
     "الدمام|أرض سكنية": "cal/city-type/dammam-residential-land.ics",
     "مكة المكرمة|شقة": "cal/city-type/makkah-apartment.ics",
+    "جدة|أرض تجارية": "cal/city-type/jeddah-commercial-land.ics",
     "أبها|شقة": "cal/city-type/abha-apartment.ics",
     "تثليث|أرض سكنية": "cal/city-type/tathlith-residential-land.ics",
     "جدة|فيلا": "cal/city-type/jeddah-villa.ics",
@@ -5021,6 +5019,7 @@
     "الخرج|أخرى": "cal/city-type/kharj-other.ics",
     "الرياض|شقة": "cal/city-type/riyadh-apartment.ics",
     "مكة المكرمة|محل ومعرض": "cal/city-type/makkah-shop.ics",
+    "جدة|محل ومعرض": "cal/city-type/jeddah-shop.ics",
     "الدرعية|استراحة": "cal/city-type/diriyah-resthouse.ics",
     "الدرعية|أرض زراعية ومزارع": "cal/city-type/diriyah-farm-land.ics",
     "الرياض|محطة وقود": "cal/city-type/riyadh-gas-station.ics",
@@ -5034,6 +5033,7 @@
     "الجبيل|أرض سكنية": "cal/city-type/jubail-residential-land.ics",
     "رابغ|عمارة": "cal/city-type/rabigh-building.ics",
     "الخبر|أرض سكنية": "cal/city-type/khobar-residential-land.ics",
+    "المدينة المنورة|بيت": "cal/city-type/madinah-house.ics",
     "الخبر|فيلا": "cal/city-type/khobar-villa.ics",
     "بريدة|أرض زراعية ومزارع": "cal/city-type/buraydah-farm-land.ics",
     "الخبر|فندق": "cal/city-type/khobar-hotel.ics",
