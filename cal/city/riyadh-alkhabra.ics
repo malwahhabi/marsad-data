@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات رياض الخبراء - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في رياض الخبراء.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,1054 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-05d6a31a-4052-415c-85bc-194077bc4355@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T205500
+SUMMARY:أرض زراعية ومزارع 14\,925 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 14\,9
+ 25 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 20:55 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 145\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/05d6a31a-4052-415c-85bc-194077bc4355\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/05d6a31a-4052-415c-85bc-194077b
+ c4355
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 14\,925 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T165500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-0878abb3-c00d-4fe6-9ea4-510042c8650b@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T195500
+SUMMARY:أرض زراعية ومزارع 22\,295 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 22\,2
+ 95 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 19:55 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 157\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/0878abb3-c00d-4fe6-9ea4-510042c8650b\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/0878abb3-c00d-4fe6-9ea4-510042c
+ 8650b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 22\,295 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T155500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1a978274-043f-4b7c-aa26-a53b09a28812@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T191000
+SUMMARY:أرض زراعية ومزارع 23\,069 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 23\,0
+ 69 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 19:10 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 182\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/1a978274-043f-4b7c-aa26-a53b09a28812\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/1a978274-043f-4b7c-aa26-a53b09a
+ 28812
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 23\,069 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T151000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-215c07f3-fc6e-41bf-8ef1-26aed5d52665@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T133000
+SUMMARY:أرض زراعية ومزارع 25\,405 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 25\,4
+ 05 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 13:30 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 202\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/215c07f3-fc6e-41bf-8ef1-26aed5d52665\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/215c07f3-fc6e-41bf-8ef1-26aed5d
+ 52665
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 25\,405 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T093000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-231ce343-4a35-4f9e-bb95-86d2f0be779b@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T152000
+SUMMARY:أرض زراعية ومزارع 16\,958 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 16\,9
+ 58 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 15:20 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 135\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/231ce343-4a35-4f9e-bb95-86d2f0be779b\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/231ce343-4a35-4f9e-bb95-86d2f0b
+ e779b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 16\,958 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T112000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-23a80094-1b20-4c18-870c-3add261c8468@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T141500
+SUMMARY:أرض زراعية ومزارع 25\,278 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 25\,2
+ 78 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 14:15 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 200\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/23a80094-1b20-4c18-870c-3add261c8468\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/23a80094-1b20-4c18-870c-3add261
+ c8468
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 25\,278 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T101500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-29f741fd-2a5f-414e-8554-c7a677b3d23a@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T160500
+SUMMARY:أرض زراعية ومزارع 21\,096 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 21\,0
+ 96 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 16:05 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 165\,500 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/29f741fd-2a5f-414e-8554-c7a677b3d23a\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/29f741fd-2a5f-414e-8554-c7a677b
+ 3d23a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 21\,096 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T120500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2af55961-6dc9-418b-839e-542934bfbb26@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T201000
+SUMMARY:أرض زراعية ومزارع 15\,069 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 15\,0
+ 69 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 20:10 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 103\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/2af55961-6dc9-418b-839e-542934bfbb26\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/2af55961-6dc9-418b-839e-542934b
+ fbb26
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 15\,069 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T161000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2fd9d7cf-b605-444a-b2ac-be9dbc5cba60@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T131500
+SUMMARY:أرض زراعية ومزارع 25\,278 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 25\,2
+ 78 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 13:15 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 181\,500 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/2fd9d7cf-b605-444a-b2ac-be9dbc5cba60\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/2fd9d7cf-b605-444a-b2ac-be9dbc5
+ cba60
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 25\,278 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T091500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-331c82b3-be69-4e03-b0cd-bbaf60d29d6a@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T230000
+SUMMARY:أرض زراعية ومزارع 16\,363 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 16\,3
+ 63 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 23:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 134\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/331c82b3-be69-4e03-b0cd-bbaf60d29d6a\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/331c82b3-be69-4e03-b0cd-bbaf60d
+ 29d6a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 16\,363 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T190000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4170c8d5-4346-47ea-b7e0-482c7c5f6014@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T182500
+SUMMARY:أرض زراعية ومزارع 10\,859 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 10\,8
+ 59 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 18:25 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 98\,500 ر.س\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/4170c8d5-4346-47ea-b7e0-482c7c5f6014\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/4170c8d5-4346-47ea-b7e0-482c7c5
+ f6014
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 10\,859 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T142500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4b766d91-acb4-404f-9480-5c633953759a@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T212500
+SUMMARY:أرض زراعية ومزارع 27\,500 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 27\,5
+ 00 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 21:25 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 194\,500 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/4b766d91-acb4-404f-9480-5c633953759a\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/4b766d91-acb4-404f-9480-5c63395
+ 3759a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 27\,500 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T172500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4c2f7b45-dfaa-450f-8be2-473ade105212@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T130000
+SUMMARY:أرض زراعية ومزارع 18\,114 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 18\,1
+ 14 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 13:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 165\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/4c2f7b45-dfaa-450f-8be2-473ade105212\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/4c2f7b45-dfaa-450f-8be2-473ade1
+ 05212
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 18\,114 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T090000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-50e68ac5-9c71-4af3-aafc-7aaa0262d785@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T221000
+SUMMARY:أرض زراعية ومزارع 10\,516 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 10\,5
+ 16 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 22:10 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 86\,500 ر.س\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/50e68ac5-9c71-4af3-aafc-7aaa0262d785\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/50e68ac5-9c71-4af3-aafc-7aaa026
+ 2d785
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 10\,516 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T181000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-53f6c4d5-25d0-40b1-a559-ddd70a2b1633@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T134500
+SUMMARY:أرض زراعية ومزارع 27\,808 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 27\,8
+ 08 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 13:45 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 205\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/53f6c4d5-25d0-40b1-a559-ddd70a2b1633\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/53f6c4d5-25d0-40b1-a559-ddd70a2
+ b1633
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 27\,808 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T094500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-55c5f34e-a248-4743-b383-70d56868358e@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T202500
+SUMMARY:أرض زراعية ومزارع 12\,703 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 12\,7
+ 03 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 20:25 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 98\,500 ر.س\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/55c5f34e-a248-4743-b383-70d56868358e\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/55c5f34e-a248-4743-b383-70d5686
+ 8358e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 12\,703 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T162500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-75b5d905-9cb2-48b0-b444-3a83442af3c1@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T204000
+SUMMARY:أرض زراعية ومزارع 15\,657 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 15\,6
+ 57 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 20:40 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 123\,500 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/75b5d905-9cb2-48b0-b444-3a83442af3c1\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/75b5d905-9cb2-48b0-b444-3a83442
+ af3c1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 15\,657 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T164000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-76c75cd6-c266-487d-8ee4-e50cb664a13d@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T155000
+SUMMARY:أرض زراعية ومزارع 27\,500 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 27\,5
+ 00 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 15:50 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 212\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/76c75cd6-c266-487d-8ee4-e50cb664a13d\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/76c75cd6-c266-487d-8ee4-e50cb66
+ 4a13d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 27\,500 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T115000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-78f1b545-8a46-4224-af1b-0a9a3491904a@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T215500
+SUMMARY:أرض زراعية ومزارع 12\,500 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 12\,5
+ 00 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 21:55 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 97\,500 ر.س\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/78f1b545-8a46-4224-af1b-0a9a3491904a\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/78f1b545-8a46-4224-af1b-0a9a349
+ 1904a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 12\,500 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T175500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-84279fe2-545f-432d-9ce0-0bfc80db10b4@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T192500
+SUMMARY:أرض زراعية ومزارع 37\,703 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 37\,7
+ 03 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 19:25 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 366\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/84279fe2-545f-432d-9ce0-0bfc80db10b4\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/84279fe2-545f-432d-9ce0-0bfc80d
+ b10b4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 37\,703 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T152500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8443f50b-98be-490e-968e-2be1d154df74@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T225000
+SUMMARY:أرض زراعية ومزارع 34\,908 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 34\,9
+ 08 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 22:50 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 342\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/8443f50b-98be-490e-968e-2be1d154df74\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/8443f50b-98be-490e-968e-2be1d15
+ 4df74
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 34\,908 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T185000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-93846fed-db4f-4c37-a4ec-dd10cf52ed59@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T175500
+SUMMARY:أرض زراعية ومزارع 27\,500 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 27\,5
+ 00 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 17:55 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 216\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/93846fed-db4f-4c37-a4ec-dd10cf52ed59\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/93846fed-db4f-4c37-a4ec-dd10cf5
+ 2ed59
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 27\,500 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T135500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9b454058-45a5-42e0-82a4-e82387ec8b33@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T214000
+SUMMARY:أرض زراعية ومزارع 12\,639 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 12\,6
+ 39 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 21:40 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 100\,500 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/9b454058-45a5-42e0-82a4-e82387ec8b33\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/9b454058-45a5-42e0-82a4-e82387e
+ c8b33
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 12\,639 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T174000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a48f791d-df92-455d-bd28-5e4ddc12f82c@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T211000
+SUMMARY:أرض زراعية ومزارع 12\,703 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 12\,7
+ 03 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 21:10 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 99\,500 ر.س\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/a48f791d-df92-455d-bd28-5e4ddc12f82c\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/a48f791d-df92-455d-bd28-5e4ddc1
+ 2f82c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 12\,703 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T171000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b143c6dd-ed47-4421-a722-ab433cd02f9d@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T194000
+SUMMARY:أرض زراعية ومزارع 20\,306 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 20\,3
+ 06 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 19:40 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 158\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/b143c6dd-ed47-4421-a722-ab433cd02f9d\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/b143c6dd-ed47-4421-a722-ab433cd
+ 02f9d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 20\,306 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T154000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b9de0f9f-97db-4839-8eca-a029e75d46c0@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T181000
+SUMMARY:أرض زراعية ومزارع 12\,290 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 12\,2
+ 90 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 18:10 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 112\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/b9de0f9f-97db-4839-8eca-a029e75d46c0\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/b9de0f9f-97db-4839-8eca-a029e75
+ d46c0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 12\,290 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-bc3f394e-5b8b-44cc-ab24-e4f31b311ce2@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T143000
+SUMMARY:أرض زراعية ومزارع 23\,092 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 23\,0
+ 92 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 14:30 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 170\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/bc3f394e-5b8b-44cc-ab24-e4f31b311ce2\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/bc3f394e-5b8b-44cc-ab24-e4f31b3
+ 11ce2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 23\,092 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T103000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c0d41fa6-262c-41e1-adec-3cc01e108751@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T140000
+SUMMARY:أرض زراعية ومزارع 15\,069 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 15\,0
+ 69 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 14:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 114\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/c0d41fa6-262c-41e1-adec-3cc01e108751\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/c0d41fa6-262c-41e1-adec-3cc01e1
+ 08751
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 15\,069 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T100000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c5286196-a505-4406-8a0f-0821f337336f@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T162000
+SUMMARY:أرض زراعية ومزارع 21\,979 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 21\,9
+ 79 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 16:20 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 174\,500 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/c5286196-a505-4406-8a0f-0821f337336f\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/c5286196-a505-4406-8a0f-0821f33
+ 7336f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 21\,979 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cf5a2df7-8285-4507-b2f3-27ed7dd37c9e@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T222500
+SUMMARY:أرض زراعية ومزارع 24\,725 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 24\,7
+ 25 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 22:25 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 178\,500 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/cf5a2df7-8285-4507-b2f3-27ed7dd37c9e\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/cf5a2df7-8285-4507-b2f3-27ed7dd
+ 37c9e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 24\,725 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T182500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-da66763a-b930-4c29-a419-554e547ce25f@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T153500
+SUMMARY:أرض زراعية ومزارع 25\,000 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 25\,0
+ 00 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 15:35 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 197\,500 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/da66763a-b930-4c29-a419-554e547ce25f\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/da66763a-b930-4c29-a419-554e547
+ ce25f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 25\,000 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T113500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f2d57b8e-0b75-4d3f-850f-47b923a3984f@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T163500
+SUMMARY:أرض زراعية ومزارع 25\,000 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 25\,0
+ 00 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 16:35 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 192\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/f2d57b8e-0b75-4d3f-850f-47b923a3984f\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/f2d57b8e-0b75-4d3f-850f-47b923a
+ 3984f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 25\,000 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T123500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f44b01d5-2534-4241-9936-fe50213e54d1@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T165000
+SUMMARY:أرض زراعية ومزارع 19\,505 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 19\,5
+ 05 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 16:50 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 155\,500 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/f44b01d5-2534-4241-9936-fe50213e54d1\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/f44b01d5-2534-4241-9936-fe50213
+ e54d1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 19\,505 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fc560bda-5173-4bbf-8981-fa803fd05586@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T174000
+SUMMARY:أرض زراعية ومزارع 25\,405 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 25\,4
+ 05 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 17:40 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 200\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/fc560bda-5173-4bbf-8981-fa803fd05586\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/fc560bda-5173-4bbf-8981-fa803fd
+ 05586
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 25\,405 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fe4aed95-ab06-4d7c-8d06-200ba4f1297a@alwahhabi.com
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
+DTSTART;TZID=Asia/Riyadh:20261217T130000
+DTEND;TZID=Asia/Riyadh:20261220T224000
+SUMMARY:أرض زراعية ومزارع 50\,000 م² – رياض الخب
+ راء
+LOCATION:رياض الخبراء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 50\,0
+ 00 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-17 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-20 22:40 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ريف رياض الخبراء مجموعة الاولى
+ \nسعر الافتتاح: 425\,000 ر.س\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/fe4aed95-ab06-4d7c-8d06-200ba4f1297a\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/fe4aed95-ab06-4d7c-8d06-200ba4f
+ 1297a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 50\,000 م² – رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261220T184000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

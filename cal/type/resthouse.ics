@@ -19,58 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-13664641-5da6-457d-b6be-1a37ca72a6a4@alwahhabi.com
-DTSTAMP:20261213T155200Z
-LAST-MODIFIED:20261213T155200Z
-DTSTART;TZID=Asia/Riyadh:20261208T110000
-DTEND;TZID=Asia/Riyadh:20261213T202000
-SUMMARY:استراحة – ضمد
-LOCATION:ضمد
-DESCRIPTION:نوع العقار: أرض\nالموقع: ضمد\nالمنطق
- ة: جازان\nالافتتاح: 2026-12-08 11:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-13 20:20 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالشركة: مؤسسة كثيب نجد العقاري
- ة\nالمزاد: نجوم جيزان\nسعر الافتتاح: 560\,000 
- ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/1366
- 4641-5da6-457d-b6be-1a37ca72a6a4\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/13664641-5da6-457d-b6be-1a37ca7
- 2a6a4
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة – ضمد
-TRIGGER;VALUE=DATE-TIME:20261213T162000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:wasalt-5984290@alwahhabi.com
-DTSTAMP:20261213T155200Z
-LAST-MODIFIED:20261213T155200Z
-DTSTART;TZID=Asia/Riyadh:20261210T110000
-DTEND;TZID=Asia/Riyadh:20261213T191000
-SUMMARY:استراحة 3\,570 م² – حي الرمال، الرياض
-LOCATION:الرياض، حي الرمال
-DESCRIPTION:نوع العقار: استراحة\nالمساحة: 3\,570 م
- ²\nالموقع: الرياض، حي الرمال\nالافتتاح: 2026
- -12-10 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-13 19:10 (
- توقيت الرياض)\nالمنصة: وصلت\nالشركة: شركة 
- جوهرة المكان للتطوير العقاري\nالمزاد: مز
- اد كنوز الرياض\nصفحة المزاد: https://auction.wasalt.
- sa/auction-group/1175\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auction.wasalt.sa/auction-group/1175
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-87a5936d-b8d1-4e69-8c71-3dad64b74883@alwahhabi.com
-DTSTAMP:20261213T155200Z
-LAST-MODIFIED:20261213T155200Z
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
 DTSTART;TZID=Asia/Riyadh:20261210T120000
 DTEND;TZID=Asia/Riyadh:20261214T163400
 SUMMARY:استراحة – بني ظفر، المدينة المنورة
@@ -98,32 +49,9 @@ TRIGGER;VALUE=DATE-TIME:20261214T123400Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-5531bbe5-e11d-478c-9d63-47d33722dec3@alwahhabi.com
-DTSTAMP:20261213T155200Z
-LAST-MODIFIED:20261213T155200Z
-DTSTART;TZID=Asia/Riyadh:20261211T100000
-DTEND;TZID=Asia/Riyadh:20261213T194000
-SUMMARY:استراحة – حي السعادة، تبوك
-LOCATION:تبوك، حي السعادة
-DESCRIPTION:نوع العقار: استراحة\nالموقع: تبوك، 
- حي السعادة\nالافتتاح: 2026-12-11 10:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-13 19:40 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: شركة فريد العقارية\nا
- لمزاد: مزاد فريد تبوك\nسعر الافتتاح: 121\,500 
- ر.س\nعدد المزايدات: 4\nعدد المزايدين: 4\nأعل
- ى مزايدة: 125\,500 ر.س\nصفحة المزاد: https://auctions.i
- nfath.gov.sa/auctions/5531bbe5-e11d-478c-9d63-47d33722dec3\nمرصد ال
- مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
-  لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/5531bbe5-e11d-478c-9d63-47d3372
- 2dec3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-4dfda93d-6aa6-45a2-90d1-1e1e7e8c0145@alwahhabi.com
-DTSTAMP:20261213T155200Z
-LAST-MODIFIED:20261213T155200Z
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T182000
 SUMMARY:استراحة – الفويلق، الرياض
@@ -151,8 +79,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66701@alwahhabi.com
-DTSTAMP:20261213T155200Z
-LAST-MODIFIED:20261213T155200Z
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
 DTSTART;TZID=Asia/Riyadh:20261220T110000
 DTEND;TZID=Asia/Riyadh:20261222T210000
 SUMMARY:استراحة 10\,000 م² – الدرعية
@@ -179,8 +107,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b3a940aa-6ba9-4227-a463-81d786c0334e@alwahhabi.com
-DTSTAMP:20261213T155200Z
-LAST-MODIFIED:20261213T155200Z
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
 DTSTART;TZID=Asia/Riyadh:20261224T110000
 DTEND;TZID=Asia/Riyadh:20261228T165000
 SUMMARY:استراحة 1\,750 م² – حي المصيف، تبوك
@@ -207,8 +135,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66755@alwahhabi.com
-DTSTAMP:20261213T155200Z
-LAST-MODIFIED:20261213T155200Z
+DTSTAMP:20261213T175600Z
+LAST-MODIFIED:20261213T175600Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T161500
 SUMMARY:استراحة 991 م² – حي الفضيلة، جدة
