@@ -20,21 +20,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:soum-16160@alwahhabi.com
-DTSTAMP:20261213T051500Z
-LAST-MODIFIED:20261213T051500Z
-DTSTART;TZID=Asia/Riyadh:20261213T090000
+DTSTAMP:20261213T073500Z
+LAST-MODIFIED:20261213T073500Z
+DTSTART;TZID=Asia/Riyadh:20261213T101500
 DTEND;TZID=Asia/Riyadh:20261217T190000
 SUMMARY:أرض تجارية 827 م² – الشفاء، بريدة
 LOCATION:بريدة، الشفاء
 DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 827 
  م²\nالموقع: بريدة، الشفاء\nالمنطقة: القصي
- م\nالافتتاح: 2026-12-13 09:00 (توقيت الرياض)\nالإغ
+ م\nالافتتاح: 2026-12-13 10:15 (توقيت الرياض)\nالإغ
  لاق: 2026-12-17 19:00 (توقيت الرياض)\nالمنصة: سومت
  ك\nالشركة: مكتب معاذ الضحيان للعقارات\nال
- مزاد: مزاد تجاري بريدة\nصفحة المزاد: https://s
- oum.tech/auctions/1257\nمرصد المزادات: https://alwahhabi.com/m
- azadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
+ مزاد: مزاد تجاري بريدة\nسعر الافتتاح: 500\,00
+ 0 ر.س\nصفحة المزاد: https://soum.tech/auctions/1257\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://soum.tech/auctions/1257
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -43,6 +43,63 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
  ارية 827 م² – الشفاء، بريدة
 TRIGGER;VALUE=DATE-TIME:20261217T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9636a3f1-5285-4b68-80e5-5a6f7b4b7efb@alwahhabi.com
+DTSTAMP:20261213T073500Z
+LAST-MODIFIED:20261213T073500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T160000
+SUMMARY:أرض زراعية ومزارع 570\,330 م² – حي الغما
+ س، بريدة
+LOCATION:بريدة، حي الغماس
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 570\,330 م²\
+ nالموقع: بريدة، حي الغماس\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-27 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-29 16:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: أرياف بريدة\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/9636a3f1-5285-4b68-80e5-5a6f7b4b7efb\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/9636a3f1-5285-4b68-80e5-5a6f7b4
+ b7efb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 570\,330 م² – حي الغماس، بريدة
+TRIGGER;VALUE=DATE-TIME:20261229T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ee4fce73-7bc9-4584-a747-8c6c135e8204@alwahhabi.com
+DTSTAMP:20261213T073500Z
+LAST-MODIFIED:20261213T073500Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T160500
+SUMMARY:أرض زراعية ومزارع – العريمضي الشمال
+ ي، بريدة
+LOCATION:بريدة، العريمضي الشمالي
+DESCRIPTION:نوع العقار: مزرعة\nالموقع: بريدة، ا
+ لعريمضي الشمالي\nالمنطقة: القصيم\nالافتت
+ اح: 2026-12-27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 29 16:05 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
+ : أرياف بريدة\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/ee4fce73-7bc9-4584-a747-8c6c135e8204\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ee4fce73-7bc9-4584-a747-8c6c135
+ e8204
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – العريمضي الشمالي، بريدة
+TRIGGER;VALUE=DATE-TIME:20261229T120500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
