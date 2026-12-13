@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-13664641-5da6-457d-b6be-1a37ca72a6a4@alwahhabi.com
-DTSTAMP:20261213T134500Z
-LAST-MODIFIED:20261213T134500Z
+DTSTAMP:20261213T155200Z
+LAST-MODIFIED:20261213T155200Z
 DTSTART;TZID=Asia/Riyadh:20261208T110000
 DTEND;TZID=Asia/Riyadh:20261213T202000
 SUMMARY:استراحة – ضمد
@@ -48,8 +48,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-5984290@alwahhabi.com
-DTSTAMP:20261213T134500Z
-LAST-MODIFIED:20261213T134500Z
+DTSTAMP:20261213T155200Z
+LAST-MODIFIED:20261213T155200Z
 DTSTART;TZID=Asia/Riyadh:20261210T110000
 DTEND;TZID=Asia/Riyadh:20261213T191000
 SUMMARY:استراحة 3\,570 م² – حي الرمال، الرياض
@@ -66,17 +66,11 @@ DESCRIPTION:نوع العقار: استراحة\nالمساحة: 3\,570 م
 URL:https://auction.wasalt.sa/auction-group/1175
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 3\,570 م² – حي الرمال، الرياض
-TRIGGER;VALUE=DATE-TIME:20261213T151000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-87a5936d-b8d1-4e69-8c71-3dad64b74883@alwahhabi.com
-DTSTAMP:20261213T134500Z
-LAST-MODIFIED:20261213T134500Z
+DTSTAMP:20261213T155200Z
+LAST-MODIFIED:20261213T155200Z
 DTSTART;TZID=Asia/Riyadh:20261210T120000
 DTEND;TZID=Asia/Riyadh:20261214T163400
 SUMMARY:استراحة – بني ظفر، المدينة المنورة
@@ -105,8 +99,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-5531bbe5-e11d-478c-9d63-47d33722dec3@alwahhabi.com
-DTSTAMP:20261213T134500Z
-LAST-MODIFIED:20261213T134500Z
+DTSTAMP:20261213T155200Z
+LAST-MODIFIED:20261213T155200Z
 DTSTART;TZID=Asia/Riyadh:20261211T100000
 DTEND;TZID=Asia/Riyadh:20261213T194000
 SUMMARY:استراحة – حي السعادة، تبوك
@@ -116,8 +110,8 @@ DESCRIPTION:نوع العقار: استراحة\nالموقع: تبوك،
  ياض)\nالإغلاق: 2026-12-13 19:40 (توقيت الرياض)\nال
  منصة: إنفاذ\nالشركة: شركة فريد العقارية\nا
  لمزاد: مزاد فريد تبوك\nسعر الافتتاح: 121\,500 
- ر.س\nعدد المزايدات: 3\nعدد المزايدين: 4\nأعل
- ى مزايدة: 124\,500 ر.س\nصفحة المزاد: https://auctions.i
+ ر.س\nعدد المزايدات: 4\nعدد المزايدين: 4\nأعل
+ ى مزايدة: 125\,500 ر.س\nصفحة المزاد: https://auctions.i
  nfath.gov.sa/auctions/5531bbe5-e11d-478c-9d63-47d33722dec3\nمرصد ال
  مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
   لحظية. تأكد من صفحة المزاد قبل أي قرار.
@@ -125,17 +119,11 @@ URL:https://auctions.infath.gov.sa/auctions/5531bbe5-e11d-478c-9d63-47d3372
  2dec3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة – حي السعادة، تبوك
-TRIGGER;VALUE=DATE-TIME:20261213T154000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-4dfda93d-6aa6-45a2-90d1-1e1e7e8c0145@alwahhabi.com
-DTSTAMP:20261213T134500Z
-LAST-MODIFIED:20261213T134500Z
+DTSTAMP:20261213T155200Z
+LAST-MODIFIED:20261213T155200Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T182000
 SUMMARY:استراحة – الفويلق، الرياض
@@ -163,8 +151,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66701@alwahhabi.com
-DTSTAMP:20261213T134500Z
-LAST-MODIFIED:20261213T134500Z
+DTSTAMP:20261213T155200Z
+LAST-MODIFIED:20261213T155200Z
 DTSTART;TZID=Asia/Riyadh:20261220T110000
 DTEND;TZID=Asia/Riyadh:20261222T210000
 SUMMARY:استراحة 10\,000 م² – الدرعية
@@ -190,9 +178,37 @@ TRIGGER;VALUE=DATE-TIME:20261222T170000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-b3a940aa-6ba9-4227-a463-81d786c0334e@alwahhabi.com
+DTSTAMP:20261213T155200Z
+LAST-MODIFIED:20261213T155200Z
+DTSTART;TZID=Asia/Riyadh:20261224T110000
+DTEND;TZID=Asia/Riyadh:20261228T165000
+SUMMARY:استراحة 1\,750 م² – حي المصيف، تبوك
+LOCATION:تبوك، حي المصيف
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 1\,750 م
+ ²\nالموقع: تبوك، حي المصيف\nالمنطقة: تبوك\n
+ الافتتاح: 2026-12-24 11:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-28 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ المزاد: مزاد مغنم تبوك\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/b3a940aa-6ba9-4227-a463-81d786c0334e\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/b3a940aa-6ba9-4227-a463-81d786c
+ 0334e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 1\,750 م² – حي المصيف، تبوك
+TRIGGER;VALUE=DATE-TIME:20261228T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mobasher-66755@alwahhabi.com
-DTSTAMP:20261213T134500Z
-LAST-MODIFIED:20261213T134500Z
+DTSTAMP:20261213T155200Z
+LAST-MODIFIED:20261213T155200Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T161500
 SUMMARY:استراحة 991 م² – حي الفضيلة، جدة

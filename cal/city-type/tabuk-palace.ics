@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات قصر في تبوك - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات قصر الجارية والقادمة في تب
+ وك.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-73bc4207-b18a-4c12-bd98-4ffa8d574f6a@alwahhabi.com
+DTSTAMP:20261213T155200Z
+LAST-MODIFIED:20261213T155200Z
+DTSTART;TZID=Asia/Riyadh:20261224T110000
+DTEND;TZID=Asia/Riyadh:20261228T162000
+SUMMARY:قصر 15\,700 م² – حي الرحمانية، تبوك
+LOCATION:تبوك، حي الرحمانية
+DESCRIPTION:نوع العقار: قصر\nالمساحة: 15\,700 م²\nال
+ موقع: تبوك، حي الرحمانية\nالمنطقة: تبوك\nا
+ لافتتاح: 2026-12-24 11:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-28 16:20 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: مزاد مغنم تبوك\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/73bc4207-b18a-4c12-bd98-4ffa8d574f6a\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/73bc4207-b18a-4c12-bd98-4ffa8d5
+ 74f6a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: قصر 15\,7
+ 00 م² – حي الرحمانية، تبوك
+TRIGGER;VALUE=DATE-TIME:20261228T122000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

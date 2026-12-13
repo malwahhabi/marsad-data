@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات بيت في تبوك - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات بيت الجارية والقادمة في تب
+ وك.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-5192e01d-fc50-4bee-8b81-410c5860bbfe@alwahhabi.com
+DTSTAMP:20261213T155200Z
+LAST-MODIFIED:20261213T155200Z
+DTSTART;TZID=Asia/Riyadh:20261224T110000
+DTEND;TZID=Asia/Riyadh:20261228T175000
+SUMMARY:بيت 575 م² – حي السليمانية، تبوك
+LOCATION:تبوك، حي السليمانية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 575 م²\
+ nالموقع: تبوك، حي السليمانية\nالمنطقة: تب
+ وك\nالافتتاح: 2026-12-24 11:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-28 17:50 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: مزاد مغنم تبوك\nصفحة المزاد: htt
+ ps://auctions.infath.gov.sa/auctions/5192e01d-fc50-4bee-8b81-410c5860bbfe\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5192e01d-fc50-4bee-8b81-410c586
+ 0bbfe
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 575 
+ م² – حي السليمانية، تبوك
+TRIGGER;VALUE=DATE-TIME:20261228T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-575ee3df-460d-49e2-bc6f-67dd58de9cba@alwahhabi.com
+DTSTAMP:20261213T155200Z
+LAST-MODIFIED:20261213T155200Z
+DTSTART;TZID=Asia/Riyadh:20261224T110000
+DTEND;TZID=Asia/Riyadh:20261228T184000
+SUMMARY:بيت 241 م² – حي غرب الخالدية، تبوك
+LOCATION:تبوك، حي غرب الخالدية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 241 م²\
+ nالموقع: تبوك، حي غرب الخالدية\nالمنطقة: ت
+ بوك\nالافتتاح: 2026-12-24 11:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-28 18:40 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالمزاد: مزاد مغنم تبوك\nصفحة المزاد: h
+ ttps://auctions.infath.gov.sa/auctions/575ee3df-460d-49e2-bc6f-67dd58de9cb
+ a\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/575ee3df-460d-49e2-bc6f-67dd58d
+ e9cba
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 241 
+ م² – حي غرب الخالدية، تبوك
+TRIGGER;VALUE=DATE-TIME:20261228T144000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

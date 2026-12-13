@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-5a3ac389-ded5-4f27-80f4-be45ae302b08@alwahhabi.com
-DTSTAMP:20261213T134500Z
-LAST-MODIFIED:20261213T134500Z
+DTSTAMP:20261213T155200Z
+LAST-MODIFIED:20261213T155200Z
 DTSTART;TZID=Asia/Riyadh:20261211T100000
 DTEND;TZID=Asia/Riyadh:20261213T202000
 SUMMARY:عمارة – حي الفيصلية، تبوك
@@ -45,6 +45,118 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
  – حي الفيصلية، تبوك
 TRIGGER;VALUE=DATE-TIME:20261213T162000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-34787e78-44bf-4a67-9278-7632cba86d53@alwahhabi.com
+DTSTAMP:20261213T155200Z
+LAST-MODIFIED:20261213T155200Z
+DTSTART;TZID=Asia/Riyadh:20261224T110000
+DTEND;TZID=Asia/Riyadh:20261228T164000
+SUMMARY:عمارة 500 م² – حي الورود، تبوك
+LOCATION:تبوك، حي الورود
+DESCRIPTION:نوع العقار: عمارة\nالمساحة: 500 م²\nال
+ موقع: تبوك، حي الورود\nالمنطقة: تبوك\nالاف
+ تتاح: 2026-12-24 11:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-28 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالمز
+ اد: مزاد مغنم تبوك\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/34787e78-44bf-4a67-9278-7632cba86d53\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/34787e78-44bf-4a67-9278-7632cba
+ 86d53
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 00 م² – حي الورود، تبوك
+TRIGGER;VALUE=DATE-TIME:20261228T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-81587235-418a-4827-85aa-4e0052bd9000@alwahhabi.com
+DTSTAMP:20261213T155200Z
+LAST-MODIFIED:20261213T155200Z
+DTSTART;TZID=Asia/Riyadh:20261224T110000
+DTEND;TZID=Asia/Riyadh:20261228T170000
+SUMMARY:عمارة 600 م² – حي الفيصلية، تبوك
+LOCATION:تبوك، حي الفيصلية
+DESCRIPTION:نوع العقار: عمارة\nالمساحة: 600 م²\nال
+ موقع: تبوك، حي الفيصلية\nالمنطقة: تبوك\nال
+ افتتاح: 2026-12-24 11:00 (توقيت الرياض)\nالإغلاق: 
+ 2026-12-28 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ مزاد: مزاد مغنم تبوك\nصفحة المزاد: https://aucti
+ ons.infath.gov.sa/auctions/81587235-418a-4827-85aa-4e0052bd9000\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/81587235-418a-4827-85aa-4e0052b
+ d9000
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 00 م² – حي الفيصلية، تبوك
+TRIGGER;VALUE=DATE-TIME:20261228T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d631babd-d251-4171-a0c3-074771200186@alwahhabi.com
+DTSTAMP:20261213T155200Z
+LAST-MODIFIED:20261213T155200Z
+DTSTART;TZID=Asia/Riyadh:20261224T110000
+DTEND;TZID=Asia/Riyadh:20261228T173000
+SUMMARY:عمارة 201 م² – حي البلدة القديمة بمساح
+ ة201م، تبوك
+LOCATION:تبوك، حي البلدة القديمة بمساحة201م
+DESCRIPTION:نوع العقار: عمارة\nالمساحة: 201 م²\nال
+ موقع: تبوك، حي البلدة القديمة بمساحة201م\n
+ المنطقة: تبوك\nالافتتاح: 2026-12-24 11:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-28 17:30 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالمزاد: مزاد مغنم تبوك\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/d631babd-d251-4
+ 171-a0c3-074771200186\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d631babd-d251-4171-a0c3-0747712
+ 00186
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ 01 م² – حي البلدة القديمة بمساحة201م، تبوك
+TRIGGER;VALUE=DATE-TIME:20261228T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fe38c263-054b-4738-b972-3e7d2d315d0c@alwahhabi.com
+DTSTAMP:20261213T155200Z
+LAST-MODIFIED:20261213T155200Z
+DTSTART;TZID=Asia/Riyadh:20261224T110000
+DTEND;TZID=Asia/Riyadh:20261228T181000
+SUMMARY:عمارة 189 م² – حي الفيصلية الجنوبية، ت
+ بوك
+LOCATION:تبوك، حي الفيصلية الجنوبية
+DESCRIPTION:نوع العقار: عمارة\nالمساحة: 189 م²\nال
+ موقع: تبوك، حي الفيصلية الجنوبية\nالمنطق
+ ة: تبوك\nالافتتاح: 2026-12-24 11:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-28 18:10 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالمزاد: مزاد مغنم تبوك\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/fe38c263-054b-4738-b972-3e7d
+ 2d315d0c\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fe38c263-054b-4738-b972-3e7d2d3
+ 15d0c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ 89 م² – حي الفيصلية الجنوبية، تبوك
+TRIGGER;VALUE=DATE-TIME:20261228T141000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
