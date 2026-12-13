@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T12:38+03:00",
+  "generated_at": "2026-12-13T14:42+03:00",
   "base": "https://malwahhabi.github.io/marsad-data/",
   "all": "auctions.ics",
   "feeds": [
@@ -7,8 +7,8 @@
       "id": "all",
       "path": "auctions.ics",
       "name": "مزادات العقار - محمد الوهابي",
-      "n": 738,
-      "bytes": 1020334
+      "n": 749,
+      "bytes": 1035557
     },
     {
       "id": "city:الرياض",
@@ -16,7 +16,7 @@
       "path": "cal/city/riyadh.ics",
       "name": "مزادات الرياض - محمد الوهابي",
       "n": 196,
-      "bytes": 267851
+      "bytes": 267992
     },
     {
       "id": "city:جدة",
@@ -24,7 +24,7 @@
       "path": "cal/city/jeddah.ics",
       "name": "مزادات جدة - محمد الوهابي",
       "n": 116,
-      "bytes": 162797
+      "bytes": 162872
     },
     {
       "id": "city:غير محددة",
@@ -59,6 +59,14 @@
       "bytes": 64622
     },
     {
+      "id": "city:الدمام",
+      "city": "الدمام",
+      "path": "cal/city/dammam.ics",
+      "name": "مزادات الدمام - محمد الوهابي",
+      "n": 30,
+      "bytes": 42563
+    },
+    {
       "id": "city:الأحساء",
       "city": "الأحساء",
       "path": "cal/city/ahsa.ics",
@@ -67,20 +75,12 @@
       "bytes": 28150
     },
     {
-      "id": "city:الدمام",
-      "city": "الدمام",
-      "path": "cal/city/dammam.ics",
-      "name": "مزادات الدمام - محمد الوهابي",
-      "n": 19,
-      "bytes": 27732
-    },
-    {
       "id": "city:حفر الباطن",
       "city": "حفر الباطن",
       "path": "cal/city/hafr-albatin.ics",
       "name": "مزادات حفر الباطن - محمد الوهابي",
       "n": 19,
-      "bytes": 27484
+      "bytes": 27517
     },
     {
       "id": "city:خميس مشيط",
@@ -224,7 +224,7 @@
       "path": "cal/city/abu-arish.ics",
       "name": "مزادات أبو عريش - محمد الوهابي",
       "n": 1,
-      "bytes": 1948
+      "bytes": 2019
     },
     {
       "id": "city:الاسياح حي السلام",
@@ -464,7 +464,7 @@
       "path": "cal/city/aywn-aljwa.ics",
       "name": "مزادات عيون الجواء - محمد الوهابي",
       "n": 1,
-      "bytes": 1973
+      "bytes": 2045
     },
     {
       "id": "city:ينبع",
@@ -480,7 +480,7 @@
       "path": "cal/type/residential-land.ics",
       "name": "مزادات أرض سكنية - محمد الوهابي",
       "n": 255,
-      "bytes": 356192
+      "bytes": 356329
     },
     {
       "id": "type:فيلا",
@@ -488,15 +488,15 @@
       "path": "cal/type/villa.ics",
       "name": "مزادات فيلا - محمد الوهابي",
       "n": 138,
-      "bytes": 189964
+      "bytes": 190072
     },
     {
       "id": "type:عمارة",
       "type": "عمارة",
       "path": "cal/type/building.ics",
       "name": "مزادات عمارة - محمد الوهابي",
-      "n": 87,
-      "bytes": 119859
+      "n": 98,
+      "bytes": 134690
     },
     {
       "id": "type:أرض زراعية ومزارع",
@@ -504,7 +504,7 @@
       "path": "cal/type/farm-land.ics",
       "name": "مزادات أرض زراعية ومزارع - محمد الوهابي",
       "n": 66,
-      "bytes": 92792
+      "bytes": 92864
     },
     {
       "id": "type:أرض تجارية",
@@ -544,7 +544,7 @@
       "path": "cal/type/shop.ics",
       "name": "مزادات محل ومعرض - محمد الوهابي",
       "n": 12,
-      "bytes": 16678
+      "bytes": 16753
     },
     {
       "id": "type:بيت",
@@ -600,15 +600,15 @@
       "path": "cal/type/all-lands.ics",
       "name": "مزادات الأراضي - محمد الوهابي",
       "n": 378,
-      "bytes": 527313
+      "bytes": 527522
     },
     {
       "id": "type:__bld",
       "type": "__bld",
       "path": "cal/type/buildings.ics",
       "name": "مزادات المباني والوحدات - محمد الوهابي",
-      "n": 341,
-      "bytes": 467492
+      "n": 352,
+      "bytes": 482506
     },
     {
       "id": "city-type:الرياض|أرض سكنية",
@@ -617,7 +617,7 @@
       "path": "cal/city-type/riyadh-residential-land.ics",
       "name": "مزادات أرض سكنية في الرياض - محمد الوهابي",
       "n": 80,
-      "bytes": 111205
+      "bytes": 111238
     },
     {
       "id": "city-type:جدة|أرض سكنية",
@@ -635,7 +635,7 @@
       "path": "cal/city-type/riyadh-villa.ics",
       "name": "مزادات فيلا في الرياض - محمد الوهابي",
       "n": 36,
-      "bytes": 49760
+      "bytes": 49868
     },
     {
       "id": "city-type:الرياض|أرض تجارية",
@@ -681,6 +681,15 @@
       "name": "مزادات أرض تجارية في جدة - محمد الوهابي",
       "n": 16,
       "bytes": 23353
+    },
+    {
+      "id": "city-type:الدمام|عمارة",
+      "city": "الدمام",
+      "type": "عمارة",
+      "path": "cal/city-type/dammam-building.ics",
+      "name": "مزادات عمارة في الدمام - محمد الوهابي",
+      "n": 15,
+      "bytes": 20826
     },
     {
       "id": "city-type:الطائف|عمارة",
@@ -842,7 +851,7 @@
       "path": "cal/city-type/hafr-albatin-residential-land.ics",
       "name": "مزادات أرض سكنية في حفر الباطن - محمد الوهابي",
       "n": 7,
-      "bytes": 10454
+      "bytes": 10487
     },
     {
       "id": "city-type:سكاكا|أرض سكنية",
@@ -987,15 +996,6 @@
       "name": "مزادات أرض زراعية ومزارع في أبها - محمد الوهابي",
       "n": 4,
       "bytes": 6125
-    },
-    {
-      "id": "city-type:الدمام|عمارة",
-      "city": "الدمام",
-      "type": "عمارة",
-      "path": "cal/city-type/dammam-building.ics",
-      "name": "مزادات عمارة في الدمام - محمد الوهابي",
-      "n": 4,
-      "bytes": 5995
     },
     {
       "id": "city-type:الرياض|دور",
@@ -1256,7 +1256,7 @@
       "path": "cal/city-type/jeddah-shop.ics",
       "name": "مزادات محل ومعرض في جدة - محمد الوهابي",
       "n": 2,
-      "bytes": 3291
+      "bytes": 3366
     },
     {
       "id": "city-type:حريملاء|أرض زراعية ومزارع",
@@ -1337,7 +1337,7 @@
       "path": "cal/city-type/abu-arish-residential-land.ics",
       "name": "مزادات أرض سكنية في أبو عريش - محمد الوهابي",
       "n": 1,
-      "bytes": 1971
+      "bytes": 2042
     },
     {
       "id": "city-type:ابانات|أرض تجارية",
@@ -1958,7 +1958,7 @@
       "path": "cal/city-type/aywn-aljwa-farm-land.ics",
       "name": "مزادات أرض زراعية ومزارع في عيون الجواء - محمد الوهابي",
       "n": 1,
-      "bytes": 2026
+      "bytes": 2098
     },
     {
       "id": "city-type:غير محددة|أرض تجارية",
@@ -2011,15 +2011,15 @@
       "path": "cal/src/infath.ics",
       "name": "مزادات إنفاذ - محمد الوهابي",
       "n": 595,
-      "bytes": 829700
+      "bytes": 830092
     },
     {
       "id": "src:mobasher",
       "src": "mobasher",
       "path": "cal/src/mobasher.ics",
       "name": "مزادات مباشر - محمد الوهابي",
-      "n": 79,
-      "bytes": 107236
+      "n": 90,
+      "bytes": 122067
     },
     {
       "id": "src:saudiauctions",
