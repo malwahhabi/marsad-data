@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:soum-16160@alwahhabi.com
-DTSTAMP:20261213T073500Z
-LAST-MODIFIED:20261213T073500Z
+DTSTAMP:20261213T093800Z
+LAST-MODIFIED:20261213T093800Z
 DTSTART;TZID=Asia/Riyadh:20261213T101500
 DTEND;TZID=Asia/Riyadh:20261217T190000
 SUMMARY:أرض تجارية 827 م² – الشفاء، بريدة
@@ -46,9 +46,39 @@ TRIGGER;VALUE=DATE-TIME:20261217T150000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-48c0f21a-193d-4b1c-ae84-d3961cb397cf@alwahhabi.com
+DTSTAMP:20261213T093800Z
+LAST-MODIFIED:20261213T093800Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T161000
+SUMMARY:أرض زراعية ومزارع 65\,000 م² – حي جنوب ا
+ لخضر، بريدة
+LOCATION:بريدة، حي جنوب الخضر
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 65\,0
+ 00 م²\nالموقع: بريدة، حي جنوب الخضر\nالمنطق
+ ة: القصيم\nالافتتاح: 2026-12-27 10:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-29 16:10 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالمزاد: أرياف بريدة\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/48c0f21a-193d-4b1c-ae84-d396
+ 1cb397cf\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/48c0f21a-193d-4b1c-ae84-d3961cb
+ 397cf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 65\,000 م² – حي جنوب الخضر، بريد
+ ة
+TRIGGER;VALUE=DATE-TIME:20261229T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-9636a3f1-5285-4b68-80e5-5a6f7b4b7efb@alwahhabi.com
-DTSTAMP:20261213T073500Z
-LAST-MODIFIED:20261213T073500Z
+DTSTAMP:20261213T093800Z
+LAST-MODIFIED:20261213T093800Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T160000
 SUMMARY:أرض زراعية ومزارع 570\,330 م² – حي الغما
@@ -76,8 +106,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ee4fce73-7bc9-4584-a747-8c6c135e8204@alwahhabi.com
-DTSTAMP:20261213T073500Z
-LAST-MODIFIED:20261213T073500Z
+DTSTAMP:20261213T093800Z
+LAST-MODIFIED:20261213T093800Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T160500
 SUMMARY:أرض زراعية ومزارع – العريمضي الشمال
