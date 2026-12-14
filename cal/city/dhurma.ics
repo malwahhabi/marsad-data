@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات ضرماء - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في ضرماء.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,27 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-8f99a86b-2a2c-4451-a5ca-0e5247cf845f@alwahhabi.com
-DTSTAMP:20261214T151600Z
-LAST-MODIFIED:20261214T151600Z
-DTSTART;TZID=Asia/Riyadh:20261210T080000
-DTEND;TZID=Asia/Riyadh:20261214T183000
-SUMMARY:أرض زراعية ومزارع 3\,450 م² – ضرماء
-LOCATION:ضرماء
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 3\,45
- 0 م²\nالموقع: ضرماء\nالمنطقة: الرياض\nالافت
- تاح: 2026-12-10 08:00 (توقيت الرياض)\nالإغلاق: 2026-1
- 2-14 18:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
- ة: مؤسسة مكتب مفتاحي العقاري\nالمزاد: بسا
- تين ضرما\nسعر الافتتاح: 635\,000 ر.س\nصفحة الم
- زاد: https://auctions.infath.gov.sa/auctions/8f99a86b-2a2c-4451-a5ca-0e
- 5247cf845f\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/8f99a86b-2a2c-4451-a5ca-0e5247c
- f845f
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

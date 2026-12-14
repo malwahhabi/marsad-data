@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-343a3d49-cb8a-422b-8714-426b9335967c@alwahhabi.com
-DTSTAMP:20261214T151600Z
-LAST-MODIFIED:20261214T151600Z
+DTSTAMP:20261214T175800Z
+LAST-MODIFIED:20261214T175800Z
 DTSTART;TZID=Asia/Riyadh:20261213T100000
 DTEND;TZID=Asia/Riyadh:20261215T160500
 SUMMARY:شقة 460 م² – أبها
@@ -48,8 +48,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-6b15ec79-844c-49e7-920c-1867ee4ab554@alwahhabi.com
-DTSTAMP:20261214T151600Z
-LAST-MODIFIED:20261214T151600Z
+DTSTAMP:20261214T175800Z
+LAST-MODIFIED:20261214T175800Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T171000
 SUMMARY:شقة 267 م² – أبها
@@ -73,6 +73,33 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 267 
  م² – أبها
 TRIGGER;VALUE=DATE-TIME:20261222T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3403caea-0706-4bba-82ce-882ff7ec644c@alwahhabi.com
+DTSTAMP:20261214T175800Z
+LAST-MODIFIED:20261214T175800Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270104T184500
+SUMMARY:شقة 180 م² – حي الزهور، أبها
+LOCATION:أبها، حي الزهور
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 180 م
+ ²\nالموقع: أبها، حي الزهور\nالمنطقة: الباح
+ ة\nالافتتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-04 18:45 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: ضباب عسير\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/3403caea-0706-4bba-82ce-882ff7ec644c\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3403caea-0706-4bba-82ce-882ff7e
+ c644c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 180 
+ م² – حي الزهور، أبها
+TRIGGER;VALUE=DATE-TIME:20270104T144500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

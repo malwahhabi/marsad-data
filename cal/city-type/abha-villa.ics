@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في أبها - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في أ
+ بها.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,31 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-d525e857-b071-40f6-a60a-ec1348043218@alwahhabi.com
+DTSTAMP:20261214T175800Z
+LAST-MODIFIED:20261214T175800Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270104T181500
+SUMMARY:فيلا 300 م² – حي حجلا، أبها
+LOCATION:أبها، حي حجلا
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 300 
+ م²\nالموقع: أبها، حي حجلا\nالمنطقة: الباحة
+ \nالافتتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-04 18:15 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: ضباب عسير\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/d525e857-b071-40f6-a60a-ec1348043218\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d525e857-b071-40f6-a60a-ec13480
+ 43218
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 300
+  م² – حي حجلا، أبها
+TRIGGER;VALUE=DATE-TIME:20270104T141500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

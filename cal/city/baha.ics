@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات الباحة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في الباحة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-ab17d8f6-4092-476b-8510-f10f148f1335@alwahhabi.com
+DTSTAMP:20261214T175800Z
+LAST-MODIFIED:20261214T175800Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270104T182000
+SUMMARY:أرض زراعية ومزارع 1\,768 م² – الباحة
+LOCATION:الباحة
+DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمس
+ احة: 1\,768 م²\nالموقع: الباحة\nالمنطقة: البا
+ حة\nالافتتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2027-01-04 18:20 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: ضباب عسير\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/ab17d8f6-4092-476b-8510-f10f148f1335\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/ab17d8f6-4092-476b-8510-f10f148
+ f1335
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 1\,768 م² – الباحة
+TRIGGER;VALUE=DATE-TIME:20270104T142000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

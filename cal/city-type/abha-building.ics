@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في أبها - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ أبها.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-e77bbee2-f12e-42ab-ba21-0e90d2dc555a@alwahhabi.com
+DTSTAMP:20261214T175800Z
+LAST-MODIFIED:20261214T175800Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270104T183000
+SUMMARY:عمارة 313 م² – حي القابل، أبها
+LOCATION:أبها، حي القابل
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 313
+  م²\nالموقع: أبها، حي القابل\nالمنطقة: الب
+ احة\nالافتتاح: 2026-12-31 10:00 (توقيت الرياض)\nال
+ إغلاق: 2027-01-04 18:30 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالمزاد: ضباب عسير\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/e77bbee2-f12e-42ab-ba21-0e90d2dc555a\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/e77bbee2-f12e-42ab-ba21-0e90d2d
+ c555a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 13 م² – حي القابل، أبها
+TRIGGER;VALUE=DATE-TIME:20270104T143000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
