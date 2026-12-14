@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في ابانات - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ بانات.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-cc37c43c-7269-4a6f-9ce2-a564db32691a@alwahhabi.com
+DTSTAMP:20261214T200300Z
+LAST-MODIFIED:20261214T200300Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T185000
+SUMMARY:فيلا 400 م² – حي مرموثة، ابانات
+LOCATION:ابانات، حي مرموثة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: ابانات، حي مرموثة\nالمنطقة: ال
+ قصيم\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-31 18:50 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة رواسه المحدودة\nالمزاد
+ : مزاد أعالي القصيم\nصفحة المزاد: https://auction
+ s.infath.gov.sa/auctions/cc37c43c-7269-4a6f-9ce2-a564db32691a\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cc37c43c-7269-4a6f-9ce2-a564db3
+ 2691a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
+  م² – حي مرموثة، ابانات
+TRIGGER;VALUE=DATE-TIME:20261231T145000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

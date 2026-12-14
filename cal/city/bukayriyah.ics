@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-4dfda93d-6aa6-45a2-90d1-1e1e7e8c0145@alwahhabi.com
-DTSTAMP:20261214T175800Z
-LAST-MODIFIED:20261214T175800Z
+DTSTAMP:20261214T200300Z
+LAST-MODIFIED:20261214T200300Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T182000
 SUMMARY:استراحة 1\,883 م² – الفويلق، البكيرية
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c818af82-5302-4cd8-be8c-f4fd8b8571e7@alwahhabi.com
-DTSTAMP:20261214T175800Z
-LAST-MODIFIED:20261214T175800Z
+DTSTAMP:20261214T200300Z
+LAST-MODIFIED:20261214T200300Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T162000
 SUMMARY:أرض زراعية ومزارع 342\,250 م² – البكيرية
@@ -78,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d3f91c21-7ac0-40c0-958d-577b455551a4@alwahhabi.com
-DTSTAMP:20261214T175800Z
-LAST-MODIFIED:20261214T175800Z
+DTSTAMP:20261214T200300Z
+LAST-MODIFIED:20261214T200300Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T160000
 SUMMARY:عمارة 498 م² – الهلالية، البكيرية
@@ -107,8 +107,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d5240b41-e866-491d-bb19-05bb70318f9c@alwahhabi.com
-DTSTAMP:20261214T175800Z
-LAST-MODIFIED:20261214T175800Z
+DTSTAMP:20261214T200300Z
+LAST-MODIFIED:20261214T200300Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T164000
 SUMMARY:أرض زراعية ومزارع 28\,935 م² – شرق الهلا
@@ -138,8 +138,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-668cf581-58ef-48c3-96c2-3ea6b076ac2f@alwahhabi.com
-DTSTAMP:20261214T175800Z
-LAST-MODIFIED:20261214T175800Z
+DTSTAMP:20261214T200300Z
+LAST-MODIFIED:20261214T200300Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T180000
 SUMMARY:أرض زراعية ومزارع 881\,107 م² – الرابية،
@@ -168,8 +168,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48411@alwahhabi.com
-DTSTAMP:20261214T175800Z
-LAST-MODIFIED:20261214T175800Z
+DTSTAMP:20261214T200300Z
+LAST-MODIFIED:20261214T200300Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T041000
 SUMMARY:أرض زراعية ومزارع 1\,825\,789 م² – البكير
@@ -193,6 +193,65 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
  اعية ومزارع 1\,825\,789 م² – البكيرية
 TRIGGER;VALUE=DATE-TIME:20261222T001000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8433ce79-e3ef-4778-acb9-7655198c786c@alwahhabi.com
+DTSTAMP:20261214T200300Z
+LAST-MODIFIED:20261214T200300Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T180000
+SUMMARY:عمارة 500 م² – حي الضلفعة، البكيرية
+LOCATION:البكيرية، حي الضلفعة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 500
+  م²\nالموقع: البكيرية، حي الضلفعة\nالمنطق
+ ة: القصيم\nالافتتاح: 2026-12-29 10:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-31 18:00 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: شركة رواسه المحدودة\nا
+ لمزاد: مزاد أعالي القصيم\nصفحة المزاد: https
+ ://auctions.infath.gov.sa/auctions/8433ce79-e3ef-4778-acb9-7655198c786c\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/8433ce79-e3ef-4778-acb9-7655198
+ c786c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 00 م² – حي الضلفعة، البكيرية
+TRIGGER;VALUE=DATE-TIME:20261231T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-953ad74b-25e5-4810-af60-f9964240f741@alwahhabi.com
+DTSTAMP:20261214T200300Z
+LAST-MODIFIED:20261214T200300Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T201000
+SUMMARY:أرض سكنية 3\,901 م² – حي جنوب الفويلق، ا
+ لبكيرية
+LOCATION:البكيرية، حي جنوب الفويلق
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 3\,901 
+ م²\nالموقع: البكيرية، حي جنوب الفويلق\nال
+ منطقة: القصيم\nالافتتاح: 2026-12-29 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-31 20:10 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: شركة رواسه المحدو
+ دة\nالمزاد: مزاد أعالي القصيم\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/953ad74b-25e5-4810-af60-f99642
+ 40f741\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/953ad74b-25e5-4810-af60-f996424
+ 0f741
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 3\,901 م² – حي جنوب الفويلق، البكيرية
+TRIGGER;VALUE=DATE-TIME:20261231T161000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

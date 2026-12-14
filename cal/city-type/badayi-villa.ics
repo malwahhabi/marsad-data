@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-34317472-d7c0-42dd-9d7a-197307459620@alwahhabi.com
-DTSTAMP:20261214T175800Z
-LAST-MODIFIED:20261214T175800Z
+DTSTAMP:20261214T200300Z
+LAST-MODIFIED:20261214T200300Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T165000
 SUMMARY:فيلا 400 م² – البدائع
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-5acd32e9-6526-4353-953c-0c53a6f1c726@alwahhabi.com
-DTSTAMP:20261214T175800Z
-LAST-MODIFIED:20261214T175800Z
+DTSTAMP:20261214T200300Z
+LAST-MODIFIED:20261214T200300Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T180000
 SUMMARY:فيلا 1\,038 م² – الخليج، البدائع
@@ -75,6 +75,64 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
  038 م² – الخليج، البدائع
 TRIGGER;VALUE=DATE-TIME:20261215T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6df4de0d-c10e-4560-8706-d5e4c6b1aea2@alwahhabi.com
+DTSTAMP:20261214T200300Z
+LAST-MODIFIED:20261214T200300Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T183000
+SUMMARY:فيلا 523 م² – حي القادسية، البدائع
+LOCATION:البدائع، حي القادسية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 523 
+ م²\nالموقع: البدائع، حي القادسية\nالمنطقة
+ : القصيم\nالافتتاح: 2026-12-29 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-31 18:30 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة رواسه المحدودة\nال
+ مزاد: مزاد أعالي القصيم\nصفحة المزاد: https:/
+ /auctions.infath.gov.sa/auctions/6df4de0d-c10e-4560-8706-d5e4c6b1aea2\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/6df4de0d-c10e-4560-8706-d5e4c6b
+ 1aea2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 523
+  م² – حي القادسية، البدائع
+TRIGGER;VALUE=DATE-TIME:20261231T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-86cf94d3-9c4b-4a1e-a367-af1778e5c13f@alwahhabi.com
+DTSTAMP:20261214T200300Z
+LAST-MODIFIED:20261214T200300Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T184000
+SUMMARY:فيلا 513 م² – حي القادسية، البدائع
+LOCATION:البدائع، حي القادسية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 513 
+ م²\nالموقع: البدائع، حي القادسية\nالمنطقة
+ : القصيم\nالافتتاح: 2026-12-29 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-31 18:40 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة رواسه المحدودة\nال
+ مزاد: مزاد أعالي القصيم\nصفحة المزاد: https:/
+ /auctions.infath.gov.sa/auctions/86cf94d3-9c4b-4a1e-a367-af1778e5c13f\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/86cf94d3-9c4b-4a1e-a367-af1778e
+ 5c13f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 513
+  م² – حي القادسية، البدائع
+TRIGGER;VALUE=DATE-TIME:20261231T144000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
