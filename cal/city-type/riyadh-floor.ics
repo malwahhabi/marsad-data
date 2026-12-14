@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-40197294-4f66-4f2c-9cfa-a3ca97917858@alwahhabi.com
-DTSTAMP:20261214T075400Z
-LAST-MODIFIED:20261214T075400Z
+DTSTAMP:20261214T100100Z
+LAST-MODIFIED:20261214T100100Z
 DTSTART;TZID=Asia/Riyadh:20261213T080000
 DTEND;TZID=Asia/Riyadh:20261215T200000
 SUMMARY:دور 140 م² – حي المونسية، الرياض
@@ -51,8 +51,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6046472@alwahhabi.com
-DTSTAMP:20261214T075400Z
-LAST-MODIFIED:20261214T075400Z
+DTSTAMP:20261214T100100Z
+LAST-MODIFIED:20261214T100100Z
 DTSTART;TZID=Asia/Riyadh:20261214T160000
 DTEND;TZID=Asia/Riyadh:20261216T165000
 SUMMARY:دور 292 م² – حي الروابي، الرياض
@@ -78,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6053084@alwahhabi.com
-DTSTAMP:20261214T075400Z
-LAST-MODIFIED:20261214T075400Z
+DTSTAMP:20261214T100100Z
+LAST-MODIFIED:20261214T100100Z
 DTSTART;TZID=Asia/Riyadh:20261214T160000
 DTEND;TZID=Asia/Riyadh:20261216T165000
 SUMMARY:دور 263 م² – حي الروابي، الرياض
@@ -105,8 +105,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6053088@alwahhabi.com
-DTSTAMP:20261214T075400Z
-LAST-MODIFIED:20261214T075400Z
+DTSTAMP:20261214T100100Z
+LAST-MODIFIED:20261214T100100Z
 DTSTART;TZID=Asia/Riyadh:20261214T160000
 DTEND;TZID=Asia/Riyadh:20261216T165000
 SUMMARY:دور 228 م² – حي الملك فيصل، الرياض
@@ -128,6 +128,114 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 228 
  م² – حي الملك فيصل، الرياض
 TRIGGER;VALUE=DATE-TIME:20261216T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6df4de0d-c10e-4560-8706-d5e4c6b1aea2@alwahhabi.com
+DTSTAMP:20261214T100100Z
+LAST-MODIFIED:20261214T100100Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T183000
+SUMMARY:دور – حي القادسية، الرياض
+LOCATION:الرياض، حي القادسية
+DESCRIPTION:نوع العقار: دور سكني\nالموقع: الريا
+ ض، حي القادسية\nالمنطقة: الرياض\nالافتتاح
+ : 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 1
+ 8:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: م
+ زاد أعالي القصيم\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/6df4de0d-c10e-4560-8706-d5e4c6b1aea2\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6df4de0d-c10e-4560-8706-d5e4c6b
+ 1aea2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور – 
+ حي القادسية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261231T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-86cf94d3-9c4b-4a1e-a367-af1778e5c13f@alwahhabi.com
+DTSTAMP:20261214T100100Z
+LAST-MODIFIED:20261214T100100Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T184000
+SUMMARY:دور – حي القادسية، الرياض
+LOCATION:الرياض، حي القادسية
+DESCRIPTION:نوع العقار: دور سكني\nالموقع: الريا
+ ض، حي القادسية\nالمنطقة: الرياض\nالافتتاح
+ : 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 1
+ 8:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: م
+ زاد أعالي القصيم\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/86cf94d3-9c4b-4a1e-a367-af1778e5c13f\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/86cf94d3-9c4b-4a1e-a367-af1778e
+ 5c13f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور – 
+ حي القادسية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261231T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-dbfcb53a-9552-4305-9f46-29c3a6e2611a@alwahhabi.com
+DTSTAMP:20261214T100100Z
+LAST-MODIFIED:20261214T100100Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T194000
+SUMMARY:دور – حي جبالية، الرياض
+LOCATION:الرياض، حي جبالية
+DESCRIPTION:نوع العقار: دور سكني\nالموقع: الريا
+ ض، حي جبالية\nالمنطقة: الرياض\nالافتتاح: 20
+ 26-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 19:40
+  (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: مزا
+ د أعالي القصيم\nصفحة المزاد: https://auctions.infath
+ .gov.sa/auctions/dbfcb53a-9552-4305-9f46-29c3a6e2611a\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/dbfcb53a-9552-4305-9f46-29c3a6e
+ 2611a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور – 
+ حي جبالية، الرياض
+TRIGGER;VALUE=DATE-TIME:20261231T154000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-eda4f88a-de59-48f1-a292-2638f29eb3c1@alwahhabi.com
+DTSTAMP:20261214T100100Z
+LAST-MODIFIED:20261214T100100Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T182000
+SUMMARY:دور – حي طيبة، الرياض
+LOCATION:الرياض، حي طيبة
+DESCRIPTION:نوع العقار: دور سكني\nالموقع: الريا
+ ض، حي طيبة\nالمنطقة: الرياض\nالافتتاح: 2026-1
+ 2-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 18:20 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: مزاد 
+ أعالي القصيم\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/eda4f88a-de59-48f1-a292-2638f29eb3c1\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/eda4f88a-de59-48f1-a292-2638f29
+ eb3c1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور – 
+ حي طيبة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261231T142000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
