@@ -20,39 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-80673796-b078-41da-96a8-4abaa955817d@alwahhabi.com
-DTSTAMP:20261214T131000Z
-LAST-MODIFIED:20261214T131000Z
-DTSTART;TZID=Asia/Riyadh:20261210T080000
-DTEND;TZID=Asia/Riyadh:20261214T180000
-SUMMARY:أرض زراعية ومزارع 7\,500 م² – ضرماء
-LOCATION:ضرماء
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 7\,500 م²\n
- الموقع: ضرماء\nالمنطقة: الرياض\nالافتتاح: 
- 2026-12-10 08:00 (توقيت الرياض)\nالإغلاق: 2026-12-14 18:
- 00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤ
- سسة مكتب مفتاحي العقاري\nالمزاد: بساتين ض
- رما\nسعر الافتتاح: 2\,200\,000 ر.س\nعدد المزايد
- ات: 1\nعدد المزايدين: 1\nأعلى مزايدة: 2\,200\,000 
- ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/8067
- 3796-b078-41da-96a8-4abaa955817d\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/80673796-b078-41da-96a8-4abaa95
- 5817d
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 7\,500 م² – ضرماء
-TRIGGER;VALUE=DATE-TIME:20261214T140000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-8f99a86b-2a2c-4451-a5ca-0e5247cf845f@alwahhabi.com
-DTSTAMP:20261214T131000Z
-LAST-MODIFIED:20261214T131000Z
+DTSTAMP:20261214T151600Z
+LAST-MODIFIED:20261214T151600Z
 DTSTART;TZID=Asia/Riyadh:20261210T080000
 DTEND;TZID=Asia/Riyadh:20261214T183000
 SUMMARY:أرض زراعية ومزارع 3\,450 م² – ضرماء
@@ -71,40 +41,5 @@ URL:https://auctions.infath.gov.sa/auctions/8f99a86b-2a2c-4451-a5ca-0e5247c
  f845f
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 3\,450 م² – ضرماء
-TRIGGER;VALUE=DATE-TIME:20261214T143000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-db65eaeb-8912-4817-baff-8b50be0f564c@alwahhabi.com
-DTSTAMP:20261214T131000Z
-LAST-MODIFIED:20261214T131000Z
-DTSTART;TZID=Asia/Riyadh:20261210T080000
-DTEND;TZID=Asia/Riyadh:20261214T181000
-SUMMARY:أرض زراعية ومزارع 6\,000 م² – ضرماء
-LOCATION:ضرماء
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 6\,00
- 0 م²\nالموقع: ضرماء\nالمنطقة: الرياض\nالافت
- تاح: 2026-12-10 08:00 (توقيت الرياض)\nالإغلاق: 2026-1
- 2-14 18:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
- ة: مؤسسة مكتب مفتاحي العقاري\nالمزاد: بسا
- تين ضرما\nسعر الافتتاح: 760\,000 ر.س\nعدد المز
- ايدين: 4\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
- ons/db65eaeb-8912-4817-baff-8b50be0f564c\nمرصد المزادات: https
- ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
- د من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/db65eaeb-8912-4817-baff-8b50be0
- f564c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 6\,000 م² – ضرماء
-TRIGGER;VALUE=DATE-TIME:20261214T141000Z
-END:VALARM
 END:VEVENT
 END:VCALENDAR

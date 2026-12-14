@@ -19,34 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-87a5936d-b8d1-4e69-8c71-3dad64b74883@alwahhabi.com
-DTSTAMP:20261214T131000Z
-LAST-MODIFIED:20261214T131000Z
-DTSTART;TZID=Asia/Riyadh:20261210T120000
-DTEND;TZID=Asia/Riyadh:20261214T163400
-SUMMARY:استراحة 237 م² – بني ظفر، المدينة المن
- ورة
-LOCATION:المدينة المنورة، بني ظفر
-DESCRIPTION:نوع العقار: استراحة\nالمساحة: 237 م²\n
- الموقع: المدينة المنورة، بني ظفر\nالمنطق
- ة: المدينة المنورة\nالافتتاح: 2026-12-10 12:00 (ت
- وقيت الرياض)\nالإغلاق: 2026-12-14 16:34 (توقيت ال
- رياض)\nالمنصة: إنفاذ\nالشركة: شركة بن سعيد
- ان للخدمات العقارية شركة شخص واحد\nالمزا
- د: قباء المدينة\nسعر الافتتاح: 520\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/87a5936d-b8d1-4
- e69-8c71-3dad64b74883\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/87a5936d-b8d1-4e69-8c71-3dad64b
- 74883
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-4dfda93d-6aa6-45a2-90d1-1e1e7e8c0145@alwahhabi.com
-DTSTAMP:20261214T131000Z
-LAST-MODIFIED:20261214T131000Z
+DTSTAMP:20261214T151600Z
+LAST-MODIFIED:20261214T151600Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T182000
 SUMMARY:استراحة 1\,883 م² – الفويلق، البكيرية
@@ -74,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-58d303c5-fd5b-4b37-aec3-de079828afb0@alwahhabi.com
-DTSTAMP:20261214T131000Z
-LAST-MODIFIED:20261214T131000Z
+DTSTAMP:20261214T151600Z
+LAST-MODIFIED:20261214T151600Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T161000
 SUMMARY:استراحة 528 م² – الحي الأخضر، بريدة
@@ -103,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b322c33e-456e-498b-b634-f4c9be173a0f@alwahhabi.com
-DTSTAMP:20261214T131000Z
-LAST-MODIFIED:20261214T131000Z
+DTSTAMP:20261214T151600Z
+LAST-MODIFIED:20261214T151600Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T173000
 SUMMARY:استراحة 1\,420 م² – المنتزه الغربى، بري
@@ -133,8 +108,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66701@alwahhabi.com
-DTSTAMP:20261214T131000Z
-LAST-MODIFIED:20261214T131000Z
+DTSTAMP:20261214T151600Z
+LAST-MODIFIED:20261214T151600Z
 DTSTART;TZID=Asia/Riyadh:20261220T110000
 DTEND;TZID=Asia/Riyadh:20261222T210000
 SUMMARY:استراحة 10\,000 م² – الدرعية
@@ -161,8 +136,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b3a940aa-6ba9-4227-a463-81d786c0334e@alwahhabi.com
-DTSTAMP:20261214T131000Z
-LAST-MODIFIED:20261214T131000Z
+DTSTAMP:20261214T151600Z
+LAST-MODIFIED:20261214T151600Z
 DTSTART;TZID=Asia/Riyadh:20261224T110000
 DTEND;TZID=Asia/Riyadh:20261228T165000
 SUMMARY:استراحة 1\,750 م² – حي المصيف، تبوك
@@ -188,9 +163,37 @@ TRIGGER;VALUE=DATE-TIME:20261228T125000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-ec00e3a4-35ab-4610-99f7-3a1f38313e55@alwahhabi.com
+DTSTAMP:20261214T151600Z
+LAST-MODIFIED:20261214T151600Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T180000
+SUMMARY:استراحة 3\,625 م² – حي الرمال، الرياض
+LOCATION:الرياض، حي الرمال
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 3\,625 م
+ ²\nالموقع: الرياض، حي الرمال\nالمنطقة: الر
+ ياض\nالافتتاح: 2026-12-28 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-30 18:00 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالمزاد: مزاد أوج الرياض\nصفحة المزاد:
+  https://auctions.infath.gov.sa/auctions/ec00e3a4-35ab-4610-99f7-3a1f38313
+ e55\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ec00e3a4-35ab-4610-99f7-3a1f383
+ 13e55
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 3\,625 م² – حي الرمال، الرياض
+TRIGGER;VALUE=DATE-TIME:20261230T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mobasher-66755@alwahhabi.com
-DTSTAMP:20261214T131000Z
-LAST-MODIFIED:20261214T131000Z
+DTSTAMP:20261214T151600Z
+LAST-MODIFIED:20261214T151600Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T161500
 SUMMARY:استراحة 991 م² – حي الفضيلة، جدة
