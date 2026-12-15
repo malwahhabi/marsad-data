@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في غير محددة - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ غير محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,138 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-9eb01bdf-35d4-429c-aafe-253036c548dc@alwahhabi.com
+DTSTAMP:20261215T115700Z
+LAST-MODIFIED:20261215T115700Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T164000
+SUMMARY:عمارة 380 م² – حي خيف الأغوات
+LOCATION:حي خيف الأغوات
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 380
+  م²\nالموقع: حي خيف الأغوات\nالافتتاح: 2026-12
+ -26 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-28 16:40 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: ديار 
+ طيبة\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/9
+ eb01bdf-35d4-429c-aafe-253036c548dc\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9eb01bdf-35d4-429c-aafe-253036c
+ 548dc
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 80 م² – حي خيف الأغوات
+TRIGGER;VALUE=DATE-TIME:20261228T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9f974119-5cee-46b9-b6de-907cb7027624@alwahhabi.com
+DTSTAMP:20261215T115700Z
+LAST-MODIFIED:20261215T115700Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T163000
+SUMMARY:عمارة 200 م² – قربان
+LOCATION:قربان
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 200
+  م²\nالموقع: قربان\nالافتتاح: 2026-12-26 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-28 16:30 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالمزاد: ديار طيبة\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/9f974119-5cee-46b
+ 9-b6de-907cb7027624\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9f974119-5cee-46b9-b6de-907cb70
+ 27624
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ 00 م² – قربان
+TRIGGER;VALUE=DATE-TIME:20261228T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a83ed6f9-649d-47ea-9fb4-f294f8d289fd@alwahhabi.com
+DTSTAMP:20261215T115700Z
+LAST-MODIFIED:20261215T115700Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T160000
+SUMMARY:عمارة 236 م² – حي بني ظفر
+LOCATION:حي بني ظفر
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 236
+  م²\nالموقع: حي بني ظفر\nالافتتاح: 2026-12-26 10:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-28 16:00 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: ديار طيبة\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/a83ed6f9-64
+ 9d-47ea-9fb4-f294f8d289fd\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a83ed6f9-649d-47ea-9fb4-f294f8d
+ 289fd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ 36 م² – حي بني ظفر
+TRIGGER;VALUE=DATE-TIME:20261228T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-aaf9ae13-be85-4893-95ae-205a3cb56974@alwahhabi.com
+DTSTAMP:20261215T115700Z
+LAST-MODIFIED:20261215T115700Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T171000
+SUMMARY:عمارة – العريض
+LOCATION:العريض
+DESCRIPTION:نوع العقار: عمارة\nالموقع: العريض\nا
+ لافتتاح: 2026-12-26 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-28 17:10 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: ديار طيبة\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/aaf9ae13-be85-4893-95ae-205a3cb56974\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/aaf9ae13-be85-4893-95ae-205a3cb
+ 56974
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – العريض
+TRIGGER;VALUE=DATE-TIME:20261228T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b0b408bf-47d8-4015-b19e-482e1829f416@alwahhabi.com
+DTSTAMP:20261215T115700Z
+LAST-MODIFIED:20261215T115700Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T161000
+SUMMARY:عمارة 258 م² – حي بني معاوية
+LOCATION:حي بني معاوية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 258
+  م²\nالموقع: حي بني معاوية\nالافتتاح: 2026-12-2
+ 6 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-28 16:10 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالمزاد: ديار ط
+ يبة\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b0b
+ 408bf-47d8-4015-b19e-482e1829f416\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b0b408bf-47d8-4015-b19e-482e182
+ 9f416
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ 58 م² – حي بني معاوية
+TRIGGER;VALUE=DATE-TIME:20261228T121000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

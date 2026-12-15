@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-66671@alwahhabi.com
-DTSTAMP:20261215T095100Z
-LAST-MODIFIED:20261215T095100Z
+DTSTAMP:20261215T115700Z
+LAST-MODIFIED:20261215T115700Z
 DTSTART;TZID=Asia/Riyadh:20261220T120000
 DTEND;TZID=Asia/Riyadh:20261222T173000
 SUMMARY:محطة وقود 19\,551 م² – حي ( العلا)، الريا
@@ -45,6 +45,87 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
  قود 19\,551 م² – حي ( العلا)، الرياض
 TRIGGER;VALUE=DATE-TIME:20261222T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-179a9059-7bd1-43b9-a5e9-432043445cca@alwahhabi.com
+DTSTAMP:20261215T115700Z
+LAST-MODIFIED:20261215T115700Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T170000
+SUMMARY:محطة وقود 33\,102 م² – الصويدرة
+LOCATION:الصويدرة
+DESCRIPTION:نوع العقار: محطة وقود\nالمساحة: 33\,102
+  م²\nالموقع: الصويدرة\nالافتتاح: 2026-12-26 10:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-28 17:00 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: ديار طيبة\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/179a9059-7bd1
+ -43b9-a5e9-432043445cca\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/179a9059-7bd1-43b9-a5e9-4320434
+ 45cca
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
+ قود 33\,102 م² – الصويدرة
+TRIGGER;VALUE=DATE-TIME:20261228T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-308f41ce-e0a8-44e6-a3b2-74987e7f8b72@alwahhabi.com
+DTSTAMP:20261215T115700Z
+LAST-MODIFIED:20261215T115700Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T162000
+SUMMARY:محطة وقود 6\,738 م² – العهن
+LOCATION:العهن
+DESCRIPTION:نوع العقار: محطة وقود\nالمساحة: 6\,738 
+ م²\nالموقع: العهن\nالافتتاح: 2026-12-26 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-28 16:20 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: ديار طيبة\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/308f41ce-e0a8-44e6-
+ a3b2-74987e7f8b72\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/308f41ce-e0a8-44e6-a3b2-74987e7
+ f8b72
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
+ قود 6\,738 م² – العهن
+TRIGGER;VALUE=DATE-TIME:20261228T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-376b27a8-59e4-4d20-a10d-e177be06262b@alwahhabi.com
+DTSTAMP:20261215T115700Z
+LAST-MODIFIED:20261215T115700Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T165000
+SUMMARY:محطة وقود 2\,491 م² – الذهب، المهد
+LOCATION:المهد، الذهب
+DESCRIPTION:نوع العقار: محطة\nالمساحة: 2\,491 م²\nا
+ لموقع: المهد، الذهب\nالافتتاح: 2026-12-26 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-28 16:50 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: ديار طيبة\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/376b27a8-59e4
+ -4d20-a10d-e177be06262b\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/376b27a8-59e4-4d20-a10d-e177be0
+ 6262b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
+ قود 2\,491 م² – الذهب، المهد
+TRIGGER;VALUE=DATE-TIME:20261228T125000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات محطة وقود في المهد - محمد ال
+ وهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات محطة وقود الجارية والقادمة
+  في المهد.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-376b27a8-59e4-4d20-a10d-e177be06262b@alwahhabi.com
+DTSTAMP:20261215T115700Z
+LAST-MODIFIED:20261215T115700Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T165000
+SUMMARY:محطة وقود 2\,491 م² – الذهب، المهد
+LOCATION:المهد، الذهب
+DESCRIPTION:نوع العقار: محطة\nالمساحة: 2\,491 م²\nا
+ لموقع: المهد، الذهب\nالافتتاح: 2026-12-26 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-28 16:50 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: ديار طيبة\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/376b27a8-59e4
+ -4d20-a10d-e177be06262b\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/376b27a8-59e4-4d20-a10d-e177be0
+ 6262b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
+ قود 2\,491 م² – الذهب، المهد
+TRIGGER;VALUE=DATE-TIME:20261228T125000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR
