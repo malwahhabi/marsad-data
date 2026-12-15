@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-c03b2edf-c341-4292-8d82-628de32543f5@alwahhabi.com
-DTSTAMP:20261215T115700Z
-LAST-MODIFIED:20261215T115700Z
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
 DTSTART;TZID=Asia/Riyadh:20261212T090000
 DTEND;TZID=Asia/Riyadh:20261215T172000
 SUMMARY:فيلا 465 م² – حي المحمدية بالجوف، سكاك
@@ -35,7 +35,7 @@ DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 465
  المنصة: إنفاذ\nالشركة: مؤسسة ابراهيم عبدا
  لله براهيم القرعاوي العقارية\nالمزاد: رو
  اسي الجوف\nسعر الافتتاح: 282\,000 ر.س\nعدد الم
- زايدات: 2\nعدد المزايدين: 2\nأعلى مزايدة: 285\
+ زايدات: 3\nعدد المزايدين: 3\nأعلى مزايدة: 288\
  ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
  /c03b2edf-c341-4292-8d82-628de32543f5\nمرصد المزادات: https://
  alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
@@ -44,11 +44,5 @@ URL:https://auctions.infath.gov.sa/auctions/c03b2edf-c341-4292-8d82-628de32
  543f5
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 465
-  م² – حي المحمدية بالجوف، سكاكا
-TRIGGER;VALUE=DATE-TIME:20261215T132000Z
-END:VALARM
 END:VEVENT
 END:VCALENDAR

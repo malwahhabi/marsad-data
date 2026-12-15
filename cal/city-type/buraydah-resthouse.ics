@@ -20,39 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-58d303c5-fd5b-4b37-aec3-de079828afb0@alwahhabi.com
-DTSTAMP:20261215T115700Z
-LAST-MODIFIED:20261215T115700Z
-DTSTART;TZID=Asia/Riyadh:20261212T100000
-DTEND;TZID=Asia/Riyadh:20261215T161000
-SUMMARY:استراحة 528 م² – الحي الأخضر، بريدة
-LOCATION:بريدة، الحي الأخضر
-DESCRIPTION:نوع العقار: استراحة\nالمساحة: 528 م²\n
- الموقع: بريدة، الحي الأخضر\nالمنطقة: القص
- يم\nالافتتاح: 2026-12-12 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-15 16:10 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة صفقة الأولى للمزادات\nال
- مزاد: فرص القصيم\nسعر الافتتاح: 425\,000 ر.س\nع
- دد المزايدات: 1\nعدد المزايدين: 2\nأعلى مزا
- يدة: 425\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov
- .sa/auctions/58d303c5-fd5b-4b37-aec3-de079828afb0\nمرصد المزادا
- ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
- ة. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/58d303c5-fd5b-4b37-aec3-de07982
- 8afb0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 528 م² – الحي الأخضر، بريدة
-TRIGGER;VALUE=DATE-TIME:20261215T121000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-b322c33e-456e-498b-b634-f4c9be173a0f@alwahhabi.com
-DTSTAMP:20261215T115700Z
-LAST-MODIFIED:20261215T115700Z
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
 DTSTART;TZID=Asia/Riyadh:20261212T100000
 DTEND;TZID=Asia/Riyadh:20261215T173000
 SUMMARY:استراحة 1\,420 م² – المنتزه الغربى، بري
@@ -72,11 +42,5 @@ URL:https://auctions.infath.gov.sa/auctions/b322c33e-456e-498b-b634-f4c9be1
  73a0f
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 1\,420 م² – المنتزه الغربى، بريدة
-TRIGGER;VALUE=DATE-TIME:20261215T133000Z
-END:VALARM
 END:VEVENT
 END:VCALENDAR

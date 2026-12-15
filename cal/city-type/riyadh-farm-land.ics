@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-66665@alwahhabi.com
-DTSTAMP:20261215T115700Z
-LAST-MODIFIED:20261215T115700Z
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
 DTSTART;TZID=Asia/Riyadh:20261220T120000
 DTEND;TZID=Asia/Riyadh:20261222T160000
 SUMMARY:أرض زراعية ومزارع 6\,000 م² – حي العمار
@@ -46,6 +46,33 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
  اعية ومزارع 6\,000 م² – حي العمارية، الرياض
 TRIGGER;VALUE=DATE-TIME:20261222T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c92e1be8-c996-4197-9b02-f98048c2e656@alwahhabi.com
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T175000
+SUMMARY:أرض زراعية ومزارع – نمار، الرياض
+LOCATION:الرياض، نمار
+DESCRIPTION:نوع العقار: أرض زراعية\nالموقع: الر
+ ياض، نمار\nالمنطقة: الرياض\nالافتتاح: 2027-01
+ -03 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 17:50 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: رِباع
+  الرياض\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/c92e1be8-c996-4197-9b02-f98048c2e656\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c92e1be8-c996-4197-9b02-f98048c
+ 2e656
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – نمار، الرياض
+TRIGGER;VALUE=DATE-TIME:20270105T135000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

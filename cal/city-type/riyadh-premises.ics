@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:soum-16215@alwahhabi.com
-DTSTAMP:20261215T115700Z
-LAST-MODIFIED:20261215T115700Z
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
 DTSTART;TZID=Asia/Riyadh:20261221T130000
 DTEND;TZID=Asia/Riyadh:20261224T160000
 SUMMARY:مبنى 2\,247 م² – الرياض
@@ -47,8 +47,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66897@alwahhabi.com
-DTSTAMP:20261215T115700Z
-LAST-MODIFIED:20261215T115700Z
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T163000
 SUMMARY:مبنى 1\,260 م² – حي العزيزية، الرياض
@@ -71,6 +71,33 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 1\,
  260 م² – حي العزيزية، الرياض
 TRIGGER;VALUE=DATE-TIME:20261229T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7e7b2cea-ec5a-40d7-b753-2086f58b43ab@alwahhabi.com
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T171000
+SUMMARY:مبنى – حي اليمامة، الرياض
+LOCATION:الرياض، حي اليمامة
+DESCRIPTION:نوع العقار: مبنى\nالموقع: الرياض، ح
+ ي اليمامة\nالمنطقة: الرياض\nالافتتاح: 2027-01
+ -03 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 17:10 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: رِباع
+  الرياض\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/7e7b2cea-ec5a-40d7-b753-2086f58b43ab\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7e7b2cea-ec5a-40d7-b753-2086f58
+ b43ab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى –
+  حي اليمامة، الرياض
+TRIGGER;VALUE=DATE-TIME:20270105T131000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

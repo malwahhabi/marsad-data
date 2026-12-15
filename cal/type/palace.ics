@@ -19,37 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:saudiauctions-48328@alwahhabi.com
-DTSTAMP:20261215T115700Z
-LAST-MODIFIED:20261215T115700Z
-DTSTART;TZID=Asia/Riyadh:20261213T090000
-DTEND;TZID=Asia/Riyadh:20261215T170000
-SUMMARY:قصر 2\,501 م² – الرياض
-LOCATION:الرياض
-DESCRIPTION:نوع العقار: قصر\nالمساحة: 2\,501 م²\nال
- موقع: الرياض\nالمنطقة: الرياض\nالافتتاح: 20
- 26-12-13 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-15 17:00
-  (توقيت الرياض)\nالمنصة: السعودية للمزادا
- ت\nالشركة: شركة سطوة العقارية\nالمزاد: مزا
- د أيقونة الرمال\nسعر الافتتاح: 7\,700\,000 ر.س\n
- صفحة المزاد: https://auctions.com.sa/auction_live/33825\nمرص
- د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
- ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
-URL:https://auctions.com.sa/auction_live/33825
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: قصر 2\,50
- 1 م² – الرياض
-TRIGGER;VALUE=DATE-TIME:20261215T130000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-73bc4207-b18a-4c12-bd98-4ffa8d574f6a@alwahhabi.com
-DTSTAMP:20261215T115700Z
-LAST-MODIFIED:20261215T115700Z
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
 DTSTART;TZID=Asia/Riyadh:20261224T110000
 DTEND;TZID=Asia/Riyadh:20261228T162000
 SUMMARY:قصر 15\,700 م² – حي الرحمانية، تيماء
@@ -72,6 +44,33 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: قصر 15\,7
  00 م² – حي الرحمانية، تيماء
 TRIGGER;VALUE=DATE-TIME:20261228T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-dbe777a3-dc5f-4c00-a9da-6adbd144fd1a@alwahhabi.com
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T174000
+SUMMARY:قصر – حي المروة، الرياض
+LOCATION:الرياض، حي المروة
+DESCRIPTION:نوع العقار: قصر\nالموقع: الرياض، حي 
+ المروة\nالمنطقة: الرياض\nالافتتاح: 2027-01-03 1
+ 0:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 17:40 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالمزاد: رِباع ال
+ رياض\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d
+ be777a3-dc5f-4c00-a9da-6adbd144fd1a\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/dbe777a3-dc5f-4c00-a9da-6adbd14
+ 4fd1a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: قصر – 
+ حي المروة، الرياض
+TRIGGER;VALUE=DATE-TIME:20270105T134000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

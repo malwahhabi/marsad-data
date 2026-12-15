@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48337@alwahhabi.com
-DTSTAMP:20261215T115700Z
-LAST-MODIFIED:20261215T115700Z
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261217T200000
 SUMMARY:أرض زراعية ومزارع 50\,000 م² – حي السهبا
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-0f12211e-bc0a-48e6-842a-e7d841deca5a@alwahhabi.com
-DTSTAMP:20261215T115700Z
-LAST-MODIFIED:20261215T115700Z
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
 DTSTART;TZID=Asia/Riyadh:20261215T110000
 DTEND;TZID=Asia/Riyadh:20261217T171500
 SUMMARY:بيت 360 م² – حي السلمية، الخرج
@@ -78,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-186e26b5-0316-4416-8c07-497e258810b5@alwahhabi.com
-DTSTAMP:20261215T115700Z
-LAST-MODIFIED:20261215T115700Z
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
 DTSTART;TZID=Asia/Riyadh:20261215T110000
 DTEND;TZID=Asia/Riyadh:20261217T171000
 SUMMARY:فيلا 630 م² – حي الريحان، الخرج
@@ -107,8 +107,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-469b3969-8b1c-44a1-b853-5e53295abfb6@alwahhabi.com
-DTSTAMP:20261215T115700Z
-LAST-MODIFIED:20261215T115700Z
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
 DTSTART;TZID=Asia/Riyadh:20261215T110000
 DTEND;TZID=Asia/Riyadh:20261217T172500
 SUMMARY:أرض تجارية 739 م² – حي الفيصلية سكني ت
@@ -139,8 +139,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e1916acd-1b33-48f7-a45a-7b0eaabc7d14@alwahhabi.com
-DTSTAMP:20261215T115700Z
-LAST-MODIFIED:20261215T115700Z
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
 DTSTART;TZID=Asia/Riyadh:20261215T110000
 DTEND;TZID=Asia/Riyadh:20261217T173500
 SUMMARY:أرض زراعية ومزارع 122\,500 م² – الخرج
@@ -168,8 +168,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48339@alwahhabi.com
-DTSTAMP:20261215T115700Z
-LAST-MODIFIED:20261215T115700Z
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261223T180000
 SUMMARY:أخرى 10\,000 م² – حي القطار، الخرج
@@ -192,6 +192,197 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 10\
  ,000 م² – حي القطار، الخرج
 TRIGGER;VALUE=DATE-TIME:20261223T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2426068e-91be-4c9f-b690-04cf7d9c822e@alwahhabi.com
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T154000
+SUMMARY:أرض زراعية ومزارع – حي محيرقه، الخرج
+LOCATION:الخرج، حي محيرقه
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الخ
+ رج، حي محيرقه\nالافتتاح: 2026-12-29 12:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-31 15:40 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالمزاد: مزارع الخرج\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/2426068e-91be-4c9f-b
+ 690-04cf7d9c822e\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2426068e-91be-4c9f-b690-04cf7d9
+ c822e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – حي محيرقه، الخرج
+TRIGGER;VALUE=DATE-TIME:20261231T114000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-35a2a016-7722-4834-8c8e-b078cab815fb@alwahhabi.com
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T170000
+SUMMARY:أرض زراعية ومزارع – حي العفجة بالرفا
+ ع، الخرج
+LOCATION:الخرج، حي العفجة بالرفاع
+DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمو
+ قع: الخرج، حي العفجة بالرفاع\nالافتتاح: 202
+ 6-12-29 12:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:00 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: مزا
+ رع الخرج\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/35a2a016-7722-4834-8c8e-b078cab815fb\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/35a2a016-7722-4834-8c8e-b078cab
+ 815fb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – حي العفجة بالرفاع، الخرج
+TRIGGER;VALUE=DATE-TIME:20261231T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4ba0ad67-d030-4faa-9007-34a6c9cb3da9@alwahhabi.com
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T155000
+SUMMARY:أرض زراعية ومزارع – حي النهضة، الخرج
+LOCATION:الخرج، حي النهضة
+DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمو
+ قع: الخرج، حي النهضة\nالافتتاح: 2026-12-29 12:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-31 15:50 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: مزارع الخرج
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/4ba0ad67-
+ d030-4faa-9007-34a6c9cb3da9\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4ba0ad67-d030-4faa-9007-34a6c9c
+ b3da9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – حي النهضة، الخرج
+TRIGGER;VALUE=DATE-TIME:20261231T115000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7c527ee3-483f-412a-ad6b-3d72c679cd44@alwahhabi.com
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T165000
+SUMMARY:أرض زراعية ومزارع – حي القطار، الخرج
+LOCATION:الخرج، حي القطار
+DESCRIPTION:نوع العقار: استراحة\nالموقع: الخرج،
+  حي القطار\nالافتتاح: 2026-12-29 12:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-31 16:50 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالمزاد: مزارع الخرج\nصفحة الم
+ زاد: https://auctions.infath.gov.sa/auctions/7c527ee3-483f-412a-ad6b-3d
+ 72c679cd44\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7c527ee3-483f-412a-ad6b-3d72c67
+ 9cd44
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – حي القطار، الخرج
+TRIGGER;VALUE=DATE-TIME:20261231T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-895975b5-beb1-4eb1-849e-6f09d696a9fd@alwahhabi.com
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T163000
+SUMMARY:أرض زراعية ومزارع – الخرج
+LOCATION:الخرج
+DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمو
+ قع: الخرج\nالافتتاح: 2026-12-29 12:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-31 16:30 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالمزاد: مزارع الخرج\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/895975b5-beb1-4eb1-849e-6f09
+ d696a9fd\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/895975b5-beb1-4eb1-849e-6f09d69
+ 6a9fd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – الخرج
+TRIGGER;VALUE=DATE-TIME:20261231T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a75dca86-43d1-4c9a-b7c8-97156c6c2301@alwahhabi.com
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T161000
+SUMMARY:أرض زراعية ومزارع – حي الخالدية، الخ
+ رج
+LOCATION:الخرج، حي الخالدية
+DESCRIPTION:نوع العقار: استراحة\nالموقع: الخرج،
+  حي الخالدية\nالافتتاح: 2026-12-29 12:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-31 16:10 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالمزاد: مزارع الخرج\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/a75dca86-43d1-4c9a-b7c
+ 8-97156c6c2301\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a75dca86-43d1-4c9a-b7c8-97156c6
+ c2301
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – حي الخالدية، الخرج
+TRIGGER;VALUE=DATE-TIME:20261231T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b1bfccf6-6e30-46af-9452-020be278cf90@alwahhabi.com
+DTSTAMP:20261215T140400Z
+LAST-MODIFIED:20261215T140400Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T160000
+SUMMARY:أرض زراعية ومزارع – الدلم، الخرج
+LOCATION:الخرج، الدلم
+DESCRIPTION:نوع العقار: مزرعة\nالموقع: الخرج، ا
+ لدلم\nالافتتاح: 2026-12-29 12:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-31 16:00 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالمزاد: مزارع الخرج\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/b1bfccf6-6e30-46af-9452-020be278cf90\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/b1bfccf6-6e30-46af-9452-020be27
+ 8cf90
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – الدلم، الخرج
+TRIGGER;VALUE=DATE-TIME:20261231T120000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
