@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:03+03:00",
+  "generated_at": "2026-12-15T08:00+03:00",
   "base": "https://malwahhabi.github.io/marsad-data/",
   "all": "auctions.ics",
   "feeds": [
@@ -7,8 +7,8 @@
       "id": "all",
       "path": "auctions.ics",
       "name": "مزادات العقار - محمد الوهابي",
-      "n": 830,
-      "bytes": 1178854
+      "n": 858,
+      "bytes": 1215976
     },
     {
       "id": "city:الرياض",
@@ -16,7 +16,7 @@
       "path": "cal/city/riyadh.ics",
       "name": "مزادات الرياض - محمد الوهابي",
       "n": 163,
-      "bytes": 227544
+      "bytes": 227616
     },
     {
       "id": "city:جدة",
@@ -24,7 +24,7 @@
       "path": "cal/city/jeddah.ics",
       "name": "مزادات جدة - محمد الوهابي",
       "n": 119,
-      "bytes": 168014
+      "bytes": 168048
     },
     {
       "id": "city:رياض الخبراء",
@@ -33,6 +33,14 @@
       "name": "مزادات رياض الخبراء - محمد الوهابي",
       "n": 107,
       "bytes": 157242
+    },
+    {
+      "id": "city:الأحساء",
+      "city": "الأحساء",
+      "path": "cal/city/ahsa.ics",
+      "name": "مزادات الأحساء - محمد الوهابي",
+      "n": 57,
+      "bytes": 80697
     },
     {
       "id": "city:الطائف",
@@ -65,14 +73,6 @@
       "name": "مزادات الدمام - محمد الوهابي",
       "n": 32,
       "bytes": 45420
-    },
-    {
-      "id": "city:الأحساء",
-      "city": "الأحساء",
-      "path": "cal/city/ahsa.ics",
-      "name": "مزادات الأحساء - محمد الوهابي",
-      "n": 29,
-      "bytes": 43681
     },
     {
       "id": "city:تبوك",
@@ -695,8 +695,8 @@
       "type": "أرض سكنية",
       "path": "cal/type/residential-land.ics",
       "name": "مزادات أرض سكنية - محمد الوهابي",
-      "n": 245,
-      "bytes": 349663
+      "n": 273,
+      "bytes": 386680
     },
     {
       "id": "type:أرض زراعية ومزارع",
@@ -712,7 +712,7 @@
       "path": "cal/type/villa.ics",
       "name": "مزادات فيلا - محمد الوهابي",
       "n": 140,
-      "bytes": 198962
+      "bytes": 199067
     },
     {
       "id": "type:عمارة",
@@ -815,8 +815,8 @@
       "type": "__land",
       "path": "cal/type/all-lands.ics",
       "name": "مزادات الأراضي - محمد الوهابي",
-      "n": 458,
-      "bytes": 656483
+      "n": 486,
+      "bytes": 693500
     },
     {
       "id": "type:__bld",
@@ -824,7 +824,7 @@
       "path": "cal/type/buildings.ics",
       "name": "مزادات المباني والوحدات - محمد الوهابي",
       "n": 370,
-      "bytes": 520334
+      "bytes": 520439
     },
     {
       "id": "city-type:رياض الخبراء|أرض زراعية ومزارع",
@@ -851,7 +851,16 @@
       "path": "cal/city-type/jeddah-residential-land.ics",
       "name": "مزادات أرض سكنية في جدة - محمد الوهابي",
       "n": 55,
-      "bytes": 79067
+      "bytes": 79068
+    },
+    {
+      "id": "city-type:الأحساء|أرض سكنية",
+      "city": "الأحساء",
+      "type": "أرض سكنية",
+      "path": "cal/city-type/ahsa-residential-land.ics",
+      "name": "مزادات أرض سكنية في الأحساء - محمد الوهابي",
+      "n": 43,
+      "bytes": 60691
     },
     {
       "id": "city-type:الرياض|فيلا",
@@ -860,7 +869,7 @@
       "path": "cal/city-type/riyadh-villa.ics",
       "name": "مزادات فيلا في الرياض - محمد الوهابي",
       "n": 32,
-      "bytes": 45794
+      "bytes": 45866
     },
     {
       "id": "city-type:الرياض|أرض تجارية",
@@ -887,7 +896,7 @@
       "path": "cal/city-type/jeddah-villa.ics",
       "name": "مزادات فيلا في جدة - محمد الوهابي",
       "n": 20,
-      "bytes": 28748
+      "bytes": 28781
     },
     {
       "id": "city-type:المدينة المنورة|بيت",
@@ -897,15 +906,6 @@
       "name": "مزادات بيت في المدينة المنورة - محمد الوهابي",
       "n": 16,
       "bytes": 23273
-    },
-    {
-      "id": "city-type:الأحساء|أرض سكنية",
-      "city": "الأحساء",
-      "type": "أرض سكنية",
-      "path": "cal/city-type/ahsa-residential-land.ics",
-      "name": "مزادات أرض سكنية في الأحساء - محمد الوهابي",
-      "n": 15,
-      "bytes": 23675
     },
     {
       "id": "city-type:الدمام|عمارة",
@@ -2658,8 +2658,8 @@
       "src": "infath",
       "path": "cal/src/infath.ics",
       "name": "مزادات إنفاذ - محمد الوهابي",
-      "n": 687,
-      "bytes": 988235
+      "n": 715,
+      "bytes": 1025357
     },
     {
       "id": "src:mobasher",
