@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-c6dcb6f0-e9bf-416d-9203-66272641e20c@alwahhabi.com
-DTSTAMP:20261215T164200Z
-LAST-MODIFIED:20261215T164200Z
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T191000
 SUMMARY:أرض سكنية 4\,899 م² – ابانات
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e35b56cb-fe90-4718-a420-08d6d4c77d23@alwahhabi.com
-DTSTAMP:20261215T164200Z
-LAST-MODIFIED:20261215T164200Z
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
 DTSTART;TZID=Asia/Riyadh:20261213T110000
 DTEND;TZID=Asia/Riyadh:20261216T192000
 SUMMARY:أرض تجارية 4\,227 م² – ابانات
@@ -77,9 +77,38 @@ TRIGGER;VALUE=DATE-TIME:20261216T152000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-fb190324-dbca-4cc9-9b28-61f7fc059c12@alwahhabi.com
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
+DTSTART;TZID=Asia/Riyadh:20261213T110000
+DTEND;TZID=Asia/Riyadh:20261216T185000
+SUMMARY:أرض سكنية 1\,444 م² – ابانات
+LOCATION:ابانات
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,444 
+ م²\nالموقع: ابانات\nالمنطقة: القصيم\nالافت
+ تاح: 2026-12-13 11:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-16 18:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة رواد المقاييس للخدمات العقارية\nا
+ لمزاد: رواد القصيم\nسعر الافتتاح: 103\,500 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/fb190324-
+ dbca-4cc9-9b28-61f7fc059c12\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fb190324-dbca-4cc9-9b28-61f7fc0
+ 59c12
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,444 م² – ابانات
+TRIGGER;VALUE=DATE-TIME:20261216T145000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-cc37c43c-7269-4a6f-9ce2-a564db32691a@alwahhabi.com
-DTSTAMP:20261215T164200Z
-LAST-MODIFIED:20261215T164200Z
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T185000
 SUMMARY:فيلا 400 م² – حي مرموثة، ابانات

@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات محطة وقود في المدينة المنو
+ رة - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات محطة وقود الجارية والقادمة
+  في المدينة المنورة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-308f41ce-e0a8-44e6-a3b2-74987e7f8b72@alwahhabi.com
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T162000
+SUMMARY:محطة وقود 6\,738 م² – العهن، المدينة ال
+ منورة
+LOCATION:المدينة المنورة، العهن
+DESCRIPTION:نوع العقار: محطة وقود\nالمساحة: 6\,738 
+ م²\nالموقع: المدينة المنورة، العهن\nالمنط
+ قة: المدينة المنورة\nالافتتاح: 2026-12-26 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-28 16:20 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة مباشر 
+ للتصميم\nالمزاد: ديار طيبة\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/308f41ce-e0a8-44e6-a3b2-74987e7f8b72
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/308f41ce-e0a8-44e6-a3b2-74987e7
+ f8b72
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
+ قود 6\,738 م² – العهن، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261228T122000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

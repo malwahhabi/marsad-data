@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-66671@alwahhabi.com
-DTSTAMP:20261215T164200Z
-LAST-MODIFIED:20261215T164200Z
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
 DTSTART;TZID=Asia/Riyadh:20261220T120000
 DTEND;TZID=Asia/Riyadh:20261222T173000
 SUMMARY:محطة وقود 19\,551 م² – حي ( العلا)، الريا
@@ -49,20 +49,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-179a9059-7bd1-43b9-a5e9-432043445cca@alwahhabi.com
-DTSTAMP:20261215T164200Z
-LAST-MODIFIED:20261215T164200Z
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T170000
 SUMMARY:محطة وقود 33\,102 م² – الصويدرة
 LOCATION:الصويدرة
 DESCRIPTION:نوع العقار: محطة وقود\nالمساحة: 33\,102
-  م²\nالموقع: الصويدرة\nالافتتاح: 2026-12-26 10:00 
- (توقيت الرياض)\nالإغلاق: 2026-12-28 17:00 (توقيت ا
- لرياض)\nالمنصة: إنفاذ\nالمزاد: ديار طيبة\nص
- فحة المزاد: https://auctions.infath.gov.sa/auctions/179a9059-7bd1
- -43b9-a5e9-432043445cca\nمرصد المزادات: https://alwahhabi.com/
- mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
+  م²\nالموقع: الصويدرة\nالمنطقة: المدينة ال
+ منورة\nالافتتاح: 2026-12-26 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-28 17:00 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة مباشر للتصميم\nالمزاد
+ : ديار طيبة\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/179a9059-7bd1-43b9-a5e9-432043445cca\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/179a9059-7bd1-43b9-a5e9-4320434
  45cca
 STATUS:CONFIRMED
@@ -76,20 +77,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-308f41ce-e0a8-44e6-a3b2-74987e7f8b72@alwahhabi.com
-DTSTAMP:20261215T164200Z
-LAST-MODIFIED:20261215T164200Z
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T162000
-SUMMARY:محطة وقود 6\,738 م² – العهن
-LOCATION:العهن
+SUMMARY:محطة وقود 6\,738 م² – العهن، المدينة ال
+ منورة
+LOCATION:المدينة المنورة، العهن
 DESCRIPTION:نوع العقار: محطة وقود\nالمساحة: 6\,738 
- م²\nالموقع: العهن\nالافتتاح: 2026-12-26 10:00 (توق
- يت الرياض)\nالإغلاق: 2026-12-28 16:20 (توقيت الري
- اض)\nالمنصة: إنفاذ\nالمزاد: ديار طيبة\nصفحة
-  المزاد: https://auctions.infath.gov.sa/auctions/308f41ce-e0a8-44e6-
- a3b2-74987e7f8b72\nمرصد المزادات: https://alwahhabi.com/mazada
- t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
+ م²\nالموقع: المدينة المنورة، العهن\nالمنط
+ قة: المدينة المنورة\nالافتتاح: 2026-12-26 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-28 16:20 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة مباشر 
+ للتصميم\nالمزاد: ديار طيبة\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/308f41ce-e0a8-44e6-a3b2-74987e7f8b72
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
 URL:https://auctions.infath.gov.sa/auctions/308f41ce-e0a8-44e6-a3b2-74987e7
  f8b72
 STATUS:CONFIRMED
@@ -97,26 +101,27 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
- قود 6\,738 م² – العهن
+ قود 6\,738 م² – العهن، المدينة المنورة
 TRIGGER;VALUE=DATE-TIME:20261228T122000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-376b27a8-59e4-4d20-a10d-e177be06262b@alwahhabi.com
-DTSTAMP:20261215T164200Z
-LAST-MODIFIED:20261215T164200Z
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T165000
 SUMMARY:محطة وقود 2\,491 م² – الذهب، المهد
 LOCATION:المهد، الذهب
 DESCRIPTION:نوع العقار: محطة\nالمساحة: 2\,491 م²\nا
- لموقع: المهد، الذهب\nالافتتاح: 2026-12-26 10:00 (
- توقيت الرياض)\nالإغلاق: 2026-12-28 16:50 (توقيت ا
- لرياض)\nالمنصة: إنفاذ\nالمزاد: ديار طيبة\nص
- فحة المزاد: https://auctions.infath.gov.sa/auctions/376b27a8-59e4
- -4d20-a10d-e177be06262b\nمرصد المزادات: https://alwahhabi.com/
- mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
+ لموقع: المهد، الذهب\nالمنطقة: المدينة الم
+ نورة\nالافتتاح: 2026-12-26 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-28 16:50 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة مباشر للتصميم\nالمزاد: 
+ ديار طيبة\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/376b27a8-59e4-4d20-a10d-e177be06262b\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/376b27a8-59e4-4d20-a10d-e177be0
  6262b
 STATUS:CONFIRMED

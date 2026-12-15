@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-75d5c7b6-8705-47a8-a720-6da2825b5335@alwahhabi.com
-DTSTAMP:20261215T164200Z
-LAST-MODIFIED:20261215T164200Z
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
 DTSTART;TZID=Asia/Riyadh:20261215T110000
 DTEND;TZID=Asia/Riyadh:20261217T173000
 SUMMARY:بيت 627 م² – حي الديرة، الدلم
@@ -45,6 +45,62 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 627 
  م² – حي الديرة، الدلم
 TRIGGER;VALUE=DATE-TIME:20261217T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-895975b5-beb1-4eb1-849e-6f09d696a9fd@alwahhabi.com
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T163000
+SUMMARY:أرض زراعية ومزارع 3\,324\,400 م² – الدلم
+LOCATION:الدلم
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 3\,32
+ 4\,400 م²\nالموقع: الدلم\nالمنطقة: الرياض\nال
+ افتتاح: 2026-12-29 12:00 (توقيت الرياض)\nالإغلاق: 
+ 2026-12-31 16:30 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: مؤسسة مكان المستثمر للتجارة\nالمزا
+ د: مزارع الخرج\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/895975b5-beb1-4eb1-849e-6f09d696a9fd\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/895975b5-beb1-4eb1-849e-6f09d69
+ 6a9fd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 3\,324\,400 م² – الدلم
+TRIGGER;VALUE=DATE-TIME:20261231T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b1bfccf6-6e30-46af-9452-020be278cf90@alwahhabi.com
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T160000
+SUMMARY:أرض زراعية ومزارع 512\,775 م² – الدلم
+LOCATION:الدلم
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 512\,775 م²\
+ nالموقع: الدلم\nالمنطقة: الرياض\nالافتتاح:
+  2026-12-29 12:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 16
+ :00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: م
+ ؤسسة مكان المستثمر للتجارة\nالمزاد: مزار
+ ع الخرج\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/b1bfccf6-6e30-46af-9452-020be278cf90\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b1bfccf6-6e30-46af-9452-020be27
+ 8cf90
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 512\,775 م² – الدلم
+TRIGGER;VALUE=DATE-TIME:20261231T120000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

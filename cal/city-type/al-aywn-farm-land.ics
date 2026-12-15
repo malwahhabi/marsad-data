@@ -20,36 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-b95bc116-99cd-47f6-af74-e041bcc476b4@alwahhabi.com
-DTSTAMP:20261215T164200Z
-LAST-MODIFIED:20261215T164200Z
-DTSTART;TZID=Asia/Riyadh:20261229T120000
-DTEND;TZID=Asia/Riyadh:20261231T162000
-SUMMARY:أرض زراعية ومزارع – طريق، العيون
-LOCATION:العيون، طريق
-DESCRIPTION:نوع العقار: دور سكني\nالموقع: العيو
- ن، طريق\nالافتتاح: 2026-12-29 12:00 (توقيت الرياض
- )\nالإغلاق: 2026-12-31 16:20 (توقيت الرياض)\nالمنص
- ة: إنفاذ\nالمزاد: مزارع الخرج\nصفحة المزاد
- : https://auctions.infath.gov.sa/auctions/b95bc116-99cd-47f6-af74-e041bcc4
- 76b4\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
- أسعار ليست لحظية. تأكد من صفحة المزاد قبل
-  أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/b95bc116-99cd-47f6-af74-e041bcc
- 476b4
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – طريق، العيون
-TRIGGER;VALUE=DATE-TIME:20261231T122000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:mobasher-66684@alwahhabi.com
-DTSTAMP:20261215T164200Z
-LAST-MODIFIED:20261215T164200Z
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T204500
 SUMMARY:أرض زراعية ومزارع 100\,000 م² – حي العقي

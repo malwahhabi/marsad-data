@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:soum-16215@alwahhabi.com
-DTSTAMP:20261215T164200Z
-LAST-MODIFIED:20261215T164200Z
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
 DTSTART;TZID=Asia/Riyadh:20261221T130000
 DTEND;TZID=Asia/Riyadh:20261224T160000
 SUMMARY:مبنى 2\,247 م² – المحمدية، الرياض
@@ -48,8 +48,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66897@alwahhabi.com
-DTSTAMP:20261215T164200Z
-LAST-MODIFIED:20261215T164200Z
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T163000
 SUMMARY:مبنى 1\,260 م² – حي العزيزية، الرياض
@@ -76,55 +76,59 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d84bf104-f246-4613-a1a0-ba5d067ec752@alwahhabi.com
-DTSTAMP:20261215T164200Z
-LAST-MODIFIED:20261215T164200Z
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T194500
-SUMMARY:مبنى – الربوة، الرياض
+SUMMARY:مبنى 9\,200 م² – الربوة، الرياض
 LOCATION:الرياض، الربوة
-DESCRIPTION:نوع العقار: مبنى\nالموقع: الرياض، ا
- لربوة\nالمنطقة: الرياض\nالافتتاح: 2026-12-28 10:
- 00 (توقيت الرياض)\nالإغلاق: 2026-12-30 19:45 (توقيت
-  الرياض)\nالمنصة: إنفاذ\nالمزاد: نخبة العا
- صمة\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d84
- bf104-f246-4613-a1a0-ba5d067ec752\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: مجمع تجاري سكني\nالمساح
+ ة: 9\,200 م²\nالموقع: الرياض، الربوة\nالمنطقة
+ : الرياض\nالافتتاح: 2026-12-28 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-30 19:45 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مكتب أسس الريادة للخدم
+ ات العقارية\nالمزاد: نخبة العاصمة\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/d84bf104-f246-4613-a1a
+ 0-ba5d067ec752\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/d84bf104-f246-4613-a1a0-ba5d067
  ec752
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى –
-  الربوة، الرياض
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 9\,
+ 200 م² – الربوة، الرياض
 TRIGGER;VALUE=DATE-TIME:20261230T154500Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7e7b2cea-ec5a-40d7-b753-2086f58b43ab@alwahhabi.com
-DTSTAMP:20261215T164200Z
-LAST-MODIFIED:20261215T164200Z
+DTSTAMP:20261215T190700Z
+LAST-MODIFIED:20261215T190700Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T171000
-SUMMARY:مبنى – حي اليمامة، الرياض
-LOCATION:الرياض، حي اليمامة
-DESCRIPTION:نوع العقار: مبنى\nالموقع: الرياض، ح
- ي اليمامة\nالمنطقة: الرياض\nالافتتاح: 2027-01
- -03 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 17:10 (ت
- وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: رِباع
-  الرياض\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
- ons/7e7b2cea-ec5a-40d7-b753-2086f58b43ab\nمرصد المزادات: https
- ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
- د من صفحة المزاد قبل أي قرار.
+SUMMARY:مبنى 1\,750 م² – العود، الرياض
+LOCATION:الرياض، العود
+DESCRIPTION:نوع العقار: مرفق تعليمي سكني\nالمسا
+ حة: 1\,750 م²\nالموقع: الرياض، العود\nالمنطقة
+ : الرياض\nالافتتاح: 2027-01-03 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2027-01-05 17:10 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة المحافظ العقارية 
+ للعقارات\nالمزاد: رِباع الرياض\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/7e7b2cea-ec5a-40d7-b753-2086
+ f58b43ab\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/7e7b2cea-ec5a-40d7-b753-2086f58
  b43ab
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى –
-  حي اليمامة، الرياض
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 1\,
+ 750 م² – العود، الرياض
 TRIGGER;VALUE=DATE-TIME:20270105T131000Z
 END:VALARM
 END:VEVENT
