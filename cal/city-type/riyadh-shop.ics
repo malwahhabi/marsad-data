@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-7d302252-160f-4678-936b-94f87dd433b4@alwahhabi.com
-DTSTAMP:20261215T140400Z
-LAST-MODIFIED:20261215T140400Z
+DTSTAMP:20261215T164200Z
+LAST-MODIFIED:20261215T164200Z
 DTSTART;TZID=Asia/Riyadh:20261214T120000
 DTEND;TZID=Asia/Riyadh:20261216T182000
 SUMMARY:محل ومعرض 1\,174 م² – الصناعية القديمة،
@@ -51,8 +51,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66898@alwahhabi.com
-DTSTAMP:20261215T140400Z
-LAST-MODIFIED:20261215T140400Z
+DTSTAMP:20261215T164200Z
+LAST-MODIFIED:20261215T164200Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T164500
 SUMMARY:محل ومعرض 1\,125 م² – حي المروة، الرياض
@@ -75,6 +75,33 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
  عرض 1\,125 م² – حي المروة، الرياض
 TRIGGER;VALUE=DATE-TIME:20261229T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9f063203-83ea-4a3e-9b6b-20654e780705@alwahhabi.com
+DTSTAMP:20261215T164200Z
+LAST-MODIFIED:20261215T164200Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T213000
+SUMMARY:محل ومعرض – اليرموك، الرياض
+LOCATION:الرياض، اليرموك
+DESCRIPTION:نوع العقار: محلات تجارية\nالموقع: ا
+ لرياض، اليرموك\nالمنطقة: الرياض\nالافتتا
+ ح: 2026-12-28 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-30
+  21:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: 
+ نخبة العاصمة\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/9f063203-83ea-4a3e-9b6b-20654e780705\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9f063203-83ea-4a3e-9b6b-20654e7
+ 80705
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض – اليرموك، الرياض
+TRIGGER;VALUE=DATE-TIME:20261230T173000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
