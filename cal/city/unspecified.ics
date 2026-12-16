@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات غير محددة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في غير محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:saudiauctions-48609@alwahhabi.com
+DTSTAMP:20261216T100400Z
+LAST-MODIFIED:20261216T100400Z
+DTSTART;TZID=Asia/Riyadh:20261220T130000
+DTEND;TZID=Asia/Riyadh:20261224T130100
+SUMMARY:محل ومعرض 1 م²
+LOCATION:السعودية للمزادات
+DESCRIPTION:نوع العقار: محل ومعرض\nالمساحة: 1 م²\
+ nالافتتاح: 2026-12-20 13:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-24 13:01 (توقيت الرياض)\nالمنصة: السعو
+ دية للمزادات\nالشركة: شركة الشرق الأوسط ل
+ لمزاد العلني\nالمزاد: مزاد 285 شركة جواهر ا
+ لحديد التجارية بالتعاون مع أمين الافلاس 
+ راشد عبدالله عواجي - شركة رياندا للاستشا
+ رات المهنية\nصفحة المزاد: https://auctions.com.sa/auct
+ ion_live/33957\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33957
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 1 م²
+TRIGGER;VALUE=DATE-TIME:20261224T090100Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

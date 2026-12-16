@@ -1,0 +1,52 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات الهفوف محافظة الأحساء مساح
+ ة 7353.75م2 - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في الهفوف محافظة الأحساء مساحة 7353.75م2.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-a8d5b985-7ee7-436e-848e-deabf2b07069@alwahhabi.com
+DTSTAMP:20261216T100400Z
+LAST-MODIFIED:20261216T100400Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T164000
+SUMMARY:أرض زراعية ومزارع 7\,354 م² – الهفوف مح
+ افظة الأحساء مساحة 7353.75م2
+LOCATION:الهفوف محافظة الأحساء مساحة 7353.75م2
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 7\,354 م²\n
+ الموقع: الهفوف محافظة الأحساء مساحة 7353.75
+ م2\nالمنطقة: المنطقة الشرقية\nالافتتاح: 2027
+ -01-03 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 16:40 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: خيرا
+ ت الأحساء\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/a8d5b985-7ee7-436e-848e-deabf2b07069\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a8d5b985-7ee7-436e-848e-deabf2b
+ 07069
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 7\,354 م² – الهفوف محافظة الأحس
+ اء مساحة 7353.75م2
+TRIGGER;VALUE=DATE-TIME:20270105T124000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

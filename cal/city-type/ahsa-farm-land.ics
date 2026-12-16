@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-a0444095-826b-455c-8056-91188d263628@alwahhabi.com
-DTSTAMP:20261216T045500Z
-LAST-MODIFIED:20261216T045500Z
+DTSTAMP:20261216T100400Z
+LAST-MODIFIED:20261216T100400Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T210000
 SUMMARY:أرض زراعية ومزارع 9\,567 م² – الأحساء
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7f5810ee-ee30-4187-beb4-caac11f87ac9@alwahhabi.com
-DTSTAMP:20261216T045500Z
-LAST-MODIFIED:20261216T045500Z
+DTSTAMP:20261216T100400Z
+LAST-MODIFIED:20261216T100400Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T161000
 SUMMARY:أرض زراعية ومزارع 1\,290 م² – حي الكلاب
@@ -77,6 +77,34 @@ DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
  اعية ومزارع 1\,290 م² – حي الكلابية، الأحسا
  ء
 TRIGGER;VALUE=DATE-TIME:20261229T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-024bc8de-ae17-4a3c-bb1e-f4814ee72d42@alwahhabi.com
+DTSTAMP:20261216T100400Z
+LAST-MODIFIED:20261216T100400Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T163000
+SUMMARY:أرض زراعية ومزارع 7\,749 م² – الأحساء
+LOCATION:الأحساء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 7\,74
+ 9 م²\nالموقع: الأحساء\nالمنطقة: المنطقة ال
+ شرقية\nالافتتاح: 2027-01-03 10:00 (توقيت الرياض)\n
+ الإغلاق: 2027-01-05 16:30 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالمزاد: خيرات الأحساء\nصفحة المزاد
+ : https://auctions.infath.gov.sa/auctions/024bc8de-ae17-4a3c-bb1e-f4814ee7
+ 2d42\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/024bc8de-ae17-4a3c-bb1e-f4814ee
+ 72d42
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 7\,749 م² – الأحساء
+TRIGGER;VALUE=DATE-TIME:20270105T123000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
