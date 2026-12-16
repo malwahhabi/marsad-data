@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-0fdd6252-c7c3-4c9e-911d-f91852d8780a@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T171000
 SUMMARY:فندق 194 م² – العابدية، مكة المكرمة
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-195b4e6c-8a22-475e-86e4-007393d8d40a@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T165000
 SUMMARY:فندق 400 م² – الروضة، مكة المكرمة
@@ -80,28 +80,31 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-af8f63d3-4f70-41bc-a000-5db6daee6f01@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261224T100000
 DTEND;TZID=Asia/Riyadh:20261228T163500
-SUMMARY:فندق – حي المعابدة، مكة المكرمة
+SUMMARY:فندق 1\,576 م² – حي المعابدة، مكة المكر
+ مة
 LOCATION:مكة المكرمة، حي المعابدة
-DESCRIPTION:نوع العقار: فندق\nالموقع: مكة المكر
- مة، حي المعابدة\nالمنطقة: مكة المكرمة\nال
- افتتاح: 2026-12-24 10:00 (توقيت الرياض)\nالإغلاق: 
- 2026-12-28 16:35 (توقيت الرياض)\nالمنصة: إنفاذ\nال
- مزاد: مزاد ثمار مكة\nصفحة المزاد: https://auction
- s.infath.gov.sa/auctions/af8f63d3-4f70-41bc-a000-5db6daee6f01\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: فندق\nالمساحة: 1\,576 م²\nا
+ لموقع: مكة المكرمة، حي المعابدة\nالمنطقة:
+  مكة المكرمة\nالافتتاح: 2026-12-24 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-28 16:35 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: شركة ملهمة العقاري
+ ة\nالمزاد: مزاد ثمار مكة\nصفحة المزاد: https:/
+ /auctions.infath.gov.sa/auctions/af8f63d3-4f70-41bc-a000-5db6daee6f01\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
 URL:https://auctions.infath.gov.sa/auctions/af8f63d3-4f70-41bc-a000-5db6dae
  e6f01
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق –
-  حي المعابدة، مكة المكرمة
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 1\,
+ 576 م² – حي المعابدة، مكة المكرمة
 TRIGGER;VALUE=DATE-TIME:20261228T123500Z
 END:VALARM
 END:VEVENT

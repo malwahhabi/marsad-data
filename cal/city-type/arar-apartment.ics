@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في عرعر - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات شقة الجارية والقادمة في عر
- عر.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,31 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-9b695942-ad43-4f58-8a2d-01802d5c5f3f@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
-DTSTART;TZID=Asia/Riyadh:20261226T100000
-DTEND;TZID=Asia/Riyadh:20261228T165000
-SUMMARY:شقة – عرعر
-LOCATION:عرعر
-DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: عرعر\
- nالمنطقة: الحدود الشمالية\nالافتتاح: 2026-12-
- 26 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-28 16:50 (تو
- قيت الرياض)\nالمنصة: إنفاذ\nالمزاد: مساكن 
- المدينة\nصفحة المزاد: https://auctions.infath.gov.sa/auct
- ions/9b695942-ad43-4f58-8a2d-01802d5c5f3f\nمرصد المزادات: http
- s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
- كد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/9b695942-ad43-4f58-8a2d-01802d5
- c5f3f
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
- عرعر
-TRIGGER;VALUE=DATE-TIME:20261228T125000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

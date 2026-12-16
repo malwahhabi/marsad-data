@@ -21,21 +21,23 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-41c6cd82-8fd4-4941-b248-0f0aa70fbb4c@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261231T120000
 DTEND;TZID=Asia/Riyadh:20270104T170000
-SUMMARY:أرض زراعية ومزارع – أبو سدر، المدينة
-  المنورة
+SUMMARY:أرض زراعية ومزارع 35\,471 م² – أبو سدر، 
+ المدينة المنورة
 LOCATION:المدينة المنورة، أبو سدر
-DESCRIPTION:نوع العقار: مزرعة\nالموقع: المدينة 
- المنورة، أبو سدر\nالافتتاح: 2026-12-31 12:00 (توق
- يت الرياض)\nالإغلاق: 2027-01-04 17:00 (توقيت الري
- اض)\nالمنصة: إنفاذ\nالمزاد: عقار المدينة\nص
- فحة المزاد: https://auctions.infath.gov.sa/auctions/41c6cd82-8fd4
- -4941-b248-0f0aa70fbb4c\nمرصد المزادات: https://alwahhabi.com/
- mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 35\,471 م²\n
+ الموقع: المدينة المنورة، أبو سدر\nالمنطق
+ ة: المدينة المنورة\nالافتتاح: 2026-12-31 12:00 (ت
+ وقيت الرياض)\nالإغلاق: 2027-01-04 17:00 (توقيت ال
+ رياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مكان ا
+ لمستثمر للتجارة\nالمزاد: عقار المدينة\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/41c6cd82-8fd4-4
+ 941-b248-0f0aa70fbb4c\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/41c6cd82-8fd4-4941-b248-0f0aa70
  fbb4c
 STATUS:CONFIRMED
@@ -43,27 +45,61 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – أبو سدر، المدينة المنورة
+ اعية ومزارع 35\,471 م² – أبو سدر، المدينة ال
+ منورة
 TRIGGER;VALUE=DATE-TIME:20270104T130000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-926dea65-f5a5-42da-8671-bb64369d12d0@alwahhabi.com
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
+DTSTART;TZID=Asia/Riyadh:20261231T120000
+DTEND;TZID=Asia/Riyadh:20270104T174000
+SUMMARY:أرض زراعية ومزارع 11\,526 م² – حي البركة
+ ، المدينة المنورة
+LOCATION:المدينة المنورة، حي البركة
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 11\,526 م²\n
+ الموقع: المدينة المنورة، حي البركة\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2026-12-31 12:00 
+ (توقيت الرياض)\nالإغلاق: 2027-01-04 17:40 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مكان 
+ المستثمر للتجارة\nالمزاد: عقار المدينة\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/926dea65-f5a5
+ -42da-8671-bb64369d12d0\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/926dea65-f5a5-42da-8671-bb64369
+ d12d0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 11\,526 م² – حي البركة، المدينة 
+ المنورة
+TRIGGER;VALUE=DATE-TIME:20270104T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-b44033d6-5487-4b17-abf7-23282839b044@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261231T120000
 DTEND;TZID=Asia/Riyadh:20270104T162000
-SUMMARY:أرض زراعية ومزارع – حي ابو مرخه، الم
- دينة المنورة
+SUMMARY:أرض زراعية ومزارع 13\,360 م² – حي ابو مر
+ خه، المدينة المنورة
 LOCATION:المدينة المنورة، حي ابو مرخه
-DESCRIPTION:نوع العقار: مزرعة\nالموقع: المدينة 
- المنورة، حي ابو مرخه\nالافتتاح: 2026-12-31 12:00 
- (توقيت الرياض)\nالإغلاق: 2027-01-04 16:20 (توقيت ا
- لرياض)\nالمنصة: إنفاذ\nالمزاد: عقار المدين
- ة\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b44033d
- 6-5487-4b17-abf7-23282839b044\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 13\,360 م²\n
+ الموقع: المدينة المنورة، حي ابو مرخه\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2026-12-31 12:0
+ 0 (توقيت الرياض)\nالإغلاق: 2027-01-04 16:20 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مكان
+  المستثمر للتجارة\nالمزاد: عقار المدينة\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/b44033d6-54
+ 87-4b17-abf7-23282839b044\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/b44033d6-5487-4b17-abf7-2328283
  9b044
 STATUS:CONFIRMED
@@ -71,24 +107,26 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – حي ابو مرخه، المدينة المنو
- رة
+ اعية ومزارع 13\,360 م² – حي ابو مرخه، المدين
+ ة المنورة
 TRIGGER;VALUE=DATE-TIME:20270104T122000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c142d89b-0707-4991-bff7-828870efd3da@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261231T120000
 DTEND;TZID=Asia/Riyadh:20270104T175000
-SUMMARY:أرض زراعية ومزارع – حي قريضة شرق، ال
- مدينة المنورة
+SUMMARY:أرض زراعية ومزارع 516\,996 م² – حي قريضة 
+ شرق، المدينة المنورة
 LOCATION:المدينة المنورة، حي قريضة شرق
-DESCRIPTION:نوع العقار: مزرعة\nالموقع: المدينة 
- المنورة، حي قريضة شرق\nالافتتاح: 2026-12-31 12:0
- 0 (توقيت الرياض)\nالإغلاق: 2027-01-04 17:50 (توقيت 
- الرياض)\nالمنصة: إنفاذ\nالمزاد: عقار المدي
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 516\,996 م²\
+ nالموقع: المدينة المنورة، حي قريضة شرق\nا
+ لمنطقة: المدينة المنورة\nالافتتاح: 2026-12-31 
+ 12:00 (توقيت الرياض)\nالإغلاق: 2027-01-04 17:50 (توق
+ يت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة م
+ كان المستثمر للتجارة\nالمزاد: عقار المدي
  نة\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/c142d
  89b-0707-4991-bff7-828870efd3da\nمرصد المزادات: https://alwahh
  abi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
@@ -100,15 +138,15 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – حي قريضة شرق، المدينة المن
- ورة
+ اعية ومزارع 516\,996 م² – حي قريضة شرق، المد
+ ينة المنورة
 TRIGGER;VALUE=DATE-TIME:20270104T135000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e53c6c11-1544-457d-ae1a-2b99cd424fa4@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261231T120000
 DTEND;TZID=Asia/Riyadh:20270104T164000
 SUMMARY:أرض زراعية ومزارع 89\,126 م² – ابيار الم
@@ -116,12 +154,14 @@ SUMMARY:أرض زراعية ومزارع 89\,126 م² – ابيار الم
 LOCATION:المدينة المنورة، ابيار الماشي
 DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 89\,126 م²\n
  الموقع: المدينة المنورة، ابيار الماشي\nا
- لافتتاح: 2026-12-31 12:00 (توقيت الرياض)\nالإغلاق
- : 2027-01-04 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لمزاد: عقار المدينة\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/e53c6c11-1544-457d-ae1a-2b99cd424fa4\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ لمنطقة: المدينة المنورة\nالافتتاح: 2026-12-31 
+ 12:00 (توقيت الرياض)\nالإغلاق: 2027-01-04 16:40 (توق
+ يت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة م
+ كان المستثمر للتجارة\nالمزاد: عقار المدي
+ نة\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/e53c6
+ c11-1544-457d-ae1a-2b99cd424fa4\nمرصد المزادات: https://alwahh
+ abi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/e53c6c11-1544-457d-ae1a-2b99cd4
  24fa4
 STATUS:CONFIRMED
@@ -136,20 +176,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ef96bf0e-1149-4d7a-a374-55a3c56b14c6@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261231T120000
 DTEND;TZID=Asia/Riyadh:20270104T171000
-SUMMARY:أرض زراعية ومزارع – المدينة المنورة
+SUMMARY:أرض زراعية ومزارع 149\,388 م² – المدينة 
+ المنورة
 LOCATION:المدينة المنورة
-DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمو
- قع: المدينة المنورة\nالافتتاح: 2026-12-31 12:00 (
- توقيت الرياض)\nالإغلاق: 2027-01-04 17:10 (توقيت ا
- لرياض)\nالمنصة: إنفاذ\nالمزاد: عقار المدين
- ة\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/ef96bf0
- e-1149-4d7a-a374-55a3c56b14c6\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 149\,
+ 388 م²\nالموقع: المدينة المنورة\nالمنطقة: ا
+ لمدينة المنورة\nالافتتاح: 2026-12-31 12:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-04 17:10 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مكان المس
+ تثمر للتجارة\nالمزاد: عقار المدينة\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/ef96bf0e-1149-4d7a-a
+ 374-55a3c56b14c6\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/ef96bf0e-1149-4d7a-a374-55a3c56
  b14c6
 STATUS:CONFIRMED
@@ -157,7 +200,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – المدينة المنورة
+ اعية ومزارع 149\,388 م² – المدينة المنورة
 TRIGGER;VALUE=DATE-TIME:20270104T131000Z
 END:VALARM
 END:VEVENT

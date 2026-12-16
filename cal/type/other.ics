@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48339@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261223T180000
 SUMMARY:أخرى 10\,000 م² – حي القطار، الخرج
@@ -48,8 +48,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6061083@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261220T130000
 DTEND;TZID=Asia/Riyadh:20261220T210000
 SUMMARY:أخرى 10\,000 م² – العمارية
@@ -75,8 +75,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48675@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261222T090000
 DTEND;TZID=Asia/Riyadh:20261224T160000
 SUMMARY:أخرى 1 م² – مكة المكرمة
@@ -102,8 +102,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48419@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261222T100000
 DTEND;TZID=Asia/Riyadh:20261224T181000
 SUMMARY:أخرى 600 م² – مكة المكرمة
@@ -129,83 +129,30 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-06c70006-0ba8-4f19-8d09-960b61e721cf@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261224T100000
 DTEND;TZID=Asia/Riyadh:20261228T154500
-SUMMARY:أخرى – العزيزية، مكة المكرمة
-LOCATION:مكة المكرمة، العزيزية
-DESCRIPTION:نوع العقار: أخرى\nالموقع: مكة المكر
- مة، العزيزية\nالمنطقة: مكة المكرمة\nالافت
- تاح: 2026-12-24 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
- 2-28 15:45 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزا
- د: مزاد ثمار مكة\nصفحة المزاد: https://auctions.infa
- th.gov.sa/auctions/06c70006-0ba8-4f19-8d09-960b61e721cf\nمرصد المز
- ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
- حظية. تأكد من صفحة المزاد قبل أي قرار.
+SUMMARY:أخرى 1\,077 م² – جدة
+LOCATION:جدة
+DESCRIPTION:نوع العقار: مدرسة\nالمساحة: 1\,077 م²\n
+ الموقع: جدة\nالمنطقة: مكة المكرمة\nالافتت
+ اح: 2026-12-24 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 28 15:45 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : شركة ملهمة العقارية\nالمزاد: مزاد ثمار م
+ كة\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/06c70
+ 006-0ba8-4f19-8d09-960b61e721cf\nمرصد المزادات: https://alwahh
+ abi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/06c70006-0ba8-4f19-8d09-960b61e
  721cf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
-  العزيزية، مكة المكرمة
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 1\,
+ 077 م² – جدة
 TRIGGER;VALUE=DATE-TIME:20261228T114500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-bc74ace3-e044-4cac-84bb-5b32a3a130b0@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
-DTSTART;TZID=Asia/Riyadh:20261224T100000
-DTEND;TZID=Asia/Riyadh:20261228T165500
-SUMMARY:أخرى – الحمراء، مكة المكرمة
-LOCATION:مكة المكرمة، الحمراء
-DESCRIPTION:نوع العقار: أخرى\nالموقع: مكة المكر
- مة، الحمراء\nالمنطقة: مكة المكرمة\nالافتت
- اح: 2026-12-24 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
- 28 16:55 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
- : مزاد ثمار مكة\nصفحة المزاد: https://auctions.infath
- .gov.sa/auctions/bc74ace3-e044-4cac-84bb-5b32a3a130b0\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/bc74ace3-e044-4cac-84bb-5b32a3a
- 130b0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
-  الحمراء، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261228T125500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-e33424da-488f-4997-9882-42cbfaa347f6@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
-DTSTART;TZID=Asia/Riyadh:20261224T100000
-DTEND;TZID=Asia/Riyadh:20261228T153000
-SUMMARY:أخرى – الجامعة، مكة المكرمة
-LOCATION:مكة المكرمة، الجامعة
-DESCRIPTION:نوع العقار: أخرى\nالموقع: مكة المكر
- مة، الجامعة\nالمنطقة: مكة المكرمة\nالافتت
- اح: 2026-12-24 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
- 28 15:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
- : مزاد ثمار مكة\nصفحة المزاد: https://auctions.infath
- .gov.sa/auctions/e33424da-488f-4997-9882-42cbfaa347f6\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e33424da-488f-4997-9882-42cbfaa
- 347f6
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
-  الجامعة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261228T113000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

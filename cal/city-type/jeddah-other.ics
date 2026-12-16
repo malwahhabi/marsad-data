@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أخرى في جدة - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أخرى الجارية والقادمة في ج
+ دة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-06c70006-0ba8-4f19-8d09-960b61e721cf@alwahhabi.com
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
+DTSTART;TZID=Asia/Riyadh:20261224T100000
+DTEND;TZID=Asia/Riyadh:20261228T154500
+SUMMARY:أخرى 1\,077 م² – جدة
+LOCATION:جدة
+DESCRIPTION:نوع العقار: مدرسة\nالمساحة: 1\,077 م²\n
+ الموقع: جدة\nالمنطقة: مكة المكرمة\nالافتت
+ اح: 2026-12-24 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 28 15:45 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : شركة ملهمة العقارية\nالمزاد: مزاد ثمار م
+ كة\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/06c70
+ 006-0ba8-4f19-8d09-960b61e721cf\nمرصد المزادات: https://alwahh
+ abi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/06c70006-0ba8-4f19-8d09-960b61e
+ 721cf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 1\,
+ 077 م² – جدة
+TRIGGER;VALUE=DATE-TIME:20261228T114500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

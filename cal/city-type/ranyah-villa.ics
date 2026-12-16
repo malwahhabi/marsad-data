@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-ab945350-156c-46ba-8efd-4cc697f6d376@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T180000
 SUMMARY:فيلا 396 م² – حي الوزران، رنية
@@ -45,6 +45,93 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 396
   م² – حي الوزران، رنية
 TRIGGER;VALUE=DATE-TIME:20261230T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1993883c-3bd9-45bc-9568-027b89543dce@alwahhabi.com
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
+DTSTART;TZID=Asia/Riyadh:20270105T120000
+DTEND;TZID=Asia/Riyadh:20270107T171300
+SUMMARY:فيلا 396 م² – حي الوزران، رنية
+LOCATION:رنية، حي الوزران
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 396 
+ م²\nالموقع: رنية، حي الوزران\nالمنطقة: مكة
+  المكرمة\nالافتتاح: 2027-01-05 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2027-01-07 17:13 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة رواق الاولى العقا
+ رية\nالمزاد: هدا الطائف\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/1993883c-3bd9-45bc-9568-027b89543dce\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/1993883c-3bd9-45bc-9568-027b895
+ 43dce
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 396
+  م² – حي الوزران، رنية
+TRIGGER;VALUE=DATE-TIME:20270107T131300Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-90d5351c-e3a2-48b2-b796-2ce487c76f39@alwahhabi.com
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
+DTSTART;TZID=Asia/Riyadh:20270105T120000
+DTEND;TZID=Asia/Riyadh:20270107T172000
+SUMMARY:فيلا 400 م² – حي الجمده، رنية
+LOCATION:رنية، حي الجمده
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: رنية، حي الجمده\nالمنطقة: مكة 
+ المكرمة\nالافتتاح: 2027-01-05 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2027-01-07 17:20 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة رواق الاولى العقا
+ رية\nالمزاد: هدا الطائف\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/90d5351c-e3a2-48b2-b796-2ce487c76f39\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/90d5351c-e3a2-48b2-b796-2ce487c
+ 76f39
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
+  م² – حي الجمده، رنية
+TRIGGER;VALUE=DATE-TIME:20270107T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-de3304b0-e09c-48f8-b5cd-f4095ddd41fd@alwahhabi.com
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
+DTSTART;TZID=Asia/Riyadh:20270105T120000
+DTEND;TZID=Asia/Riyadh:20270107T170000
+SUMMARY:فيلا 600 م² – حي الجدر الشرقي، رنية
+LOCATION:رنية، حي الجدر الشرقي
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالموقع: رنية، حي الجدر الشرقي\nالمنطق
+ ة: مكة المكرمة\nالافتتاح: 2027-01-05 12:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-07 17:00 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: شركة رواق الاولى ا
+ لعقارية\nالمزاد: هدا الطائف\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/de3304b0-e09c-48f8-b5cd-f4095ddd41
+ fd\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/de3304b0-e09c-48f8-b5cd-f4095dd
+ d41fd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م² – حي الجدر الشرقي، رنية
+TRIGGER;VALUE=DATE-TIME:20270107T130000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

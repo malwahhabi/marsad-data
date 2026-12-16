@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-12dc25ad-615e-48da-a40c-81551c31838a@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261222T120000
 DTEND;TZID=Asia/Riyadh:20261224T163000
 SUMMARY:فيلا 538 م² – حي السداد، الطائف
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-1d9ebc1e-4d32-4a3a-9083-f8ca3cd6f1e5@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261222T120000
 DTEND;TZID=Asia/Riyadh:20261224T183000
 SUMMARY:فيلا 658 م² – حي قروى، الطائف
@@ -79,8 +79,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-33f34d60-9481-4d6a-9277-c8abaf15b967@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261222T120000
 DTEND;TZID=Asia/Riyadh:20261224T162000
 SUMMARY:فيلا 2\,048 م² – حي أم العراد، الطائف
@@ -108,8 +108,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-4f3d35fd-97b5-47c7-852a-df2ddbc70043@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261222T120000
 DTEND;TZID=Asia/Riyadh:20261224T173000
 SUMMARY:فيلا 1\,261 م² – حي طيبة، الطائف
@@ -137,8 +137,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-bb19473d-8d49-4784-bce9-3805016d23af@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261222T120000
 DTEND;TZID=Asia/Riyadh:20261224T191000
 SUMMARY:فيلا 1\,200 م² – حي الكدى، الطائف
@@ -166,8 +166,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ca7d8922-784a-4551-bfa5-30bb61581631@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261222T120000
 DTEND;TZID=Asia/Riyadh:20261224T172000
 SUMMARY:فيلا 609 م² – حي الجفيجف، الطائف
@@ -194,48 +194,22 @@ TRIGGER;VALUE=DATE-TIME:20261224T132000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-1993883c-3bd9-45bc-9568-027b89543dce@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
-DTSTART;TZID=Asia/Riyadh:20270105T120000
-DTEND;TZID=Asia/Riyadh:20270107T171300
-SUMMARY:فيلا 396 م² – حي الوزران، الطائف
-LOCATION:الطائف، حي الوزران
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 396 
- م²\nالموقع: الطائف، حي الوزران\nالافتتاح: 
- 2027-01-05 12:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 17:
- 13 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: هد
- ا الطائف\nصفحة المزاد: https://auctions.infath.gov.sa/auc
- tions/1993883c-3bd9-45bc-9568-027b89543dce\nمرصد المزادات: htt
- ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
- كد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/1993883c-3bd9-45bc-9568-027b895
- 43dce
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 396
-  م² – حي الوزران، الطائف
-TRIGGER;VALUE=DATE-TIME:20270107T131300Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-203ff397-0075-4546-8f2d-ea33cc1793d1@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20270105T120000
 DTEND;TZID=Asia/Riyadh:20270107T170700
 SUMMARY:فيلا 420 م² – الطائف
 LOCATION:الطائف
 DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 420 
- م²\nالموقع: الطائف\nالافتتاح: 2027-01-05 12:00 (تو
- قيت الرياض)\nالإغلاق: 2027-01-07 17:07 (توقيت الر
- ياض)\nالمنصة: إنفاذ\nالمزاد: هدا الطائف\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/203ff397-0075-4
- 546-8f2d-ea33cc1793d1\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
+ م²\nالموقع: الطائف\nالمنطقة: مكة المكرمة\n
+ الافتتاح: 2027-01-05 12:00 (توقيت الرياض)\nالإغلا
+ ق: 2027-01-07 17:07 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: شركة رواق الاولى العقارية\nالمزا
+ د: هدا الطائف\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/203ff397-0075-4546-8f2d-ea33cc1793d1\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/203ff397-0075-4546-8f2d-ea33cc1
  793d1
 STATUS:CONFIRMED
@@ -245,60 +219,6 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 420
   م² – الطائف
 TRIGGER;VALUE=DATE-TIME:20270107T130700Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-90d5351c-e3a2-48b2-b796-2ce487c76f39@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
-DTSTART;TZID=Asia/Riyadh:20270105T120000
-DTEND;TZID=Asia/Riyadh:20270107T172000
-SUMMARY:فيلا 400 م² – حي الجمده، الطائف
-LOCATION:الطائف، حي الجمده
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
- م²\nالموقع: الطائف، حي الجمده\nالافتتاح: 20
- 27-01-05 12:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 17:20
-  (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: هدا
-  الطائف\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
- ons/90d5351c-e3a2-48b2-b796-2ce487c76f39\nمرصد المزادات: https
- ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
- د من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/90d5351c-e3a2-48b2-b796-2ce487c
- 76f39
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
-  م² – حي الجمده، الطائف
-TRIGGER;VALUE=DATE-TIME:20270107T132000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-de3304b0-e09c-48f8-b5cd-f4095ddd41fd@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
-DTSTART;TZID=Asia/Riyadh:20270105T120000
-DTEND;TZID=Asia/Riyadh:20270107T170000
-SUMMARY:فيلا 600 م² – حي الجدر الشرقي، الطائف
-LOCATION:الطائف، حي الجدر الشرقي
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
- م²\nالموقع: الطائف، حي الجدر الشرقي\nالاف
- تتاح: 2027-01-05 12:00 (توقيت الرياض)\nالإغلاق: 2027
- -01-07 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالمز
- اد: هدا الطائف\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/de3304b0-e09c-48f8-b5cd-f4095ddd41fd\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/de3304b0-e09c-48f8-b5cd-f4095dd
- d41fd
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
-  م² – حي الجدر الشرقي، الطائف
-TRIGGER;VALUE=DATE-TIME:20270107T130000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

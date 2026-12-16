@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-d65a087d-2dd7-4511-92e2-f976bfdaf71a@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261217T090000
 DTEND;TZID=Asia/Riyadh:20261222T170000
 SUMMARY:أرض تجارية 10\,000 م² – حي المنتزهات، جد
@@ -52,8 +52,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66753@alwahhabi.com
-DTSTAMP:20261216T180200Z
-LAST-MODIFIED:20261216T180200Z
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
 DTSTART;TZID=Asia/Riyadh:20261219T130000
 DTEND;TZID=Asia/Riyadh:20261223T163000
 SUMMARY:أرض تجارية 6\,960 م² – حي الساحل، جدة
@@ -76,6 +76,97 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
  ارية 6\,960 م² – حي الساحل، جدة
 TRIGGER;VALUE=DATE-TIME:20261223T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-84fad91c-d9ad-43ec-809c-c1cca213ccfb@alwahhabi.com
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
+DTSTART;TZID=Asia/Riyadh:20261224T100000
+DTEND;TZID=Asia/Riyadh:20261228T160500
+SUMMARY:أرض تجارية 493 م² – حي العزيزية الضفة 
+ الغربية، جدة
+LOCATION:جدة، حي العزيزية الضفة الغربية
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 493 م²\nالموقع: جدة، حي العزيزية الضفة ا
+ لغربية\nالمنطقة: مكة المكرمة\nالافتتاح: 202
+ 6-12-24 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-28 16:05 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
+ ة ملهمة العقارية\nالمزاد: مزاد ثمار مكة\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/84fad91c-d9ad
+ -43ec-809c-c1cca213ccfb\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/84fad91c-d9ad-43ec-809c-c1cca21
+ 3ccfb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 493 م² – حي العزيزية الضفة الغربية، ج
+ دة
+TRIGGER;VALUE=DATE-TIME:20261228T120500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-94147ac6-87fc-444e-954c-7f7fa912d7b9@alwahhabi.com
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
+DTSTART;TZID=Asia/Riyadh:20261224T100000
+DTEND;TZID=Asia/Riyadh:20261228T161000
+SUMMARY:أرض تجارية 583 م² – حي الجامعة، جدة
+LOCATION:جدة، حي الجامعة
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 583 م²\nالموقع: جدة، حي الجامعة\nالمنطقة
+ : مكة المكرمة\nالافتتاح: 2026-12-24 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-28 16:10 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: شركة ملهمة العقاري
+ ة\nالمزاد: مزاد ثمار مكة\nصفحة المزاد: https:/
+ /auctions.infath.gov.sa/auctions/94147ac6-87fc-444e-954c-7f7fa912d7b9\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/94147ac6-87fc-444e-954c-7f7fa91
+ 2d7b9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 583 م² – حي الجامعة، جدة
+TRIGGER;VALUE=DATE-TIME:20261228T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b20c4438-9770-48db-af16-355d0bcd3374@alwahhabi.com
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
+DTSTART;TZID=Asia/Riyadh:20261224T100000
+DTEND;TZID=Asia/Riyadh:20261228T161500
+SUMMARY:أرض تجارية 1\,267 م² – حي العزيزية الضف
+ ة الغربية، جدة
+LOCATION:جدة، حي العزيزية الضفة الغربية
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 1\,267 م²\nالموقع: جدة، حي العزيزية الضفة
+  الغربية\nالمنطقة: مكة المكرمة\nالافتتاح: 
+ 2026-12-24 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-28 16:
+ 15 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة ملهمة العقارية\nالمزاد: مزاد ثمار مكة\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/b20c4438-97
+ 70-48db-af16-355d0bcd3374\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b20c4438-9770-48db-af16-355d0bc
+ d3374
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 1\,267 م² – حي العزيزية الضفة الغربية،
+  جدة
+TRIGGER;VALUE=DATE-TIME:20261228T121500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

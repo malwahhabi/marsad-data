@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات استراحة في المدينة المنورة
   - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات استراحة الجارية والقادمة ف
+ ي المدينة المنورة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,96 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-6b0eff4f-477a-452d-8768-d126e895eb83@alwahhabi.com
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T172000
+SUMMARY:استراحة 767 م² – حي وعيرة، المدينة الم
+ نورة
+LOCATION:المدينة المنورة، حي وعيرة
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 767 م²\n
+ الموقع: المدينة المنورة، حي وعيرة\nالمنط
+ قة: المدينة المنورة\nالافتتاح: 2026-12-26 10:00 (
+ توقيت الرياض)\nالإغلاق: 2026-12-28 17:20 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: مكتب الصرح 
+ الامثل للعقارات\nالمزاد: مساكن المدينة\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/6b0eff4f-477a
+ -452d-8768-d126e895eb83\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6b0eff4f-477a-452d-8768-d126e89
+ 5eb83
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 767 م² – حي وعيرة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261228T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b544a7b8-0536-4e64-9ec6-a2e3c8d564f3@alwahhabi.com
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T170000
+SUMMARY:استراحة 1\,375 م² – حي شوران، المدينة ا
+ لمنورة
+LOCATION:المدينة المنورة، حي شوران
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 1\,375 م
+ ²\nالموقع: المدينة المنورة، حي شوران\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2026-12-26 10:0
+ 0 (توقيت الرياض)\nالإغلاق: 2026-12-28 17:00 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: مكتب الصرح
+  الامثل للعقارات\nالمزاد: مساكن المدينة\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/b544a7b8-05
+ 36-4e64-9ec6-a2e3c8d564f3\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b544a7b8-0536-4e64-9ec6-a2e3c8d
+ 564f3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 1\,375 م² – حي شوران، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20261228T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c336108f-02d4-40a2-a231-6c80009570e5@alwahhabi.com
+DTSTAMP:20261216T200500Z
+LAST-MODIFIED:20261216T200500Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T171000
+SUMMARY:استراحة 739 م² – حي الحرة الشرقية القب
+ لية، المدينة المنورة
+LOCATION:المدينة المنورة، حي الحرة الشرقية ا
+ لقبلية
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 739 م²\n
+ الموقع: المدينة المنورة، حي الحرة الشرقي
+ ة القبلية\nالمنطقة: المدينة المنورة\nالاف
+ تتاح: 2026-12-26 10:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-28 17:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: مكتب الصرح الامثل للعقارات\nالمزاد: م
+ ساكن المدينة\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/c336108f-02d4-40a2-a231-6c80009570e5\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c336108f-02d4-40a2-a231-6c80009
+ 570e5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 739 م² – حي الحرة الشرقية القبلية، المدي
+ نة المنورة
+TRIGGER;VALUE=DATE-TIME:20261228T131000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
