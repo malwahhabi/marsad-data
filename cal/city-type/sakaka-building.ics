@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في سكاكا - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
- سكاكا.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-52ca0b70-2ec7-4186-8cd9-022dba18c792@alwahhabi.com
-DTSTAMP:20261216T123400Z
-LAST-MODIFIED:20261216T123400Z
-DTSTART;TZID=Asia/Riyadh:20261214T100000
-DTEND;TZID=Asia/Riyadh:20261216T172000
-SUMMARY:عمارة 1\,218 م² – الناصرية، سكاكا
-LOCATION:سكاكا، الناصرية
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 1\,
- 218 م²\nالموقع: سكاكا، الناصرية\nالمنطقة: ا
- لجوف\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-16 17:20 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: مؤسسة أمجد عوض البلوي العقا
- رية\nالمزاد: بوابة الجوف\nسعر الافتتاح: 2\,3
- 00\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
- ons/52ca0b70-2ec7-4186-8cd9-022dba18c792\nمرصد المزادات: https
- ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
- د من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/52ca0b70-2ec7-4186-8cd9-022dba1
- 8c792
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
- \,218 م² – الناصرية، سكاكا
-TRIGGER;VALUE=DATE-TIME:20261216T132000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

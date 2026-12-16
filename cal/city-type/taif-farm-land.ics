@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-b98f9ab4-3d61-4060-9e02-e1010504b127@alwahhabi.com
-DTSTAMP:20261216T123400Z
-LAST-MODIFIED:20261216T123400Z
+DTSTAMP:20261216T144600Z
+LAST-MODIFIED:20261216T144600Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T192000
 SUMMARY:أرض زراعية ومزارع 46\,148 م² – حي الهدا،
@@ -53,8 +53,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-fbabd6c2-1aa9-4ad6-9892-c2b001033d7f@alwahhabi.com
-DTSTAMP:20261216T123400Z
-LAST-MODIFIED:20261216T123400Z
+DTSTAMP:20261216T144600Z
+LAST-MODIFIED:20261216T144600Z
 DTSTART;TZID=Asia/Riyadh:20261213T130000
 DTEND;TZID=Asia/Riyadh:20261216T184000
 SUMMARY:أرض زراعية ومزارع 638 م² – حي الشفا، ا
@@ -66,27 +66,21 @@ DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 638
  ض)\nالإغلاق: 2026-12-16 18:40 (توقيت الرياض)\nالمن
  صة: إنفاذ\nالشركة: شركة السعدون العقارية\n
  المزاد: مزاد مشارف الطائف\nسعر الافتتاح: 6
- 80\,000 ر.س\nعدد المزايدات: 41\nعدد المزايدين: 9
- \nأعلى مزايدة: 890\,000 ر.س\nصفحة المزاد: https://au
- ctions.infath.gov.sa/auctions/fbabd6c2-1aa9-4ad6-9892-c2b001033d7f\nمرص
- د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
- ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ 80\,000 ر.س\nعدد المزايدات: 42\nعدد المزايدين: 1
+ 0\nأعلى مزايدة: 895\,000 ر.س\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/fbabd6c2-1aa9-4ad6-9892-c2b001033d7f\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
  ار.
 URL:https://auctions.infath.gov.sa/auctions/fbabd6c2-1aa9-4ad6-9892-c2b0010
  33d7f
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 638 م² – حي الشفا، الطائف
-TRIGGER;VALUE=DATE-TIME:20261216T144000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-466b343b-3c97-4f24-a044-dbb4dd8e612a@alwahhabi.com
-DTSTAMP:20261216T123400Z
-LAST-MODIFIED:20261216T123400Z
+DTSTAMP:20261216T144600Z
+LAST-MODIFIED:20261216T144600Z
 DTSTART;TZID=Asia/Riyadh:20261215T130000
 DTEND;TZID=Asia/Riyadh:20261217T165000
 SUMMARY:أرض زراعية ومزارع 17\,162 م² – حي السحمه
@@ -115,8 +109,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-84176c4a-69e9-4940-b341-dd628cfe63d2@alwahhabi.com
-DTSTAMP:20261216T123400Z
-LAST-MODIFIED:20261216T123400Z
+DTSTAMP:20261216T144600Z
+LAST-MODIFIED:20261216T144600Z
 DTSTART;TZID=Asia/Riyadh:20261215T130000
 DTEND;TZID=Asia/Riyadh:20261217T163000
 SUMMARY:أرض زراعية ومزارع 82\,514 م² – الطائف
@@ -144,8 +138,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b967a7ee-47f6-4918-93d3-8aaca5581447@alwahhabi.com
-DTSTAMP:20261216T123400Z
-LAST-MODIFIED:20261216T123400Z
+DTSTAMP:20261216T144600Z
+LAST-MODIFIED:20261216T144600Z
 DTSTART;TZID=Asia/Riyadh:20261215T130000
 DTEND;TZID=Asia/Riyadh:20261217T164000
 SUMMARY:أرض زراعية ومزارع 37\,500 م² – حي السر، 
@@ -174,8 +168,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e8db783d-b741-47cd-8d5f-c45502776aa7@alwahhabi.com
-DTSTAMP:20261216T123400Z
-LAST-MODIFIED:20261216T123400Z
+DTSTAMP:20261216T144600Z
+LAST-MODIFIED:20261216T144600Z
 DTSTART;TZID=Asia/Riyadh:20261215T130000
 DTEND;TZID=Asia/Riyadh:20261217T170000
 SUMMARY:أرض زراعية ومزارع 54\,000 م² – حي سديرة،
@@ -200,6 +194,34 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
  اعية ومزارع 54\,000 م² – حي سديرة، الطائف
 TRIGGER;VALUE=DATE-TIME:20261217T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1cb6ae41-67de-43af-9f8e-c4874b68d38d@alwahhabi.com
+DTSTAMP:20261216T144600Z
+LAST-MODIFIED:20261216T144600Z
+DTSTART;TZID=Asia/Riyadh:20270105T120000
+DTEND;TZID=Asia/Riyadh:20270107T174000
+SUMMARY:أرض زراعية ومزارع 78\,000 م² – حي الجعير
+ ة، الطائف
+LOCATION:الطائف، حي الجعيرة
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 78\,0
+ 00 م²\nالموقع: الطائف، حي الجعيرة\nالافتتا
+ ح: 2027-01-05 12:00 (توقيت الرياض)\nالإغلاق: 2027-01-07
+  17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: 
+ هدا الطائف\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/1cb6ae41-67de-43af-9f8e-c4874b68d38d\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1cb6ae41-67de-43af-9f8e-c4874b6
+ 8d38d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 78\,000 م² – حي الجعيرة، الطائف
+TRIGGER;VALUE=DATE-TIME:20270107T134000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

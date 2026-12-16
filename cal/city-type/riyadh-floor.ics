@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات دور في الرياض - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات دور الجارية والقادمة في ال
- رياض.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,85 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:wasalt-6046472@alwahhabi.com
-DTSTAMP:20261216T123400Z
-LAST-MODIFIED:20261216T123400Z
-DTSTART;TZID=Asia/Riyadh:20261214T160000
-DTEND;TZID=Asia/Riyadh:20261216T165000
-SUMMARY:دور 292 م² – حي الروابي، الرياض
-LOCATION:الرياض، حي الروابي
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 292 م²\
- nالموقع: الرياض، حي الروابي\nالافتتاح: 2026-
- 12-14 16:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 16:50 (
- توقيت الرياض)\nالمنصة: وصلت\nالشركة: نمو ا
- لاطلال العقارية\nالمزاد: مزاد سرايا الري
- اض\nسعر الافتتاح: 1\,160\,000 ر.س\nصفحة المزاد: h
- ttps://auction.wasalt.sa/auction-group/1219\nمرصد المزادات: ht
- tps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
-URL:https://auction.wasalt.sa/auction-group/1219
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 292 
- م² – حي الروابي، الرياض
-TRIGGER;VALUE=DATE-TIME:20261216T125000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:wasalt-6053084@alwahhabi.com
-DTSTAMP:20261216T123400Z
-LAST-MODIFIED:20261216T123400Z
-DTSTART;TZID=Asia/Riyadh:20261214T160000
-DTEND;TZID=Asia/Riyadh:20261216T165000
-SUMMARY:دور 263 م² – حي الروابي، الرياض
-LOCATION:الرياض، حي الروابي
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 263 م²\
- nالموقع: الرياض، حي الروابي\nالافتتاح: 2026-
- 12-14 16:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 16:50 (
- توقيت الرياض)\nالمنصة: وصلت\nالشركة: نمو ا
- لاطلال العقارية\nالمزاد: مزاد سرايا الري
- اض\nسعر الافتتاح: 1\,130\,000 ر.س\nصفحة المزاد: h
- ttps://auction.wasalt.sa/auction-group/1219\nمرصد المزادات: ht
- tps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
-URL:https://auction.wasalt.sa/auction-group/1219
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 263 
- م² – حي الروابي، الرياض
-TRIGGER;VALUE=DATE-TIME:20261216T125000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:wasalt-6053088@alwahhabi.com
-DTSTAMP:20261216T123400Z
-LAST-MODIFIED:20261216T123400Z
-DTSTART;TZID=Asia/Riyadh:20261214T160000
-DTEND;TZID=Asia/Riyadh:20261216T165000
-SUMMARY:دور 228 م² – حي الملك فيصل، الرياض
-LOCATION:الرياض، حي الملك فيصل
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 228 م²\
- nالموقع: الرياض، حي الملك فيصل\nالافتتاح: 
- 2026-12-14 16:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 16:
- 50 (توقيت الرياض)\nالمنصة: وصلت\nالشركة: نمو
-  الاطلال العقارية\nالمزاد: مزاد سرايا الر
- ياض\nسعر الافتتاح: 800\,000 ر.س\nصفحة المزاد: ht
- tps://auction.wasalt.sa/auction-group/1219\nمرصد المزادات: htt
- ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
- كد من صفحة المزاد قبل أي قرار.
-URL:https://auction.wasalt.sa/auction-group/1219
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 228 
- م² – حي الملك فيصل، الرياض
-TRIGGER;VALUE=DATE-TIME:20261216T125000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في البكيرية حي الحمرا
  ء - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
- لبكيرية حي الحمراء.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,35 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-a57dd7b8-7b41-4f3c-b871-0957f0ac2120@alwahhabi.com
-DTSTAMP:20261216T123400Z
-LAST-MODIFIED:20261216T123400Z
-DTSTART;TZID=Asia/Riyadh:20261213T110000
-DTEND;TZID=Asia/Riyadh:20261216T173000
-SUMMARY:فيلا 710 م² – حي الحمراء، البكيرية حي 
- الحمراء
-LOCATION:البكيرية حي الحمراء، حي الحمراء
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 710 
- م²\nالموقع: البكيرية حي الحمراء، حي الحمر
- اء\nالمنطقة: القصيم\nالافتتاح: 2026-12-13 11:00 (ت
- وقيت الرياض)\nالإغلاق: 2026-12-16 17:30 (توقيت ال
- رياض)\nالمنصة: إنفاذ\nالشركة: شركة رواد ال
- مقاييس للخدمات العقارية\nالمزاد: رواد ال
- قصيم\nسعر الافتتاح: 480\,000 ر.س\nصفحة المزاد: 
- https://auctions.infath.gov.sa/auctions/a57dd7b8-7b41-4f3c-b871-0957f0ac21
- 20\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/a57dd7b8-7b41-4f3c-b871-0957f0a
- c2120
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 710
-  م² – حي الحمراء، البكيرية حي الحمراء
-TRIGGER;VALUE=DATE-TIME:20261216T133000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

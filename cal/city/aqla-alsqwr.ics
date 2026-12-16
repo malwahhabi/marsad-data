@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات عقلة الصقور - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في عقلة الصقور.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,28 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-0034d949-ec47-4634-90a5-3faf35122103@alwahhabi.com
-DTSTAMP:20261216T123400Z
-LAST-MODIFIED:20261216T123400Z
-DTSTART;TZID=Asia/Riyadh:20261213T110000
-DTEND;TZID=Asia/Riyadh:20261216T163000
-SUMMARY:أرض سكنية 702 م² – عقلة الصقور
-LOCATION:عقلة الصقور
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 702 م
- ²\nالموقع: عقلة الصقور\nالمنطقة: القصيم\nا
- لافتتاح: 2026-12-13 11:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-16 16:30 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: شركة رواد المقاييس للخدمات العقار
- ية\nالمزاد: رواد القصيم\nسعر الافتتاح: 49\,00
- 0 ر.س\nعدد المزايدين: 1\nصفحة المزاد: https://auct
- ions.infath.gov.sa/auctions/0034d949-ec47-4634-90a5-3faf35122103\nمرصد
-  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
- يست لحظية. تأكد من صفحة المزاد قبل أي قرا
- ر.
-URL:https://auctions.infath.gov.sa/auctions/0034d949-ec47-4634-90a5-3faf351
- 22103
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

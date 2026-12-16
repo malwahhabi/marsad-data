@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في البكيرية حي الزهرا
  ء - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
- لبكيرية حي الزهراء.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,35 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-4c40bfcd-ac21-4fc6-883e-c4f4987f22f8@alwahhabi.com
-DTSTAMP:20261216T123400Z
-LAST-MODIFIED:20261216T123400Z
-DTSTART;TZID=Asia/Riyadh:20261213T110000
-DTEND;TZID=Asia/Riyadh:20261216T174000
-SUMMARY:فيلا 418 م² – حي الزهراء، البكيرية حي 
- الزهراء
-LOCATION:البكيرية حي الزهراء، حي الزهراء
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 418 
- م²\nالموقع: البكيرية حي الزهراء، حي الزهر
- اء\nالمنطقة: القصيم\nالافتتاح: 2026-12-13 11:00 (ت
- وقيت الرياض)\nالإغلاق: 2026-12-16 17:40 (توقيت ال
- رياض)\nالمنصة: إنفاذ\nالشركة: شركة رواد ال
- مقاييس للخدمات العقارية\nالمزاد: رواد ال
- قصيم\nسعر الافتتاح: 348\,000 ر.س\nصفحة المزاد: 
- https://auctions.infath.gov.sa/auctions/4c40bfcd-ac21-4fc6-883e-c4f4987f22
- f8\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/4c40bfcd-ac21-4fc6-883e-c4f4987
- f22f8
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 418
-  م² – حي الزهراء، البكيرية حي الزهراء
-TRIGGER;VALUE=DATE-TIME:20261216T134000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR
