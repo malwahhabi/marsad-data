@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-66701@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261220T110000
 DTEND;TZID=Asia/Riyadh:20261222T210000
 SUMMARY:استراحة 10\,000 م² – الدرعية
@@ -48,8 +48,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b3a940aa-6ba9-4227-a463-81d786c0334e@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261224T110000
 DTEND;TZID=Asia/Riyadh:20261228T165000
 SUMMARY:استراحة 1\,750 م² – حي المصيف، تبوك
@@ -75,9 +75,92 @@ TRIGGER;VALUE=DATE-TIME:20261228T125000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-6b0eff4f-477a-452d-8768-d126e895eb83@alwahhabi.com
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T172000
+SUMMARY:استراحة – حي وعيرة، عرعر
+LOCATION:عرعر، حي وعيرة
+DESCRIPTION:نوع العقار: استراحة\nالموقع: عرعر، 
+ حي وعيرة\nالمنطقة: الحدود الشمالية\nالافت
+ تاح: 2026-12-26 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-28 17:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزا
+ د: مساكن المدينة\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/6b0eff4f-477a-452d-8768-d126e895eb83\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6b0eff4f-477a-452d-8768-d126e89
+ 5eb83
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة – حي وعيرة، عرعر
+TRIGGER;VALUE=DATE-TIME:20261228T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b544a7b8-0536-4e64-9ec6-a2e3c8d564f3@alwahhabi.com
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T170000
+SUMMARY:استراحة – حي شوران، عرعر
+LOCATION:عرعر، حي شوران
+DESCRIPTION:نوع العقار: استراحة\nالموقع: عرعر، 
+ حي شوران\nالمنطقة: الحدود الشمالية\nالافت
+ تاح: 2026-12-26 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-28 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزا
+ د: مساكن المدينة\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/b544a7b8-0536-4e64-9ec6-a2e3c8d564f3\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b544a7b8-0536-4e64-9ec6-a2e3c8d
+ 564f3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة – حي شوران، عرعر
+TRIGGER;VALUE=DATE-TIME:20261228T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c336108f-02d4-40a2-a231-6c80009570e5@alwahhabi.com
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T171000
+SUMMARY:استراحة – حي الحرة الشرقية القبلية، 
+ عرعر
+LOCATION:عرعر، حي الحرة الشرقية القبلية
+DESCRIPTION:نوع العقار: استراحة\nالموقع: عرعر، 
+ حي الحرة الشرقية القبلية\nالمنطقة: الحدو
+ د الشمالية\nالافتتاح: 2026-12-26 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-28 17:10 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالمزاد: مساكن المدينة\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/c336108f-02d4-40a2-a23
+ 1-6c80009570e5\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c336108f-02d4-40a2-a231-6c80009
+ 570e5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة – حي الحرة الشرقية القبلية، عرعر
+TRIGGER;VALUE=DATE-TIME:20261228T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-ec00e3a4-35ab-4610-99f7-3a1f38313e55@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T180000
 SUMMARY:استراحة 3\,625 م² – حي الرمال، الرياض
@@ -104,8 +187,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66755@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T161500
 SUMMARY:استراحة 991 م² – حي الفضيلة، جدة

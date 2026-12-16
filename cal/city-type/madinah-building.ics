@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-66086941-979a-435d-81dc-e49dda7871f9@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261215T100000
 DTEND;TZID=Asia/Riyadh:20261217T160000
 SUMMARY:عمارة 680 م² – العريض، المدينة المنور
@@ -35,10 +35,11 @@ DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 680
  الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة رمال
   الجزيرة الذهبية للخدمات التجارية\nالمزا
  د: سيَام المدينة المنورة\nسعر الافتتاح: 2\,
- 000\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auct
- ions/66086941-979a-435d-81dc-e49dda7871f9\nمرصد المزادات: http
- s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
- كد من صفحة المزاد قبل أي قرار.
+ 000\,000 ر.س\nعدد المزايدين: 1\nصفحة المزاد: https
+ ://auctions.infath.gov.sa/auctions/66086941-979a-435d-81dc-e49dda7871f9\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
 URL:https://auctions.infath.gov.sa/auctions/66086941-979a-435d-81dc-e49dda7
  871f9
 STATUS:CONFIRMED
@@ -52,8 +53,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9eb01bdf-35d4-429c-aafe-253036c548dc@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T164000
 SUMMARY:عمارة 380 م² – حي خيف الأغوات، المدينة
@@ -82,8 +83,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9f974119-5cee-46b9-b6de-907cb7027624@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T163000
 SUMMARY:عمارة 200 م² – قربان، المدينة المنورة
@@ -111,8 +112,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a83ed6f9-649d-47ea-9fb4-f294f8d289fd@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T160000
 SUMMARY:عمارة 236 م² – حي بني ظفر، المدينة الم
@@ -141,8 +142,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-aaf9ae13-be85-4893-95ae-205a3cb56974@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T171000
 SUMMARY:عمارة 2\,262 م² – العريض، المدينة المنو
@@ -171,8 +172,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b0b408bf-47d8-4015-b19e-482e1829f416@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T161000
 SUMMARY:عمارة 258 م² – حي بني معاوية، المدينة 
@@ -197,6 +198,60 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
  58 م² – حي بني معاوية، المدينة المنورة
 TRIGGER;VALUE=DATE-TIME:20261228T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c1475d87-e338-4893-9da2-d03be76eeb85@alwahhabi.com
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
+DTSTART;TZID=Asia/Riyadh:20261231T120000
+DTEND;TZID=Asia/Riyadh:20270104T160000
+SUMMARY:عمارة – الشريبات، المدينة المنورة
+LOCATION:المدينة المنورة، الشريبات
+DESCRIPTION:نوع العقار: عمارة\nالموقع: المدينة 
+ المنورة، الشريبات\nالافتتاح: 2026-12-31 12:00 (ت
+ وقيت الرياض)\nالإغلاق: 2027-01-04 16:00 (توقيت ال
+ رياض)\nالمنصة: إنفاذ\nالمزاد: عقار المدينة
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/c1475d87-
+ e338-4893-9da2-d03be76eeb85\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c1475d87-e338-4893-9da2-d03be76
+ eeb85
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – الشريبات، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270104T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-da80c74c-04cb-4c11-b1e0-5b169cbad170@alwahhabi.com
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
+DTSTART;TZID=Asia/Riyadh:20261231T120000
+DTEND;TZID=Asia/Riyadh:20270104T163000
+SUMMARY:عمارة – حي المبعوث، المدينة المنورة
+LOCATION:المدينة المنورة، حي المبعوث
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: ال
+ مدينة المنورة، حي المبعوث\nالافتتاح: 2026-12
+ -31 12:00 (توقيت الرياض)\nالإغلاق: 2027-01-04 16:30 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: عقار 
+ المدينة\nصفحة المزاد: https://auctions.infath.gov.sa/auct
+ ions/da80c74c-04cb-4c11-b1e0-5b169cbad170\nمرصد المزادات: http
+ s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/da80c74c-04cb-4c11-b1e0-5b169cb
+ ad170
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – حي المبعوث، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270104T123000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

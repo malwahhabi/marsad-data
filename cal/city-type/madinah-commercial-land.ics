@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-c2a95ac6-29bd-4145-8834-4cd6e17049a6@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261215T100000
 DTEND;TZID=Asia/Riyadh:20261217T160500
 SUMMARY:أرض تجارية 1\,531 م² – الدفاع، المدينة 
@@ -48,6 +48,34 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
  ارية 1\,531 م² – الدفاع، المدينة المنورة
 TRIGGER;VALUE=DATE-TIME:20261217T120500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7595a9df-a776-4bc9-abd9-aed3a6bc42e0@alwahhabi.com
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
+DTSTART;TZID=Asia/Riyadh:20261231T120000
+DTEND;TZID=Asia/Riyadh:20270104T165000
+SUMMARY:أرض تجارية – حي المبعوث، المدينة الم
+ نورة
+LOCATION:المدينة المنورة، حي المبعوث
+DESCRIPTION:نوع العقار: أرض تجارية\nالموقع: الم
+ دينة المنورة، حي المبعوث\nالافتتاح: 2026-12-3
+ 1 12:00 (توقيت الرياض)\nالإغلاق: 2027-01-04 16:50 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالمزاد: عقار ا
+ لمدينة\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/7595a9df-a776-4bc9-abd9-aed3a6bc42e0\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7595a9df-a776-4bc9-abd9-aed3a6b
+ c42e0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية – حي المبعوث، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270104T125000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

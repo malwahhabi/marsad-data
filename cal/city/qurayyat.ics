@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-04ec71e2-914a-4568-8141-3dbcb7ba31ce@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T163000
 SUMMARY:أرض سكنية 660 م² – الياسمين، القريات
@@ -41,17 +41,11 @@ URL:https://auctions.infath.gov.sa/auctions/04ec71e2-914a-4568-8141-3dbcb7b
  a31ce
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 660 م² – الياسمين، القريات
-TRIGGER;VALUE=DATE-TIME:20261216T123000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-60890938-0daf-4a68-819e-cdfdba23d7e2@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T164000
 SUMMARY:أرض سكنية 765 م² – الياسمين، القريات
@@ -80,8 +74,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-87d13a9b-63b8-482e-ad17-14d64add9ea0@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T162000
 SUMMARY:أرض سكنية 660 م² – الياسمين، القريات
@@ -101,17 +95,11 @@ URL:https://auctions.infath.gov.sa/auctions/87d13a9b-63b8-482e-ad17-14d64ad
  d9ea0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 660 م² – الياسمين، القريات
-TRIGGER;VALUE=DATE-TIME:20261216T122000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9a7ddc3d-af86-4efc-81b9-29c1116d7f85@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T173000
 SUMMARY:فيلا 399 م² – الشفا، القريات
@@ -122,10 +110,11 @@ DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 399
  لاق: 2026-12-16 17:30 (توقيت الرياض)\nالمنصة: إنفا
  ذ\nالشركة: مؤسسة أمجد عوض البلوي العقارية
  \nالمزاد: بوابة الجوف\nسعر الافتتاح: 188\,000 
- ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/9a7d
- dc3d-af86-4efc-81b9-29c1116d7f85\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
+ ر.س\nعدد المزايدات: 1\nعدد المزايدين: 1\nأعل
+ ى مزايدة: 188\,000 ر.س\nصفحة المزاد: https://auctions.i
+ nfath.gov.sa/auctions/9a7ddc3d-af86-4efc-81b9-29c1116d7f85\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/9a7ddc3d-af86-4efc-81b9-29c1116
  d7f85
 STATUS:CONFIRMED
@@ -139,8 +128,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ac5ac29e-6400-4565-a524-3c36ff25f53a@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T180000
 SUMMARY:فيلا 625 م² – الفيصلية، القريات
@@ -168,8 +157,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-cd9ca99e-1ae8-40a8-a588-e2d847511ee0@alwahhabi.com
-DTSTAMP:20261216T100400Z
-LAST-MODIFIED:20261216T100400Z
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
 DTSTART;TZID=Asia/Riyadh:20261214T100000
 DTEND;TZID=Asia/Riyadh:20261216T174000
 SUMMARY:فيلا 420 م² – الشفا، القريات
@@ -180,10 +169,10 @@ DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 420
  لاق: 2026-12-16 17:40 (توقيت الرياض)\nالمنصة: إنفا
  ذ\nالشركة: مؤسسة أمجد عوض البلوي العقارية
  \nالمزاد: بوابة الجوف\nسعر الافتتاح: 165\,000 
- ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/cd9c
- a99e-1ae8-40a8-a588-e2d847511ee0\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
+ ر.س\nعدد المزايدين: 1\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/cd9ca99e-1ae8-40a8-a588-e2d847511ee0\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/cd9ca99e-1ae8-40a8-a588-e2d8475
  11ee0
 STATUS:CONFIRMED

@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض زراعية ومزارع في البرك 
+ - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في البرك.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-926dea65-f5a5-42da-8671-bb64369d12d0@alwahhabi.com
+DTSTAMP:20261216T123400Z
+LAST-MODIFIED:20261216T123400Z
+DTSTART;TZID=Asia/Riyadh:20261231T120000
+DTEND;TZID=Asia/Riyadh:20270104T174000
+SUMMARY:أرض زراعية ومزارع – حي البركة، البرك
+LOCATION:البرك، حي البركة
+DESCRIPTION:نوع العقار: مزرعة\nالموقع: البرك، ح
+ ي البركة\nالافتتاح: 2026-12-31 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2027-01-04 17:40 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالمزاد: عقار المدينة\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/926dea65-f5a5-42da-8671-bb64
+ 369d12d0\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/926dea65-f5a5-42da-8671-bb64369
+ d12d0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – حي البركة، البرك
+TRIGGER;VALUE=DATE-TIME:20270104T134000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR
