@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في حفر الباطن - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ح
- فر الباطن.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-e5bdf5eb-a0a3-4a83-81f7-dca460a71cff@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
-DTSTART;TZID=Asia/Riyadh:20261214T100000
-DTEND;TZID=Asia/Riyadh:20261216T175000
-SUMMARY:فيلا 419 م² – المحمدية، حفر الباطن
-LOCATION:حفر الباطن، المحمدية
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 419 
- م²\nالموقع: حفر الباطن، المحمدية\nالمنطقة
- : المنطقة الشرقية\nالافتتاح: 2026-12-14 10:00 (تو
- قيت الرياض)\nالإغلاق: 2026-12-16 17:50 (توقيت الر
- ياض)\nالمنصة: إنفاذ\nالشركة: شركة ساعي الع
- قارية\nالمزاد: نوادر حفر الباطن\nسعر الاف
- تتاح: 446\,000 ر.س\nصفحة المزاد: https://auctions.infath.g
- ov.sa/auctions/e5bdf5eb-a0a3-4a83-81f7-dca460a71cff\nمرصد المزاد
- ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
- ية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e5bdf5eb-a0a3-4a83-81f7-dca460a
- 71cff
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

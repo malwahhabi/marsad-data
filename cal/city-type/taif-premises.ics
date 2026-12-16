@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات مبنى في الطائف - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات مبنى الجارية والقادمة في ا
- لطائف.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-7408ee44-6f83-4978-84c8-f26ab8a540a6@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
-DTSTART;TZID=Asia/Riyadh:20261213T130000
-DTEND;TZID=Asia/Riyadh:20261216T200000
-SUMMARY:مبنى 3\,019 م² – حي الجال، الطائف
-LOCATION:الطائف، حي الجال
-DESCRIPTION:نوع العقار: مبنى\nالمساحة: 3\,019 م²\nا
- لموقع: الطائف، حي الجال\nالمنطقة: مكة الم
- كرمة\nالافتتاح: 2026-12-13 13:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-16 20:00 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة السعدون العقارية\nالمز
- اد: مزاد مشارف الطائف\nسعر الافتتاح: 5\,150\,0
- 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/7
- 408ee44-6f83-4978-84c8-f26ab8a540a6\nمرصد المزادات: https://al
- wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/7408ee44-6f83-4978-84c8-f26ab8a
- 540a6
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 3\,
- 019 م² – حي الجال، الطائف
-TRIGGER;VALUE=DATE-TIME:20261216T160000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

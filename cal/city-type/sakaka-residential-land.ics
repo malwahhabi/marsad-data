@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في سكاكا - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في سكاكا.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,28 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-a334e20d-0514-4c35-ad43-1a793609086f@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
-DTSTART;TZID=Asia/Riyadh:20261214T100000
-DTEND;TZID=Asia/Riyadh:20261216T175000
-SUMMARY:أرض سكنية 1\,233 م² – الصالحية، سكاكا
-LOCATION:سكاكا، الصالحية
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,233 
- م²\nالموقع: سكاكا، الصالحية\nالمنطقة: الج
- وف\nالافتتاح: 2026-12-14 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-16 17:50 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: مؤسسة أمجد عوض البلوي العقاري
- ة\nالمزاد: بوابة الجوف\nسعر الافتتاح: 377\,000
-  ر.س\nعدد المزايدات: 1\nعدد المزايدين: 1\nأعل
- ى مزايدة: 377\,000 ر.س\nصفحة المزاد: https://auctions.i
- nfath.gov.sa/auctions/a334e20d-0514-4c35-ad43-1a793609086f\nمرصد ال
- مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
-  لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/a334e20d-0514-4c35-ad43-1a79360
- 9086f
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

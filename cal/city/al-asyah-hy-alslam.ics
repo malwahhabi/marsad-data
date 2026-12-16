@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات الاسياح حي السلام - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في الاسياح حي السلام.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,36 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-704785fb-be6e-4bd5-8ac8-2fcb0825405c@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
-DTSTART;TZID=Asia/Riyadh:20261213T110000
-DTEND;TZID=Asia/Riyadh:20261216T203000
-SUMMARY:أرض سكنية 440 م² – حي السلام، الاسياح 
- حي السلام
-LOCATION:الاسياح حي السلام، حي السلام
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 440 م
- ²\nالموقع: الاسياح حي السلام، حي السلام\nا
- لمنطقة: القصيم\nالافتتاح: 2026-12-13 11:00 (توقيت
-  الرياض)\nالإغلاق: 2026-12-16 20:30 (توقيت الرياض)
- \nالمنصة: إنفاذ\nالشركة: شركة رواد المقايي
- س للخدمات العقارية\nالمزاد: رواد القصيم\n
- سعر الافتتاح: 36\,000 ر.س\nعدد المزايدات: 2\nعد
- د المزايدين: 2\nأعلى مزايدة: 37\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/704785fb-be6e-4bd5-8
- ac8-2fcb0825405c\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/704785fb-be6e-4bd5-8ac8-2fcb082
- 5405c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 440 م² – حي السلام، الاسياح حي السلام
-TRIGGER;VALUE=DATE-TIME:20261216T163000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

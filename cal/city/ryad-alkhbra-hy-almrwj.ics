@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات رياض الخبراء حي المروج - مح
  مد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في رياض الخبراء حي المروج.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,35 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-334d147a-7118-4117-9cc4-ad2ae21181f3@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
-DTSTART;TZID=Asia/Riyadh:20261213T110000
-DTEND;TZID=Asia/Riyadh:20261216T190000
-SUMMARY:فيلا 578 م² – حي المروج، رياض الخبراء 
- حي المروج
-LOCATION:رياض الخبراء حي المروج، حي المروج
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 578 
- م²\nالموقع: رياض الخبراء حي المروج، حي ال
- مروج\nالمنطقة: القصيم\nالافتتاح: 2026-12-13 11:00
-  (توقيت الرياض)\nالإغلاق: 2026-12-16 19:00 (توقيت 
- الرياض)\nالمنصة: إنفاذ\nالشركة: شركة رواد 
- المقاييس للخدمات العقارية\nالمزاد: رواد 
- القصيم\nسعر الافتتاح: 438\,000 ر.س\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/334d147a-7118-4117-9cc4-ad2ae2
- 1181f3\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/334d147a-7118-4117-9cc4-ad2ae21
- 181f3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 578
-  م² – حي المروج، رياض الخبراء حي المروج
-TRIGGER;VALUE=DATE-TIME:20261216T150000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

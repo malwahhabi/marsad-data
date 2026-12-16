@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات المذنب - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في المذنب.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,56 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-03e46d29-4ffb-47d8-8a34-32fabc757ddd@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
-DTSTART;TZID=Asia/Riyadh:20261213T110000
-DTEND;TZID=Asia/Riyadh:20261216T200000
-SUMMARY:فيلا 379 م² – المجصة، المذنب
-LOCATION:المذنب، المجصة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 379 
- م²\nالموقع: المذنب، المجصة\nالمنطقة: القص
- يم\nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-16 20:00 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة رواد المقاييس للخدمات ال
- عقارية\nالمزاد: رواد القصيم\nسعر الافتتاح
- : 257\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/au
- ctions/03e46d29-4ffb-47d8-8a34-32fabc757ddd\nمرصد المزادات: ht
- tps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/03e46d29-4ffb-47d8-8a34-32fabc7
- 57ddd
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 379
-  م² – المجصة، المذنب
-TRIGGER;VALUE=DATE-TIME:20261216T160000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-b815fb05-353d-44e6-b2c5-05dc12984970@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
-DTSTART;TZID=Asia/Riyadh:20261213T110000
-DTEND;TZID=Asia/Riyadh:20261216T175000
-SUMMARY:أرض زراعية ومزارع 1\,997\,590 م² – المذنب
-LOCATION:المذنب
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 1\,997\,590 م
- ²\nالموقع: المذنب\nالمنطقة: القصيم\nالافتت
- اح: 2026-12-13 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-
- 16 17:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
- : شركة رواد المقاييس للخدمات العقارية\nال
- مزاد: رواد القصيم\nسعر الافتتاح: 1\,950\,000 ر.
- س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b815fb0
- 5-353d-44e6-b2c5-05dc12984970\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/b815fb05-353d-44e6-b2c5-05dc129
- 84970
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

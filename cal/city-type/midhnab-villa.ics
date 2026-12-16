@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في المذنب - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
- لمذنب.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-03e46d29-4ffb-47d8-8a34-32fabc757ddd@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
-DTSTART;TZID=Asia/Riyadh:20261213T110000
-DTEND;TZID=Asia/Riyadh:20261216T200000
-SUMMARY:فيلا 379 م² – المجصة، المذنب
-LOCATION:المذنب، المجصة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 379 
- م²\nالموقع: المذنب، المجصة\nالمنطقة: القص
- يم\nالافتتاح: 2026-12-13 11:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-16 20:00 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة رواد المقاييس للخدمات ال
- عقارية\nالمزاد: رواد القصيم\nسعر الافتتاح
- : 257\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/au
- ctions/03e46d29-4ffb-47d8-8a34-32fabc757ddd\nمرصد المزادات: ht
- tps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/03e46d29-4ffb-47d8-8a34-32fabc7
- 57ddd
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 379
-  م² – المجصة، المذنب
-TRIGGER;VALUE=DATE-TIME:20261216T160000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

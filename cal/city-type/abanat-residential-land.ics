@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في ابانات - محمد ا
  لوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في ابانات.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,62 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-c6dcb6f0-e9bf-416d-9203-66272641e20c@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
-DTSTART;TZID=Asia/Riyadh:20261213T110000
-DTEND;TZID=Asia/Riyadh:20261216T191000
-SUMMARY:أرض سكنية 4\,899 م² – ابانات
-LOCATION:ابانات
-DESCRIPTION:نوع العقار: أرض\nالمساحة: 4\,899 م²\nال
- موقع: ابانات\nالمنطقة: القصيم\nالافتتاح: 20
- 26-12-13 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-16 19:10
-  (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
- ة رواد المقاييس للخدمات العقارية\nالمزاد
- : رواد القصيم\nسعر الافتتاح: 270\,000 ر.س\nصفحة
-  المزاد: https://auctions.infath.gov.sa/auctions/c6dcb6f0-e9bf-416d-
- 9203-66272641e20c\nمرصد المزادات: https://alwahhabi.com/mazada
- t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/c6dcb6f0-e9bf-416d-9203-6627264
- 1e20c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 4\,899 م² – ابانات
-TRIGGER;VALUE=DATE-TIME:20261216T151000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-fb190324-dbca-4cc9-9b28-61f7fc059c12@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
-DTSTART;TZID=Asia/Riyadh:20261213T110000
-DTEND;TZID=Asia/Riyadh:20261216T185000
-SUMMARY:أرض سكنية 1\,444 م² – ابانات
-LOCATION:ابانات
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,444 
- م²\nالموقع: ابانات\nالمنطقة: القصيم\nالافت
- تاح: 2026-12-13 11:00 (توقيت الرياض)\nالإغلاق: 2026-1
- 2-16 18:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
- ة: شركة رواد المقاييس للخدمات العقارية\nا
- لمزاد: رواد القصيم\nسعر الافتتاح: 103\,500 ر.س
- \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/fb190324-
- dbca-4cc9-9b28-61f7fc059c12\nمرصد المزادات: https://alwahhabi.
- com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
- حة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/fb190324-dbca-4cc9-9b28-61f7fc0
- 59c12
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 1\,444 م² – ابانات
-TRIGGER;VALUE=DATE-TIME:20261216T145000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

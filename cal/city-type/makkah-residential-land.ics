@@ -20,69 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-2236186b-ea8f-44df-bd8f-f9fb6f044c68@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
-DTSTART;TZID=Asia/Riyadh:20261213T130000
-DTEND;TZID=Asia/Riyadh:20261216T202000
-SUMMARY:أرض سكنية 7\,602 م² – التنعيم، مكة المك
- رمة
-LOCATION:مكة المكرمة، التنعيم
-DESCRIPTION:نوع العقار: أرض\nالمساحة: 7\,602 م²\nال
- موقع: مكة المكرمة، التنعيم\nالمنطقة: مكة 
- المكرمة\nالافتتاح: 2026-12-13 13:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-16 20:20 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالشركة: شركة السعدون العقارية\n
- المزاد: مزاد بروج مكة\nسعر الافتتاح: 3\,000\,0
- 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/2
- 236186b-ea8f-44df-bd8f-f9fb6f044c68\nمرصد المزادات: https://al
- wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/2236186b-ea8f-44df-bd8f-f9fb6f0
- 44c68
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 7\,602 م² – التنعيم، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261216T162000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-df488e3d-aae5-49c7-901f-a3356749f38e@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
-DTSTART;TZID=Asia/Riyadh:20261213T130000
-DTEND;TZID=Asia/Riyadh:20261216T193000
-SUMMARY:أرض سكنية 4\,721 م² – التنعيم، مكة المك
- رمة
-LOCATION:مكة المكرمة، التنعيم
-DESCRIPTION:نوع العقار: أرض\nالمساحة: 4\,721 م²\nال
- موقع: مكة المكرمة، التنعيم\nالمنطقة: مكة 
- المكرمة\nالافتتاح: 2026-12-13 13:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-16 19:30 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالشركة: شركة السعدون العقارية\n
- المزاد: مزاد بروج مكة\nسعر الافتتاح: 2\,850\,0
- 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d
- f488e3d-aae5-49c7-901f-a3356749f38e\nمرصد المزادات: https://al
- wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/df488e3d-aae5-49c7-901f-a335674
- 9f38e
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 4\,721 م² – التنعيم، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261216T153000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-3aea0f8b-31c8-4391-9aa8-e97ee690f378@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
+DTSTAMP:20261216T180200Z
+LAST-MODIFIED:20261216T180200Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T174000
 SUMMARY:أرض سكنية 1\,015 م² – مكة المكرمة
@@ -110,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-42a9c31c-74e2-4a51-9877-0414aef733c3@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
+DTSTAMP:20261216T180200Z
+LAST-MODIFIED:20261216T180200Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T175500
 SUMMARY:أرض سكنية 81 م² – الاندلس، مكة المكرم
@@ -140,8 +80,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-be78bc49-e4d7-4133-b1da-91651d4d4c42@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
+DTSTAMP:20261216T180200Z
+LAST-MODIFIED:20261216T180200Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T174500
 SUMMARY:أرض سكنية 1\,507 م² – العوالي، مكة المك
@@ -170,8 +110,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b837c225-f686-454a-9f50-87dc5a18c5bd@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
+DTSTAMP:20261216T180200Z
+LAST-MODIFIED:20261216T180200Z
 DTSTART;TZID=Asia/Riyadh:20261227T090000
 DTEND;TZID=Asia/Riyadh:20261229T213000
 SUMMARY:أرض سكنية 4\,868 م² – حي بحرة المجاهدين

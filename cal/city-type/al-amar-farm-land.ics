@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في العما
  ر - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في العمار.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-30668679-82ab-4905-b309-0796538cd7ad@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
-DTSTART;TZID=Asia/Riyadh:20261213T110000
-DTEND;TZID=Asia/Riyadh:20261216T195000
-SUMMARY:أرض زراعية ومزارع 450\,000 م² – العمار
-LOCATION:العمار
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 450\,
- 000 م²\nالموقع: العمار\nالمنطقة: القصيم\nالا
- فتتاح: 2026-12-13 11:00 (توقيت الرياض)\nالإغلاق: 20
- 26-12-16 19:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
- ركة: شركة رواد المقاييس للخدمات العقارية
- \nالمزاد: رواد القصيم\nسعر الافتتاح: 530\,000 
- ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3066
- 8679-82ab-4905-b309-0796538cd7ad\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/30668679-82ab-4905-b309-0796538
- cd7ad
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 450\,000 م² – العمار
-TRIGGER;VALUE=DATE-TIME:20261216T155000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

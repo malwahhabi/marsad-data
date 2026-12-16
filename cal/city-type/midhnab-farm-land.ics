@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في المذن
  ب - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في المذنب.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-b815fb05-353d-44e6-b2c5-05dc12984970@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
-DTSTART;TZID=Asia/Riyadh:20261213T110000
-DTEND;TZID=Asia/Riyadh:20261216T175000
-SUMMARY:أرض زراعية ومزارع 1\,997\,590 م² – المذنب
-LOCATION:المذنب
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 1\,997\,590 م
- ²\nالموقع: المذنب\nالمنطقة: القصيم\nالافتت
- اح: 2026-12-13 11:00 (توقيت الرياض)\nالإغلاق: 2026-12-
- 16 17:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
- : شركة رواد المقاييس للخدمات العقارية\nال
- مزاد: رواد القصيم\nسعر الافتتاح: 1\,950\,000 ر.
- س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b815fb0
- 5-353d-44e6-b2c5-05dc12984970\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/b815fb05-353d-44e6-b2c5-05dc129
- 84970
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

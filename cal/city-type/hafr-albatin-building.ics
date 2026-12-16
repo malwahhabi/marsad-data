@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في حفر الباطن - محمد ا
  لوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
- حفر الباطن.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-783921ed-3031-44fd-9d5f-ef365c2b30f5@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
-DTSTART;TZID=Asia/Riyadh:20261214T100000
-DTEND;TZID=Asia/Riyadh:20261216T180000
-SUMMARY:عمارة 875 م² – الصفاء، حفر الباطن
-LOCATION:حفر الباطن، الصفاء
-DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
- ساحة: 875 م²\nالموقع: حفر الباطن، الصفاء\nال
- منطقة: المنطقة الشرقية\nالافتتاح: 2026-12-14 10
- :00 (توقيت الرياض)\nالإغلاق: 2026-12-16 18:00 (توقي
- ت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة ساع
- ي العقارية\nالمزاد: نوادر حفر الباطن\nسعر 
- الافتتاح: 960\,000 ر.س\nصفحة المزاد: https://auctions.
- infath.gov.sa/auctions/783921ed-3031-44fd-9d5f-ef365c2b30f5\nمرصد ال
- مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
-  لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/783921ed-3031-44fd-9d5f-ef365c2
- b30f5
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

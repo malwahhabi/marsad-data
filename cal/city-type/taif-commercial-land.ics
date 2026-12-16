@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض تجارية في الطائف - محمد 
  الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
- ة في الطائف.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-999f2db3-6bf9-46ff-b63c-542f4a2343b1@alwahhabi.com
-DTSTAMP:20261216T144600Z
-LAST-MODIFIED:20261216T144600Z
-DTSTART;TZID=Asia/Riyadh:20261213T130000
-DTEND;TZID=Asia/Riyadh:20261216T203000
-SUMMARY:أرض تجارية 51\,901 م² – حي نخب، الطائف
-LOCATION:الطائف، حي نخب
-DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
- حة: 51\,901 م²\nالموقع: الطائف، حي نخب\nالمنطق
- ة: مكة المكرمة\nالافتتاح: 2026-12-13 13:00 (توقيت 
- الرياض)\nالإغلاق: 2026-12-16 20:30 (توقيت الرياض)\
- nالمنصة: إنفاذ\nالشركة: شركة السعدون العق
- ارية\nالمزاد: مزاد مشارف الطائف\nسعر الاف
- تتاح: 35\,500\,000 ر.س\nصفحة المزاد: https://auctions.infa
- th.gov.sa/auctions/999f2db3-6bf9-46ff-b63c-542f4a2343b1\nمرصد المز
- ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
- حظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/999f2db3-6bf9-46ff-b63c-542f4a2
- 343b1
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 51\,901 م² – حي نخب، الطائف
-TRIGGER;VALUE=DATE-TIME:20261216T163000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR
