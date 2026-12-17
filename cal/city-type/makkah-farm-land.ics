@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في مكة ال
  مكرمة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في مكة المكرمة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,36 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-8d7f3b36-db84-4d33-b262-2cad1b04c31a@alwahhabi.com
-DTSTAMP:20261217T100100Z
-LAST-MODIFIED:20261217T100100Z
-DTSTART;TZID=Asia/Riyadh:20261215T120000
-DTEND;TZID=Asia/Riyadh:20261217T162000
-SUMMARY:أرض زراعية ومزارع 216\,468 م² – المغمس، 
- مكة المكرمة
-LOCATION:مكة المكرمة، المغمس
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 216\,
- 468 م²\nالموقع: مكة المكرمة، المغمس\nالمنطق
- ة: مكة المكرمة\nالافتتاح: 2026-12-15 12:00 (توقيت 
- الرياض)\nالإغلاق: 2026-12-17 16:20 (توقيت الرياض)\
- nالمنصة: إنفاذ\nالشركة: مؤسسة موسى محمد مو
- سى الحيدري للتجارة\nالمزاد: أجياد مكة\nسع
- ر الافتتاح: 34\,500\,000 ر.س\nصفحة المزاد: https://au
- ctions.infath.gov.sa/auctions/8d7f3b36-db84-4d33-b262-2cad1b04c31a\nمرص
- د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
- ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
-URL:https://auctions.infath.gov.sa/auctions/8d7f3b36-db84-4d33-b262-2cad1b0
- 4c31a
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 216\,468 م² – المغمس، مكة المكرم
- ة
-TRIGGER;VALUE=DATE-TIME:20261217T122000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-3aea0f8b-31c8-4391-9aa8-e97ee690f378@alwahhabi.com
-DTSTAMP:20261217T100100Z
-LAST-MODIFIED:20261217T100100Z
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T174000
 SUMMARY:أرض سكنية 1\,015 م² – مكة المكرمة
@@ -41,17 +41,11 @@ URL:https://auctions.infath.gov.sa/auctions/3aea0f8b-31c8-4391-9aa8-e97ee69
  0f378
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 1\,015 م² – مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261217T134000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-42a9c31c-74e2-4a51-9877-0414aef733c3@alwahhabi.com
-DTSTAMP:20261217T100100Z
-LAST-MODIFIED:20261217T100100Z
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T175500
 SUMMARY:أرض سكنية 81 م² – الاندلس، مكة المكرم
@@ -80,8 +74,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-be78bc49-e4d7-4133-b1da-91651d4d4c42@alwahhabi.com
-DTSTAMP:20261217T100100Z
-LAST-MODIFIED:20261217T100100Z
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T174500
 SUMMARY:أرض سكنية 1\,507 م² – العوالي، مكة المك
@@ -110,8 +104,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b837c225-f686-454a-9f50-87dc5a18c5bd@alwahhabi.com
-DTSTAMP:20261217T100100Z
-LAST-MODIFIED:20261217T100100Z
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
 DTSTART;TZID=Asia/Riyadh:20261227T090000
 DTEND;TZID=Asia/Riyadh:20261229T213000
 SUMMARY:أرض سكنية 4\,868 م² – حي بحرة المجاهدين
@@ -137,6 +131,353 @@ DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
  نية 4\,868 م² – حي بحرة المجاهدين، مكة المك
  رمة
 TRIGGER;VALUE=DATE-TIME:20261229T173000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-0157c34b-ce8b-468f-a938-71115222cd5f@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261227T110000
+DTEND;TZID=Asia/Riyadh:20261229T210000
+SUMMARY:أرض سكنية 671 م² – الملك فهد، مكة المك
+ رمة
+LOCATION:مكة المكرمة، الملك فهد
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 671 م
+ ²\nالموقع: مكة المكرمة، الملك فهد\nالمنطق
+ ة: مكة المكرمة\nالافتتاح: 2026-12-27 11:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-29 21:00 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالمزاد: مزاد نخبة مكة\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/0157c34b-ce8b-468
+ f-a938-71115222cd5f\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0157c34b-ce8b-468f-a938-7111522
+ 2cd5f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 671 م² – الملك فهد، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261229T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2c670552-191f-41b7-92c9-7c51610bb23f@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261227T110000
+DTEND;TZID=Asia/Riyadh:20261229T215000
+SUMMARY:أرض سكنية 882 م² – التنعيم، مكة المكرم
+ ة
+LOCATION:مكة المكرمة، التنعيم
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 882 م
+ ²\nالموقع: مكة المكرمة، التنعيم\nالمنطقة: 
+ مكة المكرمة\nالافتتاح: 2026-12-27 11:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-29 21:50 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالمزاد: مزاد نخبة مكة\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/2c670552-191f-41b7-9
+ 2c9-7c51610bb23f\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2c670552-191f-41b7-92c9-7c51610
+ bb23f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 882 م² – التنعيم، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261229T175000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-48ccae95-28f6-4937-86bd-8d7be77ff9fa@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261227T110000
+DTEND;TZID=Asia/Riyadh:20261229T213000
+SUMMARY:أرض سكنية 408 م² – ريع اذاخر، مكة المك
+ رمة
+LOCATION:مكة المكرمة، ريع اذاخر
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 408 م
+ ²\nالموقع: مكة المكرمة، ريع اذاخر\nالمنطق
+ ة: مكة المكرمة\nالافتتاح: 2026-12-27 11:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-29 21:30 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالمزاد: مزاد نخبة مكة\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/48ccae95-28f6-493
+ 7-86bd-8d7be77ff9fa\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/48ccae95-28f6-4937-86bd-8d7be77
+ ff9fa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 408 م² – ريع اذاخر، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261229T173000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4f6cd725-949d-4bb6-942b-1926d5516382@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261227T110000
+DTEND;TZID=Asia/Riyadh:20261229T220000
+SUMMARY:أرض سكنية 600 م² – بطحاء قريش، مكة الم
+ كرمة
+LOCATION:مكة المكرمة، بطحاء قريش
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالموقع: مكة المكرمة، بطحاء قريش\nالمنط
+ قة: مكة المكرمة\nالافتتاح: 2026-12-27 11:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-29 22:00 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالمزاد: مزاد نخبة مكة\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/4f6cd725-949d
+ -4bb6-942b-1926d5516382\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4f6cd725-949d-4bb6-942b-1926d55
+ 16382
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م² – بطحاء قريش، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261229T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-62839ef4-24e4-4383-8d8a-7f79776916a2@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261227T110000
+DTEND;TZID=Asia/Riyadh:20261229T205000
+SUMMARY:أرض سكنية 614 م² – الروابي، مكة المكرم
+ ة
+LOCATION:مكة المكرمة، الروابي
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 614 م
+ ²\nالموقع: مكة المكرمة، الروابي\nالمنطقة: 
+ مكة المكرمة\nالافتتاح: 2026-12-27 11:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-29 20:50 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالمزاد: مزاد نخبة مكة\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/62839ef4-24e4-4383-8
+ d8a-7f79776916a2\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/62839ef4-24e4-4383-8d8a-7f79776
+ 916a2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 614 م² – الروابي، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261229T165000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7228fdcc-5baf-4fd4-bd6d-828cad72f82b@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261227T110000
+DTEND;TZID=Asia/Riyadh:20261229T223000
+SUMMARY:أرض سكنية 1\,250 م² – قرطبة، مكة المكرم
+ ة
+LOCATION:مكة المكرمة، قرطبة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,250 
+ م²\nالموقع: مكة المكرمة، قرطبة\nالمنطقة: م
+ كة المكرمة\nالافتتاح: 2026-12-27 11:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-29 22:30 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالمزاد: مزاد نخبة مكة\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/7228fdcc-5baf-4fd4-bd6
+ d-828cad72f82b\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7228fdcc-5baf-4fd4-bd6d-828cad7
+ 2f82b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,250 م² – قرطبة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261229T183000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7fb3adbc-a29e-4505-99e0-348a4139cf30@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261227T110000
+DTEND;TZID=Asia/Riyadh:20261229T221000
+SUMMARY:أرض سكنية 600 م² – بطحاء قريش، مكة الم
+ كرمة
+LOCATION:مكة المكرمة، بطحاء قريش
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالموقع: مكة المكرمة، بطحاء قريش\nالمنط
+ قة: مكة المكرمة\nالافتتاح: 2026-12-27 11:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-29 22:10 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالمزاد: مزاد نخبة مكة\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/7fb3adbc-a29e
+ -4505-99e0-348a4139cf30\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7fb3adbc-a29e-4505-99e0-348a413
+ 9cf30
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م² – بطحاء قريش، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261229T181000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-876a17c1-9e1b-4cbd-a425-8095f2d957b2@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261227T110000
+DTEND;TZID=Asia/Riyadh:20261229T200000
+SUMMARY:أرض سكنية 744 م² – التنعيم، مكة المكرم
+ ة
+LOCATION:مكة المكرمة، التنعيم
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 744 م
+ ²\nالموقع: مكة المكرمة، التنعيم\nالمنطقة: 
+ مكة المكرمة\nالافتتاح: 2026-12-27 11:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-29 20:00 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالمزاد: مزاد نخبة مكة\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/876a17c1-9e1b-4cbd-a
+ 425-8095f2d957b2\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/876a17c1-9e1b-4cbd-a425-8095f2d
+ 957b2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 744 م² – التنعيم، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261229T160000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8be29e81-6a1f-4d37-a481-6bf9a4ad3ae2@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261227T110000
+DTEND;TZID=Asia/Riyadh:20261229T201000
+SUMMARY:أرض سكنية 496 م² – البحيرات، مكة المكر
+ مة
+LOCATION:مكة المكرمة، البحيرات
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 496 م
+ ²\nالموقع: مكة المكرمة، البحيرات\nالمنطقة
+ : مكة المكرمة\nالافتتاح: 2026-12-27 11:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-29 20:10 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالمزاد: مزاد نخبة مكة\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/8be29e81-6a1f-4d37-
+ a481-6bf9a4ad3ae2\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8be29e81-6a1f-4d37-a481-6bf9a4a
+ d3ae2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 496 م² – البحيرات، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261229T161000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-aaad1ec3-f79e-4b46-b28b-f1ef4a03ed65@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261227T110000
+DTEND;TZID=Asia/Riyadh:20261229T204000
+SUMMARY:أرض سكنية 208 م² – المعابدة، مكة المكر
+ مة
+LOCATION:مكة المكرمة، المعابدة
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 208 م²\nالمو
+ قع: مكة المكرمة، المعابدة\nالمنطقة: مكة ا
+ لمكرمة\nالافتتاح: 2026-12-27 11:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-29 20:40 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالمزاد: مزاد نخبة مكة\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/aaad1ec3-f79e-4b46-b28b-f1ef4a
+ 03ed65\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/aaad1ec3-f79e-4b46-b28b-f1ef4a0
+ 3ed65
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 208 م² – المعابدة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261229T164000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d51fc844-44d8-4857-b70f-21f20d7036b3@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261227T110000
+DTEND;TZID=Asia/Riyadh:20261229T222000
+SUMMARY:أرض سكنية 444 م² – العتيبية، مكة المكر
+ مة
+LOCATION:مكة المكرمة، العتيبية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 444 م
+ ²\nالموقع: مكة المكرمة، العتيبية\nالمنطقة
+ : مكة المكرمة\nالافتتاح: 2026-12-27 11:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-29 22:20 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالمزاد: مزاد نخبة مكة\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/d51fc844-44d8-4857-
+ b70f-21f20d7036b3\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d51fc844-44d8-4857-b70f-21f20d7
+ 036b3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 444 م² – العتيبية، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261229T182000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-dcdb63f3-7635-4a70-9ba1-5fa0b6a6bf91@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261227T110000
+DTEND;TZID=Asia/Riyadh:20261229T211000
+SUMMARY:أرض سكنية 740 م² – مكة المكرمة
+LOCATION:مكة المكرمة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 740 م
+ ²\nالموقع: مكة المكرمة\nالمنطقة: مكة المكر
+ مة\nالافتتاح: 2026-12-27 11:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-29 21:10 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: مزاد نخبة مكة\nصفحة المزاد: https
+ ://auctions.infath.gov.sa/auctions/dcdb63f3-7635-4a70-9ba1-5fa0b6a6bf91\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/dcdb63f3-7635-4a70-9ba1-5fa0b6a
+ 6bf91
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 740 م² – مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261229T171000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

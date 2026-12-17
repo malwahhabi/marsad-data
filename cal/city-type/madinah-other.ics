@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أخرى في المدينة المنورة - م
  حمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أخرى الجارية والقادمة في ا
+ لمدينة المنورة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,34 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:zayid-F9ED34F0-E9C0-4901-4BE9-08DF5C30C596@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20270318T140000
+DTEND;TZID=Asia/Riyadh:20270325T160000
+SUMMARY:أخرى 9\,234 م² – المدينة الصناعية، المد
+ ينة المنورة
+LOCATION:المدينة المنورة، المدينة الصناعية
+DESCRIPTION:نوع العقار: مصنع\nالمساحة: 9\,234 م²\nا
+ لموقع: المدينة المنورة، المدينة الصناعي
+ ة\nالمنطقة: المدينة المنورة\nالافتتاح: 2027-
+ 03-18 14:00 (توقيت الرياض)\nالإغلاق: 2027-03-25 16:00 (
+ توقيت الرياض)\nالمنصة: زائد\nالشركة: شركة 
+ بصمة لإدارة العقارات\nالمزاد: منشأة صناع
+ ية بالمدينة الصناعية بالمدينة المنورة\nص
+ فحة المزاد: https://zayid.sa/Auct/McGER\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://zayid.sa/Auct/McGER
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 9\,
+ 234 م² – المدينة الصناعية، المدينة المنور
+ ة
+TRIGGER;VALUE=DATE-TIME:20270325T120000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

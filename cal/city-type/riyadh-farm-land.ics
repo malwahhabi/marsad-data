@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-66665@alwahhabi.com
-DTSTAMP:20261217T100100Z
-LAST-MODIFIED:20261217T100100Z
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
 DTSTART;TZID=Asia/Riyadh:20261220T120000
 DTEND;TZID=Asia/Riyadh:20261222T160000
 SUMMARY:أرض زراعية ومزارع 6\,000 م² – حي العمار
@@ -49,9 +49,66 @@ TRIGGER;VALUE=DATE-TIME:20261222T120000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-574cd02d-b467-448f-b818-875d06c5f7a7@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270103T190000
+SUMMARY:أرض زراعية ومزارع 591\,985 م² – حي روض ال
+ جواء، الرياض
+LOCATION:الرياض، حي روض الجواء
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 591\,985 م²\
+ nالموقع: الرياض، حي روض الجواء\nالمنطقة: ا
+ لرياض\nالافتتاح: 2026-12-31 10:00 (توقيت الرياض)\n
+ الإغلاق: 2027-01-03 19:00 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالمزاد: قنوات القصيم\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/574cd02d-b467-448f-b818-875d06c5f7
+ a7\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/574cd02d-b467-448f-b818-875d06c
+ 5f7a7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 591\,985 م² – حي روض الجواء، الر
+ ياض
+TRIGGER;VALUE=DATE-TIME:20270103T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-98622375-71ec-4e85-a529-a735c35f663a@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270103T185500
+SUMMARY:أرض زراعية ومزارع 67\,315 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 67\,315 م²\n
+ الموقع: الرياض\nالمنطقة: الرياض\nالافتتاح
+ : 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-03 1
+ 8:55 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: ق
+ نوات القصيم\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/98622375-71ec-4e85-a529-a735c35f663a\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/98622375-71ec-4e85-a529-a735c35
+ f663a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 67\,315 م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20270103T145500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-c92e1be8-c996-4197-9b02-f98048c2e656@alwahhabi.com
-DTSTAMP:20261217T100100Z
-LAST-MODIFIED:20261217T100100Z
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T175000
 SUMMARY:أرض زراعية ومزارع 40\,896 م² – نمار، الر

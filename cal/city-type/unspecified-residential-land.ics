@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في غير محددة - محم
  د الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في غير محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,30 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-eea5833e-80dc-4323-a9a0-1a8b9a8ae051@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T161000
+SUMMARY:أرض سكنية – الواحة
+LOCATION:الواحة
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: الوا
+ حة\nالافتتاح: 2026-12-29 12:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-31 16:10 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: واجهات\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/eea5833e-80dc-4323-a9a0-1a8b9a8ae051\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/eea5833e-80dc-4323-a9a0-1a8b9a8
+ ae051
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – الواحة
+TRIGGER;VALUE=DATE-TIME:20261231T121000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

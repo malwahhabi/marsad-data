@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-4875ff80-6a8d-4e87-a33f-27b55352cd51@alwahhabi.com
-DTSTAMP:20261217T100100Z
-LAST-MODIFIED:20261217T100100Z
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T173000
 SUMMARY:فيلا 525 م² – حي بطحاء قريش، مكة المكر
@@ -42,17 +42,11 @@ URL:https://auctions.infath.gov.sa/auctions/4875ff80-6a8d-4e87-a33f-27b5535
  2cd51
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 525
-  م² – حي بطحاء قريش، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261217T133000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7c13069c-0b1e-49b6-8b17-fa8e900c7bdf@alwahhabi.com
-DTSTAMP:20261217T100100Z
-LAST-MODIFIED:20261217T100100Z
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
 DTSTART;TZID=Asia/Riyadh:20261215T120000
 DTEND;TZID=Asia/Riyadh:20261217T173500
 SUMMARY:فيلا 300 م² – مخطط ولي العهد للمنح رقم
@@ -74,12 +68,89 @@ URL:https://auctions.infath.gov.sa/auctions/7c13069c-0b1e-49b6-8b17-fa8e900
  c7bdf
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-70fe2a0c-d151-4a3d-ba9e-2723b3e229f4@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261227T110000
+DTEND;TZID=Asia/Riyadh:20261229T203000
+SUMMARY:فيلا 400 م² – السلام، مكة المكرمة
+LOCATION:مكة المكرمة، السلام
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: مكة المكرمة، السلام\nالمنطقة: 
+ مكة المكرمة\nالافتتاح: 2026-12-27 11:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-29 20:30 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالمزاد: مزاد نخبة مكة\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/70fe2a0c-d151-4a3d-b
+ a9e-2723b3e229f4\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/70fe2a0c-d151-4a3d-ba9e-2723b3e
+ 229f4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 300
-  م² – مخطط ولي العهد للمنح رقم، مكة المكر
- مة
-TRIGGER;VALUE=DATE-TIME:20261217T133500Z
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
+  م² – السلام، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261229T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ab01b886-5164-449e-875a-a78a382a8360@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261227T110000
+DTEND;TZID=Asia/Riyadh:20261229T212000
+SUMMARY:فيلا 448 م² – كدي، مكة المكرمة
+LOCATION:مكة المكرمة، كدي
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 448 
+ م²\nالموقع: مكة المكرمة، كدي\nالمنطقة: مكة
+  المكرمة\nالافتتاح: 2026-12-27 11:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-29 21:20 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالمزاد: مزاد نخبة مكة\nصفحة الم
+ زاد: https://auctions.infath.gov.sa/auctions/ab01b886-5164-449e-875a-a7
+ 8a382a8360\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ab01b886-5164-449e-875a-a78a382
+ a8360
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 448
+  م² – كدي، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261229T172000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e0a78e9b-42df-47f9-84fc-39aabc45f923@alwahhabi.com
+DTSTAMP:20261217T134200Z
+LAST-MODIFIED:20261217T134200Z
+DTSTART;TZID=Asia/Riyadh:20261227T110000
+DTEND;TZID=Asia/Riyadh:20261229T202000
+SUMMARY:فيلا 1\,029 م² – العزيزية، مكة المكرمة
+LOCATION:مكة المكرمة، العزيزية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,02
+ 9 م²\nالموقع: مكة المكرمة، العزيزية\nالمنط
+ قة: مكة المكرمة\nالافتتاح: 2026-12-27 11:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-29 20:20 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالمزاد: مزاد نخبة مكة\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/e0a78e9b-42df
+ -47f9-84fc-39aabc45f923\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e0a78e9b-42df-47f9-84fc-39aabc4
+ 5f923
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 029 م² – العزيزية، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261229T162000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

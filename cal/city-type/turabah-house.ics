@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في تربة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات بيت الجارية والقادمة في تر
- بة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,33 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-c9f2d95a-1148-4697-aa22-48a281c7bb95@alwahhabi.com
-DTSTAMP:20261217T100100Z
-LAST-MODIFIED:20261217T100100Z
-DTSTART;TZID=Asia/Riyadh:20261215T130000
-DTEND;TZID=Asia/Riyadh:20261217T162000
-SUMMARY:بيت 2\,500 م² – حي الخمره، تربة
-LOCATION:تربة، حي الخمره
-DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 2\,500 م
- ²\nالموقع: تربة، حي الخمره\nالمنطقة: مكة ا
- لمكرمة\nالافتتاح: 2026-12-15 13:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-17 16:20 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: شركة منصة سوم العقاري\nال
- مزاد: نسيم الطائف\nسعر الافتتاح: 260\,000 ر.س\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/c9f2d95a-11
- 48-4697-aa22-48a281c7bb95\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/c9f2d95a-1148-4697-aa22-48a281c
- 7bb95
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 2\,50
- 0 م² – حي الخمره، تربة
-TRIGGER;VALUE=DATE-TIME:20261217T122000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR
