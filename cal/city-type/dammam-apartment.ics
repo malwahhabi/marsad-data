@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في الدمام - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات شقة الجارية والقادمة في ال
+ دمام.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,58 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:saudiauctions-48692@alwahhabi.com
+DTSTAMP:20261217T075200Z
+LAST-MODIFIED:20261217T075200Z
+DTSTART;TZID=Asia/Riyadh:20261230T100000
+DTEND;TZID=Asia/Riyadh:20261231T170000
+SUMMARY:شقة 152 م² – الدمام
+LOCATION:الدمام
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 152 م
+ ²\nالموقع: الدمام\nالمنطقة: الدمام\nالافتت
+ اح: 2026-12-30 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 17:00 (توقيت الرياض)\nالمنصة: السعودية للم
+ زادات\nالشركة: شركة ربيز العقارية\nالمزاد
+ : نماء\nسعر الافتتاح: 455\,807 ر.س\nصفحة المزاد
+ : https://auctions.com.sa/auction_live/33974\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33974
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 152 
+ م² – الدمام
+TRIGGER;VALUE=DATE-TIME:20261231T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48693@alwahhabi.com
+DTSTAMP:20261217T075200Z
+LAST-MODIFIED:20261217T075200Z
+DTSTART;TZID=Asia/Riyadh:20261230T100000
+DTEND;TZID=Asia/Riyadh:20261231T170000
+SUMMARY:شقة 159 م² – الدمام
+LOCATION:الدمام
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 159 م
+ ²\nالموقع: الدمام\nالمنطقة: الدمام\nالافتت
+ اح: 2026-12-30 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 17:00 (توقيت الرياض)\nالمنصة: السعودية للم
+ زادات\nالشركة: شركة ربيز العقارية\nالمزاد
+ : نماء\nسعر الافتتاح: 358\,790 ر.س\nصفحة المزاد
+ : https://auctions.com.sa/auction_live/33974\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33974
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 159 
+ م² – الدمام
+TRIGGER;VALUE=DATE-TIME:20261231T130000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -20,9 +20,36 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:saudiauctions-48691@alwahhabi.com
+DTSTAMP:20261217T075200Z
+LAST-MODIFIED:20261217T075200Z
+DTSTART;TZID=Asia/Riyadh:20261230T100000
+DTEND;TZID=Asia/Riyadh:20261231T170000
+SUMMARY:فيلا 250 م² – الدمام
+LOCATION:الدمام
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 250 
+ م²\nالموقع: الدمام\nالمنطقة: الدمام\nالافت
+ تاح: 2026-12-30 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-31 17:00 (توقيت الرياض)\nالمنصة: السعودية لل
+ مزادات\nالشركة: شركة ربيز العقارية\nالمزا
+ د: نماء\nسعر الافتتاح: 799\,670 ر.س\nصفحة المزا
+ د: https://auctions.com.sa/auction_live/33974\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33974
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 250
+  م² – الدمام
+TRIGGER;VALUE=DATE-TIME:20261231T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mobasher-66679@alwahhabi.com
-DTSTAMP:20261217T045100Z
-LAST-MODIFIED:20261217T045100Z
+DTSTAMP:20261217T075200Z
+LAST-MODIFIED:20261217T075200Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T193000
 SUMMARY:فيلا 510 م² – حي الشاطئ، الدمام

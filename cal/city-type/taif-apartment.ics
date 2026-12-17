@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-c2fd9d5d-1788-4a26-b318-f174645815e4@alwahhabi.com
-DTSTAMP:20261217T045100Z
-LAST-MODIFIED:20261217T045100Z
+DTSTAMP:20261217T075200Z
+LAST-MODIFIED:20261217T075200Z
 DTSTART;TZID=Asia/Riyadh:20261222T120000
 DTEND;TZID=Asia/Riyadh:20261224T175000
 SUMMARY:شقة 133 م² – حي الحلقة الغربية، الطائف
@@ -51,8 +51,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-46601896-2b61-449a-a29e-77339e187c7a@alwahhabi.com
-DTSTAMP:20261217T045100Z
-LAST-MODIFIED:20261217T045100Z
+DTSTAMP:20261217T075200Z
+LAST-MODIFIED:20261217T075200Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T174000
 SUMMARY:شقة 123 م² – القطبية الغربية، الطائف
@@ -80,8 +80,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-54eddbf7-fddc-432b-9001-70c21b7eab10@alwahhabi.com
-DTSTAMP:20261217T045100Z
-LAST-MODIFIED:20261217T045100Z
+DTSTAMP:20261217T075200Z
+LAST-MODIFIED:20261217T075200Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T173000
 SUMMARY:شقة 217 م² – حي القطبية الغربية، الطائ
@@ -106,6 +106,33 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 217 
  م² – حي القطبية الغربية، الطائف
 TRIGGER;VALUE=DATE-TIME:20261230T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48701@alwahhabi.com
+DTSTAMP:20261217T075200Z
+LAST-MODIFIED:20261217T075200Z
+DTSTART;TZID=Asia/Riyadh:20261230T100000
+DTEND;TZID=Asia/Riyadh:20261231T170000
+SUMMARY:شقة 229 م² – الطائف
+LOCATION:الطائف
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 229 م
+ ²\nالموقع: الطائف\nالمنطقة: الطائف\nالافتت
+ اح: 2026-12-30 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 17:00 (توقيت الرياض)\nالمنصة: السعودية للم
+ زادات\nالشركة: شركة ربيز العقارية\nالمزاد
+ : نماء\nسعر الافتتاح: 508\,305 ر.س\nصفحة المزاد
+ : https://auctions.com.sa/auction_live/33974\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/33974
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 229 
+ م² – الطائف
+TRIGGER;VALUE=DATE-TIME:20261231T130000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
