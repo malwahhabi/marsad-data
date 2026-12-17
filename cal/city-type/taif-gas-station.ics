@@ -21,20 +21,21 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-11e005ca-53a1-4341-89ae-e158fd5f6bcb@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T163000
-SUMMARY:محطة وقود – الطائف
+SUMMARY:محطة وقود 1\,159 م² – الطائف
 LOCATION:الطائف
-DESCRIPTION:نوع العقار: مجمع تجاري سكني\nالموقع
- : الطائف\nالافتتاح: 2026-12-29 12:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-31 16:30 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالمزاد: واجهات\nصفحة المزاد: https
- ://auctions.infath.gov.sa/auctions/11e005ca-53a1-4341-89ae-e158fd5f6bcb\n
- مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
- ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
- قرار.
+DESCRIPTION:نوع العقار: مجمع تجاري سكني\nالمساح
+ ة: 1\,159 م²\nالموقع: الطائف\nالمنطقة: مكة الم
+ كرمة\nالافتتاح: 2026-12-29 12:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-31 16:30 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة تعاضد العقارية\nالمزاد
+ : واجهات\nصفحة المزاد: https://auctions.infath.gov.sa/auct
+ ions/11e005ca-53a1-4341-89ae-e158fd5f6bcb\nمرصد المزادات: http
+ s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/11e005ca-53a1-4341-89ae-e158fd5
  f6bcb
 STATUS:CONFIRMED
@@ -42,7 +43,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
- قود – الطائف
+ قود 1\,159 م² – الطائف
 TRIGGER;VALUE=DATE-TIME:20261231T123000Z
 END:VALARM
 END:VEVENT

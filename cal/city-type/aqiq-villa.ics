@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في العقيق - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لعقيق.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-6e8418c6-2fe5-4e34-ab64-68fe12b0c0a2@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T164000
+SUMMARY:فيلا 784 م² – العقيق
+LOCATION:العقيق
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 784 
+ م²\nالموقع: العقيق\nالمنطقة: الباحة\nالافت
+ تاح: 2026-12-29 12:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-31 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة تعاضد العقارية\nالمزاد: واجهات\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/6e8418c6-2fe5-4
+ e34-ab64-68fe12b0c0a2\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6e8418c6-2fe5-4e34-ab64-68fe12b
+ 0c0a2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 784
+  م² – العقيق
+TRIGGER;VALUE=DATE-TIME:20261231T124000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

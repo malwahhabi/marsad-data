@@ -20,90 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-19944d11-a82b-4fa2-9c8f-e598a5749969@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
-DTSTART;TZID=Asia/Riyadh:20261231T100000
-DTEND;TZID=Asia/Riyadh:20270103T174000
-SUMMARY:دور 404 م² – المخواة
-LOCATION:المخواة
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 404 م²\
- nالموقع: المخواة\nالمنطقة: الباحة\nالافتت
- اح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
- 03 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
- : رواسي الباحة\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/19944d11-a82b-4fa2-9c8f-e598a5749969\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/19944d11-a82b-4fa2-9c8f-e598a57
- 49969
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 404 
- م² – المخواة
-TRIGGER;VALUE=DATE-TIME:20270103T134000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-690f6c2d-ee5c-4691-96bb-2460750cb529@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
-DTSTART;TZID=Asia/Riyadh:20261231T100000
-DTEND;TZID=Asia/Riyadh:20270103T174500
-SUMMARY:دور 750 م² – المخواة
-LOCATION:المخواة
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 750 م²\
- nالموقع: المخواة\nالمنطقة: الباحة\nالافتت
- اح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
- 03 17:45 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
- : رواسي الباحة\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/690f6c2d-ee5c-4691-96bb-2460750cb529\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/690f6c2d-ee5c-4691-96bb-2460750
- cb529
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 750 
- م² – المخواة
-TRIGGER;VALUE=DATE-TIME:20270103T134500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-9d5b0e29-3dc3-4232-97b8-b8de050e1fd5@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
-DTSTART;TZID=Asia/Riyadh:20261231T100000
-DTEND;TZID=Asia/Riyadh:20270103T173500
-SUMMARY:دور 451 م² – المخواة
-LOCATION:المخواة
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 451 م²\
- nالموقع: المخواة\nالمنطقة: الباحة\nالافتت
- اح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
- 03 17:35 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
- : رواسي الباحة\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/9d5b0e29-3dc3-4232-97b8-b8de050e1fd5\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/9d5b0e29-3dc3-4232-97b8-b8de050
- e1fd5
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 451 
- م² – المخواة
-TRIGGER;VALUE=DATE-TIME:20270103T133500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-9ee6fcaf-b24d-4b63-aaee-2511ac87c01e@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270103T173000
 SUMMARY:دور 447 م² – المخواة
@@ -111,11 +30,12 @@ LOCATION:المخواة
 DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 447 م²\
  nالموقع: المخواة\nالمنطقة: الباحة\nالافتت
  اح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
- 03 17:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
- : رواسي الباحة\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/9ee6fcaf-b24d-4b63-aaee-2511ac87c01e\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
+ 03 17:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : اريز للاستثمار\nالمزاد: رواسي الباحة\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/9ee6fcaf-b24d-4
+ b63-aaee-2511ac87c01e\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/9ee6fcaf-b24d-4b63-aaee-2511ac8
  7c01e
 STATUS:CONFIRMED

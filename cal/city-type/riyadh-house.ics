@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في الرياض - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات بيت الجارية والقادمة في ال
- رياض.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-c80e7bef-a4b7-496b-a79b-0a08c19c8351@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
-DTSTART;TZID=Asia/Riyadh:20261231T100000
-DTEND;TZID=Asia/Riyadh:20270103T184500
-SUMMARY:بيت 1\,126 م² – الرياض
-LOCATION:الرياض
-DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 1\,126 م
- ²\nالموقع: الرياض\nالمنطقة: الرياض\nالافتت
- اح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
- 03 18:45 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
- : قنوات القصيم\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/c80e7bef-a4b7-496b-a79b-0a08c19c8351\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/c80e7bef-a4b7-496b-a79b-0a08c19
- c8351
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 1\,12
- 6 م² – الرياض
-TRIGGER;VALUE=DATE-TIME:20270103T144500Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -19,63 +19,37 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-0d4e085e-34aa-4567-81a7-93a3f74bd4aa@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
-DTSTART;TZID=Asia/Riyadh:20261231T100000
-DTEND;TZID=Asia/Riyadh:20270103T180000
-SUMMARY:مبنى 1\,792 م² – المخواة
+UID:infath-f881aa03-ed8b-4da1-9558-285ed163bed0@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T162000
+SUMMARY:فيلا 468 م² – المخواة
 LOCATION:المخواة
-DESCRIPTION:نوع العقار: أرض\nالمساحة: 1\,792 م²\nال
- موقع: المخواة\nالمنطقة: الباحة\nالافتتاح: 
- 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-03 18:
- 00 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: رو
- اسي الباحة\nصفحة المزاد: https://auctions.infath.gov.sa
- /auctions/0d4e085e-34aa-4567-81a7-93a3f74bd4aa\nمرصد المزادات:
-  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
- تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/0d4e085e-34aa-4567-81a7-93a3f74
- bd4aa
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 1\,
- 792 م² – المخواة
-TRIGGER;VALUE=DATE-TIME:20270103T140000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-145cb24b-5250-49c6-a9c9-d700b4e06e35@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
-DTSTART;TZID=Asia/Riyadh:20261231T100000
-DTEND;TZID=Asia/Riyadh:20270103T175000
-SUMMARY:أرض زراعية ومزارع 981 م² – المخواة
-LOCATION:المخواة
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 981 
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 468 
  م²\nالموقع: المخواة\nالمنطقة: الباحة\nالاف
- تتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027
- -01-03 17:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالمز
- اد: رواسي الباحة\nصفحة المزاد: https://auctions.inf
- ath.gov.sa/auctions/145cb24b-5250-49c6-a9c9-d700b4e06e35\nمرصد الم
- زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
- لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/145cb24b-5250-49c6-a9c9-d700b4e
- 06e35
+ تتاح: 2026-12-29 12:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-31 16:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: شركة تعاضد العقارية\nالمزاد: واجهات\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/f881aa03-ed8b
+ -4da1-9558-285ed163bed0\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f881aa03-ed8b-4da1-9558-285ed16
+ 3bed0
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 981 م² – المخواة
-TRIGGER;VALUE=DATE-TIME:20270103T135000Z
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 468
+  م² – المخواة
+TRIGGER;VALUE=DATE-TIME:20261231T122000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-18aec29a-6375-468d-85a6-df10a30e4249@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270103T172500
 SUMMARY:أرض سكنية 675 م² – المخواة
@@ -83,11 +57,12 @@ LOCATION:المخواة
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 675 م
  ²\nالموقع: المخواة\nالمنطقة: الباحة\nالافت
  تاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-0
- 1-03 17:25 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزا
- د: رواسي الباحة\nصفحة المزاد: https://auctions.infat
- h.gov.sa/auctions/18aec29a-6375-468d-85a6-df10a30e4249\nمرصد المز
- ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
- حظية. تأكد من صفحة المزاد قبل أي قرار.
+ 1-03 17:25 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: اريز للاستثمار\nالمزاد: رواسي الباحة\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/18aec29a-6375
+ -468d-85a6-df10a30e4249\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/18aec29a-6375-468d-85a6-df10a30
  e4249
 STATUS:CONFIRMED
@@ -101,144 +76,64 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-19944d11-a82b-4fa2-9c8f-e598a5749969@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270103T174000
-SUMMARY:دور 404 م² – المخواة
+SUMMARY:فيلا 404 م² – المخواة
 LOCATION:المخواة
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 404 م²\
- nالموقع: المخواة\nالمنطقة: الباحة\nالافتت
- اح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
- 03 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
- : رواسي الباحة\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/19944d11-a82b-4fa2-9c8f-e598a5749969\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 404 
+ م²\nالموقع: المخواة\nالمنطقة: الباحة\nالاف
+ تتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027
+ -01-03 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: اريز للاستثمار\nالمزاد: رواسي الباحة\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/19944d11-a8
+ 2b-4fa2-9c8f-e598a5749969\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/19944d11-a82b-4fa2-9c8f-e598a57
  49969
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 404 
- م² – المخواة
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 404
+  م² – المخواة
 TRIGGER;VALUE=DATE-TIME:20270103T134000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-2c31f940-ab0d-4b22-be85-f5c83bc42f76@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
-DTSTART;TZID=Asia/Riyadh:20261231T100000
-DTEND;TZID=Asia/Riyadh:20270103T172000
-SUMMARY:أرض سكنية 1\,428 م² – المخواة
-LOCATION:المخواة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,428 
- م²\nالموقع: المخواة\nالمنطقة: الباحة\nالاف
- تتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027
- -01-03 17:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالمز
- اد: رواسي الباحة\nصفحة المزاد: https://auctions.inf
- ath.gov.sa/auctions/2c31f940-ab0d-4b22-be85-f5c83bc42f76\nمرصد الم
- زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
- لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/2c31f940-ab0d-4b22-be85-f5c83bc
- 42f76
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 1\,428 م² – المخواة
-TRIGGER;VALUE=DATE-TIME:20270103T132000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-690f6c2d-ee5c-4691-96bb-2460750cb529@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
-DTSTART;TZID=Asia/Riyadh:20261231T100000
-DTEND;TZID=Asia/Riyadh:20270103T174500
-SUMMARY:دور 750 م² – المخواة
-LOCATION:المخواة
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 750 م²\
- nالموقع: المخواة\nالمنطقة: الباحة\nالافتت
- اح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
- 03 17:45 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
- : رواسي الباحة\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/690f6c2d-ee5c-4691-96bb-2460750cb529\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/690f6c2d-ee5c-4691-96bb-2460750
- cb529
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 750 
- م² – المخواة
-TRIGGER;VALUE=DATE-TIME:20270103T134500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-82706d2f-aa3f-49d2-aa3c-eb53527c5c74@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
-DTSTART;TZID=Asia/Riyadh:20261231T100000
-DTEND;TZID=Asia/Riyadh:20270103T175500
-SUMMARY:أرض زراعية ومزارع 4\,148 م² – المخواة
-LOCATION:المخواة
-DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمس
- احة: 4\,148 م²\nالموقع: المخواة\nالمنطقة: الب
- احة\nالافتتاح: 2026-12-31 10:00 (توقيت الرياض)\nال
- إغلاق: 2027-01-03 17:55 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالمزاد: رواسي الباحة\nصفحة المزاد: http
- s://auctions.infath.gov.sa/auctions/82706d2f-aa3f-49d2-aa3c-eb53527c5c74\n
- مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
- ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
- قرار.
-URL:https://auctions.infath.gov.sa/auctions/82706d2f-aa3f-49d2-aa3c-eb53527
- c5c74
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 4\,148 م² – المخواة
-TRIGGER;VALUE=DATE-TIME:20270103T135500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-9d5b0e29-3dc3-4232-97b8-b8de050e1fd5@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270103T173500
-SUMMARY:دور 451 م² – المخواة
+SUMMARY:فيلا 451 م² – المخواة
 LOCATION:المخواة
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 451 م²\
- nالموقع: المخواة\nالمنطقة: الباحة\nالافتت
- اح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
- 03 17:35 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
- : رواسي الباحة\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/9d5b0e29-3dc3-4232-97b8-b8de050e1fd5\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 451 
+ م²\nالموقع: المخواة\nالمنطقة: الباحة\nالاف
+ تتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027
+ -01-03 17:35 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: اريز للاستثمار\nالمزاد: رواسي الباحة\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/9d5b0e29-3d
+ c3-4232-97b8-b8de050e1fd5\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/9d5b0e29-3dc3-4232-97b8-b8de050
  e1fd5
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 451 
- م² – المخواة
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 451
+  م² – المخواة
 TRIGGER;VALUE=DATE-TIME:20270103T133500Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9ee6fcaf-b24d-4b63-aaee-2511ac87c01e@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270103T173000
 SUMMARY:دور 447 م² – المخواة
@@ -246,11 +141,12 @@ LOCATION:المخواة
 DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 447 م²\
  nالموقع: المخواة\nالمنطقة: الباحة\nالافتت
  اح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
- 03 17:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
- : رواسي الباحة\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/9ee6fcaf-b24d-4b63-aaee-2511ac87c01e\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
+ 03 17:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : اريز للاستثمار\nالمزاد: رواسي الباحة\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/9ee6fcaf-b24d-4
+ b63-aaee-2511ac87c01e\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/9ee6fcaf-b24d-4b63-aaee-2511ac8
  7c01e
 STATUS:CONFIRMED
@@ -260,33 +156,6 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 447 
  م² – المخواة
 TRIGGER;VALUE=DATE-TIME:20270103T133000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-da5919f4-b127-4a6c-af34-afe6e39e4158@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
-DTSTART;TZID=Asia/Riyadh:20261231T100000
-DTEND;TZID=Asia/Riyadh:20270103T171500
-SUMMARY:أرض سكنية 573 م² – المخواة
-LOCATION:المخواة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 573 م
- ²\nالموقع: المخواة\nالمنطقة: الباحة\nالافت
- تاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-0
- 1-03 17:15 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزا
- د: رواسي الباحة\nصفحة المزاد: https://auctions.infat
- h.gov.sa/auctions/da5919f4-b127-4a6c-af34-afe6e39e4158\nمرصد المز
- ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
- حظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/da5919f4-b127-4a6c-af34-afe6e39
- e4158
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 573 م² – المخواة
-TRIGGER;VALUE=DATE-TIME:20270103T131500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

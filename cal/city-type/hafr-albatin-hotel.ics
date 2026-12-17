@@ -21,29 +21,30 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-3209fc67-a93f-4761-9c40-76e73535bfb1@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T160000
-SUMMARY:فندق – حي البلدية، حفر الباطن
+SUMMARY:فندق 1\,050 م² – حي البلدية، حفر الباطن
 LOCATION:حفر الباطن، حي البلدية
-DESCRIPTION:نوع العقار: فندق\nالموقع: حفر الباط
- ن، حي البلدية\nالمنطقة: المنطقة الشرقية\n
- الافتتاح: 2026-12-26 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-28 16:00 (توقيت الرياض)\nالمنصة: إنفاذ\n
- المزاد: دانة الحفر\nسعر الافتتاح: 9\,400\,000 ر
- .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3209fc
- 67-a93f-4761-9c40-76e73535bfb1\nمرصد المزادات: https://alwahha
- bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: فندق\nالمساحة: 1\,050 م²\nا
+ لموقع: حفر الباطن، حي البلدية\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2026-12-26 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-28 16:00 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مبدعون ال
+ اتجاه للعقارات\nالمزاد: دانة الحفر\nسعر ا
+ لافتتاح: 9\,400\,000 ر.س\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/3209fc67-a93f-4761-9c40-76e73535bfb1\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/3209fc67-a93f-4761-9c40-76e7353
  5bfb1
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق –
-  حي البلدية، حفر الباطن
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 1\,
+ 050 م² – حي البلدية، حفر الباطن
 TRIGGER;VALUE=DATE-TIME:20261228T120000Z
 END:VALARM
 END:VEVENT

@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في المخواة - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لمخواة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,88 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-f881aa03-ed8b-4da1-9558-285ed163bed0@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T162000
+SUMMARY:فيلا 468 م² – المخواة
+LOCATION:المخواة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 468 
+ م²\nالموقع: المخواة\nالمنطقة: الباحة\nالاف
+ تتاح: 2026-12-29 12:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-31 16:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: شركة تعاضد العقارية\nالمزاد: واجهات\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/f881aa03-ed8b
+ -4da1-9558-285ed163bed0\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f881aa03-ed8b-4da1-9558-285ed16
+ 3bed0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 468
+  م² – المخواة
+TRIGGER;VALUE=DATE-TIME:20261231T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-19944d11-a82b-4fa2-9c8f-e598a5749969@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270103T174000
+SUMMARY:فيلا 404 م² – المخواة
+LOCATION:المخواة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 404 
+ م²\nالموقع: المخواة\nالمنطقة: الباحة\nالاف
+ تتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027
+ -01-03 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: اريز للاستثمار\nالمزاد: رواسي الباحة\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/19944d11-a8
+ 2b-4fa2-9c8f-e598a5749969\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/19944d11-a82b-4fa2-9c8f-e598a57
+ 49969
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 404
+  م² – المخواة
+TRIGGER;VALUE=DATE-TIME:20270103T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9d5b0e29-3dc3-4232-97b8-b8de050e1fd5@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270103T173500
+SUMMARY:فيلا 451 م² – المخواة
+LOCATION:المخواة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 451 
+ م²\nالموقع: المخواة\nالمنطقة: الباحة\nالاف
+ تتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027
+ -01-03 17:35 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: اريز للاستثمار\nالمزاد: رواسي الباحة\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/9d5b0e29-3d
+ c3-4232-97b8-b8de050e1fd5\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9d5b0e29-3dc3-4232-97b8-b8de050
+ e1fd5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 451
+  م² – المخواة
+TRIGGER;VALUE=DATE-TIME:20270103T133500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

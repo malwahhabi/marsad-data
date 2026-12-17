@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في غير محددة - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في غ
- ير محددة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,104 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-32120d38-185f-4e96-b525-be0d5038e323@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
-DTSTART;TZID=Asia/Riyadh:20261229T120000
-DTEND;TZID=Asia/Riyadh:20261231T165000
-SUMMARY:فيلا
-LOCATION:إنفاذ
-DESCRIPTION:نوع العقار: فيلا سكنية\nالافتتاح: 202
- 6-12-29 12:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 16:50 
- (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: واج
- هات\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/321
- 20d38-185f-4e96-b525-be0d5038e323\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/32120d38-185f-4e96-b525-be0d503
- 8e323
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا
-TRIGGER;VALUE=DATE-TIME:20261231T125000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-46d8503f-c239-411e-8bed-ce42784099f1@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
-DTSTART;TZID=Asia/Riyadh:20261229T120000
-DTEND;TZID=Asia/Riyadh:20261231T171000
-SUMMARY:فيلا
-LOCATION:إنفاذ
-DESCRIPTION:نوع العقار: فيلا سكنية\nالافتتاح: 202
- 6-12-29 12:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:10 
- (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: واج
- هات\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/46d
- 8503f-c239-411e-8bed-ce42784099f1\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/46d8503f-c239-411e-8bed-ce42784
- 099f1
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا
-TRIGGER;VALUE=DATE-TIME:20261231T131000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-6e8418c6-2fe5-4e34-ab64-68fe12b0c0a2@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
-DTSTART;TZID=Asia/Riyadh:20261229T120000
-DTEND;TZID=Asia/Riyadh:20261231T164000
-SUMMARY:فيلا
-LOCATION:إنفاذ
-DESCRIPTION:نوع العقار: فيلا سكنية\nالافتتاح: 202
- 6-12-29 12:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 16:40 
- (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: واج
- هات\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/6e8
- 418c6-2fe5-4e34-ab64-68fe12b0c0a2\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/6e8418c6-2fe5-4e34-ab64-68fe12b
- 0c0a2
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا
-TRIGGER;VALUE=DATE-TIME:20261231T124000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-f881aa03-ed8b-4da1-9558-285ed163bed0@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
-DTSTART;TZID=Asia/Riyadh:20261229T120000
-DTEND;TZID=Asia/Riyadh:20261231T162000
-SUMMARY:فيلا
-LOCATION:إنفاذ
-DESCRIPTION:نوع العقار: فيلا سكنية\nالافتتاح: 202
- 6-12-29 12:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 16:20 
- (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: واج
- هات\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/f88
- 1aa03-ed8b-4da1-9558-285ed163bed0\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f881aa03-ed8b-4da1-9558-285ed16
- 3bed0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا
-TRIGGER;VALUE=DATE-TIME:20261231T122000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

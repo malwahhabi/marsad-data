@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أخرى في الرياض - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أخرى الجارية والقادمة في ا
- لرياض.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-795f9ebf-9cbf-479c-9b8a-c6bbcd82b4b1@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T170000
-SUMMARY:أخرى 450 م² – الربوة، الرياض
-LOCATION:الرياض، الربوة
-DESCRIPTION:نوع العقار: أخرى\nالمساحة: 450 م²\nالم
- وقع: الرياض، الربوة\nالمنطقة: الرياض\nالا
- فتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 20
- 26-12-31 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالم
- زاد: جواهر الرياض\nصفحة المزاد: https://auctions.i
- nfath.gov.sa/auctions/795f9ebf-9cbf-479c-9b8a-c6bbcd82b4b1\nمرصد ال
- مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
-  لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/795f9ebf-9cbf-479c-9b8a-c6bbcd8
- 2b4b1
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 450
-  م² – الربوة، الرياض
-TRIGGER;VALUE=DATE-TIME:20261231T130000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

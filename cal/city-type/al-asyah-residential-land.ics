@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض سكنية في الأسياح - محمد 
+ الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في الأسياح.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-e98c7199-f3e8-4d83-8199-ee03b5e4f6ee@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270103T184000
+SUMMARY:أرض سكنية 1\,008 م² – الأسياح
+LOCATION:الأسياح
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,008 
+ م²\nالموقع: الأسياح\nالمنطقة: القصيم\nالاف
+ تتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027
+ -01-03 18:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: شركة قنوات العقارية\nالمزاد: قنوات ال
+ قصيم\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/e
+ 98c7199-f3e8-4d83-8199-ee03b5e4f6ee\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e98c7199-f3e8-4d83-8199-ee03b5e
+ 4f6ee
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,008 م² – الأسياح
+TRIGGER;VALUE=DATE-TIME:20270103T144000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

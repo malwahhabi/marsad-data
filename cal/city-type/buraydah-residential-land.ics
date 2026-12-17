@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-f4883d9e-d379-4e95-a094-f7dfaa0c8f66@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
 DTSTART;TZID=Asia/Riyadh:20261222T090000
 DTEND;TZID=Asia/Riyadh:20261224T170000
 SUMMARY:أرض سكنية 464\,856 م² – الأنوار، بريدة
@@ -46,6 +46,34 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
  نية 464\,856 م² – الأنوار، بريدة
 TRIGGER;VALUE=DATE-TIME:20261224T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a1a3143a-38de-4001-b80a-558dae70e4b0@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270103T182000
+SUMMARY:أرض سكنية 410 م² – اللسيب، بريدة
+LOCATION:بريدة، اللسيب
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 410 م
+ ²\nالموقع: بريدة، اللسيب\nالمنطقة: القصيم\
+ nالافتتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-03 18:20 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة قنوات العقارية\nالمزاد: قنو
+ ات القصيم\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/a1a3143a-38de-4001-b80a-558dae70e4b0\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a1a3143a-38de-4001-b80a-558dae7
+ 0e4b0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 410 م² – اللسيب، بريدة
+TRIGGER;VALUE=DATE-TIME:20270103T142000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

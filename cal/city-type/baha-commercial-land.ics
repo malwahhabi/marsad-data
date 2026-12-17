@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض تجارية في الباحة - محمد 
  الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
+ ة في الباحة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-078ec6c8-6494-4109-a64d-251ee3a7362f@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T170000
+SUMMARY:أرض تجارية 2\,980 م² – السوق، الباحة
+LOCATION:الباحة، السوق
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 2\,980 م²\nالموقع: الباحة، السوق\nالمنطقة
+ : الباحة\nالافتتاح: 2026-12-29 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-31 17:00 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة تعاضد العقارية\nال
+ مزاد: واجهات\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/078ec6c8-6494-4109-a64d-251ee3a7362f\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/078ec6c8-6494-4109-a64d-251ee3a
+ 7362f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 2\,980 م² – السوق، الباحة
+TRIGGER;VALUE=DATE-TIME:20261231T130000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

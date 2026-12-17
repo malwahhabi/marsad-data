@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات الحجرة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في الحجرة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-46d8503f-c239-411e-8bed-ce42784099f1@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T171000
+SUMMARY:فيلا 625 م² – الحجرة
+LOCATION:الحجرة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 625 
+ م²\nالموقع: الحجرة\nالمنطقة: الباحة\nالافت
+ تاح: 2026-12-29 12:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-31 17:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة تعاضد العقارية\nالمزاد: واجهات\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/46d8503f-c239-4
+ 11e-8bed-ce42784099f1\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/46d8503f-c239-411e-8bed-ce42784
+ 099f1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 625
+  م² – الحجرة
+TRIGGER;VALUE=DATE-TIME:20261231T131000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

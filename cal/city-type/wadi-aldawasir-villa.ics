@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في وادي الدواسر - محمد 
  الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في و
+ ادي الدواسر.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-ba2ab6c2-cffa-4ea8-be16-bc4286440928@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261225T110000
+DTEND;TZID=Asia/Riyadh:20261229T163000
+SUMMARY:فيلا 500 م² – وادي الدواسر
+LOCATION:وادي الدواسر
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 500 
+ م²\nالموقع: وادي الدواسر\nالمنطقة: الرياض\
+ nالافتتاح: 2026-12-25 11:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-29 16:30 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة المساوم للعقارات\nالمزاد: ف
+ رص الجنوب\nسعر الافتتاح: 165\,500 ر.س\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/ba2ab6c2-cffa-4ea8-be16-
+ bc4286440928\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ba2ab6c2-cffa-4ea8-be16-bc42864
+ 40928
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 500
+  م² – وادي الدواسر
+TRIGGER;VALUE=DATE-TIME:20261229T123000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

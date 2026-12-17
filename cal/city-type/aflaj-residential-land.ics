@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في الأفلاج - محمد 
  الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في الأفلاج.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-7735b5fd-71aa-4660-a52f-0c15bb290c41@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261225T110000
+DTEND;TZID=Asia/Riyadh:20261229T161500
+SUMMARY:أرض سكنية 690 م² – الأفلاج
+LOCATION:الأفلاج
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 690 م
+ ²\nالموقع: الأفلاج\nالمنطقة: الرياض\nالافت
+ تاح: 2026-12-25 11:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-29 16:15 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة المساوم للعقارات\nالمزاد: فرص الج
+ نوب\nسعر الافتتاح: 45\,500 ر.س\nصفحة المزاد: htt
+ ps://auctions.infath.gov.sa/auctions/7735b5fd-71aa-4660-a52f-0c15bb290c41\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7735b5fd-71aa-4660-a52f-0c15bb2
+ 90c41
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 690 م² – الأفلاج
+TRIGGER;VALUE=DATE-TIME:20261229T121500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

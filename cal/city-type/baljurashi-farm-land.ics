@@ -1,0 +1,78 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض زراعية ومزارع في بلجرش
+ ي - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في بلجرشي.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-145cb24b-5250-49c6-a9c9-d700b4e06e35@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270103T175000
+SUMMARY:أرض زراعية ومزارع 981 م² – بلجرشي
+LOCATION:بلجرشي
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 981 
+ م²\nالموقع: بلجرشي\nالمنطقة: الباحة\nالافت
+ تاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-0
+ 1-03 17:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: اريز للاستثمار\nالمزاد: رواسي الباحة\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/145cb24b-5250
+ -49c6-a9c9-d700b4e06e35\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/145cb24b-5250-49c6-a9c9-d700b4e
+ 06e35
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 981 م² – بلجرشي
+TRIGGER;VALUE=DATE-TIME:20270103T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-82706d2f-aa3f-49d2-aa3c-eb53527c5c74@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270103T175500
+SUMMARY:أرض زراعية ومزارع 4\,148 م² – بلجرشي
+LOCATION:بلجرشي
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 4\,148 م²\n
+ الموقع: بلجرشي\nالمنطقة: الباحة\nالافتتاح
+ : 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-03 1
+ 7:55 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ا
+ ريز للاستثمار\nالمزاد: رواسي الباحة\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/82706d2f-aa3f-49d2-
+ aa3c-eb53527c5c74\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/82706d2f-aa3f-49d2-aa3c-eb53527
+ c5c74
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 4\,148 م² – بلجرشي
+TRIGGER;VALUE=DATE-TIME:20270103T135500Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

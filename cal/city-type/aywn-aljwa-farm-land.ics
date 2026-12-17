@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في عيون ا
  لجواء - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في عيون الجواء.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,34 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-574cd02d-b467-448f-b818-875d06c5f7a7@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270103T190000
+SUMMARY:أرض زراعية ومزارع 591\,985 م² – روض الجو
+ اء، عيون الجواء
+LOCATION:عيون الجواء، روض الجواء
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 591\,985 م²\
+ nالموقع: عيون الجواء، روض الجواء\nالمنطقة
+ : القصيم\nالافتتاح: 2026-12-31 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2027-01-03 19:00 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة قنوات العقارية\nال
+ مزاد: قنوات القصيم\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/574cd02d-b467-448f-b818-875d06c5f7a7\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/574cd02d-b467-448f-b818-875d06c
+ 5f7a7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 591\,985 م² – روض الجواء، عيون ا
+ لجواء
+TRIGGER;VALUE=DATE-TIME:20270103T150000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

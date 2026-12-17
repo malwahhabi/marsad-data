@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات الباحة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في الباحة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,88 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-078ec6c8-6494-4109-a64d-251ee3a7362f@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T170000
+SUMMARY:أرض تجارية 2\,980 م² – السوق، الباحة
+LOCATION:الباحة، السوق
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 2\,980 م²\nالموقع: الباحة، السوق\nالمنطقة
+ : الباحة\nالافتتاح: 2026-12-29 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-31 17:00 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة تعاضد العقارية\nال
+ مزاد: واجهات\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/078ec6c8-6494-4109-a64d-251ee3a7362f\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/078ec6c8-6494-4109-a64d-251ee3a
+ 7362f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 2\,980 م² – السوق، الباحة
+TRIGGER;VALUE=DATE-TIME:20261231T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-adf090a7-70cf-45c0-a33f-09504253a48a@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T160000
+SUMMARY:عمارة 535 م² – الربيع، الباحة
+LOCATION:الباحة، الربيع
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 535
+  م²\nالموقع: الباحة، الربيع\nالمنطقة: البا
+ حة\nالافتتاح: 2026-12-29 12:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-31 16:00 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة تعاضد العقارية\nالمزاد: و
+ اجهات\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /adf090a7-70cf-45c0-a33f-09504253a48a\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/adf090a7-70cf-45c0-a33f-0950425
+ 3a48a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 35 م² – الربيع، الباحة
+TRIGGER;VALUE=DATE-TIME:20261231T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-eea5833e-80dc-4323-a9a0-1a8b9a8ae051@alwahhabi.com
+DTSTAMP:20261217T191200Z
+LAST-MODIFIED:20261217T191200Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T161000
+SUMMARY:أرض سكنية 625 م² – الواحة، الباحة
+LOCATION:الباحة، الواحة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 625 م
+ ²\nالموقع: الباحة، الواحة\nالمنطقة: الباح
+ ة\nالافتتاح: 2026-12-29 12:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-31 16:10 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة تعاضد العقارية\nالمزاد: وا
+ جهات\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/e
+ ea5833e-80dc-4323-a9a0-1a8b9a8ae051\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/eea5833e-80dc-4323-a9a0-1a8b9a8
+ ae051
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 625 م² – الواحة، الباحة
+TRIGGER;VALUE=DATE-TIME:20261231T121000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

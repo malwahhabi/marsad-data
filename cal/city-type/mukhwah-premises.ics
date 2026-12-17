@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات مبنى في المخواة - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات مبنى الجارية والقادمة في ا
- لمخواة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-0d4e085e-34aa-4567-81a7-93a3f74bd4aa@alwahhabi.com
-DTSTAMP:20261217T170800Z
-LAST-MODIFIED:20261217T170800Z
-DTSTART;TZID=Asia/Riyadh:20261231T100000
-DTEND;TZID=Asia/Riyadh:20270103T180000
-SUMMARY:مبنى 1\,792 م² – المخواة
-LOCATION:المخواة
-DESCRIPTION:نوع العقار: أرض\nالمساحة: 1\,792 م²\nال
- موقع: المخواة\nالمنطقة: الباحة\nالافتتاح: 
- 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-03 18:
- 00 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: رو
- اسي الباحة\nصفحة المزاد: https://auctions.infath.gov.sa
- /auctions/0d4e085e-34aa-4567-81a7-93a3f74bd4aa\nمرصد المزادات:
-  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
- تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/0d4e085e-34aa-4567-81a7-93a3f74
- bd4aa
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 1\,
- 792 م² – المخواة
-TRIGGER;VALUE=DATE-TIME:20270103T140000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR
