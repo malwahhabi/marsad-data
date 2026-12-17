@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات عرعر - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في عرعر.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,312 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-00048f7e-83a9-47aa-8228-fb30efb340b0@alwahhabi.com
+DTSTAMP:20261217T213000Z
+LAST-MODIFIED:20261217T213000Z
+DTSTART;TZID=Asia/Riyadh:20261217T212000
+DTEND;TZID=Asia/Riyadh:20261221T200000
+SUMMARY:فيلا 690 م² – عرعر
+LOCATION:عرعر
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 690 
+ م²\nالموقع: عرعر\nالمنطقة: الحدود الشمالي
+ ة\nالافتتاح: 2026-12-17 21:20 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-21 20:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مزاد قمم الشمال\nسعر الافتتاح: 2
+ 59\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/00048f7e-83a9-47aa-8228-fb30efb340b0\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/00048f7e-83a9-47aa-8228-fb30efb
+ 340b0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 690
+  م² – عرعر
+TRIGGER;VALUE=DATE-TIME:20261221T160000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-16c9464c-4c14-49f5-8cf9-27ad1c62b100@alwahhabi.com
+DTSTAMP:20261217T213000Z
+LAST-MODIFIED:20261217T213000Z
+DTSTART;TZID=Asia/Riyadh:20261217T212000
+DTEND;TZID=Asia/Riyadh:20261221T210000
+SUMMARY:فيلا 400 م² – عرعر
+LOCATION:عرعر
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: عرعر\nالمنطقة: الحدود الشمالي
+ ة\nالافتتاح: 2026-12-17 21:20 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-21 21:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مزاد قمم الشمال\nسعر الافتتاح: 2
+ 91\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/16c9464c-4c14-49f5-8cf9-27ad1c62b100\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/16c9464c-4c14-49f5-8cf9-27ad1c6
+ 2b100
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
+  م² – عرعر
+TRIGGER;VALUE=DATE-TIME:20261221T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-398038b6-89af-4086-9a4b-2948aba10356@alwahhabi.com
+DTSTAMP:20261217T213000Z
+LAST-MODIFIED:20261217T213000Z
+DTSTART;TZID=Asia/Riyadh:20261217T212000
+DTEND;TZID=Asia/Riyadh:20261221T202000
+SUMMARY:أرض سكنية 690 م² – عرعر
+LOCATION:عرعر
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 690 م
+ ²\nالموقع: عرعر\nالمنطقة: الحدود الشمالية\
+ nالافتتاح: 2026-12-17 21:20 (توقيت الرياض)\nالإغل
+ اق: 2026-12-21 20:20 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: مزاد قمم الشمال\nسعر الافتتاح: 43\
+ ,500 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /398038b6-89af-4086-9a4b-2948aba10356\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/398038b6-89af-4086-9a4b-2948aba
+ 10356
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 690 م² – عرعر
+TRIGGER;VALUE=DATE-TIME:20261221T162000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4384523d-3edb-4860-bd17-d41a81472f51@alwahhabi.com
+DTSTAMP:20261217T213000Z
+LAST-MODIFIED:20261217T213000Z
+DTSTART;TZID=Asia/Riyadh:20261217T212000
+DTEND;TZID=Asia/Riyadh:20261221T193000
+SUMMARY:فيلا 748 م² – عرعر
+LOCATION:عرعر
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 748 
+ م²\nالموقع: عرعر\nالمنطقة: الحدود الشمالي
+ ة\nالافتتاح: 2026-12-17 21:20 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-21 19:30 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مزاد قمم الشمال\nسعر الافتتاح: 4
+ 55\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/4384523d-3edb-4860-bd17-d41a81472f51\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4384523d-3edb-4860-bd17-d41a814
+ 72f51
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 748
+  م² – عرعر
+TRIGGER;VALUE=DATE-TIME:20261221T153000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8fbe9f8c-a0a7-494a-82b9-72d3d7964a84@alwahhabi.com
+DTSTAMP:20261217T213000Z
+LAST-MODIFIED:20261217T213000Z
+DTSTART;TZID=Asia/Riyadh:20261217T212000
+DTEND;TZID=Asia/Riyadh:20261221T195000
+SUMMARY:أرض سكنية 946 م² – عرعر
+LOCATION:عرعر
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 946 م
+ ²\nالموقع: عرعر\nالمنطقة: الحدود الشمالية\
+ nالافتتاح: 2026-12-17 21:20 (توقيت الرياض)\nالإغل
+ اق: 2026-12-21 19:50 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: مزاد قمم الشمال\nسعر الافتتاح: 50\
+ ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /8fbe9f8c-a0a7-494a-82b9-72d3d7964a84\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8fbe9f8c-a0a7-494a-82b9-72d3d79
+ 64a84
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 946 م² – عرعر
+TRIGGER;VALUE=DATE-TIME:20261221T155000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a3d11a40-cc9f-479e-a055-31bcc5b27659@alwahhabi.com
+DTSTAMP:20261217T213000Z
+LAST-MODIFIED:20261217T213000Z
+DTSTART;TZID=Asia/Riyadh:20261217T212000
+DTEND;TZID=Asia/Riyadh:20261221T192000
+SUMMARY:أرض سكنية 630 م² – عرعر
+LOCATION:عرعر
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 630 م
+ ²\nالموقع: عرعر\nالمنطقة: الحدود الشمالية\
+ nالافتتاح: 2026-12-17 21:20 (توقيت الرياض)\nالإغل
+ اق: 2026-12-21 19:20 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: مزاد قمم الشمال\nسعر الافتتاح: 131
+ \,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
+ s/a3d11a40-cc9f-479e-a055-31bcc5b27659\nمرصد المزادات: https:/
+ /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
+  من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a3d11a40-cc9f-479e-a055-31bcc5b
+ 27659
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 630 م² – عرعر
+TRIGGER;VALUE=DATE-TIME:20261221T152000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a582ef97-5576-434e-8a71-cbcc26515f7a@alwahhabi.com
+DTSTAMP:20261217T213000Z
+LAST-MODIFIED:20261217T213000Z
+DTSTART;TZID=Asia/Riyadh:20261217T212000
+DTEND;TZID=Asia/Riyadh:20261221T201000
+SUMMARY:فيلا 756 م² – عرعر
+LOCATION:عرعر
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 756 
+ م²\nالموقع: عرعر\nالمنطقة: الحدود الشمالي
+ ة\nالافتتاح: 2026-12-17 21:20 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-21 20:10 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مزاد قمم الشمال\nسعر الافتتاح: 2
+ 09\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/a582ef97-5576-434e-8a71-cbcc26515f7a\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a582ef97-5576-434e-8a71-cbcc265
+ 15f7a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 756
+  م² – عرعر
+TRIGGER;VALUE=DATE-TIME:20261221T161000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ab61c76f-1319-436a-b3d1-3b08d6d093e7@alwahhabi.com
+DTSTAMP:20261217T213000Z
+LAST-MODIFIED:20261217T213000Z
+DTSTART;TZID=Asia/Riyadh:20261217T212000
+DTEND;TZID=Asia/Riyadh:20261221T203000
+SUMMARY:عمارة 796 م² – عرعر
+LOCATION:عرعر
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 796
+  م²\nالموقع: عرعر\nالمنطقة: الحدود الشمالي
+ ة\nالافتتاح: 2026-12-17 21:20 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-21 20:30 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مزاد قمم الشمال\nسعر الافتتاح: 7
+ 70\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/ab61c76f-1319-436a-b3d1-3b08d6d093e7\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ab61c76f-1319-436a-b3d1-3b08d6d
+ 093e7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 96 م² – عرعر
+TRIGGER;VALUE=DATE-TIME:20261221T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-acdc41b7-ffc4-4a60-9649-68fdfb13c823@alwahhabi.com
+DTSTAMP:20261217T213000Z
+LAST-MODIFIED:20261217T213000Z
+DTSTART;TZID=Asia/Riyadh:20261217T212000
+DTEND;TZID=Asia/Riyadh:20261221T204000
+SUMMARY:أرض سكنية 600 م² – عرعر
+LOCATION:عرعر
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالموقع: عرعر\nالمنطقة: الحدود الشمالية\
+ nالافتتاح: 2026-12-17 21:20 (توقيت الرياض)\nالإغل
+ اق: 2026-12-21 20:40 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: مزاد قمم الشمال\nسعر الافتتاح: 57\
+ ,500 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /acdc41b7-ffc4-4a60-9649-68fdfb13c823\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/acdc41b7-ffc4-4a60-9649-68fdfb1
+ 3c823
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م² – عرعر
+TRIGGER;VALUE=DATE-TIME:20261221T164000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d0069fcd-ae2e-4295-9277-8cc94b26864e@alwahhabi.com
+DTSTAMP:20261217T213000Z
+LAST-MODIFIED:20261217T213000Z
+DTSTART;TZID=Asia/Riyadh:20261217T212000
+DTEND;TZID=Asia/Riyadh:20261221T205000
+SUMMARY:فيلا 600 م² – عرعر
+LOCATION:عرعر
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالموقع: عرعر\nالمنطقة: الحدود الشمالي
+ ة\nالافتتاح: 2026-12-17 21:20 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-21 20:50 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مزاد قمم الشمال\nسعر الافتتاح: 4
+ 99\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/d0069fcd-ae2e-4295-9277-8cc94b26864e\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d0069fcd-ae2e-4295-9277-8cc94b2
+ 6864e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م² – عرعر
+TRIGGER;VALUE=DATE-TIME:20261221T165000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-db4fdc18-76dc-4e5d-8638-c08c3f9459db@alwahhabi.com
+DTSTAMP:20261217T213000Z
+LAST-MODIFIED:20261217T213000Z
+DTSTART;TZID=Asia/Riyadh:20261217T212000
+DTEND;TZID=Asia/Riyadh:20261221T194000
+SUMMARY:فيلا 690 م² – عرعر
+LOCATION:عرعر
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 690 
+ م²\nالموقع: عرعر\nالمنطقة: الحدود الشمالي
+ ة\nالافتتاح: 2026-12-17 21:20 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-21 19:40 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مزاد قمم الشمال\nسعر الافتتاح: 2
+ 34\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/db4fdc18-76dc-4e5d-8638-c08c3f9459db\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/db4fdc18-76dc-4e5d-8638-c08c3f9
+ 459db
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 690
+  م² – عرعر
+TRIGGER;VALUE=DATE-TIME:20261221T154000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

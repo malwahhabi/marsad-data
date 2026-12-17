@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في عرعر - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ عرعر.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-ab61c76f-1319-436a-b3d1-3b08d6d093e7@alwahhabi.com
+DTSTAMP:20261217T213000Z
+LAST-MODIFIED:20261217T213000Z
+DTSTART;TZID=Asia/Riyadh:20261217T212000
+DTEND;TZID=Asia/Riyadh:20261221T203000
+SUMMARY:عمارة 796 م² – عرعر
+LOCATION:عرعر
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 796
+  م²\nالموقع: عرعر\nالمنطقة: الحدود الشمالي
+ ة\nالافتتاح: 2026-12-17 21:20 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-21 20:30 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مزاد قمم الشمال\nسعر الافتتاح: 7
+ 70\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/ab61c76f-1319-436a-b3d1-3b08d6d093e7\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ab61c76f-1319-436a-b3d1-3b08d6d
+ 093e7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 96 م² – عرعر
+TRIGGER;VALUE=DATE-TIME:20261221T163000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
