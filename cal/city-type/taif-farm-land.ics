@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في الطائ
  ف - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في الطائف.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,52 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-466b343b-3c97-4f24-a044-dbb4dd8e612a@alwahhabi.com
-DTSTAMP:20261217T134200Z
-LAST-MODIFIED:20261217T134200Z
-DTSTART;TZID=Asia/Riyadh:20261215T130000
-DTEND;TZID=Asia/Riyadh:20261217T165000
-SUMMARY:أرض زراعية ومزارع 17\,162 م² – حي السحمه
- ، الطائف
-LOCATION:الطائف، حي السحمه
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 17\,1
- 62 م²\nالموقع: الطائف، حي السحمه\nالمنطقة: 
- مكة المكرمة\nالافتتاح: 2026-12-15 13:00 (توقيت ال
- رياض)\nالإغلاق: 2026-12-17 16:50 (توقيت الرياض)\nا
- لمنصة: إنفاذ\nالشركة: شركة منصة سوم العقا
- ري\nالمزاد: نسيم الطائف\nسعر الافتتاح: 2\,850
- \,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
- s/466b343b-3c97-4f24-a044-dbb4dd8e612a\nمرصد المزادات: https:/
- /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
-  من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/466b343b-3c97-4f24-a044-dbb4dd8
- e612a
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-e8db783d-b741-47cd-8d5f-c45502776aa7@alwahhabi.com
-DTSTAMP:20261217T134200Z
-LAST-MODIFIED:20261217T134200Z
-DTSTART;TZID=Asia/Riyadh:20261215T130000
-DTEND;TZID=Asia/Riyadh:20261217T170000
-SUMMARY:أرض زراعية ومزارع 54\,000 م² – حي سديرة،
-  الطائف
-LOCATION:الطائف، حي سديرة
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 54\,0
- 00 م²\nالموقع: الطائف، حي سديرة\nالمنطقة: م
- كة المكرمة\nالافتتاح: 2026-12-15 13:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-17 17:00 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: شركة منصة سوم العقار
- ي\nالمزاد: نسيم الطائف\nسعر الافتتاح: 1\,500\,
- 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
- e8db783d-b741-47cd-8d5f-c45502776aa7\nمرصد المزادات: https://a
- lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e8db783d-b741-47cd-8d5f-c455027
- 76aa7
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

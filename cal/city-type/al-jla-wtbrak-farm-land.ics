@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في الجلة 
  وتبراك - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في الجلة وتبراك.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:mobasher-66614@alwahhabi.com
-DTSTAMP:20261217T134200Z
-LAST-MODIFIED:20261217T134200Z
-DTSTART;TZID=Asia/Riyadh:20261215T100000
-DTEND;TZID=Asia/Riyadh:20261217T170000
-SUMMARY:أرض زراعية ومزارع 1\,609\,871 م² – الجلة و
- تبراك
-LOCATION:الجلة وتبراك
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 1\,609\,871 م
- ²\nالموقع: الجلة وتبراك\nالمنطقة: الرياض\n
- الافتتاح: 2026-12-15 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-17 17:00 (توقيت الرياض)\nالمنصة: مباشر\n
- الشركة: شركة زد للمزادات العقارية\nالمزا
- د: مزاد رحاب الجلة\nسعر الافتتاح: 24\,150\,000 ر
- .س\nصفحة المزاد: https://mobasher.sa/auctions/t-container-detai
- ls/5678\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5678
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في حفر الباطن - مح
  مد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في حفر الباطن.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,73 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:mobasher-66692@alwahhabi.com
-DTSTAMP:20261217T134200Z
-LAST-MODIFIED:20261217T134200Z
-DTSTART;TZID=Asia/Riyadh:20261213T100000
-DTEND;TZID=Asia/Riyadh:20261217T165000
-SUMMARY:أرض سكنية 530 م² – حي النزهة، حفر البا
- طن
-LOCATION:حفر الباطن، حي النزهة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 530 م
- ²\nالموقع: حفر الباطن، حي النزهة\nالمنطقة:
-  المنطقة الشرقية\nالافتتاح: 2026-12-13 10:00 (توق
- يت الرياض)\nالإغلاق: 2026-12-17 16:50 (توقيت الري
- اض)\nالمنصة: مباشر\nالشركة: مسك التنمية ال
- عقارية\nالمزاد: مزاد نوادر الربوة\nسعر ال
- افتتاح: 235\,000 ر.س\nصفحة المزاد: https://mobasher.sa/a
- uctions/t-container-details/5686\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5686
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mobasher-66693@alwahhabi.com
-DTSTAMP:20261217T134200Z
-LAST-MODIFIED:20261217T134200Z
-DTSTART;TZID=Asia/Riyadh:20261213T100000
-DTEND;TZID=Asia/Riyadh:20261217T170000
-SUMMARY:أرض سكنية 531 م² – حي الربوة، حفر البا
- طن
-LOCATION:حفر الباطن، حي الربوة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 531 م
- ²\nالموقع: حفر الباطن، حي الربوة\nالمنطقة:
-  المنطقة الشرقية\nالافتتاح: 2026-12-13 10:00 (توق
- يت الرياض)\nالإغلاق: 2026-12-17 17:00 (توقيت الري
- اض)\nالمنصة: مباشر\nالشركة: مسك التنمية ال
- عقارية\nالمزاد: مزاد نوادر الربوة\nسعر ال
- افتتاح: 235\,350 ر.س\nصفحة المزاد: https://mobasher.sa/a
- uctions/t-container-details/5686\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5686
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mobasher-66694@alwahhabi.com
-DTSTAMP:20261217T134200Z
-LAST-MODIFIED:20261217T134200Z
-DTSTART;TZID=Asia/Riyadh:20261213T100000
-DTEND;TZID=Asia/Riyadh:20261217T171000
-SUMMARY:أرض سكنية 532 م² – حي الربوة، حفر البا
- طن
-LOCATION:حفر الباطن، حي الربوة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 532 م
- ²\nالموقع: حفر الباطن، حي الربوة\nالمنطقة:
-  المنطقة الشرقية\nالافتتاح: 2026-12-13 10:00 (توق
- يت الرياض)\nالإغلاق: 2026-12-17 17:10 (توقيت الري
- اض)\nالمنصة: مباشر\nالشركة: مسك التنمية ال
- عقارية\nالمزاد: مزاد نوادر الربوة\nسعر ال
- افتتاح: 235\,460 ر.س\nصفحة المزاد: https://mobasher.sa/a
- uctions/t-container-details/5686\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5686
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

@@ -20,36 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:soum-16160@alwahhabi.com
-DTSTAMP:20261217T134200Z
-LAST-MODIFIED:20261217T134200Z
-DTSTART;TZID=Asia/Riyadh:20261213T101500
-DTEND;TZID=Asia/Riyadh:20261217T190000
-SUMMARY:أرض تجارية 827 م² – الشفاء، بريدة
-LOCATION:بريدة، الشفاء
-DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 827 
- م²\nالموقع: بريدة، الشفاء\nالمنطقة: القصي
- م\nالافتتاح: 2026-12-13 10:15 (توقيت الرياض)\nالإغ
- لاق: 2026-12-17 19:00 (توقيت الرياض)\nالمنصة: سومت
- ك\nالشركة: مكتب معاذ الضحيان للعقارات\nال
- مزاد: مزاد تجاري بريدة\nسعر الافتتاح: 500\,00
- 0 ر.س\nصفحة المزاد: https://soum.tech/auctions/1257\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://soum.tech/auctions/1257
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
- ارية 827 م² – الشفاء، بريدة
-TRIGGER;VALUE=DATE-TIME:20261217T150000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-2ae18be6-c59a-4ddb-8004-c499c73b172e@alwahhabi.com
-DTSTAMP:20261217T134200Z
-LAST-MODIFIED:20261217T134200Z
+DTSTAMP:20261217T170800Z
+LAST-MODIFIED:20261217T170800Z
 DTSTART;TZID=Asia/Riyadh:20261222T090000
 DTEND;TZID=Asia/Riyadh:20261224T165000
 SUMMARY:أرض تجارية 9\,416 م² – الربوة، بريدة

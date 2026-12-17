@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فندق في حفر الباطن - محمد ال
+ وهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فندق الجارية والقادمة في ح
+ فر الباطن.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-3209fc67-a93f-4761-9c40-76e73535bfb1@alwahhabi.com
+DTSTAMP:20261217T170800Z
+LAST-MODIFIED:20261217T170800Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T160000
+SUMMARY:فندق – حي البلدية، حفر الباطن
+LOCATION:حفر الباطن، حي البلدية
+DESCRIPTION:نوع العقار: فندق\nالموقع: حفر الباط
+ ن، حي البلدية\nالمنطقة: المنطقة الشرقية\n
+ الافتتاح: 2026-12-26 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-28 16:00 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ المزاد: دانة الحفر\nسعر الافتتاح: 9\,400\,000 ر
+ .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3209fc
+ 67-a93f-4761-9c40-76e73535bfb1\nمرصد المزادات: https://alwahha
+ bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3209fc67-a93f-4761-9c40-76e7353
+ 5bfb1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق –
+  حي البلدية، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20261228T120000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

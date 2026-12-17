@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض تجارية في حفر الباطن - م
  حمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
+ ة في حفر الباطن.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,61 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-37862bf6-f460-4a35-badb-bc2364289b58@alwahhabi.com
+DTSTAMP:20261217T170800Z
+LAST-MODIFIED:20261217T170800Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T164500
+SUMMARY:أرض تجارية – حي السليمانية، حفر البا
+ طن
+LOCATION:حفر الباطن، حي السليمانية
+DESCRIPTION:نوع العقار: أرض تجارية\nالموقع: حفر 
+ الباطن، حي السليمانية\nالمنطقة: المنطقة 
+ الشرقية\nالافتتاح: 2026-12-26 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-28 16:45 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالمزاد: دانة الحفر\nسعر الافتتا
+ ح: 257\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/37862bf6-f460-4a35-badb-bc2364289b58\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/37862bf6-f460-4a35-badb-bc23642
+ 89b58
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية – حي السليمانية، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20261228T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9f1fa545-3d83-4518-b9b1-16c8e1778698@alwahhabi.com
+DTSTAMP:20261217T170800Z
+LAST-MODIFIED:20261217T170800Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261228T170000
+SUMMARY:أرض تجارية – حي العزيزية، حفر الباطن
+LOCATION:حفر الباطن، حي العزيزية
+DESCRIPTION:نوع العقار: أرض تجارية\nالموقع: حفر 
+ الباطن، حي العزيزية\nالمنطقة: المنطقة ال
+ شرقية\nالافتتاح: 2026-12-26 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-28 17:00 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالمزاد: دانة الحفر\nسعر الافتتاح: 16
+ 6\,500 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/9f1fa545-3d83-4518-b9b1-16c8e1778698\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9f1fa545-3d83-4518-b9b1-16c8e17
+ 78698
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية – حي العزيزية، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20261228T130000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
