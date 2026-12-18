@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في غير محددة - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في غ
+ ير محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,112 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-632e49c2-2240-42d8-87d7-2ce3c0861741@alwahhabi.com
+DTSTAMP:20261218T210500Z
+LAST-MODIFIED:20261218T210500Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T172000
+SUMMARY:فيلا 638 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 638 
+ م²\nالافتتاح: 2026-12-28 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-30 17:20 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: راية نجران\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/632e49c2-2240-42d8-87d7-2ce3c0861741\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/632e49c2-2240-42d8-87d7-2ce3c08
+ 61741
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 638
+  م²
+TRIGGER;VALUE=DATE-TIME:20261230T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b5762831-03fe-4867-a26a-097adba6d323@alwahhabi.com
+DTSTAMP:20261218T210500Z
+LAST-MODIFIED:20261218T210500Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T173000
+SUMMARY:فيلا 1\,200 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,20
+ 0 م²\nالافتتاح: 2026-12-28 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-30 17:30 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالمزاد: راية نجران\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/b5762831-03fe-4867-a26a-097adba6d323\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/b5762831-03fe-4867-a26a-097adba
+ 6d323
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 200 م²
+TRIGGER;VALUE=DATE-TIME:20261230T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c78eb0c7-0fae-460f-9b46-be110914fe1d@alwahhabi.com
+DTSTAMP:20261218T210500Z
+LAST-MODIFIED:20261218T210500Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T170000
+SUMMARY:فيلا 400 م² – الأملاح
+LOCATION:الأملاح
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: الأملاح\nالافتتاح: 2026-12-28 10:00 (ت
+ وقيت الرياض)\nالإغلاق: 2026-12-30 17:00 (توقيت ال
+ رياض)\nالمنصة: إنفاذ\nالمزاد: راية نجران\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/c78eb0c7-0fae
+ -460f-9b46-be110914fe1d\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c78eb0c7-0fae-460f-9b46-be11091
+ 4fe1d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
+  م² – الأملاح
+TRIGGER;VALUE=DATE-TIME:20261230T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e17b78d9-0af1-4a6b-9ade-499af36dd70d@alwahhabi.com
+DTSTAMP:20261218T210500Z
+LAST-MODIFIED:20261218T210500Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T174000
+SUMMARY:فيلا 800 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 800 
+ م²\nالافتتاح: 2026-12-28 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-30 17:40 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: راية نجران\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/e17b78d9-0af1-4a6b-9ade-499af36dd70d\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/e17b78d9-0af1-4a6b-9ade-499af36
+ dd70d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 800
+  م²
+TRIGGER;VALUE=DATE-TIME:20261230T134000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
