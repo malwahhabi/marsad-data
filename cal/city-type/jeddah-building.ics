@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-36791ef6-5bf9-4136-8332-348b02027363@alwahhabi.com
-DTSTAMP:20261217T213000Z
-LAST-MODIFIED:20261217T213000Z
+DTSTAMP:20261218T045300Z
+LAST-MODIFIED:20261218T045300Z
 DTSTART;TZID=Asia/Riyadh:20261217T090000
 DTEND;TZID=Asia/Riyadh:20261222T164500
 SUMMARY:عمارة 675 م² – السامر، جدة
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-db47c27d-36db-420c-b07d-8b282f55c4a1@alwahhabi.com
-DTSTAMP:20261217T213000Z
-LAST-MODIFIED:20261217T213000Z
+DTSTAMP:20261218T045300Z
+LAST-MODIFIED:20261218T045300Z
 DTSTART;TZID=Asia/Riyadh:20261217T090000
 DTEND;TZID=Asia/Riyadh:20261222T165000
 SUMMARY:عمارة 728 م² – النزهة، جدة
@@ -77,9 +77,143 @@ TRIGGER;VALUE=DATE-TIME:20261222T125000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-64e82491-d47a-4291-a370-074346ba592d@alwahhabi.com
+DTSTAMP:20261218T045300Z
+LAST-MODIFIED:20261218T045300Z
+DTSTART;TZID=Asia/Riyadh:20261220T160000
+DTEND;TZID=Asia/Riyadh:20261223T164000
+SUMMARY:عمارة – السامر، جدة
+LOCATION:جدة، السامر
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: جد
+ ة، السامر\nالافتتاح: 2026-12-20 16:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-23 16:40 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالمزاد: مدى جدة\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/64e82491-d47a-4291-a370-074346ba592d
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/64e82491-d47a-4291-a370-074346b
+ a592d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – السامر، جدة
+TRIGGER;VALUE=DATE-TIME:20261223T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6748e739-a8f7-44e7-9a97-8e41e09edd99@alwahhabi.com
+DTSTAMP:20261218T045300Z
+LAST-MODIFIED:20261218T045300Z
+DTSTART;TZID=Asia/Riyadh:20261220T160000
+DTEND;TZID=Asia/Riyadh:20261223T170000
+SUMMARY:عمارة – الرغامة، جدة
+LOCATION:جدة، الرغامة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: جد
+ ة، الرغامة\nالافتتاح: 2026-12-20 16:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-23 17:00 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالمزاد: مدى جدة\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/6748e739-a8f7-44e7-9a97-8e41e09edd
+ 99\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6748e739-a8f7-44e7-9a97-8e41e09
+ edd99
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – الرغامة، جدة
+TRIGGER;VALUE=DATE-TIME:20261223T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9eede81a-4b84-4b0b-ad9e-afc3d31595c7@alwahhabi.com
+DTSTAMP:20261218T045300Z
+LAST-MODIFIED:20261218T045300Z
+DTSTART;TZID=Asia/Riyadh:20261220T160000
+DTEND;TZID=Asia/Riyadh:20261223T163500
+SUMMARY:عمارة – الشرفية، جدة
+LOCATION:جدة، الشرفية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: جد
+ ة، الشرفية\nالافتتاح: 2026-12-20 16:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-23 16:35 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالمزاد: مدى جدة\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/9eede81a-4b84-4b0b-ad9e-afc3d31595
+ c7\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9eede81a-4b84-4b0b-ad9e-afc3d31
+ 595c7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – الشرفية، جدة
+TRIGGER;VALUE=DATE-TIME:20261223T123500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-be284ce3-0a80-4c20-ba87-8d4eb79c7d34@alwahhabi.com
+DTSTAMP:20261218T045300Z
+LAST-MODIFIED:20261218T045300Z
+DTSTART;TZID=Asia/Riyadh:20261220T160000
+DTEND;TZID=Asia/Riyadh:20261223T164500
+SUMMARY:عمارة – العزيزية، جدة
+LOCATION:جدة، العزيزية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: جد
+ ة، العزيزية\nالافتتاح: 2026-12-20 16:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-23 16:45 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالمزاد: مدى جدة\nصفحة المزاد
+ : https://auctions.infath.gov.sa/auctions/be284ce3-0a80-4c20-ba87-8d4eb79c
+ 7d34\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/be284ce3-0a80-4c20-ba87-8d4eb79
+ c7d34
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – العزيزية، جدة
+TRIGGER;VALUE=DATE-TIME:20261223T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c948b052-8619-43a3-b593-8c19959109b3@alwahhabi.com
+DTSTAMP:20261218T045300Z
+LAST-MODIFIED:20261218T045300Z
+DTSTART;TZID=Asia/Riyadh:20261220T160000
+DTEND;TZID=Asia/Riyadh:20261223T162000
+SUMMARY:عمارة – الورود، جدة
+LOCATION:جدة، الورود
+DESCRIPTION:نوع العقار: عمارة\nالموقع: جدة، الو
+ رود\nالافتتاح: 2026-12-20 16:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-23 16:20 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالمزاد: مدى جدة\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/c948b052-8619-43a3-b593-8c19959109b3\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c948b052-8619-43a3-b593-8c19959
+ 109b3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – الورود، جدة
+TRIGGER;VALUE=DATE-TIME:20261223T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-6a6e3092-a049-437f-89fa-69dabfed19b2@alwahhabi.com
-DTSTAMP:20261217T213000Z
-LAST-MODIFIED:20261217T213000Z
+DTSTAMP:20261218T045300Z
+LAST-MODIFIED:20261218T045300Z
 DTSTART;TZID=Asia/Riyadh:20261224T100000
 DTEND;TZID=Asia/Riyadh:20261228T154000
 SUMMARY:عمارة 480 م² – حي بطحاء قريش، جدة
@@ -107,8 +241,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-cff46c7f-6650-4118-bfca-02326a491f87@alwahhabi.com
-DTSTAMP:20261217T213000Z
-LAST-MODIFIED:20261217T213000Z
+DTSTAMP:20261218T045300Z
+LAST-MODIFIED:20261218T045300Z
 DTSTART;TZID=Asia/Riyadh:20261224T100000
 DTEND;TZID=Asia/Riyadh:20261228T155000
 SUMMARY:عمارة 917 م² – جدة
@@ -136,8 +270,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e0c5bd21-62e9-4329-9fd6-936177365bbf@alwahhabi.com
-DTSTAMP:20261217T213000Z
-LAST-MODIFIED:20261217T213000Z
+DTSTAMP:20261218T045300Z
+LAST-MODIFIED:20261218T045300Z
 DTSTART;TZID=Asia/Riyadh:20261224T100000
 DTEND;TZID=Asia/Riyadh:20261228T153500
 SUMMARY:عمارة 757 م² – جدة
@@ -165,8 +299,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e33424da-488f-4997-9882-42cbfaa347f6@alwahhabi.com
-DTSTAMP:20261217T213000Z
-LAST-MODIFIED:20261217T213000Z
+DTSTAMP:20261218T045300Z
+LAST-MODIFIED:20261218T045300Z
 DTSTART;TZID=Asia/Riyadh:20261224T100000
 DTEND;TZID=Asia/Riyadh:20261228T153000
 SUMMARY:عمارة 1\,500 م² – جدة
@@ -194,8 +328,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66756@alwahhabi.com
-DTSTAMP:20261217T213000Z
-LAST-MODIFIED:20261217T213000Z
+DTSTAMP:20261218T045300Z
+LAST-MODIFIED:20261218T045300Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T162000
 SUMMARY:عمارة 423 م² – حي العزيزية، جدة
@@ -222,8 +356,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48697@alwahhabi.com
-DTSTAMP:20261217T213000Z
-LAST-MODIFIED:20261217T213000Z
+DTSTAMP:20261218T045300Z
+LAST-MODIFIED:20261218T045300Z
 DTSTART;TZID=Asia/Riyadh:20261230T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:عمارة 800 م² – جدة
