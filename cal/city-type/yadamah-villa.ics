@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في يدمة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ي
+ دمة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,60 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-b5762831-03fe-4867-a26a-097adba6d323@alwahhabi.com
+DTSTAMP:20261219T041900Z
+LAST-MODIFIED:20261219T041900Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T173000
+SUMMARY:فيلا 1\,200 م² – يدمة
+LOCATION:يدمة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,20
+ 0 م²\nالموقع: يدمة\nالمنطقة: نجران\nالافتتا
+ ح: 2026-12-28 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-30
+  17:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ شركة راية المخطط للعقارات\nالمزاد: راية ن
+ جران\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b
+ 5762831-03fe-4867-a26a-097adba6d323\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b5762831-03fe-4867-a26a-097adba
+ 6d323
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 200 م² – يدمة
+TRIGGER;VALUE=DATE-TIME:20261230T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e17b78d9-0af1-4a6b-9ade-499af36dd70d@alwahhabi.com
+DTSTAMP:20261219T041900Z
+LAST-MODIFIED:20261219T041900Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T174000
+SUMMARY:فيلا 800 م² – يدمة
+LOCATION:يدمة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 800 
+ م²\nالموقع: يدمة\nالمنطقة: نجران\nالافتتاح
+ : 2026-12-28 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-30 1
+ 7:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
+ ركة راية المخطط للعقارات\nالمزاد: راية نج
+ ران\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/e17
+ b78d9-0af1-4a6b-9ade-499af36dd70d\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e17b78d9-0af1-4a6b-9ade-499af36
+ dd70d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 800
+  م² – يدمة
+TRIGGER;VALUE=DATE-TIME:20261230T134000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
