@@ -21,15 +21,15 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48609@alwahhabi.com
-DTSTAMP:20261219T113600Z
-LAST-MODIFIED:20261219T113600Z
+DTSTAMP:20261219T141300Z
+LAST-MODIFIED:20261219T141300Z
 DTSTART;TZID=Asia/Riyadh:20261220T130000
-DTEND;TZID=Asia/Riyadh:20261224T130100
+DTEND;TZID=Asia/Riyadh:20261224T154000
 SUMMARY:محل ومعرض 1 م²
 LOCATION:السعودية للمزادات
 DESCRIPTION:نوع العقار: محل ومعرض\nالمساحة: 1 م²\
  nالافتتاح: 2026-12-20 13:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-24 13:01 (توقيت الرياض)\nالمنصة: السعو
+ اق: 2026-12-24 15:40 (توقيت الرياض)\nالمنصة: السعو
  دية للمزادات\nالشركة: شركة الشرق الأوسط ل
  لمزاد العلني\nالمزاد: مزاد 285 شركة جواهر ا
  لحديد التجارية بالتعاون مع أمين الافلاس 
@@ -45,7 +45,7 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
  عرض 1 م²
-TRIGGER;VALUE=DATE-TIME:20261224T090100Z
+TRIGGER;VALUE=DATE-TIME:20261224T114000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

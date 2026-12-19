@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-d65a087d-2dd7-4511-92e2-f976bfdaf71a@alwahhabi.com
-DTSTAMP:20261219T113600Z
-LAST-MODIFIED:20261219T113600Z
+DTSTAMP:20261219T141300Z
+LAST-MODIFIED:20261219T141300Z
 DTSTART;TZID=Asia/Riyadh:20261217T090000
 DTEND;TZID=Asia/Riyadh:20261222T170000
 SUMMARY:أرض تجارية 10\,000 م² – حي المنتزهات، جد
@@ -52,8 +52,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66753@alwahhabi.com
-DTSTAMP:20261219T113600Z
-LAST-MODIFIED:20261219T113600Z
+DTSTAMP:20261219T141300Z
+LAST-MODIFIED:20261219T141300Z
 DTSTART;TZID=Asia/Riyadh:20261219T130000
 DTEND;TZID=Asia/Riyadh:20261223T163000
 SUMMARY:أرض تجارية 6\,960 م² – حي الساحل، جدة
@@ -79,9 +79,121 @@ TRIGGER;VALUE=DATE-TIME:20261223T123000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:soum-16161@alwahhabi.com
+DTSTAMP:20261219T141300Z
+LAST-MODIFIED:20261219T141300Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T163000
+SUMMARY:أرض تجارية 3\,569 م² – حي مدائن الفهد، ج
+ دة
+LOCATION:جدة، حي مدائن الفهد
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 3\,56
+ 9 م²\nالموقع: جدة، حي مدائن الفهد\nالمنطقة:
+  منطقة مكة المكرمة\nالافتتاح: 2026-12-20 10:00 (ت
+ وقيت الرياض)\nالإغلاق: 2026-12-22 16:30 (توقيت ال
+ رياض)\nالمنصة: سومتك\nالشركة: رمال الجزيرة
+  العقارية\nالمزاد: مكارم جدة\nصفحة المزاد:
+  https://soum.tech/auctions/1260\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://soum.tech/auctions/1260
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 3\,569 م² – حي مدائن الفهد، جدة
+TRIGGER;VALUE=DATE-TIME:20261222T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soum-16162@alwahhabi.com
+DTSTAMP:20261219T141300Z
+LAST-MODIFIED:20261219T141300Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T163500
+SUMMARY:أرض تجارية 1\,200 م² – حي مدائن الفهد، ج
+ دة
+LOCATION:جدة، حي مدائن الفهد
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 1\,20
+ 0 م²\nالموقع: جدة، حي مدائن الفهد\nالمنطقة:
+  منطقة مكة المكرمة\nالافتتاح: 2026-12-20 10:00 (ت
+ وقيت الرياض)\nالإغلاق: 2026-12-22 16:35 (توقيت ال
+ رياض)\nالمنصة: سومتك\nالشركة: رمال الجزيرة
+  العقارية\nالمزاد: مكارم جدة\nصفحة المزاد:
+  https://soum.tech/auctions/1260\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://soum.tech/auctions/1260
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 1\,200 م² – حي مدائن الفهد، جدة
+TRIGGER;VALUE=DATE-TIME:20261222T123500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soum-16163@alwahhabi.com
+DTSTAMP:20261219T141300Z
+LAST-MODIFIED:20261219T141300Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T164000
+SUMMARY:أرض تجارية 1\,431 م² – حي مدائن الفهد، ج
+ دة
+LOCATION:جدة، حي مدائن الفهد
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 1\,43
+ 1 م²\nالموقع: جدة، حي مدائن الفهد\nالمنطقة:
+  منطقة مكة المكرمة\nالافتتاح: 2026-12-20 10:00 (ت
+ وقيت الرياض)\nالإغلاق: 2026-12-22 16:40 (توقيت ال
+ رياض)\nالمنصة: سومتك\nالشركة: رمال الجزيرة
+  العقارية\nالمزاد: مكارم جدة\nصفحة المزاد:
+  https://soum.tech/auctions/1260\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://soum.tech/auctions/1260
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 1\,431 م² – حي مدائن الفهد، جدة
+TRIGGER;VALUE=DATE-TIME:20261222T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soum-16164@alwahhabi.com
+DTSTAMP:20261219T141300Z
+LAST-MODIFIED:20261219T141300Z
+DTSTART;TZID=Asia/Riyadh:20261220T100000
+DTEND;TZID=Asia/Riyadh:20261222T164500
+SUMMARY:أرض تجارية 1\,191 م² – حي مدائن الفهد، ج
+ دة
+LOCATION:جدة، حي مدائن الفهد
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 1\,19
+ 1 م²\nالموقع: جدة، حي مدائن الفهد\nالمنطقة:
+  منطقة مكة المكرمة\nالافتتاح: 2026-12-20 10:00 (ت
+ وقيت الرياض)\nالإغلاق: 2026-12-22 16:45 (توقيت ال
+ رياض)\nالمنصة: سومتك\nالشركة: رمال الجزيرة
+  العقارية\nالمزاد: مكارم جدة\nصفحة المزاد:
+  https://soum.tech/auctions/1260\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://soum.tech/auctions/1260
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 1\,191 م² – حي مدائن الفهد، جدة
+TRIGGER;VALUE=DATE-TIME:20261222T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-11a73516-78c1-4410-a385-2cc312a99ac7@alwahhabi.com
-DTSTAMP:20261219T113600Z
-LAST-MODIFIED:20261219T113600Z
+DTSTAMP:20261219T141300Z
+LAST-MODIFIED:20261219T141300Z
 DTSTART;TZID=Asia/Riyadh:20261220T160000
 DTEND;TZID=Asia/Riyadh:20261223T163000
 SUMMARY:أرض تجارية 2\,188 م² – الورود، جدة
@@ -91,10 +203,11 @@ DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
  كة المكرمة\nالافتتاح: 2026-12-20 16:00 (توقيت الر
  ياض)\nالإغلاق: 2026-12-23 16:30 (توقيت الرياض)\nال
  منصة: إنفاذ\nالشركة: شركة أماثل العقارية\n
- المزاد: مدى جدة\nصفحة المزاد: https://auctions.infat
- h.gov.sa/auctions/11a73516-78c1-4410-a385-2cc312a99ac7\nمرصد المز
- ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
- حظية. تأكد من صفحة المزاد قبل أي قرار.
+ المزاد: مدى جدة\nسعر الافتتاح: 12\,500\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/11a73516-78
+ c1-4410-a385-2cc312a99ac7\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/11a73516-78c1-4410-a385-2cc312a
  99ac7
 STATUS:CONFIRMED
@@ -108,8 +221,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-503ceaf4-da1a-4629-9c41-69666349568e@alwahhabi.com
-DTSTAMP:20261219T113600Z
-LAST-MODIFIED:20261219T113600Z
+DTSTAMP:20261219T141300Z
+LAST-MODIFIED:20261219T141300Z
 DTSTART;TZID=Asia/Riyadh:20261220T160000
 DTEND;TZID=Asia/Riyadh:20261223T161500
 SUMMARY:أرض تجارية 28\,691 م² – الساحل، جدة
@@ -119,10 +232,11 @@ DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 28\,6
  مكرمة\nالافتتاح: 2026-12-20 16:00 (توقيت الرياض)\n
  الإغلاق: 2026-12-23 16:15 (توقيت الرياض)\nالمنصة: 
  إنفاذ\nالشركة: شركة أماثل العقارية\nالمزا
- د: مدى جدة\nصفحة المزاد: https://auctions.infath.gov.sa/a
- uctions/503ceaf4-da1a-4629-9c41-69666349568e\nمرصد المزادات: h
- ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
+ د: مدى جدة\nسعر الافتتاح: 31\,000\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/503ceaf4-da1a-4629-9
+ c41-69666349568e\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/503ceaf4-da1a-4629-9c41-6966634
  9568e
 STATUS:CONFIRMED
@@ -136,8 +250,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-56be5a8a-0edf-420c-bdbf-6a5813639efc@alwahhabi.com
-DTSTAMP:20261219T113600Z
-LAST-MODIFIED:20261219T113600Z
+DTSTAMP:20261219T141300Z
+LAST-MODIFIED:20261219T141300Z
 DTSTART;TZID=Asia/Riyadh:20261220T160000
 DTEND;TZID=Asia/Riyadh:20261223T165500
 SUMMARY:أرض تجارية 23\,243 م² – جدة
@@ -147,10 +261,11 @@ DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 23\,2
  افتتاح: 2026-12-20 16:00 (توقيت الرياض)\nالإغلاق: 
  2026-12-23 16:55 (توقيت الرياض)\nالمنصة: إنفاذ\nال
  شركة: شركة أماثل العقارية\nالمزاد: مدى جد
- ة\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/56be5a8
- a-0edf-420c-bdbf-6a5813639efc\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
+ ة\nسعر الافتتاح: 2\,900\,000 ر.س\nصفحة المزاد: htt
+ ps://auctions.infath.gov.sa/auctions/56be5a8a-0edf-420c-bdbf-6a5813639efc\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
 URL:https://auctions.infath.gov.sa/auctions/56be5a8a-0edf-420c-bdbf-6a58136
  39efc
 STATUS:CONFIRMED
@@ -164,8 +279,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-84fad91c-d9ad-43ec-809c-c1cca213ccfb@alwahhabi.com
-DTSTAMP:20261219T113600Z
-LAST-MODIFIED:20261219T113600Z
+DTSTAMP:20261219T141300Z
+LAST-MODIFIED:20261219T141300Z
 DTSTART;TZID=Asia/Riyadh:20261224T100000
 DTEND;TZID=Asia/Riyadh:20261228T160500
 SUMMARY:أرض تجارية 493 م² – حي العزيزية الضفة 
@@ -196,8 +311,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-94147ac6-87fc-444e-954c-7f7fa912d7b9@alwahhabi.com
-DTSTAMP:20261219T113600Z
-LAST-MODIFIED:20261219T113600Z
+DTSTAMP:20261219T141300Z
+LAST-MODIFIED:20261219T141300Z
 DTSTART;TZID=Asia/Riyadh:20261224T100000
 DTEND;TZID=Asia/Riyadh:20261228T161000
 SUMMARY:أرض تجارية 583 م² – حي الجامعة، جدة
@@ -225,8 +340,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b20c4438-9770-48db-af16-355d0bcd3374@alwahhabi.com
-DTSTAMP:20261219T113600Z
-LAST-MODIFIED:20261219T113600Z
+DTSTAMP:20261219T141300Z
+LAST-MODIFIED:20261219T141300Z
 DTSTART;TZID=Asia/Riyadh:20261224T100000
 DTEND;TZID=Asia/Riyadh:20261228T161500
 SUMMARY:أرض تجارية 1\,267 م² – حي العزيزية الضف
@@ -257,8 +372,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48694@alwahhabi.com
-DTSTAMP:20261219T113600Z
-LAST-MODIFIED:20261219T113600Z
+DTSTAMP:20261219T141300Z
+LAST-MODIFIED:20261219T141300Z
 DTSTART;TZID=Asia/Riyadh:20261230T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:أرض تجارية 690 م² – جدة
