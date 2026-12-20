@@ -20,9 +20,39 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-e6704ceb-4636-46c0-97a6-7d1d8397bf0a@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261227T090000
+DTEND;TZID=Asia/Riyadh:20261229T163300
+SUMMARY:أرض زراعية ومزارع 668 م² – حي البساتين
+  الشرقي، بريدة
+LOCATION:بريدة، حي البساتين الشرقي
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 668 
+ م²\nالموقع: بريدة، حي البساتين الشرقي\nال
+ منطقة: القصيم\nالافتتاح: 2026-12-27 09:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-29 16:33 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالمزاد: نوادر بريدة\nسعر ا
+ لافتتاح: 372\,000 ر.س\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/e6704ceb-4636-46c0-97a6-7d1d8397bf0a\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e6704ceb-4636-46c0-97a6-7d1d839
+ 7bf0a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 668 م² – حي البساتين الشرقي، ب
+ ريدة
+TRIGGER;VALUE=DATE-TIME:20261229T123300Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-48c0f21a-193d-4b1c-ae84-d3961cb397cf@alwahhabi.com
-DTSTAMP:20261220T120800Z
-LAST-MODIFIED:20261220T120800Z
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T161000
 SUMMARY:أرض زراعية ومزارع 65\,000 م² – جنوب الخض
@@ -50,8 +80,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9636a3f1-5285-4b68-80e5-5a6f7b4b7efb@alwahhabi.com
-DTSTAMP:20261220T120800Z
-LAST-MODIFIED:20261220T120800Z
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T160000
 SUMMARY:أرض زراعية ومزارع 570\,330 م² – حي الغما
@@ -79,8 +109,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ee4fce73-7bc9-4584-a747-8c6c135e8204@alwahhabi.com
-DTSTAMP:20261220T120800Z
-LAST-MODIFIED:20261220T120800Z
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T160500
 SUMMARY:أرض زراعية ومزارع 150\,759 م² – العريمضي
@@ -109,8 +139,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-98622375-71ec-4e85-a529-a735c35f663a@alwahhabi.com
-DTSTAMP:20261220T120800Z
-LAST-MODIFIED:20261220T120800Z
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270103T185500
 SUMMARY:أرض زراعية ومزارع 67\,315 م² – اليتيمة، 

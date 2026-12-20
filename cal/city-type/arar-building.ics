@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في عرعر - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ عرعر.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-2bd1be3d-466c-4748-8015-fed3ef713a24@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261229T110000
+DTEND;TZID=Asia/Riyadh:20261231T162000
+SUMMARY:عمارة 504 م² – عرعر
+LOCATION:عرعر
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 504
+  م²\nالموقع: عرعر\nالمنطقة: الحدود الشمالي
+ ة\nالافتتاح: 2026-12-29 11:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-31 16:20 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: أصول الشمالية\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/2bd1be3d-466c-4748-8015-fed3ef713a24\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/2bd1be3d-466c-4748-8015-fed3ef7
+ 13a24
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 04 م² – عرعر
+TRIGGER;VALUE=DATE-TIME:20261231T122000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

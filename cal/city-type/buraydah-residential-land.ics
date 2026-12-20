@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-f4883d9e-d379-4e95-a094-f7dfaa0c8f66@alwahhabi.com
-DTSTAMP:20261220T120800Z
-LAST-MODIFIED:20261220T120800Z
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
 DTSTART;TZID=Asia/Riyadh:20261222T090000
 DTEND;TZID=Asia/Riyadh:20261224T170000
 SUMMARY:أرض سكنية 464\,856 م² – الأنوار، بريدة
@@ -49,9 +49,153 @@ TRIGGER;VALUE=DATE-TIME:20261224T130000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-020fb516-662f-49db-b027-7a1527c7d6c3@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261227T090000
+DTEND;TZID=Asia/Riyadh:20261229T163600
+SUMMARY:أرض سكنية 6\,482 م² – حي المالك، بريدة
+LOCATION:بريدة، حي المالك
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 6\,482 
+ م²\nالموقع: بريدة، حي المالك\nالمنطقة: الق
+ صيم\nالافتتاح: 2026-12-27 09:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-29 16:36 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالمزاد: نوادر بريدة\nسعر الافتتاح: 1\,4
+ 00\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/020fb516-662f-49db-b027-7a1527c7d6c3\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/020fb516-662f-49db-b027-7a1527c
+ 7d6c3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 6\,482 م² – حي المالك، بريدة
+TRIGGER;VALUE=DATE-TIME:20261229T123600Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-259132c5-c09c-4a55-a654-6d5129987ca9@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261227T090000
+DTEND;TZID=Asia/Riyadh:20261229T161200
+SUMMARY:أرض سكنية 57\,025 م² – حي غرب بريدة، بري
+ دة
+LOCATION:بريدة، حي غرب بريدة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 57\,025
+  م²\nالموقع: بريدة، حي غرب بريدة\nالمنطقة: 
+ القصيم\nالافتتاح: 2026-12-27 09:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-29 16:12 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالمزاد: نوادر بريدة\nسعر الافتتاح
+ : 2\,250\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/259132c5-c09c-4a55-a654-6d5129987ca9\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/259132c5-c09c-4a55-a654-6d51299
+ 87ca9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 57\,025 م² – حي غرب بريدة، بريدة
+TRIGGER;VALUE=DATE-TIME:20261229T121200Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2dfccd01-0957-41ca-bf5e-9a84e4a8e16c@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261227T090000
+DTEND;TZID=Asia/Riyadh:20261229T162100
+SUMMARY:أرض سكنية 500 م² – حي السليمانية، بريد
+ ة
+LOCATION:بريدة، حي السليمانية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 500 م
+ ²\nالموقع: بريدة، حي السليمانية\nالمنطقة: 
+ القصيم\nالافتتاح: 2026-12-27 09:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-29 16:21 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالمزاد: نوادر بريدة\nسعر الافتتاح
+ : 154\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/au
+ ctions/2dfccd01-0957-41ca-bf5e-9a84e4a8e16c\nمرصد المزادات: ht
+ tps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2dfccd01-0957-41ca-bf5e-9a84e4a
+ 8e16c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 500 م² – حي السليمانية، بريدة
+TRIGGER;VALUE=DATE-TIME:20261229T122100Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-eadd4ffb-c3d9-46ae-9410-fba9e64bf482@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261227T090000
+DTEND;TZID=Asia/Riyadh:20261229T161800
+SUMMARY:أرض سكنية 500 م² – حي السليمانية، بريد
+ ة
+LOCATION:بريدة، حي السليمانية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 500 م
+ ²\nالموقع: بريدة، حي السليمانية\nالمنطقة: 
+ القصيم\nالافتتاح: 2026-12-27 09:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-29 16:18 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالمزاد: نوادر بريدة\nسعر الافتتاح
+ : 151\,500 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/au
+ ctions/eadd4ffb-c3d9-46ae-9410-fba9e64bf482\nمرصد المزادات: ht
+ tps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/eadd4ffb-c3d9-46ae-9410-fba9e64
+ bf482
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 500 م² – حي السليمانية، بريدة
+TRIGGER;VALUE=DATE-TIME:20261229T121800Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fe60671f-e296-4376-8a12-3acd94effbe0@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261227T090000
+DTEND;TZID=Asia/Riyadh:20261229T161500
+SUMMARY:أرض سكنية 47\,344 م² – حي غرب بريدة، بري
+ دة
+LOCATION:بريدة، حي غرب بريدة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 47\,344
+  م²\nالموقع: بريدة، حي غرب بريدة\nالمنطقة: 
+ القصيم\nالافتتاح: 2026-12-27 09:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-29 16:15 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالمزاد: نوادر بريدة\nسعر الافتتاح
+ : 1\,950\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/fe60671f-e296-4376-8a12-3acd94effbe0\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fe60671f-e296-4376-8a12-3acd94e
+ ffbe0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 47\,344 م² – حي غرب بريدة، بريدة
+TRIGGER;VALUE=DATE-TIME:20261229T121500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-a1a3143a-38de-4001-b80a-558dae70e4b0@alwahhabi.com
-DTSTAMP:20261220T120800Z
-LAST-MODIFIED:20261220T120800Z
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270103T182000
 SUMMARY:أرض سكنية 410 م² – اللسيب، بريدة

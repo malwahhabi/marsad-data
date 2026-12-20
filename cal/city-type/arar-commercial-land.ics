@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض تجارية في عرعر - محمد ال
+ وهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
+ ة في عرعر.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-fcfe2816-c891-48d8-86ab-b8d2b5cc8b42@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261229T110000
+DTEND;TZID=Asia/Riyadh:20261231T160000
+SUMMARY:أرض تجارية 418 م² – عرعر
+LOCATION:عرعر
+DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
+ حة: 418 م²\nالموقع: عرعر\nالمنطقة: الحدود ال
+ شمالية\nالافتتاح: 2026-12-29 11:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-31 16:00 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالمزاد: أصول الشمالية\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/fcfe2816-c891-48d8-86ab-b8d2b5
+ cc8b42\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fcfe2816-c891-48d8-86ab-b8d2b5c
+ c8b42
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 418 م² – عرعر
+TRIGGER;VALUE=DATE-TIME:20261231T120000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

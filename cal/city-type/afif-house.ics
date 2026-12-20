@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات بيت في عفيف - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات بيت الجارية والقادمة في عف
+ يف.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-372d351a-dfdb-4fc0-b85c-30d79179df4d@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261230T163000
+SUMMARY:بيت 437 م² – حي الريان، عفيف
+LOCATION:عفيف، حي الريان
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 437 م²\
+ nالموقع: عفيف، حي الريان\nالمنطقة: الرياض\
+ nالافتتاح: 2026-12-26 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-30 16:30 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: درر عفيف\nسعر الافتتاح: 117\,500 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/372d351a-df
+ db-4fc0-b85c-30d79179df4d\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/372d351a-dfdb-4fc0-b85c-30d7917
+ 9df4d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 437 
+ م² – حي الريان، عفيف
+TRIGGER;VALUE=DATE-TIME:20261230T123000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

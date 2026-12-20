@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في عفيف - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ع
+ فيف.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,256 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-065d7dbc-771b-4c6f-8add-f8d16c8c6685@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261230T162000
+SUMMARY:فيلا 330 م² – حي الشلال، عفيف
+LOCATION:عفيف، حي الشلال
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 330 
+ م²\nالموقع: عفيف، حي الشلال\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-26 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-30 16:20 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: درر عفيف\nسعر الافتتاح: 204\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/065d7db
+ c-771b-4c6f-8add-f8d16c8c6685\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/065d7dbc-771b-4c6f-8add-f8d16c8
+ c6685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 330
+  م² – حي الشلال، عفيف
+TRIGGER;VALUE=DATE-TIME:20261230T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-117defbf-0147-41f4-a9e9-717331facab7@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261230T162500
+SUMMARY:فيلا 630 م² – عفيف
+LOCATION:عفيف
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 630 
+ م²\nالموقع: عفيف\nالمنطقة: الرياض\nالافتتا
+ ح: 2026-12-26 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-30
+  16:25 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: 
+ درر عفيف\nسعر الافتتاح: 124\,000 ر.س\nصفحة الم
+ زاد: https://auctions.infath.gov.sa/auctions/117defbf-0147-41f4-a9e9-71
+ 7331facab7\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/117defbf-0147-41f4-a9e9-717331f
+ acab7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 630
+  م² – عفيف
+TRIGGER;VALUE=DATE-TIME:20261230T122500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-174211f0-1fa3-44e5-a135-af8aa3df86f0@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261230T160000
+SUMMARY:فيلا 400 م² – الريان، عفيف
+LOCATION:عفيف، الريان
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: عفيف، الريان\nالمنطقة: الرياض\
+ nالافتتاح: 2026-12-26 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-30 16:00 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: درر عفيف\nسعر الافتتاح: 398\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/174211f0-1f
+ a3-44e5-a135-af8aa3df86f0\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/174211f0-1fa3-44e5-a135-af8aa3d
+ f86f0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
+  م² – الريان، عفيف
+TRIGGER;VALUE=DATE-TIME:20261230T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2e55f29f-6523-4a84-a7af-bbfaf15602d4@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261230T165000
+SUMMARY:فيلا 300 م² – حي غرناطة، عفيف
+LOCATION:عفيف، حي غرناطة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 300 
+ م²\nالموقع: عفيف، حي غرناطة\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-26 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-30 16:50 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: درر عفيف\nسعر الافتتاح: 207\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/2e55f29
+ f-6523-4a84-a7af-bbfaf15602d4\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2e55f29f-6523-4a84-a7af-bbfaf15
+ 602d4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 300
+  م² – حي غرناطة، عفيف
+TRIGGER;VALUE=DATE-TIME:20261230T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-34fa007f-e20c-4798-b910-d1260f6a1682@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261230T161000
+SUMMARY:فيلا 200 م² – حي الريان، عفيف
+LOCATION:عفيف، حي الريان
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 200 
+ م²\nالموقع: عفيف، حي الريان\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-26 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-30 16:10 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: درر عفيف\nسعر الافتتاح: 268\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/34fa007
+ f-e20c-4798-b910-d1260f6a1682\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/34fa007f-e20c-4798-b910-d1260f6
+ a1682
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 200
+  م² – حي الريان، عفيف
+TRIGGER;VALUE=DATE-TIME:20261230T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-875b0103-100b-4335-8ec1-10bde29b3945@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261230T164000
+SUMMARY:فيلا 315 م² – حي الشلال، عفيف
+LOCATION:عفيف، حي الشلال
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 315 
+ م²\nالموقع: عفيف، حي الشلال\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-26 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-30 16:40 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: درر عفيف\nسعر الافتتاح: 256\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/875b010
+ 3-100b-4335-8ec1-10bde29b3945\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/875b0103-100b-4335-8ec1-10bde29
+ b3945
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 315
+  م² – حي الشلال، عفيف
+TRIGGER;VALUE=DATE-TIME:20261230T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-bc812384-539b-490a-a134-22a225c2a177@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261230T164500
+SUMMARY:فيلا 375 م² – عفيف
+LOCATION:عفيف
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 375 
+ م²\nالموقع: عفيف\nالمنطقة: الرياض\nالافتتا
+ ح: 2026-12-26 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-30
+  16:45 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: 
+ درر عفيف\nسعر الافتتاح: 224\,000 ر.س\nصفحة الم
+ زاد: https://auctions.infath.gov.sa/auctions/bc812384-539b-490a-a134-22
+ a225c2a177\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/bc812384-539b-490a-a134-22a225c
+ 2a177
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 375
+  م² – عفيف
+TRIGGER;VALUE=DATE-TIME:20261230T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c21e1e65-d88b-42d1-b38c-eb2c63794e23@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261230T170000
+SUMMARY:فيلا 363 م² – حي غرناطة، عفيف
+LOCATION:عفيف، حي غرناطة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 363 
+ م²\nالموقع: عفيف، حي غرناطة\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-26 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-30 17:00 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: درر عفيف\nسعر الافتتاح: 318\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/c21e1e6
+ 5-d88b-42d1-b38c-eb2c63794e23\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c21e1e65-d88b-42d1-b38c-eb2c637
+ 94e23
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 363
+  م² – حي غرناطة، عفيف
+TRIGGER;VALUE=DATE-TIME:20261230T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cd893bbf-22d9-4d12-8642-e8aeb78b2e8a@alwahhabi.com
+DTSTAMP:20261220T141200Z
+LAST-MODIFIED:20261220T141200Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261230T160500
+SUMMARY:فيلا 638 م² – حي الشلال، عفيف
+LOCATION:عفيف، حي الشلال
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 638 
+ م²\nالموقع: عفيف، حي الشلال\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-26 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-30 16:05 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: درر عفيف\nسعر الافتتاح: 482\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/cd893bb
+ f-22d9-4d12-8642-e8aeb78b2e8a\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cd893bbf-22d9-4d12-8642-e8aeb78
+ b2e8a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 638
+  م² – حي الشلال، عفيف
+TRIGGER;VALUE=DATE-TIME:20261230T120500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
