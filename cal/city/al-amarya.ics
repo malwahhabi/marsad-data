@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات العمارية - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في العمارية.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,31 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:wasalt-6061083@alwahhabi.com
-DTSTAMP:20261220T161600Z
-LAST-MODIFIED:20261220T161600Z
-DTSTART;TZID=Asia/Riyadh:20261220T130000
-DTEND;TZID=Asia/Riyadh:20261220T210000
-SUMMARY:أخرى 10\,000 م² – العمارية
-LOCATION:العمارية
-DESCRIPTION:نوع العقار: أخرى\nالمساحة: 10\,000 م²\nا
- لموقع: العمارية\nالافتتاح: 2026-12-20 13:00 (توقي
- ت الرياض)\nالإغلاق: 2026-12-20 21:00 (توقيت الريا
- ض)\nالمنصة: وصلت\nالشركة: اطوار الاقطار\nال
- مزاد: منتجع خاص بالعمارية\nسعر الافتتاح: 1
- 6\,500\,000 ر.س\nصفحة المزاد: https://auction.wasalt.sa/auctio
- n-group/1243\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
- e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
- د قبل أي قرار.
-URL:https://auction.wasalt.sa/auction-group/1243
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 10\
- ,000 م² – العمارية
-TRIGGER;VALUE=DATE-TIME:20261220T170000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T19:16+03:00",
+  "generated_at": "2026-12-20T21:19+03:00",
   "base": "https://malwahhabi.github.io/marsad-data/",
   "all": "auctions.ics",
   "feeds": [
@@ -7,16 +7,16 @@
       "id": "all",
       "path": "auctions.ics",
       "name": "مزادات العقار - محمد الوهابي",
-      "n": 930,
-      "bytes": 1298852
+      "n": 921,
+      "bytes": 1285658
     },
     {
       "id": "city:رياض الخبراء",
       "city": "رياض الخبراء",
       "path": "cal/city/riyadh-alkhabra.ics",
       "name": "مزادات رياض الخبراء - محمد الوهابي",
-      "n": 201,
-      "bytes": 297875
+      "n": 193,
+      "bytes": 285883
     },
     {
       "id": "city:الرياض",
@@ -475,14 +475,6 @@
       "bytes": 1835
     },
     {
-      "id": "city:العمارية",
-      "city": "العمارية",
-      "path": "cal/city/al-amarya.ics",
-      "name": "مزادات العمارية - محمد الوهابي",
-      "n": 1,
-      "bytes": 1748
-    },
-    {
       "id": "city:العيون",
       "city": "العيون",
       "path": "cal/city/al-aywn.ics",
@@ -591,8 +583,8 @@
       "type": "أرض زراعية ومزارع",
       "path": "cal/type/farm-land.ics",
       "name": "مزادات أرض زراعية ومزارع - محمد الوهابي",
-      "n": 282,
-      "bytes": 411790
+      "n": 274,
+      "bytes": 399798
     },
     {
       "id": "type:أرض سكنية",
@@ -687,8 +679,8 @@
       "type": "أخرى",
       "path": "cal/type/other.ics",
       "name": "مزادات أخرى - محمد الوهابي",
-      "n": 7,
-      "bytes": 9534
+      "n": 6,
+      "bytes": 8332
     },
     {
       "id": "type:فندق",
@@ -711,8 +703,8 @@
       "type": "__land",
       "path": "cal/type/all-lands.ics",
       "name": "مزادات الأراضي - محمد الوهابي",
-      "n": 555,
-      "bytes": 790427
+      "n": 547,
+      "bytes": 778435
     },
     {
       "id": "type:__bld",
@@ -728,8 +720,8 @@
       "type": "أرض زراعية ومزارع",
       "path": "cal/city-type/riyadh-alkhabra-farm-land.ics",
       "name": "مزادات أرض زراعية ومزارع في رياض الخبراء - محمد الوهابي",
-      "n": 194,
-      "bytes": 288121
+      "n": 186,
+      "bytes": 276129
     },
     {
       "id": "city-type:الرياض|أرض سكنية",
@@ -1983,15 +1975,6 @@
       "bytes": 1851
     },
     {
-      "id": "city-type:العمارية|أخرى",
-      "city": "العمارية",
-      "type": "أخرى",
-      "path": "cal/city-type/al-amarya-other.ics",
-      "name": "مزادات أخرى في العمارية - محمد الوهابي",
-      "n": 1,
-      "bytes": 1753
-    },
-    {
       "id": "city-type:العيون|أرض زراعية ومزارع",
       "city": "العيون",
       "type": "أرض زراعية ومزارع",
@@ -2482,8 +2465,8 @@
       "src": "infath",
       "path": "cal/src/infath.ics",
       "name": "مزادات إنفاذ - محمد الوهابي",
-      "n": 786,
-      "bytes": 1109958
+      "n": 778,
+      "bytes": 1097966
     },
     {
       "id": "src:mobasher",
@@ -2530,8 +2513,27 @@
       "src": "wasalt",
       "path": "cal/src/wasalt.ics",
       "name": "مزادات وصلت - محمد الوهابي",
-      "n": 2,
-      "bytes": 3055
+      "n": 1,
+      "bytes": 1853
+    },
+    {
+      "id": "city:العمارية",
+      "city": "العمارية",
+      "path": "cal/city/al-amarya.ics",
+      "name": "مزادات العمارية - محمد الوهابي",
+      "n": 0,
+      "bytes": 615,
+      "empty": true
+    },
+    {
+      "id": "city-type:العمارية|أخرى",
+      "city": "العمارية",
+      "type": "أخرى",
+      "path": "cal/city-type/al-amarya-other.ics",
+      "name": "مزادات أخرى في العمارية - محمد الوهابي",
+      "n": 0,
+      "bytes": 632,
+      "empty": true
     },
     {
       "id": "city-type:غير محددة|عمارة",
@@ -5526,7 +5528,6 @@
     "مكة المكرمة": "cal/city/makkah.ics",
     "الدرعية": "cal/city/diriyah.ics",
     "غير محددة": "cal/city/unspecified.ics",
-    "العمارية": "cal/city/al-amarya.ics",
     "بريدة": "cal/city/buraydah.ics",
     "الشعف": "cal/city/al-shaf.ics",
     "الطائف": "cal/city/taif.ics",
@@ -5638,7 +5639,6 @@
     "الرياض|عمارة": "cal/city-type/riyadh-building.ics",
     "الرياض|محطة وقود": "cal/city-type/riyadh-gas-station.ics",
     "غير محددة|محل ومعرض": "cal/city-type/unspecified-shop.ics",
-    "العمارية|أخرى": "cal/city-type/al-amarya-other.ics",
     "جدة|أرض زراعية ومزارع": "cal/city-type/jeddah-farm-land.ics",
     "الرياض|مبنى": "cal/city-type/riyadh-premises.ics",
     "بريدة|أرض تجارية": "cal/city-type/buraydah-commercial-land.ics",
@@ -5826,7 +5826,6 @@
       "مكة المكرمة": "makkah",
       "الدرعية": "diriyah",
       "غير محددة": "unspecified",
-      "العمارية": "al-amarya",
       "بريدة": "buraydah",
       "الشعف": "al-shaf",
       "الطائف": "taif",
