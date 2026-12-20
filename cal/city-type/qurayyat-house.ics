@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في القريات - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات بيت الجارية والقادمة في ال
+ قريات.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-0a8ef805-d5ee-40cb-b651-77f16824863b@alwahhabi.com
+DTSTAMP:20261220T100400Z
+LAST-MODIFIED:20261220T100400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T151500
+SUMMARY:بيت 1\,183 م² – العزيزية، القريات
+LOCATION:القريات، العزيزية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 1\,183 م
+ ²\nالموقع: القريات، العزيزية\nالمنطقة: ال
+ جوف\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-31 15:15 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالمزاد: فرص الشمال\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/0a8ef805-d5ee-40cb-b651-77f16824863b\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/0a8ef805-d5ee-40cb-b651-77f1682
+ 4863b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 1\,18
+ 3 م² – العزيزية، القريات
+TRIGGER;VALUE=DATE-TIME:20261231T111500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

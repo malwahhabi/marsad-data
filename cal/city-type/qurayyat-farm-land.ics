@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في القري
  ات - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في القريات.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-49aa476d-bbca-486f-aa52-2bb630d6bfbd@alwahhabi.com
+DTSTAMP:20261220T100400Z
+LAST-MODIFIED:20261220T100400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T161500
+SUMMARY:أرض زراعية ومزارع 715\,220 م² – الفيصلية
+ ، القريات
+LOCATION:القريات، الفيصلية
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 715\,
+ 220 م²\nالموقع: القريات، الفيصلية\nالمنطقة:
+  الجوف\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\
+ nالإغلاق: 2026-12-31 16:15 (توقيت الرياض)\nالمنصة:
+  إنفاذ\nالمزاد: فرص الشمال\nصفحة المزاد: htt
+ ps://auctions.infath.gov.sa/auctions/49aa476d-bbca-486f-aa52-2bb630d6bfbd\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/49aa476d-bbca-486f-aa52-2bb630d
+ 6bfbd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 715\,220 م² – الفيصلية، القريات
+TRIGGER;VALUE=DATE-TIME:20261231T121500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

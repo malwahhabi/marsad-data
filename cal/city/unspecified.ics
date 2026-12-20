@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48609@alwahhabi.com
-DTSTAMP:20261220T060600Z
-LAST-MODIFIED:20261220T060600Z
+DTSTAMP:20261220T100400Z
+LAST-MODIFIED:20261220T100400Z
 DTSTART;TZID=Asia/Riyadh:20261220T130000
 DTEND;TZID=Asia/Riyadh:20261224T154000
 SUMMARY:محل ومعرض 1 م²
@@ -45,6 +45,303 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
  عرض 1 م²
 TRIGGER;VALUE=DATE-TIME:20261224T114000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-0d036d49-3a80-49ec-9c35-73ec664f57f8@alwahhabi.com
+DTSTAMP:20261220T100400Z
+LAST-MODIFIED:20261220T100400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T181000
+SUMMARY:استراحة 720 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 720 م²\n
+ المنطقة: القصيم\nالافتتاح: 2026-12-29 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-31 18:10 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالمزاد: درب القصيم\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/0d036d49-3a80-49ec-
+ 9c35-73ec664f57f8\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0d036d49-3a80-49ec-9c35-73ec664
+ f57f8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 720 م²
+TRIGGER;VALUE=DATE-TIME:20261231T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5da7729b-8ebf-4bd2-b411-273a358574f1@alwahhabi.com
+DTSTAMP:20261220T100400Z
+LAST-MODIFIED:20261220T100400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T192000
+SUMMARY:فيلا 500 م² – الصفراء
+LOCATION:الصفراء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 500 
+ م²\nالموقع: الصفراء\nالمنطقة: القصيم\nالاف
+ تتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026
+ -12-31 19:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالمز
+ اد: درب القصيم\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/5da7729b-8ebf-4bd2-b411-273a358574f1\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5da7729b-8ebf-4bd2-b411-273a358
+ 574f1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 500
+  م² – الصفراء
+TRIGGER;VALUE=DATE-TIME:20261231T152000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-76913519-503b-40d7-866b-f6234b5f1c82@alwahhabi.com
+DTSTAMP:20261220T100400Z
+LAST-MODIFIED:20261220T100400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T193000
+SUMMARY:فيلا 371 م² – حي الريان
+LOCATION:حي الريان
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 371 
+ م²\nالموقع: حي الريان\nالمنطقة: القصيم\nال
+ افتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2026-12-31 19:30 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ مزاد: درب القصيم\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/76913519-503b-40d7-866b-f6234b5f1c82\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/76913519-503b-40d7-866b-f6234b5
+ f1c82
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 371
+  م² – حي الريان
+TRIGGER;VALUE=DATE-TIME:20261231T153000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8e02b4ee-5746-4003-a397-facfa2626f6e@alwahhabi.com
+DTSTAMP:20261220T100400Z
+LAST-MODIFIED:20261220T100400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T184000
+SUMMARY:أرض سكنية 11\,216 م² – حي العونية
+LOCATION:حي العونية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 11\,216
+  م²\nالموقع: حي العونية\nالمنطقة: القصيم\nا
+ لافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-31 18:40 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: درب القصيم\nصفحة المزاد: https://auctions.i
+ nfath.gov.sa/auctions/8e02b4ee-5746-4003-a397-facfa2626f6e\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8e02b4ee-5746-4003-a397-facfa26
+ 26f6e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 11\,216 م² – حي العونية
+TRIGGER;VALUE=DATE-TIME:20261231T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-907c7e46-462a-49d4-8d57-15ba280df8f4@alwahhabi.com
+DTSTAMP:20261220T100400Z
+LAST-MODIFIED:20261220T100400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T194000
+SUMMARY:دور 331 م² – حي الريان
+LOCATION:حي الريان
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 331 م²\
+ nالموقع: حي الريان\nالمنطقة: القصيم\nالافت
+ تاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-31 19:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزا
+ د: درب القصيم\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/907c7e46-462a-49d4-8d57-15ba280df8f4\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/907c7e46-462a-49d4-8d57-15ba280
+ df8f4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 331 
+ م² – حي الريان
+TRIGGER;VALUE=DATE-TIME:20261231T154000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9c3734b2-b563-4e4e-b58d-0b5c3352f712@alwahhabi.com
+DTSTAMP:20261220T100400Z
+LAST-MODIFIED:20261220T100400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T185000
+SUMMARY:فيلا 12\,223 م² – حي العونية
+LOCATION:حي العونية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 12\,2
+ 23 م²\nالموقع: حي العونية\nالمنطقة: القصيم\n
+ الافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-31 18:50 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ المزاد: درب القصيم\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/9c3734b2-b563-4e4e-b58d-0b5c3352f712\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9c3734b2-b563-4e4e-b58d-0b5c335
+ 2f712
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 12\
+ ,223 م² – حي العونية
+TRIGGER;VALUE=DATE-TIME:20261231T145000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a3a33303-8f25-4132-9c37-6eb1f65f6156@alwahhabi.com
+DTSTAMP:20261220T100400Z
+LAST-MODIFIED:20261220T100400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T182000
+SUMMARY:فيلا 683 م² – المطار
+LOCATION:المطار
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 683 
+ م²\nالموقع: المطار\nالمنطقة: القصيم\nالافت
+ تاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-1
+ 2-31 18:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزا
+ د: درب القصيم\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/a3a33303-8f25-4132-9c37-6eb1f65f6156\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a3a33303-8f25-4132-9c37-6eb1f65
+ f6156
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 683
+  م² – المطار
+TRIGGER;VALUE=DATE-TIME:20261231T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a808186a-a574-4df0-8eeb-3ca74b4af690@alwahhabi.com
+DTSTAMP:20261220T100400Z
+LAST-MODIFIED:20261220T100400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T191000
+SUMMARY:أرض سكنية 765 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 765 م
+ ²\nالمنطقة: القصيم\nالافتتاح: 2026-12-29 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-31 19:10 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالمزاد: درب القصيم\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/a808186a-a574-4
+ df0-8eeb-3ca74b4af690\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a808186a-a574-4df0-8eeb-3ca74b4
+ af690
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 765 م²
+TRIGGER;VALUE=DATE-TIME:20261231T151000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b7f41b37-8a81-4aa0-b459-0ec527f9d3ed@alwahhabi.com
+DTSTAMP:20261220T100400Z
+LAST-MODIFIED:20261220T100400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T190000
+SUMMARY:دور 500 م² – حي الملك فهد
+LOCATION:حي الملك فهد
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 500 م²\
+ nالموقع: حي الملك فهد\nالمنطقة: القصيم\nال
+ افتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2026-12-31 19:00 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ مزاد: درب القصيم\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/b7f41b37-8a81-4aa0-b459-0ec527f9d3ed\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b7f41b37-8a81-4aa0-b459-0ec527f
+ 9d3ed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 500 
+ م² – حي الملك فهد
+TRIGGER;VALUE=DATE-TIME:20261231T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d3eec52b-1e46-413a-9576-b4c301b23b0a@alwahhabi.com
+DTSTAMP:20261220T100400Z
+LAST-MODIFIED:20261220T100400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T180000
+SUMMARY:فيلا – السليمانية
+LOCATION:السليمانية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الس
+ ليمانية\nالمنطقة: القصيم\nالافتتاح: 2026-12-29
+  10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 18:00 (توق
+ يت الرياض)\nالمنصة: إنفاذ\nالمزاد: درب الق
+ صيم\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d3e
+ ec52b-1e46-413a-9576-b4c301b23b0a\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d3eec52b-1e46-413a-9576-b4c301b
+ 23b0a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  السليمانية
+TRIGGER;VALUE=DATE-TIME:20261231T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d4829310-d958-4ac8-8167-e477987048a9@alwahhabi.com
+DTSTAMP:20261220T100400Z
+LAST-MODIFIED:20261220T100400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T183000
+SUMMARY:دور 511 م² – حي الاشرفية
+LOCATION:حي الاشرفية
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 511 م²\
+ nالموقع: حي الاشرفية\nالمنطقة: القصيم\nالا
+ فتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 20
+ 26-12-31 18:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالم
+ زاد: درب القصيم\nصفحة المزاد: https://auctions.infat
+ h.gov.sa/auctions/d4829310-d958-4ac8-8167-e477987048a9\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d4829310-d958-4ac8-8167-e477987
+ 048a9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 511 
+ م² – حي الاشرفية
+TRIGGER;VALUE=DATE-TIME:20261231T143000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
