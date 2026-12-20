@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-a3d11a40-cc9f-479e-a055-31bcc5b27659@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
 DTSTART;TZID=Asia/Riyadh:20261217T212000
 DTEND;TZID=Asia/Riyadh:20261221T192000
 SUMMARY:أرض سكنية 630 م² – عرعر
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-4c72e66b-24d9-488c-a76c-b46d9de0a06c@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
 DTSTART;TZID=Asia/Riyadh:20261229T110000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:أرض سكنية 630 م² – عرعر
@@ -60,11 +60,11 @@ DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 630 م
  ²\nالموقع: عرعر\nالمنطقة: الحدود الشمالية\
  nالافتتاح: 2026-12-29 11:00 (توقيت الرياض)\nالإغل
  اق: 2026-12-31 17:00 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالمزاد: أصول الشمالية\nصفحة المزاد: https://
- auctions.infath.gov.sa/auctions/4c72e66b-24d9-488c-a76c-b46d9de0a06c\nمر
- صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
-  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
+ \nالشركة: شركة الأصول الذكية العقارية\nال
+ مزاد: أصول الشمالية\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/4c72e66b-24d9-488c-a76c-b46d9de0a06c\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/4c72e66b-24d9-488c-a76c-b46d9de
  0a06c
 STATUS:CONFIRMED
@@ -77,37 +77,9 @@ TRIGGER;VALUE=DATE-TIME:20261231T130000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-7970fd15-ce11-4e93-becd-819cc336e4be@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
-DTSTART;TZID=Asia/Riyadh:20261229T110000
-DTEND;TZID=Asia/Riyadh:20261231T164000
-SUMMARY:أرض سكنية 580 م² – عرعر
-LOCATION:عرعر
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 580 م
- ²\nالموقع: عرعر\nالمنطقة: الحدود الشمالية\
- nالافتتاح: 2026-12-29 11:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-31 16:40 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالمزاد: أصول الشمالية\nصفحة المزاد: https://
- auctions.infath.gov.sa/auctions/7970fd15-ce11-4e93-becd-819cc336e4be\nمر
- صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
-  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
-URL:https://auctions.infath.gov.sa/auctions/7970fd15-ce11-4e93-becd-819cc33
- 6e4be
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 580 م² – عرعر
-TRIGGER;VALUE=DATE-TIME:20261231T124000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-ae86945a-a1e3-4171-9e4d-26ab1f644cbb@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
 DTSTART;TZID=Asia/Riyadh:20261229T110000
 DTEND;TZID=Asia/Riyadh:20261231T161000
 SUMMARY:أرض سكنية 376 م² – المساعدية، عرعر
@@ -116,11 +88,12 @@ DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 376 م
  ²\nالموقع: عرعر، المساعدية\nالمنطقة: الحد
  ود الشمالية\nالافتتاح: 2026-12-29 11:00 (توقيت ال
  رياض)\nالإغلاق: 2026-12-31 16:10 (توقيت الرياض)\nا
- لمنصة: إنفاذ\nالمزاد: أصول الشمالية\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/ae86945a-a1e3-4171-9
- e4d-26ab1f644cbb\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
+ لمنصة: إنفاذ\nالشركة: شركة الأصول الذكية 
+ العقارية\nالمزاد: أصول الشمالية\nصفحة الم
+ زاد: https://auctions.infath.gov.sa/auctions/ae86945a-a1e3-4171-9e4d-26
+ ab1f644cbb\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/ae86945a-a1e3-4171-9e4d-26ab1f6
  44cbb
 STATUS:CONFIRMED

@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في سكاكا - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في س
+ كاكا.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,62 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-9e31a5bc-2e6a-423d-b0ab-1f74be0424f6@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T163000
+SUMMARY:فيلا 500 م² – الناصرية، سكاكا
+LOCATION:سكاكا، الناصرية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 500 
+ م²\nالموقع: سكاكا، الناصرية\nالمنطقة: الج
+ وف\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-31 16:30 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة تاج المهارة للخدمات العق
+ ارية\nالمزاد: فرص الشمال\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/9e31a5bc-2e6a-423d-b0ab-1f74be0424f6\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/9e31a5bc-2e6a-423d-b0ab-1f74be0
+ 424f6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 500
+  م² – الناصرية، سكاكا
+TRIGGER;VALUE=DATE-TIME:20261231T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c800929a-3507-43e1-9a54-543bf56750d7@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T144500
+SUMMARY:فيلا 594 م² – الروابي، سكاكا
+LOCATION:سكاكا، الروابي
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 594 
+ م²\nالموقع: سكاكا، الروابي\nالمنطقة: الجو
+ ف\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-31 14:45 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة تاج المهارة للخدمات العقا
+ رية\nالمزاد: فرص الشمال\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/c800929a-3507-43e1-9a54-543bf56750d7\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/c800929a-3507-43e1-9a54-543bf56
+ 750d7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 594
+  م² – الروابي، سكاكا
+TRIGGER;VALUE=DATE-TIME:20261231T104500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

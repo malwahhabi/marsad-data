@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في المذنب - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لمذنب.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,61 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-5da7729b-8ebf-4bd2-b411-273a358574f1@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T192000
+SUMMARY:فيلا 500 م² – الصفراء، المذنب
+LOCATION:المذنب، الصفراء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 500 
+ م²\nالموقع: المذنب، الصفراء\nالمنطقة: الق
+ صيم\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-31 19:20 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: مؤسسة نافذة الريادة العقاري
+ ة\nالمزاد: درب القصيم\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/5da7729b-8ebf-4bd2-b411-273a358574f1\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/5da7729b-8ebf-4bd2-b411-273a358
+ 574f1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 500
+  م² – الصفراء، المذنب
+TRIGGER;VALUE=DATE-TIME:20261231T152000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-76913519-503b-40d7-866b-f6234b5f1c82@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T193000
+SUMMARY:فيلا 371 م² – الريان، المذنب
+LOCATION:المذنب، الريان
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 371 
+ م²\nالموقع: المذنب، الريان\nالمنطقة: القص
+ يم\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-31 19:30 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: مؤسسة نافذة الريادة العقارية\
+ nالمزاد: درب القصيم\nصفحة المزاد: https://auction
+ s.infath.gov.sa/auctions/76913519-503b-40d7-866b-f6234b5f1c82\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/76913519-503b-40d7-866b-f6234b5
+ f1c82
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 371
+  م² – الريان، المذنب
+TRIGGER;VALUE=DATE-TIME:20261231T153000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

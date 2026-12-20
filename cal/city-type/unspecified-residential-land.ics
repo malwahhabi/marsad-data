@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في غير محددة - محم
  د الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في غير محددة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,58 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-8e02b4ee-5746-4003-a397-facfa2626f6e@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T184000
-SUMMARY:أرض سكنية 11\,216 م² – حي العونية
-LOCATION:حي العونية
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 11\,216
-  م²\nالموقع: حي العونية\nالمنطقة: القصيم\nا
- لافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-31 18:40 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لمزاد: درب القصيم\nصفحة المزاد: https://auctions.i
- nfath.gov.sa/auctions/8e02b4ee-5746-4003-a397-facfa2626f6e\nمرصد ال
- مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
-  لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/8e02b4ee-5746-4003-a397-facfa26
- 26f6e
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 11\,216 م² – حي العونية
-TRIGGER;VALUE=DATE-TIME:20261231T144000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-a808186a-a574-4df0-8eeb-3ca74b4af690@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T191000
-SUMMARY:أرض سكنية 765 م²
-LOCATION:إنفاذ
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 765 م
- ²\nالمنطقة: القصيم\nالافتتاح: 2026-12-29 10:00 (تو
- قيت الرياض)\nالإغلاق: 2026-12-31 19:10 (توقيت الر
- ياض)\nالمنصة: إنفاذ\nالمزاد: درب القصيم\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/a808186a-a574-4
- df0-8eeb-3ca74b4af690\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/a808186a-a574-4df0-8eeb-3ca74b4
- af690
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 765 م²
-TRIGGER;VALUE=DATE-TIME:20261231T151000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

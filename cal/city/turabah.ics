@@ -19,9 +19,68 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-c95982cc-4220-40ce-9bb0-8028418ff3ea@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T162000
+SUMMARY:أرض زراعية ومزارع 34\,500 م² – حي الليط،
+  تربة
+LOCATION:تربة، حي الليط
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 34\,5
+ 00 م²\nالموقع: تربة، حي الليط\nالمنطقة: مكة 
+ المكرمة\nالافتتاح: 2026-12-27 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-29 16:20 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة أكيم للإستثمار وا
+ لتطوير العقاري\nالمزاد: فرص الطائف\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/c95982cc-4220-40ce-9
+ bb0-8028418ff3ea\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c95982cc-4220-40ce-9bb0-8028418
+ ff3ea
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 34\,500 م² – حي الليط، تربة
+TRIGGER;VALUE=DATE-TIME:20261229T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ffa04e97-589d-4392-a6fe-31bd1ed9b0ec@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T161000
+SUMMARY:عمارة 1\,100 م² – حي الشعبة، تربة
+LOCATION:تربة، حي الشعبة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 1\,
+ 100 م²\nالموقع: تربة، حي الشعبة\nالمنطقة: مك
+ ة المكرمة\nالافتتاح: 2026-12-27 10:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-29 16:10 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: شركة أكيم للإستثمار و
+ التطوير العقاري\nالمزاد: فرص الطائف\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/ffa04e97-589d-4392-
+ a6fe-31bd1ed9b0ec\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ffa04e97-589d-4392-a6fe-31bd1ed
+ 9b0ec
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,100 م² – حي الشعبة، تربة
+TRIGGER;VALUE=DATE-TIME:20261229T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-8232d3e7-19eb-40f9-8241-4faa070c33dd@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T165000
 SUMMARY:أرض سكنية 8\,265 م² – ضاحية القويعية، ت

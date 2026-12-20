@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات عنيزة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في عنيزة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,201 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-0d036d49-3a80-49ec-9c35-73ec664f57f8@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T181000
+SUMMARY:استراحة 720 م² – عنيزة
+LOCATION:عنيزة
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 720 م²\n
+ الموقع: عنيزة\nالمنطقة: القصيم\nالافتتاح: 
+ 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 18:
+ 10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤ
+ سسة نافذة الريادة العقارية\nالمزاد: درب ا
+ لقصيم\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /0d036d49-3a80-49ec-9c35-73ec664f57f8\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0d036d49-3a80-49ec-9c35-73ec664
+ f57f8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 720 م² – عنيزة
+TRIGGER;VALUE=DATE-TIME:20261231T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8e02b4ee-5746-4003-a397-facfa2626f6e@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T184000
+SUMMARY:أرض سكنية 11\,216 م² – العونية، عنيزة
+LOCATION:عنيزة، العونية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 11\,216
+  م²\nالموقع: عنيزة، العونية\nالمنطقة: القص
+ يم\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-31 18:40 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: مؤسسة نافذة الريادة العقارية\
+ nالمزاد: درب القصيم\nصفحة المزاد: https://auction
+ s.infath.gov.sa/auctions/8e02b4ee-5746-4003-a397-facfa2626f6e\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8e02b4ee-5746-4003-a397-facfa26
+ 26f6e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 11\,216 م² – العونية، عنيزة
+TRIGGER;VALUE=DATE-TIME:20261231T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9c3734b2-b563-4e4e-b58d-0b5c3352f712@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T185000
+SUMMARY:فيلا 12\,223 م² – العونية، عنيزة
+LOCATION:عنيزة، العونية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 12\,2
+ 23 م²\nالموقع: عنيزة، العونية\nالمنطقة: الق
+ صيم\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-31 18:50 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: مؤسسة نافذة الريادة العقاري
+ ة\nالمزاد: درب القصيم\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/9c3734b2-b563-4e4e-b58d-0b5c3352f712\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/9c3734b2-b563-4e4e-b58d-0b5c335
+ 2f712
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 12\
+ ,223 م² – العونية، عنيزة
+TRIGGER;VALUE=DATE-TIME:20261231T145000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a3a33303-8f25-4132-9c37-6eb1f65f6156@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T182000
+SUMMARY:فيلا 683 م² – المطار، عنيزة
+LOCATION:عنيزة، المطار
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 683 
+ م²\nالموقع: عنيزة، المطار\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-31 18:20 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مؤسسة نافذة الريادة العقارية\n
+ المزاد: درب القصيم\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/a3a33303-8f25-4132-9c37-6eb1f65f6156\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a3a33303-8f25-4132-9c37-6eb1f65
+ f6156
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 683
+  م² – المطار، عنيزة
+TRIGGER;VALUE=DATE-TIME:20261231T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b7f41b37-8a81-4aa0-b459-0ec527f9d3ed@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T190000
+SUMMARY:دور 500 م² – الملك فهد، عنيزة
+LOCATION:عنيزة، الملك فهد
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 500 م²\
+ nالموقع: عنيزة، الملك فهد\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-31 19:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مؤسسة نافذة الريادة العقارية\n
+ المزاد: درب القصيم\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/b7f41b37-8a81-4aa0-b459-0ec527f9d3ed\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b7f41b37-8a81-4aa0-b459-0ec527f
+ 9d3ed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 500 
+ م² – الملك فهد، عنيزة
+TRIGGER;VALUE=DATE-TIME:20261231T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d3eec52b-1e46-413a-9576-b4c301b23b0a@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T180000
+SUMMARY:فيلا – السليمانية، عنيزة
+LOCATION:عنيزة، السليمانية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: عني
+ زة، السليمانية\nالمنطقة: القصيم\nالافتتا
+ ح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31
+  18:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ مؤسسة نافذة الريادة العقارية\nالمزاد: در
+ ب القصيم\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/d3eec52b-1e46-413a-9576-b4c301b23b0a\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d3eec52b-1e46-413a-9576-b4c301b
+ 23b0a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  السليمانية، عنيزة
+TRIGGER;VALUE=DATE-TIME:20261231T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d4829310-d958-4ac8-8167-e477987048a9@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T183000
+SUMMARY:دور 511 م² – الاشرفية، عنيزة
+LOCATION:عنيزة، الاشرفية
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 511 م²\
+ nالموقع: عنيزة، الاشرفية\nالمنطقة: القصيم
+ \nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-31 18:30 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: مؤسسة نافذة الريادة العقارية\nا
+ لمزاد: درب القصيم\nصفحة المزاد: https://auctions.i
+ nfath.gov.sa/auctions/d4829310-d958-4ac8-8167-e477987048a9\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d4829310-d958-4ac8-8167-e477987
+ 048a9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 511 
+ م² – الاشرفية، عنيزة
+TRIGGER;VALUE=DATE-TIME:20261231T143000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

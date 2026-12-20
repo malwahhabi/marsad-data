@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في دومة الجندل - م
  حمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في دومة الجندل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,63 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-28480a27-b9e7-4c77-8a5f-3fb56224cff9@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T173000
+SUMMARY:أرض سكنية 656 م² – الغدير، دومة الجندل
+LOCATION:دومة الجندل، الغدير
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 656 م
+ ²\nالموقع: دومة الجندل، الغدير\nالمنطقة: ا
+ لجوف\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-31 17:30 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة تاج المهارة للخدمات ال
+ عقارية\nالمزاد: فرص الشمال\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/28480a27-b9e7-4c77-8a5f-3fb56224cff9
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/28480a27-b9e7-4c77-8a5f-3fb5622
+ 4cff9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 656 م² – الغدير، دومة الجندل
+TRIGGER;VALUE=DATE-TIME:20261231T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8e8c04f7-572e-4e5d-9596-ebc3a635a9f8@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T171500
+SUMMARY:أرض سكنية 601 م² – الجوهرة، دومة الجند
+ ل
+LOCATION:دومة الجندل، الجوهرة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 601 م
+ ²\nالموقع: دومة الجندل، الجوهرة\nالمنطقة: 
+ الجوف\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-31 17:15 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة تاج المهارة للخدمات ا
+ لعقارية\nالمزاد: فرص الشمال\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/8e8c04f7-572e-4e5d-9596-ebc3a635a9
+ f8\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8e8c04f7-572e-4e5d-9596-ebc3a63
+ 5a9f8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 601 م² – الجوهرة، دومة الجندل
+TRIGGER;VALUE=DATE-TIME:20261231T131500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

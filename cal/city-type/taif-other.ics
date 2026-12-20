@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أخرى في الطائف - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أخرى الجارية والقادمة في ا
- لطائف.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-87b55a92-5944-45ef-bc1b-7ae67a9cff0b@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
-DTSTART;TZID=Asia/Riyadh:20261227T100000
-DTEND;TZID=Asia/Riyadh:20261229T164000
-SUMMARY:أخرى – الصيانة، الطائف
-LOCATION:الطائف، الصيانة
-DESCRIPTION:نوع العقار: أخرى\nالموقع: الطائف، ا
- لصيانة\nالمنطقة: مكة المكرمة\nالافتتاح: 202
- 6-12-27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-29 16:40 
- (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: فرص 
- الطائف\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
- ns/87b55a92-5944-45ef-bc1b-7ae67a9cff0b\nمرصد المزادات: https:
- //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
- د من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/87b55a92-5944-45ef-bc1b-7ae67a9
- cff0b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
-  الصيانة، الطائف
-TRIGGER;VALUE=DATE-TIME:20261229T124000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في تربة - 
  محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في تربة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,34 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-c95982cc-4220-40ce-9bb0-8028418ff3ea@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261227T100000
+DTEND;TZID=Asia/Riyadh:20261229T162000
+SUMMARY:أرض زراعية ومزارع 34\,500 م² – حي الليط،
+  تربة
+LOCATION:تربة، حي الليط
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 34\,5
+ 00 م²\nالموقع: تربة، حي الليط\nالمنطقة: مكة 
+ المكرمة\nالافتتاح: 2026-12-27 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-29 16:20 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة أكيم للإستثمار وا
+ لتطوير العقاري\nالمزاد: فرص الطائف\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/c95982cc-4220-40ce-9
+ bb0-8028418ff3ea\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c95982cc-4220-40ce-9bb0-8028418
+ ff3ea
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 34\,500 م² – حي الليط، تربة
+TRIGGER;VALUE=DATE-TIME:20261229T122000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

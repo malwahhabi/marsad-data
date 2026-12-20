@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-16c9464c-4c14-49f5-8cf9-27ad1c62b100@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
 DTSTART;TZID=Asia/Riyadh:20261217T212000
 DTEND;TZID=Asia/Riyadh:20261221T210000
 SUMMARY:فيلا 400 م² – عرعر
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d0069fcd-ae2e-4295-9277-8cc94b26864e@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
 DTSTART;TZID=Asia/Riyadh:20261217T212000
 DTEND;TZID=Asia/Riyadh:20261221T205000
 SUMMARY:فيلا 600 م² – عرعر
@@ -78,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-917cd7e9-6ff8-4c16-9751-0971304c8351@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
 DTSTART;TZID=Asia/Riyadh:20261229T110000
 DTEND;TZID=Asia/Riyadh:20261231T165000
 SUMMARY:فيلا 720 م² – عرعر
@@ -88,11 +88,12 @@ DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 720
  م²\nالموقع: عرعر\nالمنطقة: الحدود الشمالي
  ة\nالافتتاح: 2026-12-29 11:00 (توقيت الرياض)\nالإغ
  لاق: 2026-12-31 16:50 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالمزاد: أصول الشمالية\nصفحة المزاد: https:
- //auctions.infath.gov.sa/auctions/917cd7e9-6ff8-4c16-9751-0971304c8351\nم
- رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
- ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
- رار.
+ ذ\nالشركة: شركة الأصول الذكية العقارية\nا
+ لمزاد: أصول الشمالية\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/917cd7e9-6ff8-4c16-9751-0971304c8351\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
 URL:https://auctions.infath.gov.sa/auctions/917cd7e9-6ff8-4c16-9751-0971304
  c8351
 STATUS:CONFIRMED
@@ -102,34 +103,6 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 720
   م² – عرعر
 TRIGGER;VALUE=DATE-TIME:20261231T125000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-b209174a-ab2d-4f8e-ae13-2cb9613a72da@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
-DTSTART;TZID=Asia/Riyadh:20261229T110000
-DTEND;TZID=Asia/Riyadh:20261231T163000
-SUMMARY:فيلا 706 م² – عرعر
-LOCATION:عرعر
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 706 
- م²\nالموقع: عرعر\nالمنطقة: الحدود الشمالي
- ة\nالافتتاح: 2026-12-29 11:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 16:30 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالمزاد: أصول الشمالية\nصفحة المزاد: https:
- //auctions.infath.gov.sa/auctions/b209174a-ab2d-4f8e-ae13-2cb9613a72da\nم
- رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
- ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
- رار.
-URL:https://auctions.infath.gov.sa/auctions/b209174a-ab2d-4f8e-ae13-2cb9613
- a72da
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 706
-  م² – عرعر
-TRIGGER;VALUE=DATE-TIME:20261231T123000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

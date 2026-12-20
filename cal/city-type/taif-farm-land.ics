@@ -21,22 +21,23 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-4e8818cf-b587-40ae-93a1-491da8ad9bd7@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T163000
 SUMMARY:أرض زراعية ومزارع 1\,323 م² – حي الهدا، 
  الطائف
 LOCATION:الطائف، حي الهدا
-DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمس
- احة: 1\,323 م²\nالموقع: الطائف، حي الهدا\nالم
- نطقة: مكة المكرمة\nالافتتاح: 2026-12-27 10:00 (تو
- قيت الرياض)\nالإغلاق: 2026-12-29 16:30 (توقيت الر
- ياض)\nالمنصة: إنفاذ\nالمزاد: فرص الطائف\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/4e8818cf-b587-4
- 0ae-93a1-491da8ad9bd7\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 1\,32
+ 3 م²\nالموقع: الطائف، حي الهدا\nالمنطقة: مك
+ ة المكرمة\nالافتتاح: 2026-12-27 10:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-29 16:30 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: شركة أكيم للإستثمار و
+ التطوير العقاري\nالمزاد: فرص الطائف\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/4e8818cf-b587-40ae-
+ 93a1-491da8ad9bd7\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/4e8818cf-b587-40ae-93a1-491da8a
  d9bd7
 STATUS:CONFIRMED
@@ -46,35 +47,6 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
  اعية ومزارع 1\,323 م² – حي الهدا، الطائف
 TRIGGER;VALUE=DATE-TIME:20261229T123000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-c95982cc-4220-40ce-9bb0-8028418ff3ea@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
-DTSTART;TZID=Asia/Riyadh:20261227T100000
-DTEND;TZID=Asia/Riyadh:20261229T162000
-SUMMARY:أرض زراعية ومزارع 34\,500 م² – حي الليط،
-  الطائف
-LOCATION:الطائف، حي الليط
-DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمس
- احة: 34\,500 م²\nالموقع: الطائف، حي الليط\nالم
- نطقة: مكة المكرمة\nالافتتاح: 2026-12-27 10:00 (تو
- قيت الرياض)\nالإغلاق: 2026-12-29 16:20 (توقيت الر
- ياض)\nالمنصة: إنفاذ\nالمزاد: فرص الطائف\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/c95982cc-4220-4
- 0ce-9bb0-8028418ff3ea\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/c95982cc-4220-40ce-9bb0-8028418
- ff3ea
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 34\,500 م² – حي الليط، الطائف
-TRIGGER;VALUE=DATE-TIME:20261229T122000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

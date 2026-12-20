@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-3c12d17b-c637-4bd8-8123-0da9cbd4c4ba@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T154500
 SUMMARY:دور 320 م² – حصيدة، القريات
@@ -31,10 +31,11 @@ DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 320 م²\
  nالموقع: القريات، حصيدة\nالمنطقة: الجوف\nا
  لافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق
  : 2026-12-31 15:45 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لمزاد: فرص الشمال\nصفحة المزاد: https://auctions.i
- nfath.gov.sa/auctions/3c12d17b-c637-4bd8-8123-0da9cbd4c4ba\nمرصد ال
- مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
-  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ لشركة: شركة تاج المهارة للخدمات العقارية
+ \nالمزاد: فرص الشمال\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/3c12d17b-c637-4bd8-8123-0da9cbd4c4ba\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/3c12d17b-c637-4bd8-8123-0da9cbd
  4c4ba
 STATUS:CONFIRMED
@@ -48,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-69d56d3b-11d6-4b6f-a820-bf0df01e39cf@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T174500
 SUMMARY:دور 660 م² – الخزامى، القريات
@@ -58,10 +59,12 @@ DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 660 م²\
  nالموقع: القريات، الخزامى\nالمنطقة: الجوف
  \nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغل
  اق: 2026-12-31 17:45 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالمزاد: فرص الشمال\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/69d56d3b-11d6-4b6f-a820-bf0df01e39cf\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ \nالشركة: شركة تاج المهارة للخدمات العقار
+ ية\nالمزاد: فرص الشمال\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/69d56d3b-11d6-4b6f-a820-bf0df01e39cf\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
 URL:https://auctions.infath.gov.sa/auctions/69d56d3b-11d6-4b6f-a820-bf0df01
  e39cf
 STATUS:CONFIRMED
@@ -71,33 +74,6 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 660 
  م² – الخزامى، القريات
 TRIGGER;VALUE=DATE-TIME:20261231T134500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-8ff37ceb-a595-43f5-933c-7ff3e78e41e1@alwahhabi.com
-DTSTAMP:20261220T181900Z
-LAST-MODIFIED:20261220T181900Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T164500
-SUMMARY:دور 609 م² – القريات
-LOCATION:القريات
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 609 م²\
- nالموقع: القريات\nالمنطقة: الجوف\nالافتتا
- ح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31
-  16:45 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: 
- فرص الشمال\nصفحة المزاد: https://auctions.infath.gov.sa
- /auctions/8ff37ceb-a595-43f5-933c-7ff3e78e41e1\nمرصد المزادات:
-  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
- تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/8ff37ceb-a595-43f5-933c-7ff3e78
- e41e1
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 609 
- م² – القريات
-TRIGGER;VALUE=DATE-TIME:20261231T124500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

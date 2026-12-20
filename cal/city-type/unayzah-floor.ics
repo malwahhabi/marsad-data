@@ -1,0 +1,77 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات دور في عنيزة - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات دور الجارية والقادمة في عن
+ يزة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-b7f41b37-8a81-4aa0-b459-0ec527f9d3ed@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T190000
+SUMMARY:دور 500 م² – الملك فهد، عنيزة
+LOCATION:عنيزة، الملك فهد
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 500 م²\
+ nالموقع: عنيزة، الملك فهد\nالمنطقة: القصي
+ م\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-31 19:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مؤسسة نافذة الريادة العقارية\n
+ المزاد: درب القصيم\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/b7f41b37-8a81-4aa0-b459-0ec527f9d3ed\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b7f41b37-8a81-4aa0-b459-0ec527f
+ 9d3ed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 500 
+ م² – الملك فهد، عنيزة
+TRIGGER;VALUE=DATE-TIME:20261231T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d4829310-d958-4ac8-8167-e477987048a9@alwahhabi.com
+DTSTAMP:20261220T202200Z
+LAST-MODIFIED:20261220T202200Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T183000
+SUMMARY:دور 511 م² – الاشرفية، عنيزة
+LOCATION:عنيزة، الاشرفية
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 511 م²\
+ nالموقع: عنيزة، الاشرفية\nالمنطقة: القصيم
+ \nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-31 18:30 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: مؤسسة نافذة الريادة العقارية\nا
+ لمزاد: درب القصيم\nصفحة المزاد: https://auctions.i
+ nfath.gov.sa/auctions/d4829310-d958-4ac8-8167-e477987048a9\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d4829310-d958-4ac8-8167-e477987
+ 048a9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 511 
+ م² – الاشرفية، عنيزة
+TRIGGER;VALUE=DATE-TIME:20261231T143000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR
