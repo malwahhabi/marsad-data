@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في المزاحمية - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لمزاحمية.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-13277940-08a4-43b6-89c1-24e90d4b8ef6@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T193000
+SUMMARY:فيلا 750 م² – غرناطة، المزاحمية
+LOCATION:المزاحمية، غرناطة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 750 
+ م²\nالموقع: المزاحمية، غرناطة\nالمنطقة: ا
+ لرياض\nالافتتاح: 2027-01-03 10:00 (توقيت الرياض)\n
+ الإغلاق: 2027-01-05 19:30 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة اليمني والماجد العقا
+ رية\nالمزاد: مزاد طويق\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/13277940-08a4-43b6-89c1-24e90d4b8ef6\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/13277940-08a4-43b6-89c1-24e90d4
+ b8ef6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 750
+  م² – غرناطة، المزاحمية
+TRIGGER;VALUE=DATE-TIME:20270105T153000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

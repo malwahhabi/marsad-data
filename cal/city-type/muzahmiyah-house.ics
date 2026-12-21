@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات بيت في المزاحمية - محمد الو
+ هابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات بيت الجارية والقادمة في ال
+ مزاحمية.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-a92f33b0-4190-44ef-b3a8-b09172c11a65@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T184000
+SUMMARY:بيت 232 م² – الحزيمية، المزاحمية
+LOCATION:المزاحمية، الحزيمية
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 232 م²\
+ nالموقع: المزاحمية، الحزيمية\nالمنطقة: ال
+ رياض\nالافتتاح: 2027-01-03 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-05 18:40 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة اليمني والماجد العقار
+ ية\nالمزاد: مزاد طويق\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/a92f33b0-4190-44ef-b3a8-b09172c11a65\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/a92f33b0-4190-44ef-b3a8-b09172c
+ 11a65
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 232 
+ م² – الحزيمية، المزاحمية
+TRIGGER;VALUE=DATE-TIME:20270105T144000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

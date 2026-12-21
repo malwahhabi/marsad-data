@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات الدوادمي - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في الدوادمي.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,482 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-0c897c65-aa42-4df1-a4a8-caf8963e53c9@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T151000
+SUMMARY:أرض سكنية – حي السنبلة، الدوادمي
+LOCATION:الدوادمي، حي السنبلة
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: الدو
+ ادمي، حي السنبلة\nالمنطقة: الرياض\nالافتت
+ اح: 2026-12-28 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 15:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : شركة منصة سمح العقارية\nالمزاد: مشارق نج
+ د\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/0c897c6
+ 5-aa42-4df1-a4a8-caf8963e53c9\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0c897c65-aa42-4df1-a4a8-caf8963
+ e53c9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – حي السنبلة، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T111000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1d756300-0047-4955-9394-5ea2dc12da90@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T185000
+SUMMARY:فيلا 625 م² – السلام، الدوادمي
+LOCATION:الدوادمي، السلام
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 625 
+ م²\nالموقع: الدوادمي، السلام\nالمنطقة: ال
+ رياض\nالافتتاح: 2026-12-28 09:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-31 18:50 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة منصة سمح العقارية\nالم
+ زاد: مشارق نجد\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/1d756300-0047-4955-9394-5ea2dc12da90\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1d756300-0047-4955-9394-5ea2dc1
+ 2da90
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 625
+  م² – السلام، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T145000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-20accc62-f8c5-4756-b0a3-ea9915dca5b4@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T183000
+SUMMARY:أرض زراعية ومزارع 57\,930 م² – الدوادمي
+LOCATION:الدوادمي
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 57\,9
+ 30 م²\nالموقع: الدوادمي\nالمنطقة: الرياض\nا
+ لافتتاح: 2026-12-28 09:00 (توقيت الرياض)\nالإغلاق
+ : 2026-12-31 18:30 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: شركة منصة سمح العقارية\nالمزاد: مش
+ ارق نجد\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/20accc62-f8c5-4756-b0a3-ea9915dca5b4\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/20accc62-f8c5-4756-b0a3-ea9915d
+ ca5b4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 57\,930 م² – الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2fd4a16a-fd47-426c-a59d-3372b5254ef2@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T165000
+SUMMARY:فيلا 300 م² – حي الخالدية، الدوادمي
+LOCATION:الدوادمي، حي الخالدية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 300 
+ م²\nالموقع: الدوادمي، حي الخالدية\nالمنطق
+ ة: الرياض\nالافتتاح: 2026-12-28 09:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-31 16:50 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: شركة منصة سمح العقاري
+ ة\nالمزاد: مشارق نجد\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/2fd4a16a-fd47-426c-a59d-3372b5254ef2\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2fd4a16a-fd47-426c-a59d-3372b52
+ 54ef2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 300
+  م² – حي الخالدية، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-60d8d40a-1fbb-47ea-a9ca-04c2b2d030c4@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T153000
+SUMMARY:بيت – الديرة، الدوادمي
+LOCATION:الدوادمي، الديرة
+DESCRIPTION:نوع العقار: بيت شعبي\nالموقع: الدوا
+ دمي، الديرة\nالمنطقة: الرياض\nالافتتاح: 202
+ 6-12-28 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 15:30 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
+ ة منصة سمح العقارية\nالمزاد: مشارق نجد\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/60d8d40a-1fbb-4
+ 7ea-a9ca-04c2b2d030c4\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/60d8d40a-1fbb-47ea-a9ca-04c2b2d
+ 030c4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت – 
+ الديرة، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T113000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-60f81b87-b4e1-4050-86ea-a5fbe62a9f6c@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T171000
+SUMMARY:فيلا 728 م² – حي السلام، الدوادمي
+LOCATION:الدوادمي، حي السلام
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 728 م²\
+ nالموقع: الدوادمي، حي السلام\nالمنطقة: ال
+ رياض\nالافتتاح: 2026-12-28 09:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-31 17:10 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة منصة سمح العقارية\nالم
+ زاد: مشارق نجد\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/60f81b87-b4e1-4050-86ea-a5fbe62a9f6c\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/60f81b87-b4e1-4050-86ea-a5fbe62
+ a9f6c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 728
+  م² – حي السلام، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6727e084-3631-46cd-b73b-189ae554658a@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T152000
+SUMMARY:أرض سكنية 1\,199 م² – حي الفيصلية، الدو
+ ادمي
+LOCATION:الدوادمي، حي الفيصلية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,199 
+ م²\nالموقع: الدوادمي، حي الفيصلية\nالمنطق
+ ة: الرياض\nالافتتاح: 2026-12-28 09:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-31 15:20 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: شركة منصة سمح العقاري
+ ة\nالمزاد: مشارق نجد\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/6727e084-3631-46cd-b73b-189ae554658a\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6727e084-3631-46cd-b73b-189ae55
+ 4658a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,199 م² – حي الفيصلية، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T112000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6a72ffa9-a01a-4bf1-9628-8dde253a12dd@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T150000
+SUMMARY:فيلا 1\,260 م² – حي الدرع، الدوادمي
+LOCATION:الدوادمي، حي الدرع
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,26
+ 0 م²\nالموقع: الدوادمي، حي الدرع\nالمنطقة: 
+ الرياض\nالافتتاح: 2026-12-28 09:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-31 15:00 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: شركة منصة سمح العقارية\nا
+ لمزاد: مشارق نجد\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/6a72ffa9-a01a-4bf1-9628-8dde253a12dd\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6a72ffa9-a01a-4bf1-9628-8dde253
+ a12dd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 260 م² – حي الدرع، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T110000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6e059409-981d-4c9b-8d61-df1f0ba8f06e@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T161000
+SUMMARY:فيلا 300 م² – حي الخالدية، الدوادمي
+LOCATION:الدوادمي، حي الخالدية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 300 
+ م²\nالموقع: الدوادمي، حي الخالدية\nالمنطق
+ ة: الرياض\nالافتتاح: 2026-12-28 09:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-31 16:10 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: شركة منصة سمح العقاري
+ ة\nالمزاد: مشارق نجد\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/6e059409-981d-4c9b-8d61-df1f0ba8f06e\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6e059409-981d-4c9b-8d61-df1f0ba
+ 8f06e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 300
+  م² – حي الخالدية، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-96873ab2-18cd-4cc3-aa8f-689f7af75c05@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T181000
+SUMMARY:أرض زراعية ومزارع 346\,875 م² – الدوادمي
+LOCATION:الدوادمي
+DESCRIPTION:نوع العقار: محطة\nالمساحة: 346\,875 م²\n
+ الموقع: الدوادمي\nالمنطقة: الرياض\nالافتت
+ اح: 2026-12-28 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-
+ 31 18:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : شركة منصة سمح العقارية\nالمزاد: مشارق نج
+ د\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/96873ab
+ 2-18cd-4cc3-aa8f-689f7af75c05\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/96873ab2-18cd-4cc3-aa8f-689f7af
+ 75c05
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 346\,875 م² – الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ba2d76c9-b2c0-4a6a-a422-7eef414d59b2@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T184000
+SUMMARY:أرض سكنية 365 م² – حي مصدة، الدوادمي
+LOCATION:الدوادمي، حي مصدة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 365 م
+ ²\nالموقع: الدوادمي، حي مصدة\nالمنطقة: الر
+ ياض\nالافتتاح: 2026-12-28 09:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-31 18:40 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة منصة سمح العقارية\nالمز
+ اد: مشارق نجد\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/ba2d76c9-b2c0-4a6a-a422-7eef414d59b2\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ba2d76c9-b2c0-4a6a-a422-7eef414
+ d59b2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 365 م² – حي مصدة، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d71fcb7b-1463-4d69-be74-9ff5cbcf806c@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T155000
+SUMMARY:استراحة 1\,500 م² – حي الفيصلية، الدواد
+ مي
+LOCATION:الدوادمي، حي الفيصلية
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 1\,500 م
+ ²\nالموقع: الدوادمي، حي الفيصلية\nالمنطقة
+ : الرياض\nالافتتاح: 2026-12-28 09:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-31 15:50 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة منصة سمح العقارية\
+ nالمزاد: مشارق نجد\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/d71fcb7b-1463-4d69-be74-9ff5cbcf806c\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d71fcb7b-1463-4d69-be74-9ff5cbc
+ f806c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 1\,500 م² – حي الفيصلية، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T115000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d9ec6be4-779a-4d78-aaec-eb3cea24952d@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T173000
+SUMMARY:فيلا 2\,373 م² – حي مصدة، الدوادمي
+LOCATION:الدوادمي، حي مصدة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 2\,37
+ 3 م²\nالموقع: الدوادمي، حي مصدة\nالمنطقة: ا
+ لرياض\nالافتتاح: 2026-12-28 09:00 (توقيت الرياض)\n
+ الإغلاق: 2026-12-31 17:30 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة منصة سمح العقارية\nال
+ مزاد: مشارق نجد\nصفحة المزاد: https://auctions.infat
+ h.gov.sa/auctions/d9ec6be4-779a-4d78-aaec-eb3cea24952d\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d9ec6be4-779a-4d78-aaec-eb3cea2
+ 4952d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 2\,
+ 373 م² – حي مصدة، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-dc8fc0e6-8d33-4b81-8d78-68911586b264@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T154000
+SUMMARY:فيلا 728 م² – حي السلام، الدوادمي
+LOCATION:الدوادمي، حي السلام
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 728 
+ م²\nالموقع: الدوادمي، حي السلام\nالمنطقة: 
+ الرياض\nالافتتاح: 2026-12-28 09:00 (توقيت الرياض)
+ \nالإغلاق: 2026-12-31 15:40 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالشركة: شركة منصة سمح العقارية\nا
+ لمزاد: مشارق نجد\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/dc8fc0e6-8d33-4b81-8d78-68911586b264\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/dc8fc0e6-8d33-4b81-8d78-6891158
+ 6b264
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 728
+  م² – حي السلام، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T114000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ddaf1cf0-4ed6-4a2f-899a-19ba8f2fe168@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T170000
+SUMMARY:فيلا 300 م² – حي الخالدية، الدوادمي
+LOCATION:الدوادمي، حي الخالدية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 300 
+ م²\nالموقع: الدوادمي، حي الخالدية\nالمنطق
+ ة: الرياض\nالافتتاح: 2026-12-28 09:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-31 17:00 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: شركة منصة سمح العقاري
+ ة\nالمزاد: مشارق نجد\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/ddaf1cf0-4ed6-4a2f-899a-19ba8f2fe168\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ddaf1cf0-4ed6-4a2f-899a-19ba8f2
+ fe168
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 300
+  م² – حي الخالدية، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-deb2241f-1baa-43fc-bc8c-4cf67099d23e@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T164000
+SUMMARY:فيلا 750 م² – حي السعادة، الدوادمي
+LOCATION:الدوادمي، حي السعادة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 750 
+ م²\nالموقع: الدوادمي، حي السعادة\nالمنطقة
+ : الرياض\nالافتتاح: 2026-12-28 09:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-31 16:40 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة منصة سمح العقارية\
+ nالمزاد: مشارق نجد\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/deb2241f-1baa-43fc-bc8c-4cf67099d23e\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/deb2241f-1baa-43fc-bc8c-4cf6709
+ 9d23e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 750
+  م² – حي السعادة، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e69f86f7-4305-4d3b-8479-8b63b15a136b@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T163000
+SUMMARY:أرض سكنية 665 م² – حي مصدة، الدوادمي
+LOCATION:الدوادمي، حي مصدة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 665 م
+ ²\nالموقع: الدوادمي، حي مصدة\nالمنطقة: الر
+ ياض\nالافتتاح: 2026-12-28 09:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-31 16:30 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة منصة سمح العقارية\nالمز
+ اد: مشارق نجد\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/e69f86f7-4305-4d3b-8479-8b63b15a136b\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e69f86f7-4305-4d3b-8479-8b63b15
+ a136b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 665 م² – حي مصدة، الدوادمي
+TRIGGER;VALUE=DATE-TIME:20261231T123000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

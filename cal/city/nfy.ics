@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات نفي - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في نفي.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,60 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-3970fd98-5b6e-47da-a7fd-6d57922a8f35@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T180000
+SUMMARY:فيلا 746 م² – نفي
+LOCATION:نفي
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 746 
+ م²\nالموقع: نفي\nالمنطقة: الرياض\nالافتتاح
+ : 2026-12-28 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 1
+ 8:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
+ ركة منصة سمح العقارية\nالمزاد: مشارق نجد\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/3970fd98-5b
+ 6e-47da-a7fd-6d57922a8f35\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3970fd98-5b6e-47da-a7fd-6d57922
+ a8f35
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 746
+  م² – نفي
+TRIGGER;VALUE=DATE-TIME:20261231T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d75bd87b-4ade-4a71-b874-7e78f5b74fb2@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T172000
+SUMMARY:أرض سكنية – نفي
+LOCATION:نفي
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: نفي\n
+ المنطقة: الرياض\nالافتتاح: 2026-12-28 09:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-31 17:20 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: شركة منصة سمح ال
+ عقارية\nالمزاد: مشارق نجد\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/d75bd87b-4ade-4a71-b874-7e78f5b74fb2\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/d75bd87b-4ade-4a71-b874-7e78f5b
+ 74fb2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – نفي
+TRIGGER;VALUE=DATE-TIME:20261231T132000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

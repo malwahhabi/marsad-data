@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات المزاحمية - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في المزاحمية.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,118 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-7eeb10bb-6e8a-4d17-b808-95d2d3a13bb6@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T154000
+SUMMARY:أرض سكنية 660 م² – المزاحمية
+LOCATION:المزاحمية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 660 م
+ ²\nالموقع: المزاحمية\nالمنطقة: الرياض\nالا
+ فتتاح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 20
+ 27-01-04 15:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: شركة رميز العقارية شركة شخص واحد\nال
+ مزاد: رموز الرياض\nصفحة المزاد: https://auctions.i
+ nfath.gov.sa/auctions/7eeb10bb-6e8a-4d17-b808-95d2d3a13bb6\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7eeb10bb-6e8a-4d17-b808-95d2d3a
+ 13bb6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 660 م² – المزاحمية
+TRIGGER;VALUE=DATE-TIME:20270104T114000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-13277940-08a4-43b6-89c1-24e90d4b8ef6@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T193000
+SUMMARY:فيلا 750 م² – غرناطة، المزاحمية
+LOCATION:المزاحمية، غرناطة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 750 
+ م²\nالموقع: المزاحمية، غرناطة\nالمنطقة: ا
+ لرياض\nالافتتاح: 2027-01-03 10:00 (توقيت الرياض)\n
+ الإغلاق: 2027-01-05 19:30 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة اليمني والماجد العقا
+ رية\nالمزاد: مزاد طويق\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/13277940-08a4-43b6-89c1-24e90d4b8ef6\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/13277940-08a4-43b6-89c1-24e90d4
+ b8ef6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 750
+  م² – غرناطة، المزاحمية
+TRIGGER;VALUE=DATE-TIME:20270105T153000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a92f33b0-4190-44ef-b3a8-b09172c11a65@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T184000
+SUMMARY:بيت 232 م² – الحزيمية، المزاحمية
+LOCATION:المزاحمية، الحزيمية
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 232 م²\
+ nالموقع: المزاحمية، الحزيمية\nالمنطقة: ال
+ رياض\nالافتتاح: 2027-01-03 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-05 18:40 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة اليمني والماجد العقار
+ ية\nالمزاد: مزاد طويق\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/a92f33b0-4190-44ef-b3a8-b09172c11a65\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/a92f33b0-4190-44ef-b3a8-b09172c
+ 11a65
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 232 
+ م² – الحزيمية، المزاحمية
+TRIGGER;VALUE=DATE-TIME:20270105T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f03a537b-2930-4258-b5c6-90235c1859fd@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T192000
+SUMMARY:أرض سكنية 630 م² – المزاحمية
+LOCATION:المزاحمية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 630 م
+ ²\nالموقع: المزاحمية\nالمنطقة: الرياض\nالا
+ فتتاح: 2027-01-03 10:00 (توقيت الرياض)\nالإغلاق: 20
+ 27-01-05 19:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: شركة اليمني والماجد العقارية\nالمزا
+ د: مزاد طويق\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/f03a537b-2930-4258-b5c6-90235c1859fd\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f03a537b-2930-4258-b5c6-90235c1
+ 859fd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 630 م² – المزاحمية
+TRIGGER;VALUE=DATE-TIME:20270105T152000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

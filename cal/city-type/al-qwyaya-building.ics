@@ -1,0 +1,134 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات عمارة في القويعية - محمد ال
+ وهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ القويعية.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-3f8a433a-9947-49f1-80ac-2b57cd0e7fb5@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T160000
+SUMMARY:عمارة 400 م² – القويعية
+LOCATION:القويعية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 400
+  م²\nالموقع: القويعية\nالمنطقة: الرياض\nال
+ افتتاح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2027-01-04 16:00 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة رميز العقارية شركة شخص واحد\nا
+ لمزاد: رموز الرياض\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/3f8a433a-9947-49f1-80ac-2b57cd0e7fb5\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3f8a433a-9947-49f1-80ac-2b57cd0
+ e7fb5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 00 م² – القويعية
+TRIGGER;VALUE=DATE-TIME:20270104T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5eeafe71-2d9c-401b-8bc0-25cc9c1699cd@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T170000
+SUMMARY:عمارة 619 م² – القويعية
+LOCATION:القويعية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 619
+  م²\nالموقع: القويعية\nالمنطقة: الرياض\nال
+ افتتاح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2027-01-04 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة رميز العقارية شركة شخص واحد\nا
+ لمزاد: رموز الرياض\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/5eeafe71-2d9c-401b-8bc0-25cc9c1699cd\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5eeafe71-2d9c-401b-8bc0-25cc9c1
+ 699cd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 19 م² – القويعية
+TRIGGER;VALUE=DATE-TIME:20270104T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d35c3572-3296-4fd1-87c8-5783cb09e3af@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T164000
+SUMMARY:عمارة 500 م² – القويعية
+LOCATION:القويعية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 500
+  م²\nالموقع: القويعية\nالمنطقة: الرياض\nال
+ افتتاح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2027-01-04 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة رميز العقارية شركة شخص واحد\nا
+ لمزاد: رموز الرياض\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/d35c3572-3296-4fd1-87c8-5783cb09e3af\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d35c3572-3296-4fd1-87c8-5783cb0
+ 9e3af
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 00 م² – القويعية
+TRIGGER;VALUE=DATE-TIME:20270104T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f9e0347c-d5c9-4212-a088-b80d8aebb74c@alwahhabi.com
+DTSTAMP:20261221T204600Z
+LAST-MODIFIED:20261221T204600Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T161000
+SUMMARY:عمارة 400 م² – القويعية
+LOCATION:القويعية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 400
+  م²\nالموقع: القويعية\nالمنطقة: الرياض\nال
+ افتتاح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2027-01-04 16:10 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة رميز العقارية شركة شخص واحد\nا
+ لمزاد: رموز الرياض\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/f9e0347c-d5c9-4212-a088-b80d8aebb74c\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f9e0347c-d5c9-4212-a088-b80d8ae
+ bb74c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 00 م² – القويعية
+TRIGGER;VALUE=DATE-TIME:20270104T121000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR
