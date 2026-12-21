@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في مكة المكرمة - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات بيت الجارية والقادمة في مك
+ ة المكرمة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-b003cc0f-da13-431c-9b2b-38c78f24070a@alwahhabi.com
+DTSTAMP:20261221T143500Z
+LAST-MODIFIED:20261221T143500Z
+DTSTART;TZID=Asia/Riyadh:20261231T130000
+DTEND;TZID=Asia/Riyadh:20270104T160000
+SUMMARY:بيت 582 م² – الشهداء، مكة المكرمة
+LOCATION:مكة المكرمة، الشهداء
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 582 م²\
+ nالموقع: مكة المكرمة، الشهداء\nالمنطقة: م
+ كة المكرمة\nالافتتاح: 2026-12-31 13:00 (توقيت الر
+ ياض)\nالإغلاق: 2027-01-04 16:00 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالمزاد: بركات مكه\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/b003cc0f-da13-431c-9b2b-38c78f
+ 24070a\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b003cc0f-da13-431c-9b2b-38c78f2
+ 4070a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 582 
+ م² – الشهداء، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270104T120000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
