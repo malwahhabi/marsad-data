@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات طريب - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في طريب.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,31 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-f1df89cd-949c-472e-ba81-2796d4e6bf3c@alwahhabi.com
+DTSTAMP:20261221T163900Z
+LAST-MODIFIED:20261221T163900Z
+DTSTART;TZID=Asia/Riyadh:20270102T110000
+DTEND;TZID=Asia/Riyadh:20270106T223000
+SUMMARY:فيلا – الملك فهد، طريب
+LOCATION:طريب، الملك فهد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: طري
+ ب، الملك فهد\nالمنطقة: عسير\nالافتتاح: 2027-0
+ 1-02 11:00 (توقيت الرياض)\nالإغلاق: 2027-01-06 22:30 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: فرص ع
+ سير\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/f1d
+ f89cd-949c-472e-ba81-2796d4e6bf3c\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f1df89cd-949c-472e-ba81-2796d4e
+ 6bf3c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الملك فهد، طريب
+TRIGGER;VALUE=DATE-TIME:20270106T183000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
