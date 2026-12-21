@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في رفحاء - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في رفحاء.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-398038b6-89af-4086-9a4b-2948aba10356@alwahhabi.com
-DTSTAMP:20261221T163900Z
-LAST-MODIFIED:20261221T163900Z
-DTSTART;TZID=Asia/Riyadh:20261217T212000
-DTEND;TZID=Asia/Riyadh:20261221T202000
-SUMMARY:أرض سكنية 690 م² – رفحاء
-LOCATION:رفحاء
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 690 م
- ²\nالموقع: رفحاء\nالمنطقة: الحدود الشمالي
- ة\nالافتتاح: 2026-12-17 21:20 (توقيت الرياض)\nالإغ
- لاق: 2026-12-21 20:20 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: شركة المهرة للمزادات شركة شخص 
- واحد\nالمزاد: مزاد قمم الشمال\nسعر الافتت
- اح: 43\,500 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa
- /auctions/398038b6-89af-4086-9a4b-2948aba10356\nمرصد المزادات:
-  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
- تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/398038b6-89af-4086-9a4b-2948aba
- 10356
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

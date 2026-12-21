@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:39+03:00",
+  "generated_at": "2026-12-21T21:42+03:00",
   "base": "https://malwahhabi.github.io/marsad-data/",
   "all": "auctions.ics",
   "feeds": [
@@ -7,8 +7,8 @@
       "id": "all",
       "path": "auctions.ics",
       "name": "مزادات العقار - محمد الوهابي",
-      "n": 982,
-      "bytes": 1369609
+      "n": 973,
+      "bytes": 1358516
     },
     {
       "id": "city:رياض الخبراء",
@@ -56,7 +56,7 @@
       "path": "cal/city/taif.ics",
       "name": "مزادات الطائف - محمد الوهابي",
       "n": 51,
-      "bytes": 72621
+      "bytes": 72654
     },
     {
       "id": "city:الأحساء",
@@ -147,14 +147,6 @@
       "bytes": 9882
     },
     {
-      "id": "city:عرعر",
-      "city": "عرعر",
-      "path": "cal/city/arar.ics",
-      "name": "مزادات عرعر - محمد الوهابي",
-      "n": 7,
-      "bytes": 9803
-    },
-    {
       "id": "city:عنيزة",
       "city": "عنيزة",
       "path": "cal/city/unayzah.ics",
@@ -195,20 +187,20 @@
       "bytes": 9025
     },
     {
-      "id": "city:رفحاء",
-      "city": "رفحاء",
-      "path": "cal/city/rafha.ics",
-      "name": "مزادات رفحاء - محمد الوهابي",
-      "n": 6,
-      "bytes": 7674
-    },
-    {
       "id": "city:المخواة",
       "city": "المخواة",
       "path": "cal/city/mukhwah.ics",
       "name": "مزادات المخواة - محمد الوهابي",
       "n": 5,
       "bytes": 7046
+    },
+    {
+      "id": "city:عرعر",
+      "city": "عرعر",
+      "path": "cal/city/arar.ics",
+      "name": "مزادات عرعر - محمد الوهابي",
+      "n": 5,
+      "bytes": 7117
     },
     {
       "id": "city:البدائع",
@@ -281,14 +273,6 @@
       "name": "مزادات البكيرية - محمد الوهابي",
       "n": 3,
       "bytes": 4701
-    },
-    {
-      "id": "city:العويقيلة",
-      "city": "العويقيلة",
-      "path": "cal/city/al-awyqyla.ics",
-      "name": "مزادات العويقيلة - محمد الوهابي",
-      "n": 3,
-      "bytes": 4488
     },
     {
       "id": "city:تربة",
@@ -507,6 +491,14 @@
       "bytes": 1835
     },
     {
+      "id": "city:العويقيلة",
+      "city": "العويقيلة",
+      "path": "cal/city/al-awyqyla.ics",
+      "name": "مزادات العويقيلة - محمد الوهابي",
+      "n": 1,
+      "bytes": 1893
+    },
+    {
       "id": "city:العيون",
       "city": "العيون",
       "path": "cal/city/al-aywn.ics",
@@ -587,6 +579,14 @@
       "bytes": 1791
     },
     {
+      "id": "city:رفحاء",
+      "city": "رفحاء",
+      "path": "cal/city/rafha.ics",
+      "name": "مزادات رفحاء - محمد الوهابي",
+      "n": 1,
+      "bytes": 1829
+    },
+    {
       "id": "city:طبرجل",
       "city": "طبرجل",
       "path": "cal/city/tabarjal.ics",
@@ -631,24 +631,24 @@
       "type": "أرض سكنية",
       "path": "cal/type/residential-land.ics",
       "name": "مزادات أرض سكنية - محمد الوهابي",
-      "n": 220,
-      "bytes": 307919
+      "n": 217,
+      "bytes": 304151
     },
     {
       "id": "type:فيلا",
       "type": "فيلا",
       "path": "cal/type/villa.ics",
       "name": "مزادات فيلا - محمد الوهابي",
-      "n": 163,
-      "bytes": 218696
+      "n": 158,
+      "bytes": 212542
     },
     {
       "id": "type:عمارة",
       "type": "عمارة",
       "path": "cal/type/building.ics",
       "name": "مزادات عمارة - محمد الوهابي",
-      "n": 109,
-      "bytes": 149824
+      "n": 108,
+      "bytes": 148653
     },
     {
       "id": "type:أرض تجارية",
@@ -743,16 +743,16 @@
       "type": "__land",
       "path": "cal/type/all-lands.ics",
       "name": "مزادات الأراضي - محمد الوهابي",
-      "n": 541,
-      "bytes": 773336
+      "n": 538,
+      "bytes": 769568
     },
     {
       "id": "type:__bld",
       "type": "__bld",
       "path": "cal/type/buildings.ics",
       "name": "مزادات المباني والوحدات - محمد الوهابي",
-      "n": 434,
-      "bytes": 587584
+      "n": 428,
+      "bytes": 580259
     },
     {
       "id": "city-type:رياض الخبراء|أرض زراعية ومزارع",
@@ -986,7 +986,7 @@
       "path": "cal/city-type/taif-villa.ics",
       "name": "مزادات فيلا في الطائف - محمد الوهابي",
       "n": 8,
-      "bytes": 11775
+      "bytes": 11808
     },
     {
       "id": "city-type:المدينة المنورة|عمارة",
@@ -1151,15 +1151,6 @@
       "bytes": 6094
     },
     {
-      "id": "city-type:رفحاء|فيلا",
-      "city": "رفحاء",
-      "type": "فيلا",
-      "path": "cal/city-type/rafha-villa.ics",
-      "name": "مزادات فيلا في رفحاء - محمد الوهابي",
-      "n": 4,
-      "bytes": 5335
-    },
-    {
       "id": "city-type:رنية|فيلا",
       "city": "رنية",
       "type": "فيلا",
@@ -1214,15 +1205,6 @@
       "bytes": 4793
     },
     {
-      "id": "city-type:العويقيلة|أرض سكنية",
-      "city": "العويقيلة",
-      "type": "أرض سكنية",
-      "path": "cal/city-type/al-awyqyla-residential-land.ics",
-      "name": "مزادات أرض سكنية في العويقيلة - محمد الوهابي",
-      "n": 3,
-      "bytes": 4511
-    },
-    {
       "id": "city-type:القريات|فيلا",
       "city": "القريات",
       "type": "فيلا",
@@ -1257,15 +1239,6 @@
       "name": "مزادات شقة في المدينة المنورة - محمد الوهابي",
       "n": 3,
       "bytes": 4719
-    },
-    {
-      "id": "city-type:عرعر|فيلا",
-      "city": "عرعر",
-      "type": "فيلا",
-      "path": "cal/city-type/arar-villa.ics",
-      "name": "مزادات فيلا في عرعر - محمد الوهابي",
-      "n": 3,
-      "bytes": 4505
     },
     {
       "id": "city-type:عنيزة|فيلا",
@@ -2078,6 +2051,15 @@
       "bytes": 1851
     },
     {
+      "id": "city-type:العويقيلة|أرض سكنية",
+      "city": "العويقيلة",
+      "type": "أرض سكنية",
+      "path": "cal/city-type/al-awyqyla-residential-land.ics",
+      "name": "مزادات أرض سكنية في العويقيلة - محمد الوهابي",
+      "n": 1,
+      "bytes": 1916
+    },
+    {
       "id": "city-type:العيون|أرض زراعية ومزارع",
       "city": "العيون",
       "type": "أرض زراعية ومزارع",
@@ -2402,22 +2384,13 @@
       "bytes": 1800
     },
     {
-      "id": "city-type:رفحاء|أرض سكنية",
+      "id": "city-type:رفحاء|فيلا",
       "city": "رفحاء",
-      "type": "أرض سكنية",
-      "path": "cal/city-type/rafha-residential-land.ics",
-      "name": "مزادات أرض سكنية في رفحاء - محمد الوهابي",
+      "type": "فيلا",
+      "path": "cal/city-type/rafha-villa.ics",
+      "name": "مزادات فيلا في رفحاء - محمد الوهابي",
       "n": 1,
-      "bytes": 1730
-    },
-    {
-      "id": "city-type:رفحاء|عمارة",
-      "city": "رفحاء",
-      "type": "عمارة",
-      "path": "cal/city-type/rafha-building.ics",
-      "name": "مزادات عمارة في رفحاء - محمد الوهابي",
-      "n": 1,
-      "bytes": 1714
+      "bytes": 1834
     },
     {
       "id": "city-type:رياض الخبراء|دور",
@@ -2499,6 +2472,15 @@
       "name": "مزادات عمارة في عرعر - محمد الوهابي",
       "n": 1,
       "bytes": 1832
+    },
+    {
+      "id": "city-type:عرعر|فيلا",
+      "city": "عرعر",
+      "type": "فيلا",
+      "path": "cal/city-type/arar-villa.ics",
+      "name": "مزادات فيلا في عرعر - محمد الوهابي",
+      "n": 1,
+      "bytes": 1819
     },
     {
       "id": "city-type:عفيف|أرض تجارية",
@@ -2649,8 +2631,8 @@
       "src": "infath",
       "path": "cal/src/infath.ics",
       "name": "مزادات إنفاذ - محمد الوهابي",
-      "n": 844,
-      "bytes": 1188745
+      "n": 835,
+      "bytes": 1177652
     },
     {
       "id": "src:mobasher",
@@ -2699,6 +2681,26 @@
       "name": "مزادات زائد - محمد الوهابي",
       "n": 3,
       "bytes": 4826
+    },
+    {
+      "id": "city-type:رفحاء|أرض سكنية",
+      "city": "رفحاء",
+      "type": "أرض سكنية",
+      "path": "cal/city-type/rafha-residential-land.ics",
+      "name": "مزادات أرض سكنية في رفحاء - محمد الوهابي",
+      "n": 0,
+      "bytes": 635,
+      "empty": true
+    },
+    {
+      "id": "city-type:رفحاء|عمارة",
+      "city": "رفحاء",
+      "type": "عمارة",
+      "path": "cal/city-type/rafha-building.ics",
+      "name": "مزادات عمارة في رفحاء - محمد الوهابي",
+      "n": 0,
+      "bytes": 628,
+      "empty": true
     },
     {
       "id": "city:المزاحمية",
@@ -5579,9 +5581,6 @@
   ],
   "cities": {
     "جدة": "cal/city/jeddah.ics",
-    "رفحاء": "cal/city/rafha.ics",
-    "عرعر": "cal/city/arar.ics",
-    "العويقيلة": "cal/city/al-awyqyla.ics",
     "محايل": "cal/city/muhayil.ics",
     "أبها": "cal/city/abha.ics",
     "الحرجة": "cal/city/al-hrja.ics",
@@ -5634,6 +5633,9 @@
     "المذنب": "cal/city/midhnab.ics",
     "سكاكا": "cal/city/sakaka.ics",
     "ابانات": "cal/city/abanat.ics",
+    "عرعر": "cal/city/arar.ics",
+    "العويقيلة": "cal/city/al-awyqyla.ics",
+    "رفحاء": "cal/city/rafha.ics",
     "الباحة": "cal/city/baha.ics",
     "حوطة بني تميم": "cal/city/hawtat-bani-tamim.ics",
     "بلجرشي": "cal/city/baljurashi.ics",
@@ -5680,11 +5682,6 @@
     "جدة|عمارة": "cal/city-type/jeddah-building.ics",
     "جدة|شقة": "cal/city-type/jeddah-apartment.ics",
     "جدة|أرض تجارية": "cal/city-type/jeddah-commercial-land.ics",
-    "رفحاء|فيلا": "cal/city-type/rafha-villa.ics",
-    "عرعر|فيلا": "cal/city-type/arar-villa.ics",
-    "رفحاء|أرض سكنية": "cal/city-type/rafha-residential-land.ics",
-    "العويقيلة|أرض سكنية": "cal/city-type/al-awyqyla-residential-land.ics",
-    "رفحاء|عمارة": "cal/city-type/rafha-building.ics",
     "محايل|فيلا": "cal/city-type/muhayil-villa.ics",
     "أبها|أرض سكنية": "cal/city-type/abha-residential-land.ics",
     "الحرجة|فيلا": "cal/city-type/al-hrja-villa.ics",
@@ -5832,6 +5829,9 @@
     "رياض الخبراء|فيلا": "cal/city-type/riyadh-alkhabra-villa.ics",
     "عرعر|عمارة": "cal/city-type/arar-building.ics",
     "عرعر|أرض سكنية": "cal/city-type/arar-residential-land.ics",
+    "العويقيلة|أرض سكنية": "cal/city-type/al-awyqyla-residential-land.ics",
+    "عرعر|فيلا": "cal/city-type/arar-villa.ics",
+    "رفحاء|فيلا": "cal/city-type/rafha-villa.ics",
     "عرعر|أرض تجارية": "cal/city-type/arar-commercial-land.ics",
     "الباحة|أرض تجارية": "cal/city-type/baha-commercial-land.ics",
     "الطائف|محطة وقود": "cal/city-type/taif-gas-station.ics",
@@ -5898,9 +5898,6 @@
   "slugs": {
     "cities": {
       "جدة": "jeddah",
-      "رفحاء": "rafha",
-      "عرعر": "arar",
-      "العويقيلة": "al-awyqyla",
       "محايل": "muhayil",
       "أبها": "abha",
       "الحرجة": "al-hrja",
@@ -5953,6 +5950,9 @@
       "المذنب": "midhnab",
       "سكاكا": "sakaka",
       "ابانات": "abanat",
+      "عرعر": "arar",
+      "العويقيلة": "al-awyqyla",
+      "رفحاء": "rafha",
       "الباحة": "baha",
       "حوطة بني تميم": "hawtat-bani-tamim",
       "بلجرشي": "baljurashi",
