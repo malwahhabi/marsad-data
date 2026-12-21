@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48702@alwahhabi.com
-DTSTAMP:20261221T092100Z
-LAST-MODIFIED:20261221T092100Z
+DTSTAMP:20261221T123100Z
+LAST-MODIFIED:20261221T123100Z
 DTSTART;TZID=Asia/Riyadh:20261230T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:شقة 49 م² – مكة المكرمة
@@ -45,6 +45,90 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 49 م
  ² – مكة المكرمة
 TRIGGER;VALUE=DATE-TIME:20261231T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-42bb6ac6-e28e-49a4-b69d-05aa9744b815@alwahhabi.com
+DTSTAMP:20261221T123100Z
+LAST-MODIFIED:20261221T123100Z
+DTSTART;TZID=Asia/Riyadh:20270106T100000
+DTEND;TZID=Asia/Riyadh:20270110T183000
+SUMMARY:شقة 44 م² – حي الروضة، مكة المكرمة
+LOCATION:مكة المكرمة، حي الروضة
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 44 م²
+ \nالموقع: مكة المكرمة، حي الروضة\nالمنطقة:
+  مكة المكرمة\nالافتتاح: 2027-01-06 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2027-01-10 18:30 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالمزاد: مزاد ربوع مكة\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/42bb6ac6-e28e-49a4-
+ b69d-05aa9744b815\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/42bb6ac6-e28e-49a4-b69d-05aa974
+ 4b815
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 44 م
+ ² – حي الروضة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5ff6f5b4-e5e0-4d1c-92f7-5af19cef7765@alwahhabi.com
+DTSTAMP:20261221T123100Z
+LAST-MODIFIED:20261221T123100Z
+DTSTART;TZID=Asia/Riyadh:20270106T100000
+DTEND;TZID=Asia/Riyadh:20270110T191000
+SUMMARY:شقة 48 م² – حي الهجرة، مكة المكرمة
+LOCATION:مكة المكرمة، حي الهجرة
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 48 م²
+ \nالموقع: مكة المكرمة، حي الهجرة\nالمنطقة:
+  مكة المكرمة\nالافتتاح: 2027-01-06 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2027-01-10 19:10 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالمزاد: مزاد ربوع مكة\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/5ff6f5b4-e5e0-4d1c-
+ 92f7-5af19cef7765\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5ff6f5b4-e5e0-4d1c-92f7-5af19ce
+ f7765
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 48 م
+ ² – حي الهجرة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T151000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d6e62799-2653-43ba-9ab0-e9c57ae0fd17@alwahhabi.com
+DTSTAMP:20261221T123100Z
+LAST-MODIFIED:20261221T123100Z
+DTSTART;TZID=Asia/Riyadh:20270106T100000
+DTEND;TZID=Asia/Riyadh:20270110T184000
+SUMMARY:شقة 187 م² – حي التنعيم، مكة المكرمة
+LOCATION:مكة المكرمة، حي التنعيم
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 187 م
+ ²\nالموقع: مكة المكرمة، حي التنعيم\nالمنط
+ قة: مكة المكرمة\nالافتتاح: 2027-01-06 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-10 18:40 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالمزاد: مزاد ربوع مكة\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/d6e62799-2653
+ -43ba-9ab0-e9c57ae0fd17\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d6e62799-2653-43ba-9ab0-e9c57ae
+ 0fd17
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 187 
+ م² – حي التنعيم، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T144000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

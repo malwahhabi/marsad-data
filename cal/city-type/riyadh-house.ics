@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في الرياض - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات بيت الجارية والقادمة في ال
+ رياض.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,58 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-60d8d40a-1fbb-47ea-a9ca-04c2b2d030c4@alwahhabi.com
+DTSTAMP:20261221T123100Z
+LAST-MODIFIED:20261221T123100Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T153000
+SUMMARY:بيت – الديرة، الرياض
+LOCATION:الرياض، الديرة
+DESCRIPTION:نوع العقار: بيت شعبي\nالموقع: الريا
+ ض، الديرة\nالمنطقة: الرياض\nالافتتاح: 2026-12
+ -28 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 15:30 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: مشارق
+  نجد\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/60
+ d8d40a-1fbb-47ea-a9ca-04c2b2d030c4\nمرصد المزادات: https://alw
+ ahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/60d8d40a-1fbb-47ea-a9ca-04c2b2d
+ 030c4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت – 
+ الديرة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261231T113000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a92f33b0-4190-44ef-b3a8-b09172c11a65@alwahhabi.com
+DTSTAMP:20261221T123100Z
+LAST-MODIFIED:20261221T123100Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T184000
+SUMMARY:بيت 232 م² – الحزيمية، الرياض
+LOCATION:الرياض، الحزيمية
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 232 م²\
+ nالموقع: الرياض، الحزيمية\nالمنطقة: الريا
+ ض\nالافتتاح: 2027-01-03 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-05 18:40 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مزاد طويق\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/a92f33b0-4190-44ef-b3a8-b09172c11a65\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a92f33b0-4190-44ef-b3a8-b09172c
+ 11a65
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 232 
+ م² – الحزيمية، الرياض
+TRIGGER;VALUE=DATE-TIME:20270105T144000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

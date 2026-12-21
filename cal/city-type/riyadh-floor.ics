@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات دور في الرياض - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات دور الجارية والقادمة في ال
+ رياض.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,31 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-75f4d97b-8cda-4136-9bc3-7d31d9b52c14@alwahhabi.com
+DTSTAMP:20261221T123100Z
+LAST-MODIFIED:20261221T123100Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T165000
+SUMMARY:دور 587 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 587 م²\
+ nالموقع: الرياض\nالمنطقة: الرياض\nالافتتا
+ ح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-04
+  16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: 
+ رموز الرياض\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/75f4d97b-8cda-4136-9bc3-7d31d9b52c14\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/75f4d97b-8cda-4136-9bc3-7d31d9b
+ 52c14
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 587 
+ م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20270104T125000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
