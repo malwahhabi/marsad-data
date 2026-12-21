@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48675@alwahhabi.com
-DTSTAMP:20261221T050000Z
-LAST-MODIFIED:20261221T050000Z
+DTSTAMP:20261221T092100Z
+LAST-MODIFIED:20261221T092100Z
 DTSTART;TZID=Asia/Riyadh:20261222T090000
 DTEND;TZID=Asia/Riyadh:20261224T160000
 SUMMARY:أخرى 1 م² – مكة المكرمة
@@ -32,10 +32,11 @@ DESCRIPTION:نوع العقار: أخرى\nالمساحة: 1 م²\nالمو
  ت الرياض)\nالإغلاق: 2026-12-24 16:00 (توقيت الريا
  ض)\nالمنصة: السعودية للمزادات\nالشركة: شرك
  ة فيصل حسن خليل\nالمزاد: مزاد شركة الجوهر
- ة الكاسرة وشركات أخرى - جده\nصفحة المزاد: h
- ttps://auctions.com.sa/auction_live/33976\nمرصد المزادات: http
- s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
- كد من صفحة المزاد قبل أي قرار.
+ ة الكاسرة وشركات أخرى - جده\nسعر الافتتاح:
+  43\,999 ر.س\nصفحة المزاد: https://auctions.com.sa/auction_liv
+ e/33976\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
 URL:https://auctions.com.sa/auction_live/33976
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -48,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48419@alwahhabi.com
-DTSTAMP:20261221T050000Z
-LAST-MODIFIED:20261221T050000Z
+DTSTAMP:20261221T092100Z
+LAST-MODIFIED:20261221T092100Z
 DTSTART;TZID=Asia/Riyadh:20261222T100000
 DTEND;TZID=Asia/Riyadh:20261224T181000
 SUMMARY:أخرى 600 م² – مكة المكرمة
@@ -71,6 +72,34 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 600
   م² – مكة المكرمة
 TRIGGER;VALUE=DATE-TIME:20261224T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48745@alwahhabi.com
+DTSTAMP:20261221T092100Z
+LAST-MODIFIED:20261221T092100Z
+DTSTART;TZID=Asia/Riyadh:20270101T090000
+DTEND;TZID=Asia/Riyadh:20270107T220000
+SUMMARY:أخرى 4\,869 م² – مكة المكرمة
+LOCATION:مكة المكرمة
+DESCRIPTION:نوع العقار: أخرى\nالمساحة: 4\,869 م²\nا
+ لموقع: مكة المكرمة\nالمنطقة: مكة المكرمة -
+  العاصمة المقدسة\nالافتتاح: 2027-01-01 09:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-07 22:00 (توقيت الري
+ اض)\nالمنصة: السعودية للمزادات\nالشركة: شر
+ كة اكناف جدة\nالمزاد: اصل مكة\nسعر الافتتا
+ ح: 11\,136\,500 ر.س\nصفحة المزاد: https://auctions.com.sa/auc
+ tion_live/34112\nمرصد المزادات: https://alwahhabi.com/mazadat-
+ live/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/34112
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 4\,
+ 869 م² – مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270107T180000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
