@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات مبنى في جدة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات مبنى الجارية والقادمة في ج
- دة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,50 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-33f56252-721c-4f8d-8974-8431d1b65cd2@alwahhabi.com
-DTSTAMP:20261222T135300Z
-LAST-MODIFIED:20261222T135300Z
-DTSTART;TZID=Asia/Riyadh:20261217T090000
-DTEND;TZID=Asia/Riyadh:20261222T171000
-SUMMARY:مبنى 1\,250 م² – الرغامة، جدة
-LOCATION:جدة، الرغامة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,250 
- م²\nالموقع: جدة، الرغامة\nالمنطقة: مكة الم
- كرمة\nالافتتاح: 2026-12-17 09:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-22 17:10 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة أعمال الجود العقارية ش
- ركة شخص واحد\nالمزاد: مزاد أصول جدة\nسعر ا
- لافتتاح: 2\,750\,000 ر.س\nصفحة المزاد: https://auctions
- .infath.gov.sa/auctions/33f56252-721c-4f8d-8974-8431d1b65cd2\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/33f56252-721c-4f8d-8974-8431d1b
- 65cd2
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-3af171fe-1d8a-47df-96b0-ae4019c59cf0@alwahhabi.com
-DTSTAMP:20261222T135300Z
-LAST-MODIFIED:20261222T135300Z
-DTSTART;TZID=Asia/Riyadh:20261217T090000
-DTEND;TZID=Asia/Riyadh:20261222T171500
-SUMMARY:مبنى 3\,392 م² – الرغامة، جدة
-LOCATION:جدة، الرغامة
-DESCRIPTION:نوع العقار: مدرسة\nالمساحة: 3\,392 م²\n
- الموقع: جدة، الرغامة\nالمنطقة: مكة المكرم
- ة\nالافتتاح: 2026-12-17 09:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-22 17:15 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: شركة أعمال الجود العقارية شركة
-  شخص واحد\nالمزاد: مزاد أصول جدة\nسعر الاف
- تتاح: 7\,800\,000 ر.س\nصفحة المزاد: https://auctions.infat
- h.gov.sa/auctions/3af171fe-1d8a-47df-96b0-ae4019c59cf0\nمرصد المز
- ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
- حظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/3af171fe-1d8a-47df-96b0-ae4019c
- 59cf0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

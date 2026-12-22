@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محطة وقود في الرياض - محمد ا
  لوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات محطة وقود الجارية والقادمة
-  في الرياض.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:mobasher-66671@alwahhabi.com
-DTSTAMP:20261222T135300Z
-LAST-MODIFIED:20261222T135300Z
-DTSTART;TZID=Asia/Riyadh:20261220T120000
-DTEND;TZID=Asia/Riyadh:20261222T173000
-SUMMARY:محطة وقود 19\,551 م² – حي ( العلا)، الريا
- ض
-LOCATION:الرياض، حي ( العلا)
-DESCRIPTION:نوع العقار: محطة\nالمساحة: 19\,551 م²\nا
- لموقع: الرياض، حي ( العلا)\nالمنطقة: الريا
- ض\nالافتتاح: 2026-12-20 12:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-22 17:30 (توقيت الرياض)\nالمنصة: مباش
- ر\nالشركة: شركة سماية العقارية\nالمزاد: مز
- اد عوائد العاصمة الثاني\nسعر الافتتاح: 30\,
- 000\,000 ر.س\nصفحة المزاد: https://mobasher.sa/auctions/t-cont
- ainer-details/5684\nمرصد المزادات: https://alwahhabi.com/mazad
- at-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
- مزاد قبل أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5684
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

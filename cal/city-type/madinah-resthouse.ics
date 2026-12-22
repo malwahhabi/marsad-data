@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-6b0eff4f-477a-452d-8768-d126e895eb83@alwahhabi.com
-DTSTAMP:20261222T135300Z
-LAST-MODIFIED:20261222T135300Z
+DTSTAMP:20261222T161000Z
+LAST-MODIFIED:20261222T161000Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T172000
 SUMMARY:استراحة 767 م² – حي وعيرة، المدينة الم
@@ -51,8 +51,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b544a7b8-0536-4e64-9ec6-a2e3c8d564f3@alwahhabi.com
-DTSTAMP:20261222T135300Z
-LAST-MODIFIED:20261222T135300Z
+DTSTAMP:20261222T161000Z
+LAST-MODIFIED:20261222T161000Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T170000
 SUMMARY:استراحة 1\,375 م² – حي شوران، المدينة ا
@@ -81,8 +81,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c336108f-02d4-40a2-a231-6c80009570e5@alwahhabi.com
-DTSTAMP:20261222T135300Z
-LAST-MODIFIED:20261222T135300Z
+DTSTAMP:20261222T161000Z
+LAST-MODIFIED:20261222T161000Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T171000
 SUMMARY:استراحة 739 م² – حي الحرة الشرقية القب
@@ -109,6 +109,37 @@ DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
  ة 739 م² – حي الحرة الشرقية القبلية، المدي
  نة المنورة
 TRIGGER;VALUE=DATE-TIME:20261228T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-91acc563-4b2f-45dc-9e22-d64a649d3ef9@alwahhabi.com
+DTSTAMP:20261222T161000Z
+LAST-MODIFIED:20261222T161000Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270106T160000
+SUMMARY:استراحة – حي البيداء ابيار علي، المد
+ ينة المنورة
+LOCATION:المدينة المنورة، حي البيداء ابيار ع
+ لي
+DESCRIPTION:نوع العقار: استراحة\nالموقع: المدين
+ ة المنورة، حي البيداء ابيار علي\nالمنطقة:
+  المدينة المنورة\nالافتتاح: 2027-01-02 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-06 16:00 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: أصول المدينة\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/91acc563-4b2f
+ -45dc-9e22-d64a649d3ef9\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/91acc563-4b2f-45dc-9e22-d64a649
+ d3ef9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة – حي البيداء ابيار علي، المدينة المنور
+ ة
+TRIGGER;VALUE=DATE-TIME:20270106T120000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
