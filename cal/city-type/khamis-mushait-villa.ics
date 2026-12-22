@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في خميس مشيط - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في خ
- ميس مشيط.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,64 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-916e4232-2289-4e26-a1aa-85d112833a4b@alwahhabi.com
-DTSTAMP:20261222T115000Z
-LAST-MODIFIED:20261222T115000Z
-DTSTART;TZID=Asia/Riyadh:20261220T100000
-DTEND;TZID=Asia/Riyadh:20261222T160000
-SUMMARY:فيلا 392 م² – الفتح، خميس مشيط
-LOCATION:خميس مشيط، الفتح
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 392 
- م²\nالموقع: خميس مشيط، الفتح\nالمنطقة: عسي
- ر\nالافتتاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-22 16:00 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: شركة تارا للتطوير والاستثمار ا
- لعقاري شخص واحد قابضة\nالمزاد: ثروات الجن
- وب\nسعر الافتتاح: 424\,000 ر.س\nصفحة المزاد: http
- s://auctions.infath.gov.sa/auctions/916e4232-2289-4e26-a1aa-85d112833a4b\n
- مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
- ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
- قرار.
-URL:https://auctions.infath.gov.sa/auctions/916e4232-2289-4e26-a1aa-85d1128
- 33a4b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 392
-  م² – الفتح، خميس مشيط
-TRIGGER;VALUE=DATE-TIME:20261222T120000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-d8e97608-075d-49d6-85cf-70239772f5a2@alwahhabi.com
-DTSTAMP:20261222T115000Z
-LAST-MODIFIED:20261222T115000Z
-DTSTART;TZID=Asia/Riyadh:20261220T100000
-DTEND;TZID=Asia/Riyadh:20261222T162000
-SUMMARY:فيلا 560 م² – شمال التضامن، خميس مشيط
-LOCATION:خميس مشيط، شمال التضامن
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 560 
- م²\nالموقع: خميس مشيط، شمال التضامن\nالمن
- طقة: عسير\nالافتتاح: 2026-12-20 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-22 16:20 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: شركة تارا للتطوير وال
- استثمار العقاري شخص واحد قابضة\nالمزاد: ث
- روات الجنوب\nسعر الافتتاح: 675\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/d8e97608-075d-49d6-8
- 5cf-70239772f5a2\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d8e97608-075d-49d6-85cf-7023977
- 2f5a2
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 560
-  م² – شمال التضامن، خميس مشيط
-TRIGGER;VALUE=DATE-TIME:20261222T122000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

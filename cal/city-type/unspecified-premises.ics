@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات مبنى في غير محددة - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات مبنى الجارية والقادمة في غ
+ ير محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,31 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-687d5406-78a9-4eaf-9094-e96350679575@alwahhabi.com
+DTSTAMP:20261222T135300Z
+LAST-MODIFIED:20261222T135300Z
+DTSTART;TZID=Asia/Riyadh:20270102T130000
+DTEND;TZID=Asia/Riyadh:20270104T184000
+SUMMARY:مبنى 500 م² – حي المحمدية
+LOCATION:حي المحمدية
+DESCRIPTION:نوع العقار: مبنى\nالمساحة: 500 م²\nالم
+ وقع: حي المحمدية\nالافتتاح: 2027-01-02 13:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-04 18:40 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: مدار الشرقية\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/687d5406-78a9
+ -4eaf-9094-e96350679575\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/687d5406-78a9-4eaf-9094-e963506
+ 79575
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 500
+  م² – حي المحمدية
+TRIGGER;VALUE=DATE-TIME:20270104T144000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

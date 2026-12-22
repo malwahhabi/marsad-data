@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-6d34c4d1-0d3d-4e01-8f30-da083d683548@alwahhabi.com
-DTSTAMP:20261222T115000Z
-LAST-MODIFIED:20261222T115000Z
+DTSTAMP:20261222T135300Z
+LAST-MODIFIED:20261222T135300Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T172000
 SUMMARY:شقة 221 م² – خميس مشيط
@@ -40,17 +40,11 @@ URL:https://auctions.infath.gov.sa/auctions/6d34c4d1-0d3d-4e01-8f30-da083d6
  83548
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 221 
- م² – خميس مشيط
-TRIGGER;VALUE=DATE-TIME:20261222T132000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-70bd3c30-1712-4eac-95c9-f7aa5ff80bae@alwahhabi.com
-DTSTAMP:20261222T115000Z
-LAST-MODIFIED:20261222T115000Z
+DTSTAMP:20261222T135300Z
+LAST-MODIFIED:20261222T135300Z
 DTSTART;TZID=Asia/Riyadh:20261220T100000
 DTEND;TZID=Asia/Riyadh:20261222T175000
 SUMMARY:شقة 193 م² – النسيم، خميس مشيط
@@ -70,77 +64,11 @@ URL:https://auctions.infath.gov.sa/auctions/70bd3c30-1712-4eac-95c9-f7aa5ff
  80bae
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 193 
- م² – النسيم، خميس مشيط
-TRIGGER;VALUE=DATE-TIME:20261222T135000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-916e4232-2289-4e26-a1aa-85d112833a4b@alwahhabi.com
-DTSTAMP:20261222T115000Z
-LAST-MODIFIED:20261222T115000Z
-DTSTART;TZID=Asia/Riyadh:20261220T100000
-DTEND;TZID=Asia/Riyadh:20261222T160000
-SUMMARY:فيلا 392 م² – الفتح، خميس مشيط
-LOCATION:خميس مشيط، الفتح
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 392 
- م²\nالموقع: خميس مشيط، الفتح\nالمنطقة: عسي
- ر\nالافتتاح: 2026-12-20 10:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-22 16:00 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: شركة تارا للتطوير والاستثمار ا
- لعقاري شخص واحد قابضة\nالمزاد: ثروات الجن
- وب\nسعر الافتتاح: 424\,000 ر.س\nصفحة المزاد: http
- s://auctions.infath.gov.sa/auctions/916e4232-2289-4e26-a1aa-85d112833a4b\n
- مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
- ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
- قرار.
-URL:https://auctions.infath.gov.sa/auctions/916e4232-2289-4e26-a1aa-85d1128
- 33a4b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 392
-  م² – الفتح، خميس مشيط
-TRIGGER;VALUE=DATE-TIME:20261222T120000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-d8e97608-075d-49d6-85cf-70239772f5a2@alwahhabi.com
-DTSTAMP:20261222T115000Z
-LAST-MODIFIED:20261222T115000Z
-DTSTART;TZID=Asia/Riyadh:20261220T100000
-DTEND;TZID=Asia/Riyadh:20261222T162000
-SUMMARY:فيلا 560 م² – شمال التضامن، خميس مشيط
-LOCATION:خميس مشيط، شمال التضامن
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 560 
- م²\nالموقع: خميس مشيط، شمال التضامن\nالمن
- طقة: عسير\nالافتتاح: 2026-12-20 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-22 16:20 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: شركة تارا للتطوير وال
- استثمار العقاري شخص واحد قابضة\nالمزاد: ث
- روات الجنوب\nسعر الافتتاح: 675\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/d8e97608-075d-49d6-8
- 5cf-70239772f5a2\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d8e97608-075d-49d6-85cf-7023977
- 2f5a2
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 560
-  م² – شمال التضامن، خميس مشيط
-TRIGGER;VALUE=DATE-TIME:20261222T122000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-8b56f86f-23ca-42c9-b872-3e57a75dd60b@alwahhabi.com
-DTSTAMP:20261222T115000Z
-LAST-MODIFIED:20261222T115000Z
+DTSTAMP:20261222T135300Z
+LAST-MODIFIED:20261222T135300Z
 DTSTART;TZID=Asia/Riyadh:20261222T100000
 DTEND;TZID=Asia/Riyadh:20261224T182000
 SUMMARY:شقة 230 م² – حي الحملات العسكرية، خميس
@@ -169,8 +97,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48704@alwahhabi.com
-DTSTAMP:20261222T115000Z
-LAST-MODIFIED:20261222T115000Z
+DTSTAMP:20261222T135300Z
+LAST-MODIFIED:20261222T135300Z
 DTSTART;TZID=Asia/Riyadh:20261230T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:شقة 219 م² – خميس مشيط

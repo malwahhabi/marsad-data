@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات دور في غير محددة - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات دور الجارية والقادمة في غي
+ ر محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,31 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-290e110c-7c35-43a3-b2fa-2d475fecde8e@alwahhabi.com
+DTSTAMP:20261222T135300Z
+LAST-MODIFIED:20261222T135300Z
+DTSTART;TZID=Asia/Riyadh:20270102T130000
+DTEND;TZID=Asia/Riyadh:20270104T173000
+SUMMARY:دور 400 م² – حي الشفاء
+LOCATION:حي الشفاء
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 400 م²\
+ nالموقع: حي الشفاء\nالافتتاح: 2027-01-02 13:00 (تو
+ قيت الرياض)\nالإغلاق: 2027-01-04 17:30 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالمزاد: مدار الشرقية\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/290e110c-7c
+ 35-43a3-b2fa-2d475fecde8e\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/290e110c-7c35-43a3-b2fa-2d475fe
+ cde8e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 400 
+ م² – حي الشفاء
+TRIGGER;VALUE=DATE-TIME:20270104T133000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

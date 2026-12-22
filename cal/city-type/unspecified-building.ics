@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في غير محددة - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ غير محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,31 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-ccd90386-c2cc-444d-9e38-cc6bfc31c231@alwahhabi.com
+DTSTAMP:20261222T135300Z
+LAST-MODIFIED:20261222T135300Z
+DTSTART;TZID=Asia/Riyadh:20270102T130000
+DTEND;TZID=Asia/Riyadh:20270104T190000
+SUMMARY:عمارة 420 م² – حي التلال
+LOCATION:حي التلال
+DESCRIPTION:نوع العقار: عمارة\nالمساحة: 420 م²\nال
+ موقع: حي التلال\nالافتتاح: 2027-01-02 13:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-04 19:00 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالمزاد: مدار الشرقية\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/ccd90386-c2cc-4
+ 44d-9e38-cc6bfc31c231\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ccd90386-c2cc-444d-9e38-cc6bfc3
+ 1c231
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 20 م² – حي التلال
+TRIGGER;VALUE=DATE-TIME:20270104T150000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
