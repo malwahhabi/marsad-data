@@ -19,38 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:saudiauctions-48411@alwahhabi.com
-DTSTAMP:20261221T204600Z
-LAST-MODIFIED:20261221T204600Z
-DTSTART;TZID=Asia/Riyadh:20261220T100000
-DTEND;TZID=Asia/Riyadh:20261222T041000
-SUMMARY:أرض زراعية ومزارع 1\,825\,789 م² – البكير
- ية
-LOCATION:البكيرية
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 1\,82
- 5\,789 م²\nالموقع: البكيرية\nالمنطقة: البكير
- ية\nالافتتاح: 2026-12-20 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-22 04:10 (توقيت الرياض)\nالمنصة: الس
- عودية للمزادات\nالشركة: شركة ترسية للمزا
- دات\nالمزاد: 3 فرص\nسعر الافتتاح: 2\,200\,000 ر.س
- \nصفحة المزاد: https://auctions.com.sa/auction_live/33914\nمر
- صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
-  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
-URL:https://auctions.com.sa/auction_live/33914
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 1\,825\,789 م² – البكيرية
-TRIGGER;VALUE=DATE-TIME:20261222T001000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-8433ce79-e3ef-4778-acb9-7655198c786c@alwahhabi.com
-DTSTAMP:20261221T204600Z
-LAST-MODIFIED:20261221T204600Z
+DTSTAMP:20261222T045800Z
+LAST-MODIFIED:20261222T045800Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T180000
 SUMMARY:عمارة 500 م² – حي الضلفعة، البكيرية
@@ -78,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-953ad74b-25e5-4810-af60-f9964240f741@alwahhabi.com
-DTSTAMP:20261221T204600Z
-LAST-MODIFIED:20261221T204600Z
+DTSTAMP:20261222T045800Z
+LAST-MODIFIED:20261222T045800Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T201000
 SUMMARY:أرض سكنية 3\,901 م² – حي جنوب الفويلق، ا
