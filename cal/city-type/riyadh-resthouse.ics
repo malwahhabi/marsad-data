@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-ec00e3a4-35ab-4610-99f7-3a1f38313e55@alwahhabi.com
-DTSTAMP:20261222T161000Z
-LAST-MODIFIED:20261222T161000Z
+DTSTAMP:20261222T184800Z
+LAST-MODIFIED:20261222T184800Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T180000
 SUMMARY:استراحة 3\,625 م² – حي الرمال، الرياض
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a3eab195-7a9a-4e05-86fa-41d2901513b5@alwahhabi.com
-DTSTAMP:20261222T161000Z
-LAST-MODIFIED:20261222T161000Z
+DTSTAMP:20261222T184800Z
+LAST-MODIFIED:20261222T184800Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T190000
 SUMMARY:استراحة 900 م² – طويق، الرياض
@@ -77,8 +77,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e61aa8fd-4400-4ede-9059-914590bcf1a1@alwahhabi.com
-DTSTAMP:20261222T161000Z
-LAST-MODIFIED:20261222T161000Z
+DTSTAMP:20261222T184800Z
+LAST-MODIFIED:20261222T184800Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T162000
 SUMMARY:استراحة 2\,100 م² – حي السلي، الرياض
@@ -106,8 +106,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-fd799585-cb02-47ed-80f9-e7e904f58816@alwahhabi.com
-DTSTAMP:20261222T161000Z
-LAST-MODIFIED:20261222T161000Z
+DTSTAMP:20261222T184800Z
+LAST-MODIFIED:20261222T184800Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T180000
 SUMMARY:استراحة 750 م² – حي اليرموك، الرياض
@@ -131,6 +131,60 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
  ة 750 م² – حي اليرموك، الرياض
 TRIGGER;VALUE=DATE-TIME:20270105T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-284cf282-5f0f-4eb8-8615-9d7b415d92b3@alwahhabi.com
+DTSTAMP:20261222T184800Z
+LAST-MODIFIED:20261222T184800Z
+DTSTART;TZID=Asia/Riyadh:20270103T130000
+DTEND;TZID=Asia/Riyadh:20270105T162000
+SUMMARY:استراحة 625 م² – حي السعادة، الرياض
+LOCATION:الرياض، حي السعادة
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 625 م²\n
+ الموقع: الرياض، حي السعادة\nالافتتاح: 2027-0
+ 1-03 13:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 16:20 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: آفاق 
+ الرياض\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/284cf282-5f0f-4eb8-8615-9d7b415d92b3\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/284cf282-5f0f-4eb8-8615-9d7b415
+ d92b3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 625 م² – حي السعادة، الرياض
+TRIGGER;VALUE=DATE-TIME:20270105T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-64c40341-cde4-4466-ab3c-6f04385c6349@alwahhabi.com
+DTSTAMP:20261222T184800Z
+LAST-MODIFIED:20261222T184800Z
+DTSTART;TZID=Asia/Riyadh:20270103T130000
+DTEND;TZID=Asia/Riyadh:20270105T161500
+SUMMARY:استراحة 810 م² – حي المعيزيلة، الرياض
+LOCATION:الرياض، حي المعيزيلة
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 810 م²\n
+ الموقع: الرياض، حي المعيزيلة\nالافتتاح: 20
+ 27-01-03 13:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 16:15
+  (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: آفا
+ ق الرياض\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/64c40341-cde4-4466-ab3c-6f04385c6349\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/64c40341-cde4-4466-ab3c-6f04385
+ c6349
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 810 م² – حي المعيزيلة، الرياض
+TRIGGER;VALUE=DATE-TIME:20270105T121500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
