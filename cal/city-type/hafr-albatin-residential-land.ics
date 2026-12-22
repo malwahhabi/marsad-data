@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في حفر الباطن - مح
  مد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في حفر الباطن.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,34 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-09a6e528-d8b8-4efd-abb9-b49acfcd19aa@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270102T130000
+DTEND;TZID=Asia/Riyadh:20270104T160000
+SUMMARY:أرض سكنية 465 م² – حي السليمانية، حفر 
+ الباطن
+LOCATION:حفر الباطن، حي السليمانية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 465 م
+ ²\nالموقع: حفر الباطن، حي السليمانية\nالم
+ نطقة: المنطقة الشرقية\nالافتتاح: 2027-01-02 13:0
+ 0 (توقيت الرياض)\nالإغلاق: 2027-01-04 16:00 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة طواب
+ ق العمران العقارية\nالمزاد: مدار الشرقية\
+ nصفحة المزاد: https://auctions.infath.gov.sa/auctions/09a6e528-d
+ 8b8-4efd-abb9-b49acfcd19aa\nمرصد المزادات: https://alwahhabi.c
+ om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/09a6e528-d8b8-4efd-abb9-b49acfc
+ d19aa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 465 م² – حي السليمانية، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20270104T120000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

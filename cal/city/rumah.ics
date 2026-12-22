@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات رماح - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في رماح.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,60 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-389593dc-e3b1-4561-ace3-e0793cd7cc8f@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T130000
+DTEND;TZID=Asia/Riyadh:20270105T170000
+SUMMARY:أرض سكنية 900 م² – حي السلام، رماح
+LOCATION:رماح، حي السلام
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 900 م
+ ²\nالموقع: رماح، حي السلام\nالمنطقة: الريا
+ ض\nالافتتاح: 2027-01-03 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-05 17:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة أورا العقارية\nالمزاد: آفا
+ ق الرياض\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/389593dc-e3b1-4561-ace3-e0793cd7cc8f\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/389593dc-e3b1-4561-ace3-e0793cd
+ 7cc8f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 900 م² – حي السلام، رماح
+TRIGGER;VALUE=DATE-TIME:20270105T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f3555c22-7587-4e15-8787-85c35ee38bc9@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T130000
+DTEND;TZID=Asia/Riyadh:20270105T165500
+SUMMARY:أرض سكنية 690 م² – حي السلام، رماح
+LOCATION:رماح، حي السلام
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 690 م
+ ²\nالموقع: رماح، حي السلام\nالمنطقة: الريا
+ ض\nالافتتاح: 2027-01-03 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-05 16:55 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة أورا العقارية\nالمزاد: آفا
+ ق الرياض\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/f3555c22-7587-4e15-8787-85c35ee38bc9\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f3555c22-7587-4e15-8787-85c35ee
+ 38bc9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 690 م² – حي السلام، رماح
+TRIGGER;VALUE=DATE-TIME:20270105T125500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -20,9 +20,38 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-687d5406-78a9-4eaf-9094-e96350679575@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270102T130000
+DTEND;TZID=Asia/Riyadh:20270104T184000
+SUMMARY:مبنى 500 م² – حي المحمدية، حفر الباطن
+LOCATION:حفر الباطن، حي المحمدية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 500 
+ م²\nالموقع: حفر الباطن، حي المحمدية\nالمن
+ طقة: المنطقة الشرقية\nالافتتاح: 2027-01-02 13:00 
+ (توقيت الرياض)\nالإغلاق: 2027-01-04 18:40 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة طوابق
+  العمران العقارية\nالمزاد: مدار الشرقية\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/687d5406-78
+ a9-4eaf-9094-e96350679575\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/687d5406-78a9-4eaf-9094-e963506
+ 79575
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 500
+  م² – حي المحمدية، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20270104T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mobasher-66683@alwahhabi.com
-DTSTAMP:20261222T184800Z
-LAST-MODIFIED:20261222T184800Z
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T203000
 SUMMARY:مبنى 338 م² – حي العزيزية، حفر الباطن

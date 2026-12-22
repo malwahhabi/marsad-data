@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-9b695942-ad43-4f58-8a2d-01802d5c5f3f@alwahhabi.com
-DTSTAMP:20261222T184800Z
-LAST-MODIFIED:20261222T184800Z
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T165000
 SUMMARY:شقة 189 م² – الدفاع، المدينة المنورة
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a25ec33d-4fd7-4416-8de4-ec69972b66b3@alwahhabi.com
-DTSTAMP:20261222T184800Z
-LAST-MODIFIED:20261222T184800Z
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T164000
 SUMMARY:شقة 291 م² – العيون، المدينة المنورة
@@ -79,8 +79,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48700@alwahhabi.com
-DTSTAMP:20261222T184800Z
-LAST-MODIFIED:20261222T184800Z
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
 DTSTART;TZID=Asia/Riyadh:20261230T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:شقة 181 م² – المدينة المنورة
@@ -103,6 +103,63 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 181 
  م² – المدينة المنورة
 TRIGGER;VALUE=DATE-TIME:20261231T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a67c189b-fbd7-4103-9038-bf948a11051a@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T203000
+SUMMARY:شقة 153 م² – حي شوران، المدينة المنورة
+LOCATION:المدينة المنورة، حي شوران
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 153 م
+ ²\nالموقع: المدينة المنورة، حي شوران\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2027-01-03 16:0
+ 0 (توقيت الرياض)\nالإغلاق: 2027-01-05 20:30 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: البدر\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/a67c189b-fbd7-410
+ 3-9038-bf948a11051a\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a67c189b-fbd7-4103-9038-bf948a1
+ 1051a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 153 
+ م² – حي شوران، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-bfd81fcd-329d-44e9-b631-5835ced5c081@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T210000
+SUMMARY:شقة 147 م² – حي جزع العريض، المدينة ال
+ منورة
+LOCATION:المدينة المنورة، حي جزع العريض
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 147 م
+ ²\nالموقع: المدينة المنورة، حي جزع العريض
+ \nالمنطقة: المدينة المنورة\nالافتتاح: 2027-01
+ -03 16:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 21:00 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: البدر
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/bfd81fcd-
+ 329d-44e9-b631-5835ced5c081\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/bfd81fcd-329d-44e9-b631-5835ced
+ 5c081
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 147 
+ م² – حي جزع العريض، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T170000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

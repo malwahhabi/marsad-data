@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات النعيرية - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في النعيرية.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,62 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-02824459-1cc5-472f-9f82-3a6687665cb8@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270102T130000
+DTEND;TZID=Asia/Riyadh:20270104T163000
+SUMMARY:فيلا 1\,596 م² – حي الفلاح، النعيرية
+LOCATION:النعيرية، حي الفلاح
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,59
+ 6 م²\nالموقع: النعيرية، حي الفلاح\nالمنطقة
+ : المنطقة الشرقية\nالافتتاح: 2027-01-02 13:00 (تو
+ قيت الرياض)\nالإغلاق: 2027-01-04 16:30 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة طوابق ا
+ لعمران العقارية\nالمزاد: مدار الشرقية\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/02824459-1cc5-4
+ 72f-9f82-3a6687665cb8\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/02824459-1cc5-472f-9f82-3a66876
+ 65cb8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 596 م² – حي الفلاح، النعيرية
+TRIGGER;VALUE=DATE-TIME:20270104T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-46ba5eec-6cd7-44fa-b385-a6410a56471f@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270102T130000
+DTEND;TZID=Asia/Riyadh:20270104T164000
+SUMMARY:أرض سكنية 525 م² – الروابي، النعيرية
+LOCATION:النعيرية، الروابي
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 525 م
+ ²\nالموقع: النعيرية، الروابي\nالمنطقة: ال
+ منطقة الشرقية\nالافتتاح: 2027-01-02 13:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-04 16:40 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: مؤسسة طوابق العمر
+ ان العقارية\nالمزاد: مدار الشرقية\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/46ba5eec-6cd7-44fa-b38
+ 5-a6410a56471f\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/46ba5eec-6cd7-44fa-b385-a6410a5
+ 6471f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 525 م² – الروابي، النعيرية
+TRIGGER;VALUE=DATE-TIME:20270104T124000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-095e3ce2-82ec-4cef-a9de-6b53d69b1ccf@alwahhabi.com
-DTSTAMP:20261222T184800Z
-LAST-MODIFIED:20261222T184800Z
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T174000
 SUMMARY:أرض سكنية 609 م² – حي حمراء الاسد ج، ال
@@ -52,8 +52,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-6067ef22-44fb-4a15-8930-7cde0d873124@alwahhabi.com
-DTSTAMP:20261222T184800Z
-LAST-MODIFIED:20261222T184800Z
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T175000
 SUMMARY:أرض سكنية 567 م² – حي محيط طريق، المدي
@@ -82,8 +82,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b4623ab7-bf7b-4773-b97f-2bf1ff0faec3@alwahhabi.com
-DTSTAMP:20261222T184800Z
-LAST-MODIFIED:20261222T184800Z
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T181000
 SUMMARY:أرض سكنية 525 م² – حي الرانوناء، المدي
@@ -113,8 +113,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b78c63f0-af5a-458d-8c1c-d663bb68dcdf@alwahhabi.com
-DTSTAMP:20261222T184800Z
-LAST-MODIFIED:20261222T184800Z
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T182000
 SUMMARY:أرض سكنية 81 م² – حي السقيا، المدينة ا
@@ -143,8 +143,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c73e8850-eb36-49dc-90a0-e3d707b45474@alwahhabi.com
-DTSTAMP:20261222T184800Z
-LAST-MODIFIED:20261222T184800Z
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T173000
 SUMMARY:أرض سكنية 825 م² – حي ضاحية ابيار الما
@@ -175,8 +175,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-5164002a-b8e6-4be0-8e4f-fe4821182cbd@alwahhabi.com
-DTSTAMP:20261222T184800Z
-LAST-MODIFIED:20261222T184800Z
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
 DTSTART;TZID=Asia/Riyadh:20261231T120000
 DTEND;TZID=Asia/Riyadh:20270104T161000
 SUMMARY:أرض سكنية 418 م² – حي الحرة الغربية، ا
@@ -206,8 +206,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-084cfa5f-fde5-4190-9770-3f6c5d627ca6@alwahhabi.com
-DTSTAMP:20261222T184800Z
-LAST-MODIFIED:20261222T184800Z
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
 DTSTART;TZID=Asia/Riyadh:20270102T100000
 DTEND;TZID=Asia/Riyadh:20270106T152000
 SUMMARY:أرض سكنية – حي العاقول، المدينة المن
@@ -217,11 +217,11 @@ DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: المد
  ينة المنورة، حي العاقول\nالمنطقة: المدين
  ة المنورة\nالافتتاح: 2027-01-02 10:00 (توقيت الري
  اض)\nالإغلاق: 2027-01-06 15:20 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالمزاد: أصول المدينة\nصفحة الم
- زاد: https://auctions.infath.gov.sa/auctions/084cfa5f-fde5-4190-9770-3f
- 6c5d627ca6\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
+ نصة: إنفاذ\nالشركة: شركة تمت للمزادات\nالم
+ زاد: أصول المدينة\nصفحة المزاد: https://auctions.i
+ nfath.gov.sa/auctions/084cfa5f-fde5-4190-9770-3f6c5d627ca6\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/084cfa5f-fde5-4190-9770-3f6c5d6
  27ca6
 STATUS:CONFIRMED
@@ -231,6 +231,436 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
  نية – حي العاقول، المدينة المنورة
 TRIGGER;VALUE=DATE-TIME:20270106T112000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-0488087a-5267-4eae-b6b6-2b726d919f7c@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T184000
+SUMMARY:أرض سكنية 643 م² – حي الإسكان ( منطقة ا
+ للابة )، المدينة المنورة
+LOCATION:المدينة المنورة، حي الإسكان ( منطقة 
+ اللابة )
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 643 م
+ ²\nالموقع: المدينة المنورة، حي الإسكان ( م
+ نطقة اللابة )\nالمنطقة: المدينة المنورة\nا
+ لافتتاح: 2027-01-03 16:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-05 18:40 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: البدر\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/0488087a-5267-4eae-b6b6-2b726d919f7c\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0488087a-5267-4eae-b6b6-2b726d9
+ 19f7c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 643 م² – حي الإسكان ( منطقة اللابة )، ال
+ مدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-0bed4f85-9e82-4301-907f-54016f02dce6@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T183000
+SUMMARY:أرض سكنية 419 م² – حي الإسكان ( منطقة ا
+ للابة )، المدينة المنورة
+LOCATION:المدينة المنورة، حي الإسكان ( منطقة 
+ اللابة )
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 419 م
+ ²\nالموقع: المدينة المنورة، حي الإسكان ( م
+ نطقة اللابة )\nالمنطقة: المدينة المنورة\nا
+ لافتتاح: 2027-01-03 16:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-05 18:30 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: البدر\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/0bed4f85-9e82-4301-907f-54016f02dce6\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0bed4f85-9e82-4301-907f-54016f0
+ 2dce6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 419 م² – حي الإسكان ( منطقة اللابة )، ال
+ مدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-0d488aef-0fb6-479d-838b-f1082545a7da@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T180000
+SUMMARY:أرض سكنية 424 م² – حي الإسكان ( منطقة ا
+ للابة )، المدينة المنورة
+LOCATION:المدينة المنورة، حي الإسكان ( منطقة 
+ اللابة )
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 424 م
+ ²\nالموقع: المدينة المنورة، حي الإسكان ( م
+ نطقة اللابة )\nالمنطقة: المدينة المنورة\nا
+ لافتتاح: 2027-01-03 16:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-05 18:00 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: البدر\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/0d488aef-0fb6-479d-838b-f1082545a7da\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0d488aef-0fb6-479d-838b-f108254
+ 5a7da
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 424 م² – حي الإسكان ( منطقة اللابة )، ال
+ مدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-411350d2-15f7-4b58-a209-43e079baa027@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T204000
+SUMMARY:أرض سكنية 331 م² – حي المجاهدين المعدل
+ ، المدينة المنورة
+LOCATION:المدينة المنورة، حي المجاهدين المعد
+ ل
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 331 م
+ ²\nالموقع: المدينة المنورة، حي المجاهدين 
+ المعدل\nالمنطقة: المدينة المنورة\nالافتت
+ اح: 2027-01-03 16:00 (توقيت الرياض)\nالإغلاق: 2027-01-
+ 05 20:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
+ : البدر\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/411350d2-15f7-4b58-a209-43e079baa027\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/411350d2-15f7-4b58-a209-43e079b
+ aa027
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 331 م² – حي المجاهدين المعدل، المدينة 
+ المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T164000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-488d45f6-e283-4472-8b0d-4e4b3351e300@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T192000
+SUMMARY:أرض سكنية 648 م² – حي الإسكان ( منطقة ا
+ للابة )، المدينة المنورة
+LOCATION:المدينة المنورة، حي الإسكان ( منطقة 
+ اللابة )
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 648 م
+ ²\nالموقع: المدينة المنورة، حي الإسكان ( م
+ نطقة اللابة )\nالمنطقة: المدينة المنورة\nا
+ لافتتاح: 2027-01-03 16:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-05 19:20 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: البدر\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/488d45f6-e283-4472-8b0d-4e4b3351e300\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/488d45f6-e283-4472-8b0d-4e4b335
+ 1e300
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 648 م² – حي الإسكان ( منطقة اللابة )، ال
+ مدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T152000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4bf0cc46-6e98-4442-bd40-1e5d08d0d992@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T194000
+SUMMARY:أرض سكنية 525 م² – حي الإسكان ( منطقة ا
+ للابة )، المدينة المنورة
+LOCATION:المدينة المنورة، حي الإسكان ( منطقة 
+ اللابة )
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 525 م
+ ²\nالموقع: المدينة المنورة، حي الإسكان ( م
+ نطقة اللابة )\nالمنطقة: المدينة المنورة\nا
+ لافتتاح: 2027-01-03 16:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-05 19:40 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: البدر\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/4bf0cc46-6e98-4442-bd40-1e5d08d0d992\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4bf0cc46-6e98-4442-bd40-1e5d08d
+ 0d992
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 525 م² – حي الإسكان ( منطقة اللابة )، ال
+ مدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T154000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-649ad058-a0ba-41c4-bbc9-e9228ee1f257@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T181000
+SUMMARY:أرض سكنية 424 م² – حي الإسكان ( منطقة ا
+ للابة )، المدينة المنورة
+LOCATION:المدينة المنورة، حي الإسكان ( منطقة 
+ اللابة )
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 424 م
+ ²\nالموقع: المدينة المنورة، حي الإسكان ( م
+ نطقة اللابة )\nالمنطقة: المدينة المنورة\nا
+ لافتتاح: 2027-01-03 16:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-05 18:10 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: البدر\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/649ad058-a0ba-41c4-bbc9-e9228ee1f257\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/649ad058-a0ba-41c4-bbc9-e9228ee
+ 1f257
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 424 م² – حي الإسكان ( منطقة اللابة )، ال
+ مدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-88f13f6f-036a-4f4a-ae9f-f42845cab611@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T190000
+SUMMARY:أرض سكنية 443 م² – حي الإسكان ( منطقة ا
+ للابة )، المدينة المنورة
+LOCATION:المدينة المنورة، حي الإسكان ( منطقة 
+ اللابة )
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 443 م
+ ²\nالموقع: المدينة المنورة، حي الإسكان ( م
+ نطقة اللابة )\nالمنطقة: المدينة المنورة\nا
+ لافتتاح: 2027-01-03 16:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-05 19:00 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: البدر\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/88f13f6f-036a-4f4a-ae9f-f42845cab611\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/88f13f6f-036a-4f4a-ae9f-f42845c
+ ab611
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 443 م² – حي الإسكان ( منطقة اللابة )، ال
+ مدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a75212f5-43a0-4e79-b82c-bd1ce6ffc574@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T205000
+SUMMARY:أرض سكنية 165 م² – العنابس، المدينة ال
+ منورة
+LOCATION:المدينة المنورة، العنابس
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 165 م
+ ²\nالموقع: المدينة المنورة، العنابس\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2027-01-03 16:00 
+ (توقيت الرياض)\nالإغلاق: 2027-01-05 20:50 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: البدر\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/a75212f5-43a0-4e79-b
+ 82c-bd1ce6ffc574\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a75212f5-43a0-4e79-b82c-bd1ce6f
+ fc574
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 165 م² – العنابس، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T165000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-aaed32eb-af8f-494b-a64c-a3b2f3521115@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T185000
+SUMMARY:أرض سكنية 648 م² – حي الإسكان ( منطقة ا
+ للابة )، المدينة المنورة
+LOCATION:المدينة المنورة، حي الإسكان ( منطقة 
+ اللابة )
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 648 م
+ ²\nالموقع: المدينة المنورة، حي الإسكان ( م
+ نطقة اللابة )\nالمنطقة: المدينة المنورة\nا
+ لافتتاح: 2027-01-03 16:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-05 18:50 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: البدر\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/aaed32eb-af8f-494b-a64c-a3b2f3521115\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/aaed32eb-af8f-494b-a64c-a3b2f35
+ 21115
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 648 م² – حي الإسكان ( منطقة اللابة )، ال
+ مدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T145000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-af8af047-2c95-4644-96da-29006fae133a@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T191000
+SUMMARY:أرض سكنية 500 م² – حي الإسكان ( منطقة ا
+ للابة )، المدينة المنورة
+LOCATION:المدينة المنورة، حي الإسكان ( منطقة 
+ اللابة )
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 500 م
+ ²\nالموقع: المدينة المنورة، حي الإسكان ( م
+ نطقة اللابة )\nالمنطقة: المدينة المنورة\nا
+ لافتتاح: 2027-01-03 16:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-05 19:10 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: البدر\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/af8af047-2c95-4644-96da-29006fae133a\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/af8af047-2c95-4644-96da-29006fa
+ e133a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 500 م² – حي الإسكان ( منطقة اللابة )، ال
+ مدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T151000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b8d83d63-e440-4904-8a11-7b80fc4e6265@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T193000
+SUMMARY:أرض سكنية 648 م² – حي الإسكان ( منطقة ا
+ للابة )، المدينة المنورة
+LOCATION:المدينة المنورة، حي الإسكان ( منطقة 
+ اللابة )
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 648 م
+ ²\nالموقع: المدينة المنورة، حي الإسكان ( م
+ نطقة اللابة )\nالمنطقة: المدينة المنورة\nا
+ لافتتاح: 2027-01-03 16:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-05 19:30 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: البدر\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/b8d83d63-e440-4904-8a11-7b80fc4e6265\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b8d83d63-e440-4904-8a11-7b80fc4
+ e6265
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 648 م² – حي الإسكان ( منطقة اللابة )، ال
+ مدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T153000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d98911d2-73dc-4958-862b-12728976a108@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T205500
+SUMMARY:أرض سكنية 396 م² – الصويدرة، المدينة ا
+ لمنورة
+LOCATION:المدينة المنورة، الصويدرة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 396 م
+ ²\nالموقع: المدينة المنورة، الصويدرة\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2027-01-03 16:0
+ 0 (توقيت الرياض)\nالإغلاق: 2027-01-05 20:55 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: البدر\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/d98911d2-73dc-495
+ 8-862b-12728976a108\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d98911d2-73dc-4958-862b-1272897
+ 6a108
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 396 م² – الصويدرة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T165500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e6eb5f23-aa23-40ff-9b43-e4eec1db4b6b@alwahhabi.com
+DTSTAMP:20261222T205100Z
+LAST-MODIFIED:20261222T205100Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T182000
+SUMMARY:أرض سكنية 654 م² – حي الإسكان ( منطقة ا
+ للابة )، المدينة المنورة
+LOCATION:المدينة المنورة، حي الإسكان ( منطقة 
+ اللابة )
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 654 م
+ ²\nالموقع: المدينة المنورة، حي الإسكان ( م
+ نطقة اللابة )\nالمنطقة: المدينة المنورة\nا
+ لافتتاح: 2027-01-03 16:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-05 18:20 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: البدر\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/e6eb5f23-aa23-40ff-9b43-e4eec1db4b6b\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e6eb5f23-aa23-40ff-9b43-e4eec1d
+ b4b6b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 654 م² – حي الإسكان ( منطقة اللابة )، ال
+ مدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T142000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
