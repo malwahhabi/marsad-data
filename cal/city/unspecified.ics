@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48609@alwahhabi.com
-DTSTAMP:20261223T085700Z
-LAST-MODIFIED:20261223T085700Z
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
 DTSTART;TZID=Asia/Riyadh:20261220T130000
 DTEND;TZID=Asia/Riyadh:20261224T154000
 SUMMARY:محل ومعرض 1 م²
@@ -45,6 +45,59 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
  عرض 1 م²
 TRIGGER;VALUE=DATE-TIME:20261224T114000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-26850b6b-b77e-4270-8032-dabde7a12689@alwahhabi.com
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T182000
+SUMMARY:عمارة – شباعة
+LOCATION:شباعة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: شب
+ اعة\nالافتتاح: 2027-01-10 10:00 (توقيت الرياض)\nال
+ إغلاق: 2027-01-12 18:20 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالمزاد: صفوة عسير\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/26850b6b-b77e-4270-8032-dabde7a12689\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/26850b6b-b77e-4270-8032-dabde7a
+ 12689
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – شباعة
+TRIGGER;VALUE=DATE-TIME:20270112T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d5329861-4f7b-43ac-8188-8d0c73996eeb@alwahhabi.com
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T192000
+SUMMARY:أرض سكنية
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض\nالافتتاح: 2027-01-10 10:00
+  (توقيت الرياض)\nالإغلاق: 2027-01-12 19:20 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: صفوة عسير\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/d5329861-4f
+ 7b-43ac-8188-8d0c73996eeb\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d5329861-4f7b-43ac-8188-8d0c739
+ 96eeb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية
+TRIGGER;VALUE=DATE-TIME:20270112T152000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محل ومعرض في خميس مشيط - محم
  د الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
+  في خميس مشيط.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,31 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-a2165379-6a7d-465d-908b-336240f01e2c@alwahhabi.com
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T184000
+SUMMARY:محل ومعرض 800 م² – الروضة، خميس مشيط
+LOCATION:خميس مشيط، الروضة
+DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 8
+ 00 م²\nالموقع: خميس مشيط، الروضة\nالافتتاح:
+  2027-01-10 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-12 18
+ :40 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: ص
+ فوة عسير\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/a2165379-6a7d-465d-908b-336240f01e2c\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a2165379-6a7d-465d-908b-336240f
+ 01e2c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 800 م² – الروضة، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270112T144000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

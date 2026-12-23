@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في خميس مشيط - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ خميس مشيط.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,31 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-11aa3ff5-6e62-47d8-9b9f-e808ce88250c@alwahhabi.com
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T190000
+SUMMARY:عمارة 400 م² – شباعة، خميس مشيط
+LOCATION:خميس مشيط، شباعة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 400
+  م²\nالموقع: خميس مشيط، شباعة\nالافتتاح: 202
+ 7-01-10 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-12 19:00 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: صفو
+ ة عسير\nصفحة المزاد: https://auctions.infath.gov.sa/auction
+ s/11aa3ff5-6e62-47d8-9b9f-e808ce88250c\nمرصد المزادات: https:/
+ /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
+  من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/11aa3ff5-6e62-47d8-9b9f-e808ce8
+ 8250c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 00 م² – شباعة، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270112T150000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

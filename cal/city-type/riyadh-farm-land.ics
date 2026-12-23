@@ -20,9 +20,40 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-2e67548a-ed59-4fd9-b08e-b61e71bcbdea@alwahhabi.com
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
+DTSTART;TZID=Asia/Riyadh:20270103T090000
+DTEND;TZID=Asia/Riyadh:20270107T161500
+SUMMARY:أرض زراعية ومزارع 71\,098 م² – شعيب الحر
+ يقه، الرياض
+LOCATION:الرياض، شعيب الحريقه
+DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمس
+ احة: 71\,098 م²\nالموقع: الرياض، شعيب الحريقه
+ \nالمنطقة: الرياض\nالافتتاح: 2027-01-03 09:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-07 16:15 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: مزاد استثمار ا
+ لرياض\nسعر الافتتاح: 33\,000\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/2e67548a-ed59-4fd9-b08e-b61e
+ 71bcbdea\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2e67548a-ed59-4fd9-b08e-b61e71b
+ cbdea
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 71\,098 م² – شعيب الحريقه، الري
+ اض
+TRIGGER;VALUE=DATE-TIME:20270107T121500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-c92e1be8-c996-4197-9b02-f98048c2e656@alwahhabi.com
-DTSTAMP:20261223T085700Z
-LAST-MODIFIED:20261223T085700Z
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T175000
 SUMMARY:أرض زراعية ومزارع 40\,896 م² – نمار، الر

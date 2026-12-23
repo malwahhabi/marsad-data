@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-8b56f86f-23ca-42c9-b872-3e57a75dd60b@alwahhabi.com
-DTSTAMP:20261223T085700Z
-LAST-MODIFIED:20261223T085700Z
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
 DTSTART;TZID=Asia/Riyadh:20261222T100000
 DTEND;TZID=Asia/Riyadh:20261224T182000
 SUMMARY:شقة 230 م² – حي الحملات العسكرية، خميس
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48704@alwahhabi.com
-DTSTAMP:20261223T085700Z
-LAST-MODIFIED:20261223T085700Z
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
 DTSTART;TZID=Asia/Riyadh:20261230T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:شقة 219 م² – خميس مشيط
@@ -73,6 +73,198 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 219 
  م² – خميس مشيط
 TRIGGER;VALUE=DATE-TIME:20261231T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-11aa3ff5-6e62-47d8-9b9f-e808ce88250c@alwahhabi.com
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T190000
+SUMMARY:عمارة 400 م² – شباعة، خميس مشيط
+LOCATION:خميس مشيط، شباعة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 400
+  م²\nالموقع: خميس مشيط، شباعة\nالافتتاح: 202
+ 7-01-10 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-12 19:00 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: صفو
+ ة عسير\nصفحة المزاد: https://auctions.infath.gov.sa/auction
+ s/11aa3ff5-6e62-47d8-9b9f-e808ce88250c\nمرصد المزادات: https:/
+ /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
+  من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/11aa3ff5-6e62-47d8-9b9f-e808ce8
+ 8250c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 00 م² – شباعة، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270112T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3c740341-8c8e-4f52-bdef-5798d35d1896@alwahhabi.com
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T183000
+SUMMARY:أرض زراعية ومزارع 59\,113 م² – الجبل، خم
+ يس مشيط
+LOCATION:خميس مشيط، الجبل
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 59\,1
+ 13 م²\nالموقع: خميس مشيط، الجبل\nالافتتاح: 2
+ 027-01-10 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-12 18:3
+ 0 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: صف
+ وة عسير\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/3c740341-8c8e-4f52-bdef-5798d35d1896\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3c740341-8c8e-4f52-bdef-5798d35
+ d1896
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 59\,113 م² – الجبل، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270112T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4f2a66a2-24a7-4b13-ad9d-a9b1fffe4b7a@alwahhabi.com
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T181000
+SUMMARY:أرض زراعية ومزارع 8\,988 م² – شعب ذهبان
+ ، خميس مشيط
+LOCATION:خميس مشيط، شعب ذهبان
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 8\,988 م²\n
+ الموقع: خميس مشيط، شعب ذهبان\nالافتتاح: 202
+ 7-01-10 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-12 18:10 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: صفو
+ ة عسير\nصفحة المزاد: https://auctions.infath.gov.sa/auction
+ s/4f2a66a2-24a7-4b13-ad9d-a9b1fffe4b7a\nمرصد المزادات: https:/
+ /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
+  من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4f2a66a2-24a7-4b13-ad9d-a9b1fff
+ e4b7a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 8\,988 م² – شعب ذهبان، خميس مشي
+ ط
+TRIGGER;VALUE=DATE-TIME:20270112T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6ba1da51-4772-4f13-897b-db6094bf512a@alwahhabi.com
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T191000
+SUMMARY:أخرى 461 م² – شباعة، خميس مشيط
+LOCATION:خميس مشيط، شباعة
+DESCRIPTION:نوع العقار: أخرى\nالمساحة: 461 م²\nالم
+ وقع: خميس مشيط، شباعة\nالافتتاح: 2027-01-10 10:00
+  (توقيت الرياض)\nالإغلاق: 2027-01-12 19:10 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: صفوة عسير\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/6ba1da51-47
+ 72-4f13-897b-db6094bf512a\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6ba1da51-4772-4f13-897b-db6094b
+ f512a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 461
+  م² – شباعة، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270112T151000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-77846478-f3d1-4faa-aec4-734947460300@alwahhabi.com
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T180000
+SUMMARY:أرض زراعية ومزارع 20\,128 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 20\,1
+ 28 م²\nالموقع: خميس مشيط\nالافتتاح: 2027-01-10 10:
+ 00 (توقيت الرياض)\nالإغلاق: 2027-01-12 18:00 (توقيت
+  الرياض)\nالمنصة: إنفاذ\nالمزاد: صفوة عسير\
+ nصفحة المزاد: https://auctions.infath.gov.sa/auctions/77846478-f
+ 3d1-4faa-aec4-734947460300\nمرصد المزادات: https://alwahhabi.c
+ om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/77846478-f3d1-4faa-aec4-7349474
+ 60300
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 20\,128 م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270112T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a2165379-6a7d-465d-908b-336240f01e2c@alwahhabi.com
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T184000
+SUMMARY:محل ومعرض 800 م² – الروضة، خميس مشيط
+LOCATION:خميس مشيط، الروضة
+DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 8
+ 00 م²\nالموقع: خميس مشيط، الروضة\nالافتتاح:
+  2027-01-10 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-12 18
+ :40 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: ص
+ فوة عسير\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/a2165379-6a7d-465d-908b-336240f01e2c\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a2165379-6a7d-465d-908b-336240f
+ 01e2c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 800 م² – الروضة، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270112T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e6d87870-ac2e-4da2-b087-358a927fe86b@alwahhabi.com
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T185000
+SUMMARY:أرض زراعية ومزارع 34\,860 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 34\,860 م²\n
+ الموقع: خميس مشيط\nالافتتاح: 2027-01-10 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2027-01-12 18:50 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالمزاد: صفوة عسير\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/e6d87870-ac2e-4da
+ 2-b087-358a927fe86b\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e6d87870-ac2e-4da2-b087-358a927
+ fe86b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 34\,860 م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270112T145000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في غير محددة - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ غير محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,31 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-26850b6b-b77e-4270-8032-dabde7a12689@alwahhabi.com
+DTSTAMP:20261223T110100Z
+LAST-MODIFIED:20261223T110100Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T182000
+SUMMARY:عمارة – شباعة
+LOCATION:شباعة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: شب
+ اعة\nالافتتاح: 2027-01-10 10:00 (توقيت الرياض)\nال
+ إغلاق: 2027-01-12 18:20 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالمزاد: صفوة عسير\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/26850b6b-b77e-4270-8032-dabde7a12689\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/26850b6b-b77e-4270-8032-dabde7a
+ 12689
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – شباعة
+TRIGGER;VALUE=DATE-TIME:20270112T142000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
