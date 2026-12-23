@@ -1,0 +1,129 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات دور في نجران - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات دور الجارية والقادمة في نج
+ ران.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-0341fd6c-aef7-40af-957b-cb1e1b8d8251@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270114T161000
+SUMMARY:دور – نجران
+LOCATION:نجران
+DESCRIPTION:نوع العقار: دور سكني\nالموقع: نجران\
+ nالافتتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-14 16:10 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: ديار نجران 80\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/0341fd6c-aef7-40af-957b-cb1e1b8d8251\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/0341fd6c-aef7-40af-957b-cb1e1b8
+ d8251
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور – 
+ نجران
+TRIGGER;VALUE=DATE-TIME:20270114T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3f479a00-9a8b-4371-bd1f-f02efd99c941@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270114T163000
+SUMMARY:دور – نجران
+LOCATION:نجران
+DESCRIPTION:نوع العقار: دور سكني\nالموقع: نجران\
+ nالافتتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-14 16:30 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: ديار نجران 80\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/3f479a00-9a8b-4371-bd1f-f02efd99c941\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/3f479a00-9a8b-4371-bd1f-f02efd9
+ 9c941
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور – 
+ نجران
+TRIGGER;VALUE=DATE-TIME:20270114T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-712dfc48-9e82-49e9-9696-5b80601c27f4@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270114T171000
+SUMMARY:دور – الجامعة، نجران
+LOCATION:نجران، الجامعة
+DESCRIPTION:نوع العقار: دور سكني\nالموقع: نجران
+ ، الجامعة\nالافتتاح: 2027-01-11 10:00 (توقيت الري
+ اض)\nالإغلاق: 2027-01-14 17:10 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالمزاد: ديار نجران 80\nصفحة الم
+ زاد: https://auctions.infath.gov.sa/auctions/712dfc48-9e82-49e9-9696-5b
+ 80601c27f4\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/712dfc48-9e82-49e9-9696-5b80601
+ c27f4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور – 
+ الجامعة، نجران
+TRIGGER;VALUE=DATE-TIME:20270114T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ac9d9155-6064-414b-acf6-afa31e1c5fca@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270114T164000
+SUMMARY:دور – نجران
+LOCATION:نجران
+DESCRIPTION:نوع العقار: دور سكني\nالموقع: نجران\
+ nالافتتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-14 16:40 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: ديار نجران 80\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/ac9d9155-6064-414b-acf6-afa31e1c5fca\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/ac9d9155-6064-414b-acf6-afa31e1
+ c5fca
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور – 
+ نجران
+TRIGGER;VALUE=DATE-TIME:20270114T124000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

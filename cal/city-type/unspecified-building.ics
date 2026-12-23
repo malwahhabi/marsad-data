@@ -20,9 +20,36 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-3d21131e-3e53-413e-a5e0-6144f3d49c74@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T182000
+SUMMARY:عمارة 700 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 700
+  م²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2027-01-04 18:20 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/3d21131e-3e53-413
+ e-a5e0-6144f3d49c74\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3d21131e-3e53-413e-a5e0-6144f3d
+ 49c74
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 00 م²
+TRIGGER;VALUE=DATE-TIME:20270104T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-26850b6b-b77e-4270-8032-dabde7a12689@alwahhabi.com
-DTSTAMP:20261223T130500Z
-LAST-MODIFIED:20261223T130500Z
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270112T182000
 SUMMARY:عمارة – شباعة

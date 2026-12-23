@@ -20,9 +20,36 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-06094708-a929-4d43-a464-0efedc202840@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T210000
+SUMMARY:أرض سكنية 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-04 21:00 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/06094708-a929-4d43-a
+ 464-0efedc202840\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/06094708-a929-4d43-a464-0efedc2
+ 02840
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م²
+TRIGGER;VALUE=DATE-TIME:20270104T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-d5329861-4f7b-43ac-8188-8d0c73996eeb@alwahhabi.com
-DTSTAMP:20261223T130500Z
-LAST-MODIFIED:20261223T130500Z
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270112T192000
 SUMMARY:أرض سكنية

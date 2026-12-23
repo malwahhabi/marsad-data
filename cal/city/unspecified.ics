@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48609@alwahhabi.com
-DTSTAMP:20261223T130500Z
-LAST-MODIFIED:20261223T130500Z
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
 DTSTART;TZID=Asia/Riyadh:20261220T130000
 DTEND;TZID=Asia/Riyadh:20261224T154000
 SUMMARY:محل ومعرض 1 م²
@@ -48,9 +48,577 @@ TRIGGER;VALUE=DATE-TIME:20261224T114000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-06094708-a929-4d43-a464-0efedc202840@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T210000
+SUMMARY:أرض سكنية 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-04 21:00 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/06094708-a929-4d43-a
+ 464-0efedc202840\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/06094708-a929-4d43-a464-0efedc2
+ 02840
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م²
+TRIGGER;VALUE=DATE-TIME:20270104T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-069f743a-e086-4e0d-b3c5-265ef6fe50e1@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T212000
+SUMMARY:فيلا 751 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 751 
+ م²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-04 21:20 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/069f743a-e086-4e0d-
+ b3c5-265ef6fe50e1\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/069f743a-e086-4e0d-b3c5-265ef6f
+ e50e1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 751
+  م²
+TRIGGER;VALUE=DATE-TIME:20270104T172000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-09a15ee5-e064-49ad-9d90-be301d49e080@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T180000
+SUMMARY:أرض زراعية ومزارع 92\,300 م² – حي الحميم
+ ه
+LOCATION:حي الحميمه
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 92\,300 م²\n
+ الموقع: حي الحميمه\nالمنطقة: عسير\nالافتت
+ اح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
+ 04 18:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
+ : شمال عسير\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/09a15ee5-e064-49ad-9d90-be301d49e080\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/09a15ee5-e064-49ad-9d90-be301d4
+ 9e080
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 92\,300 م² – حي الحميمه
+TRIGGER;VALUE=DATE-TIME:20270104T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-0c8e2c45-c47e-4661-99e2-56a81db2972e@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T185000
+SUMMARY:فيلا 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-04 18:50 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/0c8e2c45-c47e-4661-
+ 99e2-56a81db2972e\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0c8e2c45-c47e-4661-99e2-56a81db
+ 2972e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م²
+TRIGGER;VALUE=DATE-TIME:20270104T145000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3d21131e-3e53-413e-a5e0-6144f3d49c74@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T182000
+SUMMARY:عمارة 700 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 700
+  م²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2027-01-04 18:20 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/3d21131e-3e53-413
+ e-a5e0-6144f3d49c74\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3d21131e-3e53-413e-a5e0-6144f3d
+ 49c74
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 00 م²
+TRIGGER;VALUE=DATE-TIME:20270104T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3e5515cf-9717-4df2-a9f8-f89c04fa5cdf@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T200000
+SUMMARY:دور 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 600 م²\
+ nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-04 20:00 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/3e5515cf-9717-4df2-a9f8-
+ f89c04fa5cdf\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3e5515cf-9717-4df2-a9f8-f89c04f
+ a5cdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 600 
+ م²
+TRIGGER;VALUE=DATE-TIME:20270104T160000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-44e136c9-dc49-4d42-be8a-99b69d59792a@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T184000
+SUMMARY:محطة وقود 10\,000 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: محطة\nالمساحة: 10\,000 م²\nا
+ لمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2027-01-04 18:40 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة الم
+ زاد: https://auctions.infath.gov.sa/auctions/44e136c9-dc49-4d42-be8a-99
+ b69d59792a\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/44e136c9-dc49-4d42-be8a-99b69d5
+ 9792a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
+ قود 10\,000 م²
+TRIGGER;VALUE=DATE-TIME:20270104T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4ef95f10-2089-4503-a6f0-4a3e65d92e56@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T204000
+SUMMARY:دور 380 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 380 م²\
+ nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-04 20:40 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/4ef95f10-2089-4503-a6f0-
+ 4a3e65d92e56\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4ef95f10-2089-4503-a6f0-4a3e65d
+ 92e56
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 380 
+ م²
+TRIGGER;VALUE=DATE-TIME:20270104T164000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-80118071-444f-4e2e-a265-86fdc8d93fb4@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T193000
+SUMMARY:فيلا 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-04 19:30 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/80118071-444f-4e2e-
+ a265-86fdc8d93fb4\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/80118071-444f-4e2e-a265-86fdc8d
+ 93fb4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م²
+TRIGGER;VALUE=DATE-TIME:20270104T153000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9bb52a13-8460-4dfc-ab48-02c1f54a8cb8@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T195000
+SUMMARY:دور 621 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 621 م²\
+ nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-04 19:50 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/9bb52a13-8460-4dfc-ab48-
+ 02c1f54a8cb8\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9bb52a13-8460-4dfc-ab48-02c1f54
+ a8cb8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 621 
+ م²
+TRIGGER;VALUE=DATE-TIME:20270104T155000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a91ce145-0523-4b9d-adef-299b6c67723d@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T203000
+SUMMARY:فيلا 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-04 20:30 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/a91ce145-0523-4b9d-
+ adef-299b6c67723d\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a91ce145-0523-4b9d-adef-299b6c6
+ 7723d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م²
+TRIGGER;VALUE=DATE-TIME:20270104T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-afa335b2-b95a-4208-a449-f0efd9130da6@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T191000
+SUMMARY:فيلا 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-04 19:10 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/afa335b2-b95a-4208-
+ a449-f0efd9130da6\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/afa335b2-b95a-4208-a449-f0efd91
+ 30da6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م²
+TRIGGER;VALUE=DATE-TIME:20270104T151000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b6bf3b4f-8f3e-4938-b445-9d5cf6f9349b@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T181000
+SUMMARY:فيلا 1\,753 م² – الروشن
+LOCATION:الروشن
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,75
+ 3 م²\nالموقع: الروشن\nالمنطقة: عسير\nالافتت
+ اح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
+ 04 18:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
+ : شمال عسير\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/b6bf3b4f-8f3e-4938-b445-9d5cf6f9349b\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b6bf3b4f-8f3e-4938-b445-9d5cf6f
+ 9349b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 753 م² – الروشن
+TRIGGER;VALUE=DATE-TIME:20270104T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-bae45851-d54f-4cce-8167-5d708dc3a0b7@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T202000
+SUMMARY:فيلا 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-04 20:20 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/bae45851-d54f-4cce-
+ 8167-5d708dc3a0b7\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/bae45851-d54f-4cce-8167-5d708dc
+ 3a0b7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م²
+TRIGGER;VALUE=DATE-TIME:20270104T162000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c9ae2f33-2acf-4210-a1be-4f1376c57274@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T190000
+SUMMARY:فيلا 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-04 19:00 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/c9ae2f33-2acf-4210-
+ a1be-4f1376c57274\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c9ae2f33-2acf-4210-a1be-4f1376c
+ 57274
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م²
+TRIGGER;VALUE=DATE-TIME:20270104T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d6176568-28f2-4c00-8a73-4b6bf42bff2e@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T201000
+SUMMARY:فيلا 630 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 630 
+ م²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-04 20:10 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/d6176568-28f2-4c00-
+ 8a73-4b6bf42bff2e\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d6176568-28f2-4c00-8a73-4b6bf42
+ bff2e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 630
+  م²
+TRIGGER;VALUE=DATE-TIME:20270104T161000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e259280b-b7d6-436f-8893-07fa0ec0d201@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T183000
+SUMMARY:فيلا 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-04 18:30 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/e259280b-b7d6-436f-
+ 8893-07fa0ec0d201\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e259280b-b7d6-436f-8893-07fa0ec
+ 0d201
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م²
+TRIGGER;VALUE=DATE-TIME:20270104T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f869ccf3-9693-46ed-8807-db63fb1df68c@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T192000
+SUMMARY:فيلا 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-04 19:20 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/f869ccf3-9693-46ed-
+ 8807-db63fb1df68c\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f869ccf3-9693-46ed-8807-db63fb1
+ df68c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م²
+TRIGGER;VALUE=DATE-TIME:20270104T152000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f972242f-2a4e-4f60-a18d-51cc7be24442@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T205000
+SUMMARY:فيلا 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-04 20:50 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/f972242f-2a4e-4f60-
+ a18d-51cc7be24442\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f972242f-2a4e-4f60-a18d-51cc7be
+ 24442
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م²
+TRIGGER;VALUE=DATE-TIME:20270104T165000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fbc89694-eaee-403b-8e77-221c9cf88202@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T194000
+SUMMARY:فيلا 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-04 19:40 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/fbc89694-eaee-403b-
+ 8e77-221c9cf88202\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fbc89694-eaee-403b-8e77-221c9cf
+ 88202
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م²
+TRIGGER;VALUE=DATE-TIME:20270104T154000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fde5aaf8-647b-445c-8421-d386ab5e2504@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T211000
+SUMMARY:فيلا 660 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 660 
+ م²\nالمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-04 21:10 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/fde5aaf8-647b-445c-
+ 8421-d386ab5e2504\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fde5aaf8-647b-445c-8421-d386ab5
+ e2504
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 660
+  م²
+TRIGGER;VALUE=DATE-TIME:20270104T171000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-26850b6b-b77e-4270-8032-dabde7a12689@alwahhabi.com
-DTSTAMP:20261223T130500Z
-LAST-MODIFIED:20261223T130500Z
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270112T182000
 SUMMARY:عمارة – شباعة
@@ -76,8 +644,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d5329861-4f7b-43ac-8188-8d0c73996eeb@alwahhabi.com
-DTSTAMP:20261223T130500Z
-LAST-MODIFIED:20261223T130500Z
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270112T192000
 SUMMARY:أرض سكنية

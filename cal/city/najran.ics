@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-632e49c2-2240-42d8-87d7-2ce3c0861741@alwahhabi.com
-DTSTAMP:20261223T130500Z
-LAST-MODIFIED:20261223T130500Z
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T172000
 SUMMARY:فيلا 638 م² – نجران
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c78eb0c7-0fae-460f-9b46-be110914fe1d@alwahhabi.com
-DTSTAMP:20261223T130500Z
-LAST-MODIFIED:20261223T130500Z
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T170000
 SUMMARY:فيلا 400 م² – الأملاح، نجران
@@ -77,9 +77,65 @@ TRIGGER;VALUE=DATE-TIME:20261230T130000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-1110042d-3147-4b5a-94be-6e243c4f21a1@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T181500
+SUMMARY:فيلا 687 م² – حي المنتشر، نجران
+LOCATION:نجران، حي المنتشر
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 687 
+ م²\nالموقع: نجران، حي المنتشر\nالمنطقة: نج
+ ران\nالافتتاح: 2027-01-05 13:00 (توقيت الرياض)\nال
+ إغلاق: 2027-01-07 18:15 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالمزاد: أرياف نجران\nسعر الافتتاح: 300\
+ ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /1110042d-3147-4b5a-94be-6e243c4f21a1\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1110042d-3147-4b5a-94be-6e243c4
+ f21a1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 687
+  م² – حي المنتشر، نجران
+TRIGGER;VALUE=DATE-TIME:20270107T141500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-149301e8-fe5c-4634-bf1c-cf966ace78ff@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T181000
+SUMMARY:فيلا 630 م² – نجران
+LOCATION:نجران
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 630 
+ م²\nالموقع: نجران\nالمنطقة: نجران\nالافتتا
+ ح: 2027-01-05 13:00 (توقيت الرياض)\nالإغلاق: 2027-01-07
+  18:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: 
+ أرياف نجران\nسعر الافتتاح: 191\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/149301e8-fe5c-4634-b
+ f1c-cf966ace78ff\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/149301e8-fe5c-4634-bf1c-cf966ac
+ e78ff
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 630
+  م² – نجران
+TRIGGER;VALUE=DATE-TIME:20270107T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-1a23a93b-f5bf-4de4-a60b-88c2e89a047b@alwahhabi.com
-DTSTAMP:20261223T130500Z
-LAST-MODIFIED:20261223T130500Z
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
 DTSTART;TZID=Asia/Riyadh:20270105T130000
 DTEND;TZID=Asia/Riyadh:20270107T222500
 SUMMARY:فيلا 1\,160 م² – حي يدمة، نجران
@@ -106,8 +162,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2ecf7516-ff0a-4534-9093-83f01c3f39f3@alwahhabi.com
-DTSTAMP:20261223T130500Z
-LAST-MODIFIED:20261223T130500Z
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
 DTSTART;TZID=Asia/Riyadh:20270105T130000
 DTEND;TZID=Asia/Riyadh:20270107T222000
 SUMMARY:فيلا 600 م² – حي الوديعة، نجران
@@ -133,9 +189,37 @@ TRIGGER;VALUE=DATE-TIME:20270107T182000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-5caefdfc-d784-444e-94dc-56c2d4b3a9d6@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T184000
+SUMMARY:فيلا 800 م² – حي شرق المطار، نجران
+LOCATION:نجران، حي شرق المطار
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 800 
+ م²\nالموقع: نجران، حي شرق المطار\nالمنطقة:
+  نجران\nالافتتاح: 2027-01-05 13:00 (توقيت الرياض)\
+ nالإغلاق: 2027-01-07 18:40 (توقيت الرياض)\nالمنصة:
+  إنفاذ\nالمزاد: أرياف نجران\nسعر الافتتاح:
+  680\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/5caefdfc-d784-444e-94dc-56c2d4b3a9d6\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5caefdfc-d784-444e-94dc-56c2d4b
+ 3a9d6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 800
+  م² – حي شرق المطار، نجران
+TRIGGER;VALUE=DATE-TIME:20270107T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-7c1364c9-bd16-4a4e-9a31-d4bd1f3639b1@alwahhabi.com
-DTSTAMP:20261223T130500Z
-LAST-MODIFIED:20261223T130500Z
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
 DTSTART;TZID=Asia/Riyadh:20270105T130000
 DTEND;TZID=Asia/Riyadh:20270107T220500
 SUMMARY:فيلا 800 م² – حي يدمة، نجران
@@ -162,8 +246,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7f693dae-e5b7-43c5-86bc-b13468342a63@alwahhabi.com
-DTSTAMP:20261223T130500Z
-LAST-MODIFIED:20261223T130500Z
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
 DTSTART;TZID=Asia/Riyadh:20270105T130000
 DTEND;TZID=Asia/Riyadh:20270107T221500
 SUMMARY:فيلا 1\,344 م² – حي يدمة، نجران
@@ -190,8 +274,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-af17a04b-52db-4d57-9378-78200c30a937@alwahhabi.com
-DTSTAMP:20261223T130500Z
-LAST-MODIFIED:20261223T130500Z
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
 DTSTART;TZID=Asia/Riyadh:20270105T130000
 DTEND;TZID=Asia/Riyadh:20270107T220000
 SUMMARY:أرض سكنية 1\,650 م² – حي العزيزية، نجرا
@@ -218,9 +302,93 @@ TRIGGER;VALUE=DATE-TIME:20270107T180000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-b2152df1-e3ce-4076-b4ba-c40982b6aa6a@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T182000
+SUMMARY:فيلا 1\,260 م² – نجران
+LOCATION:نجران
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,26
+ 0 م²\nالموقع: نجران\nالمنطقة: نجران\nالافتت
+ اح: 2027-01-05 13:00 (توقيت الرياض)\nالإغلاق: 2027-01-
+ 07 18:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
+ : أرياف نجران\nسعر الافتتاح: 278\,000 ر.س\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/b2152df1-e3ce-4076-
+ b4ba-c40982b6aa6a\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b2152df1-e3ce-4076-b4ba-c40982b
+ 6aa6a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 260 م² – نجران
+TRIGGER;VALUE=DATE-TIME:20270107T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-bac17fc8-b748-4515-b41f-8c4df7576d49@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T180500
+SUMMARY:فيلا 1\,260 م² – مخطط العزيزية، نجران
+LOCATION:نجران، مخطط العزيزية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,26
+ 0 م²\nالموقع: نجران، مخطط العزيزية\nالمنطق
+ ة: نجران\nالافتتاح: 2027-01-05 13:00 (توقيت الريا
+ ض)\nالإغلاق: 2027-01-07 18:05 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالمزاد: أرياف نجران\nسعر الافتت
+ اح: 110\,500 ر.س\nصفحة المزاد: https://auctions.infath.gov.s
+ a/auctions/bac17fc8-b748-4515-b41f-8c4df7576d49\nمرصد المزادات
+ : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
+  تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/bac17fc8-b748-4515-b41f-8c4df75
+ 76d49
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 260 م² – مخطط العزيزية، نجران
+TRIGGER;VALUE=DATE-TIME:20270107T140500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-dbb3de55-dfd2-41ad-8262-e1497d0124f6@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T183000
+SUMMARY:فيلا 875 م² – الغويلا، نجران
+LOCATION:نجران، الغويلا
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 875 
+ م²\nالموقع: نجران، الغويلا\nالمنطقة: نجرا
+ ن\nالافتتاح: 2027-01-05 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-07 18:30 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: أرياف نجران\nسعر الافتتاح: 510\,000
+  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/dbb
+ 3de55-dfd2-41ad-8262-e1497d0124f6\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/dbb3de55-dfd2-41ad-8262-e1497d0
+ 124f6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 875
+  م² – الغويلا، نجران
+TRIGGER;VALUE=DATE-TIME:20270107T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-dfbf4c27-404d-4e39-a783-dc09b97c9ae7@alwahhabi.com
-DTSTAMP:20261223T130500Z
-LAST-MODIFIED:20261223T130500Z
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
 DTSTART;TZID=Asia/Riyadh:20270105T130000
 DTEND;TZID=Asia/Riyadh:20270107T221000
 SUMMARY:فيلا 1\,680 م² – حي يدمة، نجران
@@ -246,9 +414,65 @@ TRIGGER;VALUE=DATE-TIME:20270107T181000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-e8ba6a53-2c45-4913-a838-1e7517122eae@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T183500
+SUMMARY:فيلا 775 م² – حي التلال، نجران
+LOCATION:نجران، حي التلال
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 775 
+ م²\nالموقع: نجران، حي التلال\nالمنطقة: نجر
+ ان\nالافتتاح: 2027-01-05 13:00 (توقيت الرياض)\nالإ
+ غلاق: 2027-01-07 18:35 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: أرياف نجران\nسعر الافتتاح: 560\,0
+ 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/e
+ 8ba6a53-2c45-4913-a838-1e7517122eae\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e8ba6a53-2c45-4913-a838-1e75171
+ 22eae
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 775
+  م² – حي التلال، نجران
+TRIGGER;VALUE=DATE-TIME:20270107T143500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f86d0c0f-c8fb-4dc0-a1d4-aa10a562c13a@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T182500
+SUMMARY:فيلا 1\,344 م² – نجران
+LOCATION:نجران
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,34
+ 4 م²\nالموقع: نجران\nالمنطقة: نجران\nالافتت
+ اح: 2027-01-05 13:00 (توقيت الرياض)\nالإغلاق: 2027-01-
+ 07 18:25 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
+ : أرياف نجران\nسعر الافتتاح: 318\,000 ر.س\nصفحة
+  المزاد: https://auctions.infath.gov.sa/auctions/f86d0c0f-c8fb-4dc0-
+ a1d4-aa10a562c13a\nمرصد المزادات: https://alwahhabi.com/mazada
+ t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f86d0c0f-c8fb-4dc0-a1d4-aa10a56
+ 2c13a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 344 م² – نجران
+TRIGGER;VALUE=DATE-TIME:20270107T142500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-fa666212-73a6-4948-8423-b45e80e1e1a0@alwahhabi.com
-DTSTAMP:20261223T130500Z
-LAST-MODIFIED:20261223T130500Z
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
 DTSTART;TZID=Asia/Riyadh:20270105T130000
 DTEND;TZID=Asia/Riyadh:20270107T223000
 SUMMARY:فيلا 440 م² – حي سلطانة، نجران
@@ -271,6 +495,168 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 440
   م² – حي سلطانة، نجران
 TRIGGER;VALUE=DATE-TIME:20270107T183000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-0341fd6c-aef7-40af-957b-cb1e1b8d8251@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270114T161000
+SUMMARY:دور – نجران
+LOCATION:نجران
+DESCRIPTION:نوع العقار: دور سكني\nالموقع: نجران\
+ nالافتتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-14 16:10 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: ديار نجران 80\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/0341fd6c-aef7-40af-957b-cb1e1b8d8251\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/0341fd6c-aef7-40af-957b-cb1e1b8
+ d8251
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور – 
+ نجران
+TRIGGER;VALUE=DATE-TIME:20270114T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3f479a00-9a8b-4371-bd1f-f02efd99c941@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270114T163000
+SUMMARY:دور – نجران
+LOCATION:نجران
+DESCRIPTION:نوع العقار: دور سكني\nالموقع: نجران\
+ nالافتتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-14 16:30 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: ديار نجران 80\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/3f479a00-9a8b-4371-bd1f-f02efd99c941\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/3f479a00-9a8b-4371-bd1f-f02efd9
+ 9c941
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور – 
+ نجران
+TRIGGER;VALUE=DATE-TIME:20270114T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-501e597a-bc3d-47c5-b311-53dbde2f766f@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T170000
+SUMMARY:أرض سكنية – نجران
+LOCATION:نجران
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: نجرا
+ ن\nالافتتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-13 17:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: بقاع نجران 80\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/501e597a-bc3d-47c5-b311-53dbde2f766f\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/501e597a-bc3d-47c5-b311-53dbde2
+ f766f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – نجران
+TRIGGER;VALUE=DATE-TIME:20270113T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-56cb3cf3-24eb-48d3-b580-777a6679750e@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T163000
+SUMMARY:أرض سكنية – الروضة، نجران
+LOCATION:نجران، الروضة
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: نجرا
+ ن، الروضة\nالافتتاح: 2027-01-11 10:00 (توقيت الري
+ اض)\nالإغلاق: 2027-01-13 16:30 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالمزاد: بقاع نجران 80\nصفحة الم
+ زاد: https://auctions.infath.gov.sa/auctions/56cb3cf3-24eb-48d3-b580-77
+ 7a6679750e\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/56cb3cf3-24eb-48d3-b580-777a667
+ 9750e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – الروضة، نجران
+TRIGGER;VALUE=DATE-TIME:20270113T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-712dfc48-9e82-49e9-9696-5b80601c27f4@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270114T171000
+SUMMARY:دور – الجامعة، نجران
+LOCATION:نجران، الجامعة
+DESCRIPTION:نوع العقار: دور سكني\nالموقع: نجران
+ ، الجامعة\nالافتتاح: 2027-01-11 10:00 (توقيت الري
+ اض)\nالإغلاق: 2027-01-14 17:10 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالمزاد: ديار نجران 80\nصفحة الم
+ زاد: https://auctions.infath.gov.sa/auctions/712dfc48-9e82-49e9-9696-5b
+ 80601c27f4\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/712dfc48-9e82-49e9-9696-5b80601
+ c27f4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور – 
+ الجامعة، نجران
+TRIGGER;VALUE=DATE-TIME:20270114T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ac9d9155-6064-414b-acf6-afa31e1c5fca@alwahhabi.com
+DTSTAMP:20261223T150900Z
+LAST-MODIFIED:20261223T150900Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270114T164000
+SUMMARY:دور – نجران
+LOCATION:نجران
+DESCRIPTION:نوع العقار: دور سكني\nالموقع: نجران\
+ nالافتتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-14 16:40 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: ديار نجران 80\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/ac9d9155-6064-414b-acf6-afa31e1c5fca\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/ac9d9155-6064-414b-acf6-afa31e1
+ c5fca
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور – 
+ نجران
+TRIGGER;VALUE=DATE-TIME:20270114T124000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
