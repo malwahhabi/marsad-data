@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-632e49c2-2240-42d8-87d7-2ce3c0861741@alwahhabi.com
-DTSTAMP:20261223T110100Z
-LAST-MODIFIED:20261223T110100Z
+DTSTAMP:20261223T130500Z
+LAST-MODIFIED:20261223T130500Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T172000
 SUMMARY:فيلا 638 م² – نجران
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c78eb0c7-0fae-460f-9b46-be110914fe1d@alwahhabi.com
-DTSTAMP:20261223T110100Z
-LAST-MODIFIED:20261223T110100Z
+DTSTAMP:20261223T130500Z
+LAST-MODIFIED:20261223T130500Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T170000
 SUMMARY:فيلا 400 م² – الأملاح، نجران
@@ -74,6 +74,203 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
   م² – الأملاح، نجران
 TRIGGER;VALUE=DATE-TIME:20261230T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1a23a93b-f5bf-4de4-a60b-88c2e89a047b@alwahhabi.com
+DTSTAMP:20261223T130500Z
+LAST-MODIFIED:20261223T130500Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T222500
+SUMMARY:فيلا 1\,160 م² – حي يدمة، نجران
+LOCATION:نجران، حي يدمة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,16
+ 0 م²\nالموقع: نجران، حي يدمة\nالمنطقة: نجرا
+ ن\nالافتتاح: 2027-01-05 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-07 22:25 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مزاد درة نجران\nصفحة المزاد: https
+ ://auctions.infath.gov.sa/auctions/1a23a93b-f5bf-4de4-a60b-88c2e89a047b\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/1a23a93b-f5bf-4de4-a60b-88c2e89
+ a047b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 160 م² – حي يدمة، نجران
+TRIGGER;VALUE=DATE-TIME:20270107T182500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2ecf7516-ff0a-4534-9093-83f01c3f39f3@alwahhabi.com
+DTSTAMP:20261223T130500Z
+LAST-MODIFIED:20261223T130500Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T222000
+SUMMARY:فيلا 600 م² – حي الوديعة، نجران
+LOCATION:نجران، حي الوديعة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالموقع: نجران، حي الوديعة\nالمنطقة: نج
+ ران\nالافتتاح: 2027-01-05 13:00 (توقيت الرياض)\nال
+ إغلاق: 2027-01-07 22:20 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالمزاد: مزاد درة نجران\nصفحة المزاد: h
+ ttps://auctions.infath.gov.sa/auctions/2ecf7516-ff0a-4534-9093-83f01c3f39f
+ 3\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2ecf7516-ff0a-4534-9093-83f01c3
+ f39f3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م² – حي الوديعة، نجران
+TRIGGER;VALUE=DATE-TIME:20270107T182000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7c1364c9-bd16-4a4e-9a31-d4bd1f3639b1@alwahhabi.com
+DTSTAMP:20261223T130500Z
+LAST-MODIFIED:20261223T130500Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T220500
+SUMMARY:فيلا 800 م² – حي يدمة، نجران
+LOCATION:نجران، حي يدمة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 800 
+ م²\nالموقع: نجران، حي يدمة\nالمنطقة: نجران
+ \nالافتتاح: 2027-01-05 13:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-07 22:05 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: مزاد درة نجران\nصفحة المزاد: https:/
+ /auctions.infath.gov.sa/auctions/7c1364c9-bd16-4a4e-9a31-d4bd1f3639b1\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/7c1364c9-bd16-4a4e-9a31-d4bd1f3
+ 639b1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 800
+  م² – حي يدمة، نجران
+TRIGGER;VALUE=DATE-TIME:20270107T180500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7f693dae-e5b7-43c5-86bc-b13468342a63@alwahhabi.com
+DTSTAMP:20261223T130500Z
+LAST-MODIFIED:20261223T130500Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T221500
+SUMMARY:فيلا 1\,344 م² – حي يدمة، نجران
+LOCATION:نجران، حي يدمة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,34
+ 4 م²\nالموقع: نجران، حي يدمة\nالمنطقة: نجرا
+ ن\nالافتتاح: 2027-01-05 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-07 22:15 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مزاد درة نجران\nصفحة المزاد: https
+ ://auctions.infath.gov.sa/auctions/7f693dae-e5b7-43c5-86bc-b13468342a63\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/7f693dae-e5b7-43c5-86bc-b134683
+ 42a63
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 344 م² – حي يدمة، نجران
+TRIGGER;VALUE=DATE-TIME:20270107T181500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-af17a04b-52db-4d57-9378-78200c30a937@alwahhabi.com
+DTSTAMP:20261223T130500Z
+LAST-MODIFIED:20261223T130500Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T220000
+SUMMARY:أرض سكنية 1\,650 م² – حي العزيزية، نجرا
+ ن
+LOCATION:نجران، حي العزيزية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,650 
+ م²\nالموقع: نجران، حي العزيزية\nالمنطقة: ن
+ جران\nالافتتاح: 2027-01-05 13:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-07 22:00 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالمزاد: مزاد درة نجران\nصفحة المزاد:
+  https://auctions.infath.gov.sa/auctions/af17a04b-52db-4d57-9378-78200c30a
+ 937\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/af17a04b-52db-4d57-9378-78200c3
+ 0a937
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,650 م² – حي العزيزية، نجران
+TRIGGER;VALUE=DATE-TIME:20270107T180000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-dfbf4c27-404d-4e39-a783-dc09b97c9ae7@alwahhabi.com
+DTSTAMP:20261223T130500Z
+LAST-MODIFIED:20261223T130500Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T221000
+SUMMARY:فيلا 1\,680 م² – حي يدمة، نجران
+LOCATION:نجران، حي يدمة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,68
+ 0 م²\nالموقع: نجران، حي يدمة\nالمنطقة: نجرا
+ ن\nالافتتاح: 2027-01-05 13:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-07 22:10 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مزاد درة نجران\nصفحة المزاد: https
+ ://auctions.infath.gov.sa/auctions/dfbf4c27-404d-4e39-a783-dc09b97c9ae7\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/dfbf4c27-404d-4e39-a783-dc09b97
+ c9ae7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 680 م² – حي يدمة، نجران
+TRIGGER;VALUE=DATE-TIME:20270107T181000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fa666212-73a6-4948-8423-b45e80e1e1a0@alwahhabi.com
+DTSTAMP:20261223T130500Z
+LAST-MODIFIED:20261223T130500Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T223000
+SUMMARY:فيلا 440 م² – حي سلطانة، نجران
+LOCATION:نجران، حي سلطانة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 440 
+ م²\nالموقع: نجران، حي سلطانة\nالمنطقة: نجر
+ ان\nالافتتاح: 2027-01-05 13:00 (توقيت الرياض)\nالإ
+ غلاق: 2027-01-07 22:30 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: مزاد درة نجران\nصفحة المزاد: htt
+ ps://auctions.infath.gov.sa/auctions/fa666212-73a6-4948-8423-b45e80e1e1a0\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fa666212-73a6-4948-8423-b45e80e
+ 1e1a0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 440
+  م² – حي سلطانة، نجران
+TRIGGER;VALUE=DATE-TIME:20270107T183000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

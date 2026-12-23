@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-4cb1acd5-8164-443e-8961-b25a9f4a97b3@alwahhabi.com
-DTSTAMP:20261223T110100Z
-LAST-MODIFIED:20261223T110100Z
+DTSTAMP:20261223T130500Z
+LAST-MODIFIED:20261223T130500Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T170000
 SUMMARY:فيلا 500 م² – حي الراشدية، الأحساء
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-69cd50fc-20f9-49ef-8d3c-d30fe53a8711@alwahhabi.com
-DTSTAMP:20261223T110100Z
-LAST-MODIFIED:20261223T110100Z
+DTSTAMP:20261223T130500Z
+LAST-MODIFIED:20261223T130500Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T172000
 SUMMARY:فيلا 343 م² – حي الرقيقة، الأحساء
@@ -78,9 +78,64 @@ TRIGGER;VALUE=DATE-TIME:20261229T132000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-995b3c45-d957-4018-b1c7-0f455e2f8115@alwahhabi.com
+DTSTAMP:20261223T130500Z
+LAST-MODIFIED:20261223T130500Z
+DTSTART;TZID=Asia/Riyadh:20270101T150000
+DTEND;TZID=Asia/Riyadh:20270105T171000
+SUMMARY:فيلا – الشقيق، الأحساء
+LOCATION:الأحساء، الشقيق
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الأ
+ حساء، الشقيق\nالمنطقة: المنطقة الشرقية\nا
+ لافتتاح: 2027-01-01 15:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-05 17:10 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: واحات الأحساء\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/995b3c45-d957-4018-b1c7-0f455e2f8115\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/995b3c45-d957-4018-b1c7-0f455e2
+ f8115
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الشقيق، الأحساء
+TRIGGER;VALUE=DATE-TIME:20270105T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-eb789592-84ff-45f5-89d1-b5809b1fc314@alwahhabi.com
+DTSTAMP:20261223T130500Z
+LAST-MODIFIED:20261223T130500Z
+DTSTART;TZID=Asia/Riyadh:20270101T150000
+DTEND;TZID=Asia/Riyadh:20270105T170000
+SUMMARY:فيلا – الأحساء
+LOCATION:الأحساء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الأ
+ حساء\nالمنطقة: المنطقة الشرقية\nالافتتاح:
+  2027-01-01 15:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 17
+ :00 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: و
+ احات الأحساء\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/eb789592-84ff-45f5-89d1-b5809b1fc314\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/eb789592-84ff-45f5-89d1-b5809b1
+ fc314
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الأحساء
+TRIGGER;VALUE=DATE-TIME:20270105T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-eaddaa92-8af8-4506-accd-886f30bfbdba@alwahhabi.com
-DTSTAMP:20261223T110100Z
-LAST-MODIFIED:20261223T110100Z
+DTSTAMP:20261223T130500Z
+LAST-MODIFIED:20261223T130500Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T161000
 SUMMARY:فيلا 407 م² – الأحساء

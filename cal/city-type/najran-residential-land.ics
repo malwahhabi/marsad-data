@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في نجران - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في نجران.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-af17a04b-52db-4d57-9378-78200c30a937@alwahhabi.com
+DTSTAMP:20261223T130500Z
+LAST-MODIFIED:20261223T130500Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T220000
+SUMMARY:أرض سكنية 1\,650 م² – حي العزيزية، نجرا
+ ن
+LOCATION:نجران، حي العزيزية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,650 
+ م²\nالموقع: نجران، حي العزيزية\nالمنطقة: ن
+ جران\nالافتتاح: 2027-01-05 13:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-07 22:00 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالمزاد: مزاد درة نجران\nصفحة المزاد:
+  https://auctions.infath.gov.sa/auctions/af17a04b-52db-4d57-9378-78200c30a
+ 937\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/af17a04b-52db-4d57-9378-78200c3
+ 0a937
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,650 م² – حي العزيزية، نجران
+TRIGGER;VALUE=DATE-TIME:20270107T180000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
