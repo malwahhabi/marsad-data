@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات دور في الرياض - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات دور الجارية والقادمة في ال
+ رياض.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-49aeb743-fe7a-498b-9b17-e458b2545a41@alwahhabi.com
+DTSTAMP:20261223T171200Z
+LAST-MODIFIED:20261223T171200Z
+DTSTART;TZID=Asia/Riyadh:20270105T100000
+DTEND;TZID=Asia/Riyadh:20270107T194000
+SUMMARY:دور 651 م² – ظهرة لبن، الرياض
+LOCATION:الرياض، ظهرة لبن
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 651 م²\
+ nالموقع: الرياض، ظهرة لبن\nالافتتاح: 2027-01-0
+ 5 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 19:40 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالمزاد: فرص ال
+ رياض\nسعر الافتتاح: 2\,350\,000 ر.س\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/49aeb743-fe7a-498b-9b17-e458b2
+ 545a41\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/49aeb743-fe7a-498b-9b17-e458b25
+ 45a41
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 651 
+ م² – ظهرة لبن، الرياض
+TRIGGER;VALUE=DATE-TIME:20270107T154000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
