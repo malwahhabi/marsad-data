@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في الدرع
  ية - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في الدرعية.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,35 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-2e67548a-ed59-4fd9-b08e-b61e71bcbdea@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270103T090000
+DTEND;TZID=Asia/Riyadh:20270107T161500
+SUMMARY:أرض زراعية ومزارع 71\,098 م² – شعيب الحر
+ يقه، الدرعية
+LOCATION:الدرعية، شعيب الحريقه
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 71\,0
+ 98 م²\nالموقع: الدرعية، شعيب الحريقه\nالمن
+ طقة: الرياض\nالافتتاح: 2027-01-03 09:00 (توقيت ال
+ رياض)\nالإغلاق: 2027-01-07 16:15 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: شركة عقارنا العقاري
+ ة\nالمزاد: مزاد استثمار الرياض\nسعر الافت
+ تاح: 33\,000\,000 ر.س\nصفحة المزاد: https://auctions.infath
+ .gov.sa/auctions/2e67548a-ed59-4fd9-b08e-b61e71bcbdea\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2e67548a-ed59-4fd9-b08e-b61e71b
+ cbdea
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 71\,098 م² – شعيب الحريقه، الدر
+ عية
+TRIGGER;VALUE=DATE-TIME:20270107T121500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

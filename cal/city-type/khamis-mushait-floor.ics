@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات دور في خميس مشيط - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات دور الجارية والقادمة في خم
+ يس مشيط.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-6ba1da51-4772-4f13-897b-db6094bf512a@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T191000
+SUMMARY:دور 461 م² – شباعة، خميس مشيط
+LOCATION:خميس مشيط، شباعة
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 461 م²\
+ nالموقع: خميس مشيط، شباعة\nالمنطقة: عسير\n
+ الافتتاح: 2027-01-10 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2027-01-12 19:10 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: شركة بوابة اوان للعقارات شركة شخ
+ ص واحد\nالمزاد: صفوة عسير\nصفحة المزاد: https
+ ://auctions.infath.gov.sa/auctions/6ba1da51-4772-4f13-897b-db6094bf512a\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/6ba1da51-4772-4f13-897b-db6094b
+ f512a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 461 
+ م² – شباعة، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270112T151000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

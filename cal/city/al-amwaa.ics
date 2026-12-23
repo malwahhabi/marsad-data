@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات الامواة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في الامواة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-069f743a-e086-4e0d-b3c5-265ef6fe50e1@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T212000
+SUMMARY:فيلا 751 م² – الامواة
+LOCATION:الامواة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 751 
+ م²\nالموقع: الامواة\nالمنطقة: عسير\nالافتت
+ اح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
+ 04 21:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة نافذة الريادة العقارية\nالمزاد: ش
+ مال عسير\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/069f743a-e086-4e0d-b3c5-265ef6fe50e1\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/069f743a-e086-4e0d-b3c5-265ef6f
+ e50e1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 751
+  م² – الامواة
+TRIGGER;VALUE=DATE-TIME:20270104T172000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

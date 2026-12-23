@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في بيشة - 
  محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في بيشة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-09a15ee5-e064-49ad-9d90-be301d49e080@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T180000
+SUMMARY:أرض زراعية ومزارع 92\,300 م² – الحميمه، 
+ بيشة
+LOCATION:بيشة، الحميمه
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 92\,300 م²\n
+ الموقع: بيشة، الحميمه\nالمنطقة: عسير\nالا
+ فتتاح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 20
+ 27-01-04 18:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: مؤسسة نافذة الريادة العقارية\nالمزا
+ د: شمال عسير\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/09a15ee5-e064-49ad-9d90-be301d49e080\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/09a15ee5-e064-49ad-9d90-be301d4
+ 9e080
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 92\,300 م² – الحميمه، بيشة
+TRIGGER;VALUE=DATE-TIME:20270104T140000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

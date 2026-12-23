@@ -19,9 +19,93 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-3e5515cf-9717-4df2-a9f8-f89c04fa5cdf@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T200000
+SUMMARY:دور 600 م² – تثليث
+LOCATION:تثليث
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 600 م²\
+ nالموقع: تثليث\nالمنطقة: عسير\nالافتتاح: 202
+ 7-01-02 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-04 20:00 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤس
+ سة نافذة الريادة العقارية\nالمزاد: شمال ع
+ سير\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3e5
+ 515cf-9717-4df2-a9f8-f89c04fa5cdf\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3e5515cf-9717-4df2-a9f8-f89c04f
+ a5cdf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 600 
+ م² – تثليث
+TRIGGER;VALUE=DATE-TIME:20270104T160000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4ef95f10-2089-4503-a6f0-4a3e65d92e56@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T204000
+SUMMARY:دور 380 م² – تثليث
+LOCATION:تثليث
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 380 م²\
+ nالموقع: تثليث\nالمنطقة: عسير\nالافتتاح: 202
+ 7-01-02 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-04 20:40 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤس
+ سة نافذة الريادة العقارية\nالمزاد: شمال ع
+ سير\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/4ef
+ 95f10-2089-4503-a6f0-4a3e65d92e56\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4ef95f10-2089-4503-a6f0-4a3e65d
+ 92e56
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 380 
+ م² – تثليث
+TRIGGER;VALUE=DATE-TIME:20270104T164000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9bb52a13-8460-4dfc-ab48-02c1f54a8cb8@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T195000
+SUMMARY:دور 621 م² – تثليث
+LOCATION:تثليث
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 621 م²\
+ nالموقع: تثليث\nالمنطقة: عسير\nالافتتاح: 202
+ 7-01-02 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-04 19:50 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤس
+ سة نافذة الريادة العقارية\nالمزاد: شمال ع
+ سير\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/9bb
+ 52a13-8460-4dfc-ab48-02c1f54a8cb8\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9bb52a13-8460-4dfc-ab48-02c1f54
+ a8cb8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 621 
+ م² – تثليث
+TRIGGER;VALUE=DATE-TIME:20270104T155000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-6b0d748f-6ce9-4e30-838d-f87193e61b77@alwahhabi.com
-DTSTAMP:20261223T171200Z
-LAST-MODIFIED:20261223T171200Z
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
 DTSTART;TZID=Asia/Riyadh:20270102T110000
 DTEND;TZID=Asia/Riyadh:20270106T222000
 SUMMARY:دور – تثليث
@@ -48,8 +132,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c6b8337c-b402-445d-819e-cfce45298764@alwahhabi.com
-DTSTAMP:20261223T171200Z
-LAST-MODIFIED:20261223T171200Z
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
 DTSTART;TZID=Asia/Riyadh:20270102T110000
 DTEND;TZID=Asia/Riyadh:20270106T213000
 SUMMARY:دور – تثليث

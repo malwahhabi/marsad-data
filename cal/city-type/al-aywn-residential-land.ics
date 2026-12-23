@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات أرض سكنية في العيون - محمد ا
+ لوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في العيون.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-8b0ce874-8705-4563-8d90-252948f50e97@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270101T150000
+DTEND;TZID=Asia/Riyadh:20270105T173000
+SUMMARY:أرض سكنية – العيون
+LOCATION:العيون
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: العي
+ ون\nالمنطقة: المنطقة الشرقية\nالافتتاح: 202
+ 7-01-01 15:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 17:30 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
+ ة دليل التنفيذ للمزادات\nالمزاد: واحات ال
+ أحساء\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /8b0ce874-8705-4563-8d90-252948f50e97\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8b0ce874-8705-4563-8d90-252948f
+ 50e97
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – العيون
+TRIGGER;VALUE=DATE-TIME:20270105T133000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

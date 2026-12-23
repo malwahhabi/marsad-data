@@ -20,9 +20,37 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-06094708-a929-4d43-a464-0efedc202840@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T210000
+SUMMARY:أرض سكنية 600 م² – تثليث
+LOCATION:تثليث
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالموقع: تثليث\nالمنطقة: عسير\nالافتتاح: 
+ 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-04 21:
+ 00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤ
+ سسة نافذة الريادة العقارية\nالمزاد: شمال 
+ عسير\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/0
+ 6094708-a929-4d43-a464-0efedc202840\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/06094708-a929-4d43-a464-0efedc2
+ 02840
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م² – تثليث
+TRIGGER;VALUE=DATE-TIME:20270104T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-1fe3172e-9af1-429c-97f4-d638be8b6fe2@alwahhabi.com
-DTSTAMP:20261223T171200Z
-LAST-MODIFIED:20261223T171200Z
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
 DTSTART;TZID=Asia/Riyadh:20270102T110000
 DTEND;TZID=Asia/Riyadh:20270106T225000
 SUMMARY:أرض سكنية – تثليث
@@ -49,8 +77,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e52901c3-4bea-4277-835c-314d23aa606a@alwahhabi.com
-DTSTAMP:20261223T171200Z
-LAST-MODIFIED:20261223T171200Z
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
 DTSTART;TZID=Asia/Riyadh:20270102T110000
 DTEND;TZID=Asia/Riyadh:20270106T224000
 SUMMARY:أرض سكنية – تثليث

@@ -21,20 +21,22 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-11aa3ff5-6e62-47d8-9b9f-e808ce88250c@alwahhabi.com
-DTSTAMP:20261223T171200Z
-LAST-MODIFIED:20261223T171200Z
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270112T190000
 SUMMARY:عمارة 400 م² – شباعة، خميس مشيط
 LOCATION:خميس مشيط، شباعة
 DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 400
-  م²\nالموقع: خميس مشيط، شباعة\nالافتتاح: 202
- 7-01-10 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-12 19:00 
- (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: صفو
- ة عسير\nصفحة المزاد: https://auctions.infath.gov.sa/auction
- s/11aa3ff5-6e62-47d8-9b9f-e808ce88250c\nمرصد المزادات: https:/
- /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
-  من صفحة المزاد قبل أي قرار.
+  م²\nالموقع: خميس مشيط، شباعة\nالمنطقة: عس
+ ير\nالافتتاح: 2027-01-10 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2027-01-12 19:00 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة بوابة اوان للعقارات شركة
+  شخص واحد\nالمزاد: صفوة عسير\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/11aa3ff5-6e62-47d8-9b9f-e808ce8825
+ 0c\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/11aa3ff5-6e62-47d8-9b9f-e808ce8
  8250c
 STATUS:CONFIRMED
@@ -44,6 +46,64 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
  00 م² – شباعة، خميس مشيط
 TRIGGER;VALUE=DATE-TIME:20270112T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-26850b6b-b77e-4270-8032-dabde7a12689@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T182000
+SUMMARY:عمارة 750 م² – شباعة، خميس مشيط
+LOCATION:خميس مشيط، شباعة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 750
+  م²\nالموقع: خميس مشيط، شباعة\nالمنطقة: عس
+ ير\nالافتتاح: 2027-01-10 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2027-01-12 18:20 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة بوابة اوان للعقارات شركة
+  شخص واحد\nالمزاد: صفوة عسير\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/26850b6b-b77e-4270-8032-dabde7a126
+ 89\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/26850b6b-b77e-4270-8032-dabde7a
+ 12689
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 50 م² – شباعة، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270112T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d5329861-4f7b-43ac-8188-8d0c73996eeb@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T192000
+SUMMARY:عمارة 1\,375 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 1\,
+ 375 م²\nالموقع: خميس مشيط\nالمنطقة: عسير\nال
+ افتتاح: 2027-01-10 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2027-01-12 19:20 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة بوابة اوان للعقارات شركة شخص و
+ احد\nالمزاد: صفوة عسير\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/d5329861-4f7b-43ac-8188-8d0c73996eeb\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/d5329861-4f7b-43ac-8188-8d0c739
+ 96eeb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,375 م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270112T152000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

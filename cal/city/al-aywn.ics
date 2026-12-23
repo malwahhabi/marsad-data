@@ -19,9 +19,93 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-8b0ce874-8705-4563-8d90-252948f50e97@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270101T150000
+DTEND;TZID=Asia/Riyadh:20270105T173000
+SUMMARY:أرض سكنية – العيون
+LOCATION:العيون
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: العي
+ ون\nالمنطقة: المنطقة الشرقية\nالافتتاح: 202
+ 7-01-01 15:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 17:30 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
+ ة دليل التنفيذ للمزادات\nالمزاد: واحات ال
+ أحساء\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /8b0ce874-8705-4563-8d90-252948f50e97\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8b0ce874-8705-4563-8d90-252948f
+ 50e97
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – العيون
+TRIGGER;VALUE=DATE-TIME:20270105T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-995b3c45-d957-4018-b1c7-0f455e2f8115@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270101T150000
+DTEND;TZID=Asia/Riyadh:20270105T171000
+SUMMARY:فيلا – العيون
+LOCATION:العيون
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الع
+ يون\nالمنطقة: المنطقة الشرقية\nالافتتاح: 2
+ 027-01-01 15:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 17:1
+ 0 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة دليل التنفيذ للمزادات\nالمزاد: واحات ا
+ لأحساء\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/995b3c45-d957-4018-b1c7-0f455e2f8115\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/995b3c45-d957-4018-b1c7-0f455e2
+ f8115
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  العيون
+TRIGGER;VALUE=DATE-TIME:20270105T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9db9f5b8-4a6c-44a3-8c1a-391694e4860e@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270101T150000
+DTEND;TZID=Asia/Riyadh:20270105T184000
+SUMMARY:بيت – العيون
+LOCATION:العيون
+DESCRIPTION:نوع العقار: بيت شعبي\nالموقع: العيو
+ ن\nالمنطقة: المنطقة الشرقية\nالافتتاح: 2027-
+ 01-01 15:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 18:40 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة
+  دليل التنفيذ للمزادات\nالمزاد: واحات الأ
+ حساء\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/9
+ db9f5b8-4a6c-44a3-8c1a-391694e4860e\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9db9f5b8-4a6c-44a3-8c1a-391694e
+ 4860e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت – 
+ العيون
+TRIGGER;VALUE=DATE-TIME:20270105T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:mobasher-66684@alwahhabi.com
-DTSTAMP:20261223T171200Z
-LAST-MODIFIED:20261223T171200Z
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T204500
 SUMMARY:أرض زراعية ومزارع 100\,000 م² – حي العقي

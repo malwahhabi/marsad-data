@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محطة وقود في غير محددة - محم
  د الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات محطة وقود الجارية والقادمة
-  في غير محددة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-44e136c9-dc49-4d42-be8a-99b69d59792a@alwahhabi.com
-DTSTAMP:20261223T171200Z
-LAST-MODIFIED:20261223T171200Z
-DTSTART;TZID=Asia/Riyadh:20270102T100000
-DTEND;TZID=Asia/Riyadh:20270104T184000
-SUMMARY:محطة وقود 10\,000 م²
-LOCATION:إنفاذ
-DESCRIPTION:نوع العقار: محطة\nالمساحة: 10\,000 م²\nا
- لمنطقة: عسير\nالافتتاح: 2027-01-02 10:00 (توقيت ا
- لرياض)\nالإغلاق: 2027-01-04 18:40 (توقيت الرياض)\n
- المنصة: إنفاذ\nالمزاد: شمال عسير\nصفحة الم
- زاد: https://auctions.infath.gov.sa/auctions/44e136c9-dc49-4d42-be8a-99
- b69d59792a\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/44e136c9-dc49-4d42-be8a-99b69d5
- 9792a
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
- قود 10\,000 م²
-TRIGGER;VALUE=DATE-TIME:20270104T144000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

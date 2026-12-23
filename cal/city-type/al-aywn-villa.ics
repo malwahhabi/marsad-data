@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فيلا في العيون - محمد الوها
+ بي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لعيون.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-995b3c45-d957-4018-b1c7-0f455e2f8115@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270101T150000
+DTEND;TZID=Asia/Riyadh:20270105T171000
+SUMMARY:فيلا – العيون
+LOCATION:العيون
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الع
+ يون\nالمنطقة: المنطقة الشرقية\nالافتتاح: 2
+ 027-01-01 15:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 17:1
+ 0 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة دليل التنفيذ للمزادات\nالمزاد: واحات ا
+ لأحساء\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/995b3c45-d957-4018-b1c7-0f455e2f8115\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/995b3c45-d957-4018-b1c7-0f455e2
+ f8115
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  العيون
+TRIGGER;VALUE=DATE-TIME:20270105T131000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

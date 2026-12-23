@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في غير مح
  ددة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في غير محددة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,32 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-09a15ee5-e064-49ad-9d90-be301d49e080@alwahhabi.com
-DTSTAMP:20261223T171200Z
-LAST-MODIFIED:20261223T171200Z
-DTSTART;TZID=Asia/Riyadh:20270102T100000
-DTEND;TZID=Asia/Riyadh:20270104T180000
-SUMMARY:أرض زراعية ومزارع 92\,300 م² – حي الحميم
- ه
-LOCATION:حي الحميمه
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 92\,300 م²\n
- الموقع: حي الحميمه\nالمنطقة: عسير\nالافتت
- اح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
- 04 18:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
- : شمال عسير\nصفحة المزاد: https://auctions.infath.gov.sa
- /auctions/09a15ee5-e064-49ad-9d90-be301d49e080\nمرصد المزادات:
-  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
- تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/09a15ee5-e064-49ad-9d90-be301d4
- 9e080
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 92\,300 م² – حي الحميمه
-TRIGGER;VALUE=DATE-TIME:20270104T140000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

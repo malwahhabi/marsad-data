@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في بيشة - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ بيشة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-3d21131e-3e53-413e-a5e0-6144f3d49c74@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T182000
+SUMMARY:عمارة 700 م² – بيشة
+LOCATION:بيشة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 700
+  م²\nالموقع: بيشة\nالمنطقة: عسير\nالافتتاح:
+  2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-04 18
+ :20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: م
+ ؤسسة نافذة الريادة العقارية\nالمزاد: شما
+ ل عسير\nصفحة المزاد: https://auctions.infath.gov.sa/auction
+ s/3d21131e-3e53-413e-a5e0-6144f3d49c74\nمرصد المزادات: https:/
+ /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
+  من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3d21131e-3e53-413e-a5e0-6144f3d
+ 49c74
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 00 م² – بيشة
+TRIGGER;VALUE=DATE-TIME:20270104T142000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

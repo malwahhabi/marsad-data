@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أخرى في خميس مشيط - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أخرى الجارية والقادمة في خ
- ميس مشيط.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-6ba1da51-4772-4f13-897b-db6094bf512a@alwahhabi.com
-DTSTAMP:20261223T171200Z
-LAST-MODIFIED:20261223T171200Z
-DTSTART;TZID=Asia/Riyadh:20270110T100000
-DTEND;TZID=Asia/Riyadh:20270112T191000
-SUMMARY:أخرى 461 م² – شباعة، خميس مشيط
-LOCATION:خميس مشيط، شباعة
-DESCRIPTION:نوع العقار: أخرى\nالمساحة: 461 م²\nالم
- وقع: خميس مشيط، شباعة\nالافتتاح: 2027-01-10 10:00
-  (توقيت الرياض)\nالإغلاق: 2027-01-12 19:10 (توقيت 
- الرياض)\nالمنصة: إنفاذ\nالمزاد: صفوة عسير\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/6ba1da51-47
- 72-4f13-897b-db6094bf512a\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/6ba1da51-4772-4f13-897b-db6094b
- f512a
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 461
-  م² – شباعة، خميس مشيط
-TRIGGER;VALUE=DATE-TIME:20270112T151000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

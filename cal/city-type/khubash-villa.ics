@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في خباش - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في خ
+ باش.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-149301e8-fe5c-4634-bf1c-cf966ace78ff@alwahhabi.com
+DTSTAMP:20261223T191500Z
+LAST-MODIFIED:20261223T191500Z
+DTSTART;TZID=Asia/Riyadh:20270105T130000
+DTEND;TZID=Asia/Riyadh:20270107T181000
+SUMMARY:فيلا 630 م² – خباش
+LOCATION:خباش
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 630 
+ م²\nالموقع: خباش\nالمنطقة: نجران\nالافتتاح
+ : 2027-01-05 13:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 1
+ 8:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
+ ركة عقار ون للعقار\nالمزاد: أرياف نجران\nس
+ عر الافتتاح: 191\,000 ر.س\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/149301e8-fe5c-4634-bf1c-cf966ace78ff\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/149301e8-fe5c-4634-bf1c-cf966ac
+ e78ff
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 630
+  م² – خباش
+TRIGGER;VALUE=DATE-TIME:20270107T141000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
