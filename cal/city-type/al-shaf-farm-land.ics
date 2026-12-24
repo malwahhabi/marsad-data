@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في الشعف 
  - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في الشعف.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-82705a97-ba2b-4f5c-bda3-d94534fb1eab@alwahhabi.com
-DTSTAMP:20261224T152200Z
-LAST-MODIFIED:20261224T152200Z
-DTSTART;TZID=Asia/Riyadh:20261222T100000
-DTEND;TZID=Asia/Riyadh:20261224T190000
-SUMMARY:أرض زراعية ومزارع 5\,045 م² – الشعف
-LOCATION:الشعف
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 5\,04
- 5 م²\nالموقع: الشعف\nالمنطقة: عسير\nالافتتا
- ح: 2026-12-22 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-24
-  19:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
- شركة كنوز مكة المحدودة\nالمزاد: مزاد كنوز
-  عسير\nسعر الافتتاح: 1\,050\,000 ر.س\nعدد المزاي
- دين: 1\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
- 82705a97-ba2b-4f5c-bda3-d94534fb1eab\nمرصد المزادات: https://a
- lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/82705a97-ba2b-4f5c-bda3-d94534f
- b1eab
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

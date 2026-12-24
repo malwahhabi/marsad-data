@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات مبنى في أبها - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات مبنى الجارية والقادمة في أ
- بها.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,27 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-65af55c1-cff1-4568-a706-5a09103ea85b@alwahhabi.com
-DTSTAMP:20261224T152200Z
-LAST-MODIFIED:20261224T152200Z
-DTSTART;TZID=Asia/Riyadh:20261222T100000
-DTEND;TZID=Asia/Riyadh:20261224T184000
-SUMMARY:مبنى 370 م² – حي ذي النميص، أبها
-LOCATION:أبها، حي ذي النميص
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 370 
- م²\nالموقع: أبها، حي ذي النميص\nالمنطقة: ع
- سير\nالافتتاح: 2026-12-22 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-24 18:40 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة كنوز مكة المحدودة\nالمز
- اد: مزاد كنوز عسير\nسعر الافتتاح: 530\,000 ر.س\
- nصفحة المزاد: https://auctions.infath.gov.sa/auctions/65af55c1-c
- ff1-4568-a706-5a09103ea85b\nمرصد المزادات: https://alwahhabi.c
- om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/65af55c1-cff1-4568-a706-5a09103
- ea85b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

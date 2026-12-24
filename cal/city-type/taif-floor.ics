@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات دور في الطائف - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات دور الجارية والقادمة في ال
- طائف.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,73 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-3a6d6d68-153c-496f-a82a-75610f90fddf@alwahhabi.com
-DTSTAMP:20261224T152200Z
-LAST-MODIFIED:20261224T152200Z
-DTSTART;TZID=Asia/Riyadh:20261222T120000
-DTEND;TZID=Asia/Riyadh:20261224T184000
-SUMMARY:دور 225 م² – حي سلطانة، الطائف
-LOCATION:الطائف، حي سلطانة
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 225 م²\
- nالموقع: الطائف، حي سلطانة\nالمنطقة: مكة ا
- لمكرمة\nالافتتاح: 2026-12-22 12:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-24 18:40 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: شركة حلول مقننة للخدمات ا
- لعقارية\nالمزاد: مكامن الطائف\nسعر الافتت
- اح: 133\,500 ر.س\nصفحة المزاد: https://auctions.infath.gov.s
- a/auctions/3a6d6d68-153c-496f-a82a-75610f90fddf\nمرصد المزادات
- : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
-  تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/3a6d6d68-153c-496f-a82a-75610f9
- 0fddf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-83c66c4b-0296-4f39-9d4c-e089eacdab39@alwahhabi.com
-DTSTAMP:20261224T152200Z
-LAST-MODIFIED:20261224T152200Z
-DTSTART;TZID=Asia/Riyadh:20261222T120000
-DTEND;TZID=Asia/Riyadh:20261224T192000
-SUMMARY:دور 1\,215 م² – حي الرحاب، الطائف
-LOCATION:الطائف، حي الرحاب
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 1\,215 م
- ²\nالموقع: الطائف، حي الرحاب\nالمنطقة: مكة
-  المكرمة\nالافتتاح: 2026-12-22 12:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-24 19:20 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالشركة: شركة حلول مقننة للخدما
- ت العقارية\nالمزاد: مكامن الطائف\nسعر الا
- فتتاح: 850\,000 ر.س\nصفحة المزاد: https://auctions.infath
- .gov.sa/auctions/83c66c4b-0296-4f39-9d4c-e089eacdab39\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/83c66c4b-0296-4f39-9d4c-e089eac
- dab39
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-aa34c4ed-f900-44dd-86f7-5303fc1a5535@alwahhabi.com
-DTSTAMP:20261224T152200Z
-LAST-MODIFIED:20261224T152200Z
-DTSTART;TZID=Asia/Riyadh:20261222T120000
-DTEND;TZID=Asia/Riyadh:20261224T185000
-SUMMARY:دور 205 م² – حي سلطانة، الطائف
-LOCATION:الطائف، حي سلطانة
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 205 م²\
- nالموقع: الطائف، حي سلطانة\nالمنطقة: مكة ا
- لمكرمة\nالافتتاح: 2026-12-22 12:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-24 18:50 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: شركة حلول مقننة للخدمات ا
- لعقارية\nالمزاد: مكامن الطائف\nسعر الافتت
- اح: 130\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.s
- a/auctions/aa34c4ed-f900-44dd-86f7-5303fc1a5535\nمرصد المزادات
- : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
-  تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/aa34c4ed-f900-44dd-86f7-5303fc1
- a5535
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
