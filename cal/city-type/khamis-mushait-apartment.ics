@@ -20,39 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-8b56f86f-23ca-42c9-b872-3e57a75dd60b@alwahhabi.com
-DTSTAMP:20261224T131800Z
-LAST-MODIFIED:20261224T131800Z
-DTSTART;TZID=Asia/Riyadh:20261222T100000
-DTEND;TZID=Asia/Riyadh:20261224T182000
-SUMMARY:شقة 230 م² – حي الحملات العسكرية، خميس
-  مشيط
-LOCATION:خميس مشيط، حي الحملات العسكرية
-DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 230 م
- ²\nالموقع: خميس مشيط، حي الحملات العسكرية
- \nالمنطقة: عسير\nالافتتاح: 2026-12-22 10:00 (توقيت
-  الرياض)\nالإغلاق: 2026-12-24 18:20 (توقيت الرياض)
- \nالمنصة: إنفاذ\nالشركة: شركة كنوز مكة الم
- حدودة\nالمزاد: مزاد كنوز عسير\nسعر الافتت
- اح: 363\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.s
- a/auctions/8b56f86f-23ca-42c9-b872-3e57a75dd60b\nمرصد المزادات
- : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
-  تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/8b56f86f-23ca-42c9-b872-3e57a75
- dd60b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 230 
- م² – حي الحملات العسكرية، خميس مشيط
-TRIGGER;VALUE=DATE-TIME:20261224T142000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:saudiauctions-48704@alwahhabi.com
-DTSTAMP:20261224T131800Z
-LAST-MODIFIED:20261224T131800Z
+DTSTAMP:20261224T152200Z
+LAST-MODIFIED:20261224T152200Z
 DTSTART;TZID=Asia/Riyadh:20261230T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:شقة 219 م² – خميس مشيط

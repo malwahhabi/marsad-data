@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في غير محددة - محم
  د الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في غير محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,56 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-6c1d4ee3-79a0-4ea6-9403-ba9f41cdd160@alwahhabi.com
+DTSTAMP:20261224T152200Z
+LAST-MODIFIED:20261224T152200Z
+DTSTART;TZID=Asia/Riyadh:20270110T110000
+DTEND;TZID=Asia/Riyadh:20270112T194000
+SUMMARY:أرض سكنية 750 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 750 م
+ ²\nالافتتاح: 2027-01-10 11:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-12 19:40 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: زمرد عسير\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/6c1d4ee3-79a0-4ea6-9403-ba9f41cdd160\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6c1d4ee3-79a0-4ea6-9403-ba9f41c
+ dd160
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 750 م²
+TRIGGER;VALUE=DATE-TIME:20270112T154000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d3c0b832-ef2c-4349-beca-bda97a253074@alwahhabi.com
+DTSTAMP:20261224T152200Z
+LAST-MODIFIED:20261224T152200Z
+DTSTART;TZID=Asia/Riyadh:20270110T110000
+DTEND;TZID=Asia/Riyadh:20270112T183000
+SUMMARY:أرض سكنية 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالافتتاح: 2027-01-10 11:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-12 18:30 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: زمرد عسير\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/d3c0b832-ef2c-4349-beca-bda97a253074\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d3c0b832-ef2c-4349-beca-bda97a2
+ 53074
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م²
+TRIGGER;VALUE=DATE-TIME:20270112T143000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

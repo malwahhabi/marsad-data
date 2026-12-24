@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في غير محددة - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ غير محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,31 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-01ee54b5-f416-46db-980c-dd95921abf2b@alwahhabi.com
+DTSTAMP:20261224T152200Z
+LAST-MODIFIED:20261224T152200Z
+DTSTART;TZID=Asia/Riyadh:20270110T110000
+DTEND;TZID=Asia/Riyadh:20270112T210000
+SUMMARY:عمارة 510 م² – الروشن
+LOCATION:الروشن
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 510
+  م²\nالموقع: الروشن\nالافتتاح: 2027-01-10 11:00 (ت
+ وقيت الرياض)\nالإغلاق: 2027-01-12 21:00 (توقيت ال
+ رياض)\nالمنصة: إنفاذ\nالمزاد: زمرد عسير\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/01ee54b5-f416-4
+ 6db-980c-dd95921abf2b\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/01ee54b5-f416-46db-980c-dd95921
+ abf2b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 10 م² – الروشن
+TRIGGER;VALUE=DATE-TIME:20270112T170000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
