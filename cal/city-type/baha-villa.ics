@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في الباحة - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لباحة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,58 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-4d33f473-466b-48f9-87f8-7bb6fddb1aab@alwahhabi.com
+DTSTAMP:20261224T131800Z
+LAST-MODIFIED:20261224T131800Z
+DTSTART;TZID=Asia/Riyadh:20270105T100000
+DTEND;TZID=Asia/Riyadh:20270107T163000
+SUMMARY:فيلا – حي مشرفة، الباحة
+LOCATION:الباحة، حي مشرفة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الب
+ احة، حي مشرفة\nالمنطقة: الباحة\nالافتتاح: 
+ 2027-01-05 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 16:
+ 30 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: رب
+ وة الباحة\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/4d33f473-466b-48f9-87f8-7bb6fddb1aab\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4d33f473-466b-48f9-87f8-7bb6fdd
+ b1aab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي مشرفة، الباحة
+TRIGGER;VALUE=DATE-TIME:20270107T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d775bc9d-fdb9-4952-a269-ae79f9378baa@alwahhabi.com
+DTSTAMP:20261224T131800Z
+LAST-MODIFIED:20261224T131800Z
+DTSTART;TZID=Asia/Riyadh:20270105T100000
+DTEND;TZID=Asia/Riyadh:20270107T170000
+SUMMARY:فيلا – حي جرد، الباحة
+LOCATION:الباحة، حي جرد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الب
+ احة، حي جرد\nالمنطقة: الباحة\nالافتتاح: 2027
+ -01-05 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 17:00 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: ربوة
+  الباحة\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/d775bc9d-fdb9-4952-a269-ae79f9378baa\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d775bc9d-fdb9-4952-a269-ae79f93
+ 78baa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي جرد، الباحة
+TRIGGER;VALUE=DATE-TIME:20270107T130000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

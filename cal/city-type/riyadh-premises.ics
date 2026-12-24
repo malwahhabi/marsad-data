@@ -20,36 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:soum-16215@alwahhabi.com
-DTSTAMP:20261224T104700Z
-LAST-MODIFIED:20261224T104700Z
-DTSTART;TZID=Asia/Riyadh:20261221T130000
-DTEND;TZID=Asia/Riyadh:20261224T160000
-SUMMARY:مبنى 2\,247 م² – المحمدية، الرياض
-LOCATION:الرياض، المحمدية
-DESCRIPTION:نوع العقار: مكتب\nالمساحة: 2\,247 م²\nا
- لموقع: الرياض، المحمدية\nالمنطقة: الرياض\
- nالافتتاح: 2026-12-21 13:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-24 16:00 (توقيت الرياض)\nالمنصة: سومتك
- \nالشركة: منصة سومتك للمزادات\nالمزاد: مزا
- د افياء\nسعر الافتتاح: 40\,000\,000 ر.س\nصفحة ال
- مزاد: https://soum.tech/auctions/1273\nمرصد المزادات: http
- s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
- كد من صفحة المزاد قبل أي قرار.
-URL:https://soum.tech/auctions/1273
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 2\,
- 247 م² – المحمدية، الرياض
-TRIGGER;VALUE=DATE-TIME:20261224T120000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:mobasher-66897@alwahhabi.com
-DTSTAMP:20261224T104700Z
-LAST-MODIFIED:20261224T104700Z
+DTSTAMP:20261224T131800Z
+LAST-MODIFIED:20261224T131800Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T163000
 SUMMARY:مبنى 1\,260 م² – حي العزيزية، الرياض
@@ -76,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d84bf104-f246-4613-a1a0-ba5d067ec752@alwahhabi.com
-DTSTAMP:20261224T104700Z
-LAST-MODIFIED:20261224T104700Z
+DTSTAMP:20261224T131800Z
+LAST-MODIFIED:20261224T131800Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T194500
 SUMMARY:مبنى 9\,200 م² – الربوة، الرياض
@@ -105,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7e7b2cea-ec5a-40d7-b753-2086f58b43ab@alwahhabi.com
-DTSTAMP:20261224T104700Z
-LAST-MODIFIED:20261224T104700Z
+DTSTAMP:20261224T131800Z
+LAST-MODIFIED:20261224T131800Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T171000
 SUMMARY:مبنى 1\,750 م² – العود، الرياض

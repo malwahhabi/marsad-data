@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-078ec6c8-6494-4109-a64d-251ee3a7362f@alwahhabi.com
-DTSTAMP:20261224T104700Z
-LAST-MODIFIED:20261224T104700Z
+DTSTAMP:20261224T131800Z
+LAST-MODIFIED:20261224T131800Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:أرض تجارية 2\,980 م² – السوق، الباحة
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-adf090a7-70cf-45c0-a33f-09504253a48a@alwahhabi.com
-DTSTAMP:20261224T104700Z
-LAST-MODIFIED:20261224T104700Z
+DTSTAMP:20261224T131800Z
+LAST-MODIFIED:20261224T131800Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T160000
 SUMMARY:عمارة 535 م² – الربيع، الباحة
@@ -78,8 +78,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-eea5833e-80dc-4323-a9a0-1a8b9a8ae051@alwahhabi.com
-DTSTAMP:20261224T104700Z
-LAST-MODIFIED:20261224T104700Z
+DTSTAMP:20261224T131800Z
+LAST-MODIFIED:20261224T131800Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T161000
 SUMMARY:أرض سكنية 625 م² – الواحة، الباحة
@@ -103,6 +103,195 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
  نية 625 م² – الواحة، الباحة
 TRIGGER;VALUE=DATE-TIME:20261231T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-23088bc1-7b86-4c46-97af-5fe2e038ca25@alwahhabi.com
+DTSTAMP:20261224T131800Z
+LAST-MODIFIED:20261224T131800Z
+DTSTART;TZID=Asia/Riyadh:20270105T100000
+DTEND;TZID=Asia/Riyadh:20270107T160000
+SUMMARY:عمارة – حي السوق، الباحة
+LOCATION:الباحة، حي السوق
+DESCRIPTION:نوع العقار: عمارة\nالموقع: الباحة، 
+ حي السوق\nالمنطقة: الباحة\nالافتتاح: 2027-01-0
+ 5 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 16:00 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالمزاد: ربوة ا
+ لباحة\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /23088bc1-7b86-4c46-97af-5fe2e038ca25\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/23088bc1-7b86-4c46-97af-5fe2e03
+ 8ca25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – حي السوق، الباحة
+TRIGGER;VALUE=DATE-TIME:20270107T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4d33f473-466b-48f9-87f8-7bb6fddb1aab@alwahhabi.com
+DTSTAMP:20261224T131800Z
+LAST-MODIFIED:20261224T131800Z
+DTSTART;TZID=Asia/Riyadh:20270105T100000
+DTEND;TZID=Asia/Riyadh:20270107T163000
+SUMMARY:فيلا – حي مشرفة، الباحة
+LOCATION:الباحة، حي مشرفة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الب
+ احة، حي مشرفة\nالمنطقة: الباحة\nالافتتاح: 
+ 2027-01-05 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 16:
+ 30 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: رب
+ وة الباحة\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/4d33f473-466b-48f9-87f8-7bb6fddb1aab\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4d33f473-466b-48f9-87f8-7bb6fdd
+ b1aab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي مشرفة، الباحة
+TRIGGER;VALUE=DATE-TIME:20270107T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5a03e7e7-447c-4bad-ae85-ffeaacca704c@alwahhabi.com
+DTSTAMP:20261224T131800Z
+LAST-MODIFIED:20261224T131800Z
+DTSTART;TZID=Asia/Riyadh:20270105T100000
+DTEND;TZID=Asia/Riyadh:20270107T161000
+SUMMARY:أرض سكنية – حي بني مشهور، الباحة
+LOCATION:الباحة، حي بني مشهور
+DESCRIPTION:نوع العقار: أرض\nالموقع: الباحة، حي 
+ بني مشهور\nالمنطقة: الباحة\nالافتتاح: 2027-01
+ -05 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 16:10 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: ربوة 
+ الباحة\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/5a03e7e7-447c-4bad-ae85-ffeaacca704c\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5a03e7e7-447c-4bad-ae85-ffeaacc
+ a704c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – حي بني مشهور، الباحة
+TRIGGER;VALUE=DATE-TIME:20270107T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6acdf12e-04c6-4aa2-9657-0fa1de13ab5b@alwahhabi.com
+DTSTAMP:20261224T131800Z
+LAST-MODIFIED:20261224T131800Z
+DTSTART;TZID=Asia/Riyadh:20270105T100000
+DTEND;TZID=Asia/Riyadh:20270107T164000
+SUMMARY:عمارة – حي بني عاصم، الباحة
+LOCATION:الباحة، حي بني عاصم
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: ال
+ باحة، حي بني عاصم\nالمنطقة: الباحة\nالافت
+ تاح: 2027-01-05 10:00 (توقيت الرياض)\nالإغلاق: 2027-0
+ 1-07 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزا
+ د: ربوة الباحة\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/6acdf12e-04c6-4aa2-9657-0fa1de13ab5b\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6acdf12e-04c6-4aa2-9657-0fa1de1
+ 3ab5b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – حي بني عاصم، الباحة
+TRIGGER;VALUE=DATE-TIME:20270107T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-87e3b088-e615-49f9-9154-d05051fc5d88@alwahhabi.com
+DTSTAMP:20261224T131800Z
+LAST-MODIFIED:20261224T131800Z
+DTSTART;TZID=Asia/Riyadh:20270105T100000
+DTEND;TZID=Asia/Riyadh:20270107T162000
+SUMMARY:أرض سكنية – حي المروة، الباحة
+LOCATION:الباحة، حي المروة
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: البا
+ حة، حي المروة\nالمنطقة: الباحة\nالافتتاح: 
+ 2027-01-05 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 16:
+ 20 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: رب
+ وة الباحة\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/87e3b088-e615-49f9-9154-d05051fc5d88\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/87e3b088-e615-49f9-9154-d05051f
+ c5d88
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – حي المروة، الباحة
+TRIGGER;VALUE=DATE-TIME:20270107T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d775bc9d-fdb9-4952-a269-ae79f9378baa@alwahhabi.com
+DTSTAMP:20261224T131800Z
+LAST-MODIFIED:20261224T131800Z
+DTSTART;TZID=Asia/Riyadh:20270105T100000
+DTEND;TZID=Asia/Riyadh:20270107T170000
+SUMMARY:فيلا – حي جرد، الباحة
+LOCATION:الباحة، حي جرد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الب
+ احة، حي جرد\nالمنطقة: الباحة\nالافتتاح: 2027
+ -01-05 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 17:00 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: ربوة
+  الباحة\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/d775bc9d-fdb9-4952-a269-ae79f9378baa\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d775bc9d-fdb9-4952-a269-ae79f93
+ 78baa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي جرد، الباحة
+TRIGGER;VALUE=DATE-TIME:20270107T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d87ab3be-3050-407d-8932-f2f3b9eb61dd@alwahhabi.com
+DTSTAMP:20261224T131800Z
+LAST-MODIFIED:20261224T131800Z
+DTSTART;TZID=Asia/Riyadh:20270105T100000
+DTEND;TZID=Asia/Riyadh:20270107T165000
+SUMMARY:أرض سكنية 1\,600 م² – الباحة
+LOCATION:الباحة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,600 
+ م²\nالموقع: الباحة\nالمنطقة: الباحة\nالافت
+ تاح: 2027-01-05 10:00 (توقيت الرياض)\nالإغلاق: 2027-0
+ 1-07 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزا
+ د: ربوة الباحة\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/d87ab3be-3050-407d-8932-f2f3b9eb61dd\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d87ab3be-3050-407d-8932-f2f3b9e
+ b61dd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 1\,600 م² – الباحة
+TRIGGER;VALUE=DATE-TIME:20270107T125000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
