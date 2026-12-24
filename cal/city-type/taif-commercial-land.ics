@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض تجارية في الطائف - محمد 
  الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
+ ة في الطائف.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,91 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-34454a05-9e14-4d8e-985e-6b519fa86a95@alwahhabi.com
+DTSTAMP:20261224T104700Z
+LAST-MODIFIED:20261224T104700Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T184000
+SUMMARY:أرض تجارية 2\,148 م² – حي الوسام، الطائ
+ ف
+LOCATION:الطائف، حي الوسام
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 2\,14
+ 8 م²\nالموقع: الطائف، حي الوسام\nالمنطقة: م
+ كة المكرمة\nالافتتاح: 2026-12-29 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-31 18:40 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالمزاد: سيام الغربية\nسعر الا
+ فتتاح: 5\,100\,000 ر.س\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/34454a05-9e14-4d8e-985e-6b519fa86a95\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/34454a05-9e14-4d8e-985e-6b519fa
+ 86a95
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 2\,148 م² – حي الوسام، الطائف
+TRIGGER;VALUE=DATE-TIME:20261231T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-44635bd2-8171-4242-8aea-0d371e46fabf@alwahhabi.com
+DTSTAMP:20261224T104700Z
+LAST-MODIFIED:20261224T104700Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T183500
+SUMMARY:أرض تجارية 2\,150 م² – حي الوسام، الطائ
+ ف
+LOCATION:الطائف، حي الوسام
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 2\,15
+ 0 م²\nالموقع: الطائف، حي الوسام\nالمنطقة: م
+ كة المكرمة\nالافتتاح: 2026-12-29 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-31 18:35 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالمزاد: سيام الغربية\nسعر الا
+ فتتاح: 6\,500\,000 ر.س\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/44635bd2-8171-4242-8aea-0d371e46fabf\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/44635bd2-8171-4242-8aea-0d371e4
+ 6fabf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 2\,150 م² – حي الوسام، الطائف
+TRIGGER;VALUE=DATE-TIME:20261231T143500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8de65a2b-e4c5-4776-9926-b036d315025b@alwahhabi.com
+DTSTAMP:20261224T104700Z
+LAST-MODIFIED:20261224T104700Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T184500
+SUMMARY:أرض تجارية 2\,100 م² – حي الوسام، الطائ
+ ف
+LOCATION:الطائف، حي الوسام
+DESCRIPTION:نوع العقار: أرض تجارية\nالمساحة: 2\,10
+ 0 م²\nالموقع: الطائف، حي الوسام\nالمنطقة: م
+ كة المكرمة\nالافتتاح: 2026-12-29 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-31 18:45 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالمزاد: سيام الغربية\nسعر الا
+ فتتاح: 5\,250\,000 ر.س\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/8de65a2b-e4c5-4776-9926-b036d315025b\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8de65a2b-e4c5-4776-9926-b036d31
+ 5025b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية 2\,100 م² – حي الوسام، الطائف
+TRIGGER;VALUE=DATE-TIME:20261231T144500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

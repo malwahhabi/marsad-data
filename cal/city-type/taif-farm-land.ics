@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-4e8818cf-b587-40ae-93a1-491da8ad9bd7@alwahhabi.com
-DTSTAMP:20261224T084400Z
-LAST-MODIFIED:20261224T084400Z
+DTSTAMP:20261224T104700Z
+LAST-MODIFIED:20261224T104700Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T163000
 SUMMARY:أرض زراعية ومزارع 1\,323 م² – حي الهدا، 
@@ -47,6 +47,36 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
  اعية ومزارع 1\,323 م² – حي الهدا، الطائف
 TRIGGER;VALUE=DATE-TIME:20261229T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d9d9a034-3803-42e4-bb95-a05457bb8f3a@alwahhabi.com
+DTSTAMP:20261224T104700Z
+LAST-MODIFIED:20261224T104700Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T185500
+SUMMARY:أرض زراعية ومزارع 14\,317 م² – حي الشفا،
+  الطائف
+LOCATION:الطائف، حي الشفا
+DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمس
+ احة: 14\,317 م²\nالموقع: الطائف، حي الشفا\nالم
+ نطقة: مكة المكرمة\nالافتتاح: 2026-12-29 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-31 18:55 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالمزاد: سيام الغربية\n
+ سعر الافتتاح: 7\,250\,000 ر.س\nصفحة المزاد: https:/
+ /auctions.infath.gov.sa/auctions/d9d9a034-3803-42e4-bb95-a05457bb8f3a\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/d9d9a034-3803-42e4-bb95-a05457b
+ b8f3a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 14\,317 م² – حي الشفا، الطائف
+TRIGGER;VALUE=DATE-TIME:20261231T145500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

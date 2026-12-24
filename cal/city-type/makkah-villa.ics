@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-ab01b886-5164-449e-875a-a78a382a8360@alwahhabi.com
-DTSTAMP:20261224T084400Z
-LAST-MODIFIED:20261224T084400Z
+DTSTAMP:20261224T104700Z
+LAST-MODIFIED:20261224T104700Z
 DTSTART;TZID=Asia/Riyadh:20261227T110000
 DTEND;TZID=Asia/Riyadh:20261229T212000
 SUMMARY:فيلا 448 م² – كدي، مكة المكرمة
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e0a78e9b-42df-47f9-84fc-39aabc45f923@alwahhabi.com
-DTSTAMP:20261224T084400Z
-LAST-MODIFIED:20261224T084400Z
+DTSTAMP:20261224T104700Z
+LAST-MODIFIED:20261224T104700Z
 DTSTART;TZID=Asia/Riyadh:20261227T110000
 DTEND;TZID=Asia/Riyadh:20261229T202000
 SUMMARY:فيلا 1\,029 م² – العزيزية، مكة المكرمة
@@ -78,9 +78,39 @@ TRIGGER;VALUE=DATE-TIME:20261229T162000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-14fc0f6d-e4be-4f7b-94f7-5856575a91b0@alwahhabi.com
+DTSTAMP:20261224T104700Z
+LAST-MODIFIED:20261224T104700Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T180500
+SUMMARY:فيلا 400 م² – حي الملك فهد، مكة المكرم
+ ة
+LOCATION:مكة المكرمة، حي الملك فهد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: مكة المكرمة، حي الملك فهد\nالم
+ نطقة: مكة المكرمة\nالافتتاح: 2026-12-29 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-31 18:05 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالمزاد: سيام الغربية\n
+ سعر الافتتاح: 1\,150\,000 ر.س\nصفحة المزاد: https:/
+ /auctions.infath.gov.sa/auctions/14fc0f6d-e4be-4f7b-94f7-5856575a91b0\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/14fc0f6d-e4be-4f7b-94f7-5856575
+ a91b0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
+  م² – حي الملك فهد، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261231T140500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-1539fe24-b5a5-499e-ab2a-c33e52347225@alwahhabi.com
-DTSTAMP:20261224T084400Z
-LAST-MODIFIED:20261224T084400Z
+DTSTAMP:20261224T104700Z
+LAST-MODIFIED:20261224T104700Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T175500
 SUMMARY:فيلا 400 م² – حي الملك فهد، مكة المكرم
@@ -108,9 +138,39 @@ TRIGGER;VALUE=DATE-TIME:20261231T135500Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-f1c4e6d4-4a5b-4147-a22e-e49df5b6d439@alwahhabi.com
+DTSTAMP:20261224T104700Z
+LAST-MODIFIED:20261224T104700Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T180000
+SUMMARY:فيلا 400 م² – حي الملك فهد، مكة المكرم
+ ة
+LOCATION:مكة المكرمة، حي الملك فهد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: مكة المكرمة، حي الملك فهد\nالم
+ نطقة: مكة المكرمة\nالافتتاح: 2026-12-29 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-31 18:00 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالمزاد: سيام الغربية\n
+ سعر الافتتاح: 1\,050\,000 ر.س\nصفحة المزاد: https:/
+ /auctions.infath.gov.sa/auctions/f1c4e6d4-4a5b-4147-a22e-e49df5b6d439\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/f1c4e6d4-4a5b-4147-a22e-e49df5b
+ 6d439
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
+  م² – حي الملك فهد، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261231T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-0907250a-c23c-472e-9bea-7b1ce916d406@alwahhabi.com
-DTSTAMP:20261224T084400Z
-LAST-MODIFIED:20261224T084400Z
+DTSTAMP:20261224T104700Z
+LAST-MODIFIED:20261224T104700Z
 DTSTART;TZID=Asia/Riyadh:20270106T100000
 DTEND;TZID=Asia/Riyadh:20270110T181000
 SUMMARY:فيلا 371 م² – السلام، مكة المكرمة
@@ -138,8 +198,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-8ecb59be-aeb7-48a6-aad4-8be3fb2abdec@alwahhabi.com
-DTSTAMP:20261224T084400Z
-LAST-MODIFIED:20261224T084400Z
+DTSTAMP:20261224T104700Z
+LAST-MODIFIED:20261224T104700Z
 DTSTART;TZID=Asia/Riyadh:20270106T100000
 DTEND;TZID=Asia/Riyadh:20270110T185000
 SUMMARY:فيلا 544 م² – حي الجامعة، مكة المكرمة
