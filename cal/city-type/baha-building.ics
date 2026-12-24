@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-adf090a7-70cf-45c0-a33f-09504253a48a@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T160000
 SUMMARY:عمارة 535 م² – الربيع، الباحة
@@ -50,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-23088bc1-7b86-4c46-97af-5fe2e038ca25@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
 DTSTART;TZID=Asia/Riyadh:20270105T100000
 DTEND;TZID=Asia/Riyadh:20270107T160000
 SUMMARY:عمارة – حي السوق، الباحة
@@ -59,11 +59,12 @@ LOCATION:الباحة، حي السوق
 DESCRIPTION:نوع العقار: عمارة\nالموقع: الباحة، 
  حي السوق\nالمنطقة: الباحة\nالافتتاح: 2027-01-0
  5 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 16:00 (تو
- قيت الرياض)\nالمنصة: إنفاذ\nالمزاد: ربوة ا
- لباحة\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
- /23088bc1-7b86-4c46-97af-5fe2e038ca25\nمرصد المزادات: https://
- alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مكتب ي
+ اسر عايد حمدان الشطيري للعقار\nالمزاد: رب
+ وة الباحة\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/23088bc1-7b86-4c46-97af-5fe2e038ca25\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/23088bc1-7b86-4c46-97af-5fe2e03
  8ca25
 STATUS:CONFIRMED
@@ -73,33 +74,6 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
  – حي السوق، الباحة
 TRIGGER;VALUE=DATE-TIME:20270107T120000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-6acdf12e-04c6-4aa2-9657-0fa1de13ab5b@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
-DTSTART;TZID=Asia/Riyadh:20270105T100000
-DTEND;TZID=Asia/Riyadh:20270107T164000
-SUMMARY:عمارة – حي بني عاصم، الباحة
-LOCATION:الباحة، حي بني عاصم
-DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: ال
- باحة، حي بني عاصم\nالمنطقة: الباحة\nالافت
- تاح: 2027-01-05 10:00 (توقيت الرياض)\nالإغلاق: 2027-0
- 1-07 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزا
- د: ربوة الباحة\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/6acdf12e-04c6-4aa2-9657-0fa1de13ab5b\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/6acdf12e-04c6-4aa2-9657-0fa1de1
- 3ab5b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
- – حي بني عاصم، الباحة
-TRIGGER;VALUE=DATE-TIME:20270107T124000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

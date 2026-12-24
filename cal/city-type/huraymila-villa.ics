@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في حريملاء - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ح
+ ريملاء.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-31d02775-aeaa-4a46-8fc3-d28a17f4143e@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270105T090000
+DTEND;TZID=Asia/Riyadh:20270107T192000
+SUMMARY:فيلا 620 م² – السد، حريملاء
+LOCATION:حريملاء، السد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 620 
+ م²\nالموقع: حريملاء، السد\nالمنطقة: الريا
+ ض\nالافتتاح: 2027-01-05 09:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-07 19:20 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مؤسسة أعمال مراسيم للخدمات الع
+ قارية\nالمزاد: أصول الرياض\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/31d02775-aeaa-4a46-8fc3-d28a17f4143e
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/31d02775-aeaa-4a46-8fc3-d28a17f
+ 4143e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 620
+  م² – السد، حريملاء
+TRIGGER;VALUE=DATE-TIME:20270107T152000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

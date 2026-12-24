@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في غير محددة - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات بيت الجارية والقادمة في غي
- ر محددة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-5250ac8f-dc5d-4d3f-bf5c-22b7599caab4@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
-DTSTART;TZID=Asia/Riyadh:20270110T110000
-DTEND;TZID=Asia/Riyadh:20270112T195000
-SUMMARY:بيت 203 م² – النغلية
-LOCATION:النغلية
-DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 203 م²\
- nالموقع: النغلية\nالافتتاح: 2027-01-10 11:00 (توق
- يت الرياض)\nالإغلاق: 2027-01-12 19:50 (توقيت الري
- اض)\nالمنصة: إنفاذ\nالمزاد: زمرد عسير\nصفحة
-  المزاد: https://auctions.infath.gov.sa/auctions/5250ac8f-dc5d-4d3f-
- bf5c-22b7599caab4\nمرصد المزادات: https://alwahhabi.com/mazada
- t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/5250ac8f-dc5d-4d3f-bf5c-22b7599
- caab4
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 203 
- م² – النغلية
-TRIGGER;VALUE=DATE-TIME:20270112T155000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

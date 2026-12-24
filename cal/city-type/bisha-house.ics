@@ -1,0 +1,49 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات بيت في بيشة - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات بيت الجارية والقادمة في بي
+ شة.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-5250ac8f-dc5d-4d3f-bf5c-22b7599caab4@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270110T110000
+DTEND;TZID=Asia/Riyadh:20270112T195000
+SUMMARY:بيت 203 م² – النغلية، بيشة
+LOCATION:بيشة، النغلية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 203 م²\
+ nالموقع: بيشة، النغلية\nالمنطقة: عسير\nالا
+ فتتاح: 2027-01-10 11:00 (توقيت الرياض)\nالإغلاق: 20
+ 27-01-12 19:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: شركة مكعب الاصول العقارية\nالمزاد: ز
+ مرد عسير\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/5250ac8f-dc5d-4d3f-bf5c-22b7599caab4\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5250ac8f-dc5d-4d3f-bf5c-22b7599
+ caab4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 203 
+ م² – النغلية، بيشة
+TRIGGER;VALUE=DATE-TIME:20270112T155000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

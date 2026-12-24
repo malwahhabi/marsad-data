@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-eea5833e-80dc-4323-a9a0-1a8b9a8ae051@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T161000
 SUMMARY:أرض سكنية 625 م² – الواحة، الباحة
@@ -50,20 +50,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-5a03e7e7-447c-4bad-ae85-ffeaacca704c@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
 DTSTART;TZID=Asia/Riyadh:20270105T100000
 DTEND;TZID=Asia/Riyadh:20270107T161000
 SUMMARY:أرض سكنية – حي بني مشهور، الباحة
 LOCATION:الباحة، حي بني مشهور
-DESCRIPTION:نوع العقار: أرض\nالموقع: الباحة، حي 
- بني مشهور\nالمنطقة: الباحة\nالافتتاح: 2027-01
- -05 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 16:10 (ت
- وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: ربوة 
- الباحة\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
- ns/5a03e7e7-447c-4bad-ae85-ffeaacca704c\nمرصد المزادات: https:
- //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
- د من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: البا
+ حة، حي بني مشهور\nالمنطقة: الباحة\nالافتت
+ اح: 2027-01-05 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
+ 07 16:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مكتب ياسر عايد حمدان الشطيري للعقار\nال
+ مزاد: ربوة الباحة\nصفحة المزاد: https://auctions.i
+ nfath.gov.sa/auctions/5a03e7e7-447c-4bad-ae85-ffeaacca704c\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/5a03e7e7-447c-4bad-ae85-ffeaacc
  a704c
 STATUS:CONFIRMED
@@ -73,60 +74,6 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
  نية – حي بني مشهور، الباحة
 TRIGGER;VALUE=DATE-TIME:20270107T121000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-87e3b088-e615-49f9-9154-d05051fc5d88@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
-DTSTART;TZID=Asia/Riyadh:20270105T100000
-DTEND;TZID=Asia/Riyadh:20270107T162000
-SUMMARY:أرض سكنية – حي المروة، الباحة
-LOCATION:الباحة، حي المروة
-DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: البا
- حة، حي المروة\nالمنطقة: الباحة\nالافتتاح: 
- 2027-01-05 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 16:
- 20 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: رب
- وة الباحة\nصفحة المزاد: https://auctions.infath.gov.sa/a
- uctions/87e3b088-e615-49f9-9154-d05051fc5d88\nمرصد المزادات: h
- ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
- أكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/87e3b088-e615-49f9-9154-d05051f
- c5d88
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية – حي المروة، الباحة
-TRIGGER;VALUE=DATE-TIME:20270107T122000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-d87ab3be-3050-407d-8932-f2f3b9eb61dd@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
-DTSTART;TZID=Asia/Riyadh:20270105T100000
-DTEND;TZID=Asia/Riyadh:20270107T165000
-SUMMARY:أرض سكنية 1\,600 م² – الباحة
-LOCATION:الباحة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,600 
- م²\nالموقع: الباحة\nالمنطقة: الباحة\nالافت
- تاح: 2027-01-05 10:00 (توقيت الرياض)\nالإغلاق: 2027-0
- 1-07 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزا
- د: ربوة الباحة\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/d87ab3be-3050-407d-8932-f2f3b9eb61dd\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d87ab3be-3050-407d-8932-f2f3b9e
- b61dd
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 1\,600 م² – الباحة
-TRIGGER;VALUE=DATE-TIME:20270107T125000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

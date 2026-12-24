@@ -20,31 +20,84 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-e69c45c2-465c-45b9-85ce-b1a66d7158b3@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
-DTSTART;TZID=Asia/Riyadh:20270111T100000
-DTEND;TZID=Asia/Riyadh:20270113T200000
-SUMMARY:شقة 192 م² – الرياض
+UID:saudiauctions-48791@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270109T090000
+DTEND;TZID=Asia/Riyadh:20270110T170000
+SUMMARY:شقة 116 م² – الرياض
 LOCATION:الرياض
-DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 192 م
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 116 م
  ²\nالموقع: الرياض\nالمنطقة: الرياض\nالافتت
- اح: 2027-01-11 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
- 13 20:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
- : صروح عسير\nسعر الافتتاح: 267\,000 ر.س\nصفحة ا
- لمزاد: https://auctions.infath.gov.sa/auctions/e69c45c2-465c-45b9-85c
- e-b1a66d7158b3\nمرصد المزادات: https://alwahhabi.com/mazadat-l
- ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
- اد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e69c45c2-465c-45b9-85ce-b1a66d7
- 158b3
+ اح: 2027-01-09 09:00 (توقيت الرياض)\nالإغلاق: 2027-01-
+ 10 17:00 (توقيت الرياض)\nالمنصة: السعودية للم
+ زادات\nالشركة: شركة سطوة العقارية\nالمزاد
+ : مزاد النخبة\nسعر الافتتاح: 550\,000 ر.س\nصفحة
+  المزاد: https://auctions.com.sa/auction_live/34153\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/34153
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 192 
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 116 
  م² – الرياض
-TRIGGER;VALUE=DATE-TIME:20270113T160000Z
+TRIGGER;VALUE=DATE-TIME:20270110T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48792@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270109T090000
+DTEND;TZID=Asia/Riyadh:20270110T170000
+SUMMARY:شقة 116 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 116 م
+ ²\nالموقع: الرياض\nالمنطقة: الرياض\nالافتت
+ اح: 2027-01-09 09:00 (توقيت الرياض)\nالإغلاق: 2027-01-
+ 10 17:00 (توقيت الرياض)\nالمنصة: السعودية للم
+ زادات\nالشركة: شركة سطوة العقارية\nالمزاد
+ : مزاد التميز\nسعر الافتتاح: 550\,000 ر.س\nصفحة
+  المزاد: https://auctions.com.sa/auction_live/34149\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/34149
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 116 
+ م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20270110T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48793@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270112T090000
+DTEND;TZID=Asia/Riyadh:20270113T170000
+SUMMARY:شقة 116 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 116 م
+ ²\nالموقع: الرياض\nالمنطقة: الرياض\nالافتت
+ اح: 2027-01-12 09:00 (توقيت الرياض)\nالإغلاق: 2027-01-
+ 13 17:00 (توقيت الرياض)\nالمنصة: السعودية للم
+ زادات\nالشركة: شركة سطوة العقارية\nالمزاد
+ : مزاد السمو\nسعر الافتتاح: 550\,000 ر.س\nصفحة 
+ المزاد: https://auctions.com.sa/auction_live/34152\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/34152
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 116 
+ م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20270113T130000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-3d21131e-3e53-413e-a5e0-6144f3d49c74@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
 DTSTART;TZID=Asia/Riyadh:20270102T100000
 DTEND;TZID=Asia/Riyadh:20270104T182000
 SUMMARY:عمارة 700 م² – بيشة
@@ -45,6 +45,34 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
  00 م² – بيشة
 TRIGGER;VALUE=DATE-TIME:20270104T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-01ee54b5-f416-46db-980c-dd95921abf2b@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270110T110000
+DTEND;TZID=Asia/Riyadh:20270112T210000
+SUMMARY:عمارة 510 م² – الروشن، بيشة
+LOCATION:بيشة، الروشن
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 510
+  م²\nالموقع: بيشة، الروشن\nالمنطقة: عسير\nا
+ لافتتاح: 2027-01-10 11:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-12 21:00 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: شركة مكعب الاصول العقارية\nالمزاد:
+  زمرد عسير\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/01ee54b5-f416-46db-980c-dd95921abf2b\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/01ee54b5-f416-46db-980c-dd95921
+ abf2b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 10 م² – الروشن، بيشة
+TRIGGER;VALUE=DATE-TIME:20270112T170000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

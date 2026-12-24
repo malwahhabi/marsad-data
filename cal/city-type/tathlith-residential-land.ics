@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-06094708-a929-4d43-a464-0efedc202840@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
 DTSTART;TZID=Asia/Riyadh:20270102T100000
 DTEND;TZID=Asia/Riyadh:20270104T210000
 SUMMARY:أرض سكنية 600 م² – تثليث
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-1fe3172e-9af1-429c-97f4-d638be8b6fe2@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
 DTSTART;TZID=Asia/Riyadh:20270102T110000
 DTEND;TZID=Asia/Riyadh:20270106T225000
 SUMMARY:أرض سكنية – تثليث
@@ -77,8 +77,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e52901c3-4bea-4277-835c-314d23aa606a@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
 DTSTART;TZID=Asia/Riyadh:20270102T110000
 DTEND;TZID=Asia/Riyadh:20270106T224000
 SUMMARY:أرض سكنية – تثليث
@@ -101,6 +101,150 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
  نية – تثليث
 TRIGGER;VALUE=DATE-TIME:20270106T184000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d3c0b832-ef2c-4349-beca-bda97a253074@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270110T110000
+DTEND;TZID=Asia/Riyadh:20270112T183000
+SUMMARY:أرض سكنية 600 م² – تثليث
+LOCATION:تثليث
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالموقع: تثليث\nالمنطقة: عسير\nالافتتاح: 
+ 2027-01-10 11:00 (توقيت الرياض)\nالإغلاق: 2027-01-12 18:
+ 30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة مكعب الاصول العقارية\nالمزاد: زمرد عسي
+ ر\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d3c0b83
+ 2-ef2c-4349-beca-bda97a253074\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d3c0b832-ef2c-4349-beca-bda97a2
+ 53074
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م² – تثليث
+TRIGGER;VALUE=DATE-TIME:20270112T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1f97a589-d460-4874-9bed-b085e18d21f2@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T195000
+SUMMARY:أرض سكنية 585 م² – تثليث
+LOCATION:تثليث
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 585 م
+ ²\nالموقع: تثليث\nالمنطقة: عسير\nالافتتاح: 
+ 2027-01-11 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-13 19:
+ 50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة صروح المدائن للمزادات\nالمزاد: صروح عس
+ ير\nسعر الافتتاح: 96\,000 ر.س\nصفحة المزاد: https
+ ://auctions.infath.gov.sa/auctions/1f97a589-d460-4874-9bed-b085e18d21f2\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/1f97a589-d460-4874-9bed-b085e18
+ d21f2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 585 م² – تثليث
+TRIGGER;VALUE=DATE-TIME:20270113T155000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7cff004d-b202-429d-a548-c6cc8ef500a8@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T194000
+SUMMARY:أرض سكنية 600 م² – تثليث
+LOCATION:تثليث
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالموقع: تثليث\nالمنطقة: عسير\nالافتتاح: 
+ 2027-01-11 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-13 19:
+ 40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة صروح المدائن للمزادات\nالمزاد: صروح عس
+ ير\nسعر الافتتاح: 104\,500 ر.س\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/7cff004d-b202-429d-a548-c6cc8ef500a8\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/7cff004d-b202-429d-a548-c6cc8ef
+ 500a8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م² – تثليث
+TRIGGER;VALUE=DATE-TIME:20270113T154000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8f181547-af8c-412a-ab19-c78fc5f5c5b4@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T193500
+SUMMARY:أرض سكنية 900 م² – تثليث
+LOCATION:تثليث
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 900 م
+ ²\nالموقع: تثليث\nالمنطقة: عسير\nالافتتاح: 
+ 2027-01-11 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-13 19:
+ 35 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة صروح المدائن للمزادات\nالمزاد: صروح عس
+ ير\nسعر الافتتاح: 123\,000 ر.س\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/8f181547-af8c-412a-ab19-c78fc5f5c5b4\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/8f181547-af8c-412a-ab19-c78fc5f
+ 5c5b4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 900 م² – تثليث
+TRIGGER;VALUE=DATE-TIME:20270113T153500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-be871215-17a8-46b5-840e-a732bdb007ea@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T191500
+SUMMARY:أرض سكنية 625 م² – تثليث
+LOCATION:تثليث
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 625 م
+ ²\nالموقع: تثليث\nالمنطقة: عسير\nالافتتاح: 
+ 2027-01-11 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-13 19:
+ 15 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة صروح المدائن للمزادات\nالمزاد: صروح عس
+ ير\nسعر الافتتاح: 88\,500 ر.س\nصفحة المزاد: https
+ ://auctions.infath.gov.sa/auctions/be871215-17a8-46b5-840e-a732bdb007ea\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/be871215-17a8-46b5-840e-a732bdb
+ 007ea
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 625 م² – تثليث
+TRIGGER;VALUE=DATE-TIME:20270113T151500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

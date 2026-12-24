@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-0c8e2c45-c47e-4661-99e2-56a81db2972e@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
 DTSTART;TZID=Asia/Riyadh:20270102T100000
 DTEND;TZID=Asia/Riyadh:20270104T185000
 SUMMARY:فيلا 600 م² – بيشة
@@ -48,8 +48,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b6bf3b4f-8f3e-4938-b445-9d5cf6f9349b@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
 DTSTART;TZID=Asia/Riyadh:20270102T100000
 DTEND;TZID=Asia/Riyadh:20270104T181000
 SUMMARY:فيلا 1\,753 م² – الروشن، بيشة
@@ -72,6 +72,62 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
  753 م² – الروشن، بيشة
 TRIGGER;VALUE=DATE-TIME:20270104T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-349972b3-e2fd-4cde-beed-1817d73f097c@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270110T110000
+DTEND;TZID=Asia/Riyadh:20270112T184000
+SUMMARY:فيلا 362 م² – قوز نعمان، بيشة
+LOCATION:بيشة، قوز نعمان
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 362 
+ م²\nالموقع: بيشة، قوز نعمان\nالمنطقة: عسير
+ \nالافتتاح: 2027-01-10 11:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-12 18:40 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة مكعب الاصول العقارية\nالمز
+ اد: زمرد عسير\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/349972b3-e2fd-4cde-beed-1817d73f097c\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/349972b3-e2fd-4cde-beed-1817d73
+ f097c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 362
+  م² – قوز نعمان، بيشة
+TRIGGER;VALUE=DATE-TIME:20270112T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a96c214a-ec1e-44db-8466-9a92e16b5b0b@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270110T110000
+DTEND;TZID=Asia/Riyadh:20270112T193000
+SUMMARY:فيلا 626 م² – بيشة
+LOCATION:بيشة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 626 
+ م²\nالموقع: بيشة\nالمنطقة: عسير\nالافتتاح: 
+ 2027-01-10 11:00 (توقيت الرياض)\nالإغلاق: 2027-01-12 19:
+ 30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة مكعب الاصول العقارية\nالمزاد: زمرد عسي
+ ر\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/a96c214
+ a-ec1e-44db-8466-9a92e16b5b0b\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a96c214a-ec1e-44db-8466-9a92e16
+ b5b0b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 626
+  م² – بيشة
+TRIGGER;VALUE=DATE-TIME:20270112T153000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

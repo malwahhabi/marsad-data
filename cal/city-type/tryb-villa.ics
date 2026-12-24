@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-f1df89cd-949c-472e-ba81-2796d4e6bf3c@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
 DTSTART;TZID=Asia/Riyadh:20270102T110000
 DTEND;TZID=Asia/Riyadh:20270106T223000
 SUMMARY:فيلا – الملك فهد، طريب
@@ -44,6 +44,91 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
   الملك فهد، طريب
 TRIGGER;VALUE=DATE-TIME:20270106T183000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5995fc7b-c937-4969-84b3-1f13b715f97c@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270110T110000
+DTEND;TZID=Asia/Riyadh:20270112T200000
+SUMMARY:فيلا 660 م² – النزهة، طريب
+LOCATION:طريب، النزهة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 660 
+ م²\nالموقع: طريب، النزهة\nالمنطقة: عسير\nا
+ لافتتاح: 2027-01-10 11:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-12 20:00 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: شركة مكعب الاصول العقارية\nالمزاد:
+  زمرد عسير\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/5995fc7b-c937-4969-84b3-1f13b715f97c\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5995fc7b-c937-4969-84b3-1f13b71
+ 5f97c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 660
+  م² – النزهة، طريب
+TRIGGER;VALUE=DATE-TIME:20270112T160000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cdc529e5-b415-4f73-89cf-35ca22b58fe4@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270110T110000
+DTEND;TZID=Asia/Riyadh:20270112T191000
+SUMMARY:فيلا 746 م² – الصفاء، طريب
+LOCATION:طريب، الصفاء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 746 
+ م²\nالموقع: طريب، الصفاء\nالمنطقة: عسير\nا
+ لافتتاح: 2027-01-10 11:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-12 19:10 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: شركة مكعب الاصول العقارية\nالمزاد:
+  زمرد عسير\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/cdc529e5-b415-4f73-89cf-35ca22b58fe4\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cdc529e5-b415-4f73-89cf-35ca22b
+ 58fe4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 746
+  م² – الصفاء، طريب
+TRIGGER;VALUE=DATE-TIME:20270112T151000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-14d13b9a-ebfc-4019-a181-c8c3049c7cf9@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T193000
+SUMMARY:فيلا 611 م² – الملك فهد، طريب
+LOCATION:طريب، الملك فهد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 611 
+ م²\nالموقع: طريب، الملك فهد\nالمنطقة: عسير
+ \nالافتتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-13 19:30 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة صروح المدائن للمزادات\nالم
+ زاد: صروح عسير\nسعر الافتتاح: 208\,000 ر.س\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/14d13b9a-ebfc-401
+ 9-a181-c8c3049c7cf9\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/14d13b9a-ebfc-4019-a181-c8c3049
+ c7cf9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 611
+  م² – الملك فهد، طريب
+TRIGGER;VALUE=DATE-TIME:20270113T153000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

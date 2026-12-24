@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-49aeb743-fe7a-498b-9b17-e458b2545a41@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
 DTSTART;TZID=Asia/Riyadh:20270105T100000
 DTEND;TZID=Asia/Riyadh:20270107T194000
 SUMMARY:دور 651 م² – ظهرة لبن، الرياض
@@ -46,6 +46,168 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 651 
  م² – ظهرة لبن، الرياض
 TRIGGER;VALUE=DATE-TIME:20270107T154000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48787@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270109T090000
+DTEND;TZID=Asia/Riyadh:20270110T170000
+SUMMARY:دور 180 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 180 م²\
+ nالموقع: الرياض\nالمنطقة: الرياض\nالافتتا
+ ح: 2027-01-09 09:00 (توقيت الرياض)\nالإغلاق: 2027-01-10
+  17:00 (توقيت الرياض)\nالمنصة: السعودية للمز
+ ادات\nالشركة: شركة سطوة العقارية\nالمزاد: 
+ مزاد القمة\nسعر الافتتاح: 700\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.com.sa/auction_live/34155\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/34155
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 180 
+ م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20270110T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48789@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270109T090000
+DTEND;TZID=Asia/Riyadh:20270110T170000
+SUMMARY:دور 180 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 180 م²\
+ nالموقع: الرياض\nالمنطقة: الرياض\nالافتتا
+ ح: 2027-01-09 09:00 (توقيت الرياض)\nالإغلاق: 2027-01-10
+  17:00 (توقيت الرياض)\nالمنصة: السعودية للمز
+ ادات\nالشركة: شركة سطوة العقارية\nالمزاد: 
+ مزاد الصفوة\nسعر الافتتاح: 700\,000 ر.س\nصفحة 
+ المزاد: https://auctions.com.sa/auction_live/34151\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/34151
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 180 
+ م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20270110T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48788@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270112T090000
+DTEND;TZID=Asia/Riyadh:20270113T170000
+SUMMARY:دور 116 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 116 م²\
+ nالموقع: الرياض\nالمنطقة: الرياض\nالافتتا
+ ح: 2027-01-12 09:00 (توقيت الرياض)\nالإغلاق: 2027-01-13
+  17:00 (توقيت الرياض)\nالمنصة: السعودية للمز
+ ادات\nالشركة: شركة سطوة العقارية\nالمزاد: 
+ مزاد الاتقان\nسعر الافتتاح: 550\,000 ر.س\nصفحة
+  المزاد: https://auctions.com.sa/auction_live/34147\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/34147
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 116 
+ م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20270113T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48794@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270112T090000
+DTEND;TZID=Asia/Riyadh:20270113T170000
+SUMMARY:دور 180 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 180 م²\
+ nالموقع: الرياض\nالمنطقة: الرياض\nالافتتا
+ ح: 2027-01-12 09:00 (توقيت الرياض)\nالإغلاق: 2027-01-13
+  17:00 (توقيت الرياض)\nالمنصة: السعودية للمز
+ ادات\nالشركة: شركة سطوة العقارية\nالمزاد: 
+ مزاد العطاء\nسعر الافتتاح: 700\,000 ر.س\nصفحة 
+ المزاد: https://auctions.com.sa/auction_live/34150\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/34150
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 180 
+ م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20270113T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48795@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270112T090000
+DTEND;TZID=Asia/Riyadh:20270113T170000
+SUMMARY:دور 180 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 180 م²\
+ nالموقع: الرياض\nالمنطقة: الرياض\nالافتتا
+ ح: 2027-01-12 09:00 (توقيت الرياض)\nالإغلاق: 2027-01-13
+  17:00 (توقيت الرياض)\nالمنصة: السعودية للمز
+ ادات\nالشركة: شركة سطوة العقارية\nالمزاد: 
+ مزاد الماس\nسعر الافتتاح: 700\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.com.sa/auction_live/34154\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/34154
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 180 
+ م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20270113T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48796@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270112T090000
+DTEND;TZID=Asia/Riyadh:20270113T170000
+SUMMARY:دور 194 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 194 م²\
+ nالموقع: الرياض\nالمنطقة: الرياض\nالافتتا
+ ح: 2027-01-12 09:00 (توقيت الرياض)\nالإغلاق: 2027-01-13
+  17:00 (توقيت الرياض)\nالمنصة: السعودية للمز
+ ادات\nالشركة: شركة سطوة العقارية\nالمزاد: 
+ مزاد اللؤلؤ\nسعر الافتتاح: 870\,000 ر.س\nصفحة 
+ المزاد: https://auctions.com.sa/auction_live/34148\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/34148
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 194 
+ م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20270113T130000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

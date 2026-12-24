@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات دور في طريب - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات دور الجارية والقادمة في طر
+ يب.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-25d74754-7940-4ddb-b605-2ae1cac4b58e@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270110T110000
+DTEND;TZID=Asia/Riyadh:20270112T205000
+SUMMARY:دور 600 م² – الملك فهد، طريب
+LOCATION:طريب، الملك فهد
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 600 م²\
+ nالموقع: طريب، الملك فهد\nالمنطقة: عسير\nا
+ لافتتاح: 2027-01-10 11:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-12 20:50 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: شركة مكعب الاصول العقارية\nالمزاد:
+  زمرد عسير\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/25d74754-7940-4ddb-b605-2ae1cac4b58e\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/25d74754-7940-4ddb-b605-2ae1cac
+ 4b58e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 600 
+ م² – الملك فهد، طريب
+TRIGGER;VALUE=DATE-TIME:20270112T165000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

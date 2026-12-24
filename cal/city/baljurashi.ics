@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-32120d38-185f-4e96-b525-be0d5038e323@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T165000
 SUMMARY:فيلا 725 م² – بلجرشي
@@ -48,8 +48,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-145cb24b-5250-49c6-a9c9-d700b4e06e35@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270103T175000
 SUMMARY:أرض زراعية ومزارع 981 م² – بلجرشي
@@ -77,8 +77,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-690f6c2d-ee5c-4691-96bb-2460750cb529@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270103T174500
 SUMMARY:فيلا 750 م² – بلجرشي
@@ -106,8 +106,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-82706d2f-aa3f-49d2-aa3c-eb53527c5c74@alwahhabi.com
-DTSTAMP:20261224T173800Z
-LAST-MODIFIED:20261224T173800Z
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270103T175500
 SUMMARY:أرض زراعية ومزارع 4\,148 م² – بلجرشي
@@ -130,6 +130,62 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
  اعية ومزارع 4\,148 م² – بلجرشي
 TRIGGER;VALUE=DATE-TIME:20270103T135500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-87e3b088-e615-49f9-9154-d05051fc5d88@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270105T100000
+DTEND;TZID=Asia/Riyadh:20270107T162000
+SUMMARY:أرض سكنية – حي المروة، بلجرشي
+LOCATION:بلجرشي، حي المروة
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: بلجر
+ شي، حي المروة\nالمنطقة: الباحة\nالافتتاح: 
+ 2027-01-05 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 16:
+ 20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مك
+ تب ياسر عايد حمدان الشطيري للعقار\nالمزا
+ د: ربوة الباحة\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/87e3b088-e615-49f9-9154-d05051fc5d88\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/87e3b088-e615-49f9-9154-d05051f
+ c5d88
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – حي المروة، بلجرشي
+TRIGGER;VALUE=DATE-TIME:20270107T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d775bc9d-fdb9-4952-a269-ae79f9378baa@alwahhabi.com
+DTSTAMP:20261224T195400Z
+LAST-MODIFIED:20261224T195400Z
+DTSTART;TZID=Asia/Riyadh:20270105T100000
+DTEND;TZID=Asia/Riyadh:20270107T170000
+SUMMARY:فيلا – حي جرد، بلجرشي
+LOCATION:بلجرشي، حي جرد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: بلج
+ رشي، حي جرد\nالمنطقة: الباحة\nالافتتاح: 2027
+ -01-05 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 17:00 (
+ توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مكتب
+  ياسر عايد حمدان الشطيري للعقار\nالمزاد: 
+ ربوة الباحة\nصفحة المزاد: https://auctions.infath.gov.
+ sa/auctions/d775bc9d-fdb9-4952-a269-ae79f9378baa\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d775bc9d-fdb9-4952-a269-ae79f93
+ 78baa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي جرد، بلجرشي
+TRIGGER;VALUE=DATE-TIME:20270107T130000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
