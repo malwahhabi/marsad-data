@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-66898@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T164500
 SUMMARY:محل ومعرض 1\,125 م² – حي المروة، الرياض
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9f063203-83ea-4a3e-9b6b-20654e780705@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T213000
 SUMMARY:محل ومعرض 5\,031 م² – اليرموك، الرياض
@@ -74,6 +74,34 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
  عرض 5\,031 م² – اليرموك، الرياض
 TRIGGER;VALUE=DATE-TIME:20261230T173000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d494c805-6a3a-4f12-b91e-993f1a993369@alwahhabi.com
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T194500
+SUMMARY:محل ومعرض 600 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 6
+ 00 م²\nالموقع: الرياض\nالمنطقة: الرياض\nالا
+ فتتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغلاق: 20
+ 27-01-13 19:45 (توقيت الرياض)\nالمنصة: إنفاذ\nالم
+ زاد: صروح عسير\nسعر الافتتاح: 94\,000 ر.س\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/d494c805-6a3a-4f1
+ 2-b91e-993f1a993369\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d494c805-6a3a-4f12-b91e-993f1a9
+ 93369
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 600 م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20270113T154500Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

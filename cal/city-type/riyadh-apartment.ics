@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في الرياض - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات شقة الجارية والقادمة في ال
+ رياض.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-e69c45c2-465c-45b9-85ce-b1a66d7158b3@alwahhabi.com
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T200000
+SUMMARY:شقة 192 م² – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 192 م
+ ²\nالموقع: الرياض\nالمنطقة: الرياض\nالافتت
+ اح: 2027-01-11 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
+ 13 20:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد
+ : صروح عسير\nسعر الافتتاح: 267\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/e69c45c2-465c-45b9-85c
+ e-b1a66d7158b3\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e69c45c2-465c-45b9-85ce-b1a66d7
+ 158b3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 192 
+ م² – الرياض
+TRIGGER;VALUE=DATE-TIME:20270113T160000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

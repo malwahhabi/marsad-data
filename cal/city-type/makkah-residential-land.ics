@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-b837c225-f686-454a-9f50-87dc5a18c5bd@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20261227T090000
 DTEND;TZID=Asia/Riyadh:20261229T213000
 SUMMARY:أرض سكنية 4\,868 م² – حي بحرة المجاهدين
@@ -53,8 +53,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-48ccae95-28f6-4937-86bd-8d7be77ff9fa@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20261227T110000
 DTEND;TZID=Asia/Riyadh:20261229T213000
 SUMMARY:أرض سكنية 408 م² – ريع اذاخر، مكة المك
@@ -83,8 +83,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7228fdcc-5baf-4fd4-bd6d-828cad72f82b@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20261227T110000
 DTEND;TZID=Asia/Riyadh:20261229T223000
 SUMMARY:أرض سكنية 1\,250 م² – قرطبة، مكة المكرم
@@ -113,8 +113,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-876a17c1-9e1b-4cbd-a425-8095f2d957b2@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20261227T110000
 DTEND;TZID=Asia/Riyadh:20261229T200000
 SUMMARY:أرض سكنية 744 م² – التنعيم، مكة المكرم
@@ -143,8 +143,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-8be29e81-6a1f-4d37-a481-6bf9a4ad3ae2@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20261227T110000
 DTEND;TZID=Asia/Riyadh:20261229T201000
 SUMMARY:أرض سكنية 496 م² – البحيرات، مكة المكر
@@ -173,8 +173,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d51fc844-44d8-4857-b70f-21f20d7036b3@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20261227T110000
 DTEND;TZID=Asia/Riyadh:20261229T222000
 SUMMARY:أرض سكنية 444 م² – العتيبية، مكة المكر
@@ -202,9 +202,370 @@ TRIGGER;VALUE=DATE-TIME:20261229T182000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-09b40b29-7991-42f5-914e-fc918423c783@alwahhabi.com
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T175000
+SUMMARY:أرض سكنية 592 م² – حي الملك فهد، مكة ال
+ مكرمة
+LOCATION:مكة المكرمة، حي الملك فهد
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 592 م
+ ²\nالموقع: مكة المكرمة، حي الملك فهد\nالمن
+ طقة: مكة المكرمة\nالافتتاح: 2026-12-29 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-31 17:50 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: سيام الغربية\nس
+ عر الافتتاح: 1\,300\,000 ر.س\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/09b40b29-7991-42f5-914e-fc918423c783\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/09b40b29-7991-42f5-914e-fc91842
+ 3c783
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 592 م² – حي الملك فهد، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261231T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-46e78177-b236-44ec-9951-3cd1d994c8a4@alwahhabi.com
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T172000
+SUMMARY:أرض سكنية 530 م² – حي العمرة، مكة المك
+ رمة
+LOCATION:مكة المكرمة، حي العمرة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 530 م
+ ²\nالموقع: مكة المكرمة، حي العمرة\nالمنطق
+ ة: مكة المكرمة\nالافتتاح: 2026-12-29 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-31 17:20 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالمزاد: سيام الغربية\nسعر 
+ الافتتاح: 645\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/46e78177-b236-44ec-9951-3cd1d994c8a4\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/46e78177-b236-44ec-9951-3cd1d99
+ 4c8a4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 530 م² – حي العمرة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261231T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4f8a9aee-2c51-4caf-a64f-8b916829a3cd@alwahhabi.com
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T173000
+SUMMARY:أرض سكنية 500 م² – حي الفهد المعدل بال
+ شرائع، مكة المكرمة
+LOCATION:مكة المكرمة، حي الفهد المعدل بالشرا
+ ئع
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 500 م
+ ²\nالموقع: مكة المكرمة، حي الفهد المعدل ب
+ الشرائع\nالمنطقة: مكة المكرمة\nالافتتاح: 2
+ 026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:3
+ 0 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: سي
+ ام الغربية\nسعر الافتتاح: 505\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/4f8a9aee-2c51-4caf-a64
+ f-8b916829a3cd\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4f8a9aee-2c51-4caf-a64f-8b91682
+ 9a3cd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 500 م² – حي الفهد المعدل بالشرائع، مكة
+  المكرمة
+TRIGGER;VALUE=DATE-TIME:20261231T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-56418042-1f79-43bc-91ce-38bfdcaf4ec4@alwahhabi.com
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T170000
+SUMMARY:أرض سكنية 720 م² – حي العدل، مكة المكر
+ مة
+LOCATION:مكة المكرمة، حي العدل
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 720 م
+ ²\nالموقع: مكة المكرمة، حي العدل\nالمنطقة:
+  مكة المكرمة\nالافتتاح: 2026-12-29 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-31 17:00 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالمزاد: سيام الغربية\nسعر ا
+ لافتتاح: 710\,000 ر.س\nصفحة المزاد: https://auctions.in
+ fath.gov.sa/auctions/56418042-1f79-43bc-91ce-38bfdcaf4ec4\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/56418042-1f79-43bc-91ce-38bfdca
+ f4ec4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 720 م² – حي العدل، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261231T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-695a250f-a581-4f91-a69b-059e033f9526@alwahhabi.com
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T174500
+SUMMARY:أرض سكنية 592 م² – حي الملك فهد، مكة ال
+ مكرمة
+LOCATION:مكة المكرمة، حي الملك فهد
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 592 م
+ ²\nالموقع: مكة المكرمة، حي الملك فهد\nالمن
+ طقة: مكة المكرمة\nالافتتاح: 2026-12-29 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-31 17:45 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: سيام الغربية\nس
+ عر الافتتاح: 1\,300\,000 ر.س\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/695a250f-a581-4f91-a69b-059e033f9526\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/695a250f-a581-4f91-a69b-059e033
+ f9526
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 592 م² – حي الملك فهد، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261231T134500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7c3bf968-c529-450b-a4b2-051ad959c2d1@alwahhabi.com
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T173500
+SUMMARY:أرض سكنية 496 م² – حي الفهد المعدل بال
+ شرائع، مكة المكرمة
+LOCATION:مكة المكرمة، حي الفهد المعدل بالشرا
+ ئع
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 496 م
+ ²\nالموقع: مكة المكرمة، حي الفهد المعدل ب
+ الشرائع\nالمنطقة: مكة المكرمة\nالافتتاح: 2
+ 026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:3
+ 5 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: سي
+ ام الغربية\nسعر الافتتاح: 466\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/7c3bf968-c529-450b-a4b
+ 2-051ad959c2d1\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7c3bf968-c529-450b-a4b2-051ad95
+ 9c2d1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 496 م² – حي الفهد المعدل بالشرائع، مكة
+  المكرمة
+TRIGGER;VALUE=DATE-TIME:20261231T133500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8a29156f-55a6-4d92-89a2-78416854e982@alwahhabi.com
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T170500
+SUMMARY:أرض سكنية 625 م² – حي النزهة، مكة المك
+ رمة
+LOCATION:مكة المكرمة، حي النزهة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 625 م
+ ²\nالموقع: مكة المكرمة، حي النزهة\nالمنطق
+ ة: مكة المكرمة\nالافتتاح: 2026-12-29 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-31 17:05 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالمزاد: سيام الغربية\nسعر 
+ الافتتاح: 1\,300\,000 ر.س\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/8a29156f-55a6-4d92-89a2-78416854e982\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8a29156f-55a6-4d92-89a2-7841685
+ 4e982
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 625 م² – حي النزهة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261231T130500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ad127671-d050-4767-9352-c5c021b2d9ad@alwahhabi.com
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T171500
+SUMMARY:أرض سكنية 567 م² – حي وادي جليل، مكة ال
+ مكرمة
+LOCATION:مكة المكرمة، حي وادي جليل
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 567 م
+ ²\nالموقع: مكة المكرمة، حي وادي جليل\nالمن
+ طقة: مكة المكرمة\nالافتتاح: 2026-12-29 10:00 (توق
+ يت الرياض)\nالإغلاق: 2026-12-31 17:15 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: سيام الغربية\nس
+ عر الافتتاح: 680\,000 ر.س\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/ad127671-d050-4767-9352-c5c021b2d9ad\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/ad127671-d050-4767-9352-c5c021b
+ 2d9ad
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 567 م² – حي وادي جليل، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261231T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b1907ea7-e968-4b4c-84be-5732a4a04fb9@alwahhabi.com
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T172500
+SUMMARY:أرض سكنية 500 م² – حي الفهد المعدل بال
+ شرائع، مكة المكرمة
+LOCATION:مكة المكرمة، حي الفهد المعدل بالشرا
+ ئع
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 500 م
+ ²\nالموقع: مكة المكرمة، حي الفهد المعدل ب
+ الشرائع\nالمنطقة: مكة المكرمة\nالافتتاح: 2
+ 026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:2
+ 5 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: سي
+ ام الغربية\nسعر الافتتاح: 505\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/b1907ea7-e968-4b4c-84b
+ e-5732a4a04fb9\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b1907ea7-e968-4b4c-84be-5732a4a
+ 04fb9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 500 م² – حي الفهد المعدل بالشرائع، مكة
+  المكرمة
+TRIGGER;VALUE=DATE-TIME:20261231T132500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b5ffb9dd-c0bb-4e73-acf5-f55883e2c290@alwahhabi.com
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T165500
+SUMMARY:أرض سكنية 876 م² – حي الحمراء، مكة الم
+ كرمة
+LOCATION:مكة المكرمة، حي الحمراء
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 876 م
+ ²\nالموقع: مكة المكرمة، حي الحمراء\nالمنط
+ قة: مكة المكرمة\nالافتتاح: 2026-12-29 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-31 16:55 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالمزاد: سيام الغربية\nسع
+ ر الافتتاح: 1\,850\,000 ر.س\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/b5ffb9dd-c0bb-4e73-acf5-f55883e2c290\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/b5ffb9dd-c0bb-4e73-acf5-f55883e
+ 2c290
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 876 م² – حي الحمراء، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261231T125500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d8e759bc-2fa0-4876-a801-4db69e66275a@alwahhabi.com
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T174000
+SUMMARY:أرض سكنية 4 م² – الكوثر، مكة المكرمة
+LOCATION:مكة المكرمة، الكوثر
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 4 م²\
+ nالموقع: مكة المكرمة، الكوثر\nالمنطقة: مك
+ ة المكرمة\nالافتتاح: 2026-12-29 10:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-31 17:40 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالمزاد: سيام الغربية\nسعر الاف
+ تتاح: 635\,000 ر.س\nصفحة المزاد: https://auctions.infath.g
+ ov.sa/auctions/d8e759bc-2fa0-4876-a801-4db69e66275a\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d8e759bc-2fa0-4876-a801-4db69e6
+ 6275a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 4 م² – الكوثر، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261231T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d99d5675-9976-4502-9c05-8785fcb9019e@alwahhabi.com
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T165000
+SUMMARY:أرض سكنية 895 م² – حي الحمراء، مكة الم
+ كرمة
+LOCATION:مكة المكرمة، حي الحمراء
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 895 م
+ ²\nالموقع: مكة المكرمة، حي الحمراء\nالمنط
+ قة: مكة المكرمة\nالافتتاح: 2026-12-29 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-31 16:50 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالمزاد: سيام الغربية\nسع
+ ر الافتتاح: 1\,850\,000 ر.س\nصفحة المزاد: https://auc
+ tions.infath.gov.sa/auctions/d99d5675-9976-4502-9c05-8785fcb9019e\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/d99d5675-9976-4502-9c05-8785fcb
+ 9019e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 895 م² – حي الحمراء، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20261231T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-0f5c51f4-42c7-440e-a4f2-087f85b983ee@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T173000
 SUMMARY:أرض سكنية 675 م² – حي الخضراء، مكة الم
@@ -233,8 +594,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-679c4599-200f-4b9c-97f7-e00f29d31304@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T171500
 SUMMARY:أرض سكنية 675 م² – حي الخضراء، مكة الم
@@ -263,8 +624,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-897f4fd8-eae6-4a37-ba3a-550e43213011@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T160000
 SUMMARY:أرض سكنية 500 م² – حي الخضراء، مكة الم
@@ -293,8 +654,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9610cac9-6c0b-4121-897b-91aa5019996b@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T164500
 SUMMARY:أرض سكنية 1\,048 م² – حي الخضراء، مكة ال
@@ -323,8 +684,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-fa88ed73-7007-4fb0-9f2f-6fc617cee6ec@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T163000
 SUMMARY:أرض سكنية 1\,006 م² – حي الخضراء، مكة ال
@@ -353,8 +714,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2f6d586e-5bad-4dba-b761-78a9f3ec2c57@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20270106T100000
 DTEND;TZID=Asia/Riyadh:20270110T180000
 SUMMARY:أرض سكنية 132 م² – مكة المكرمة
@@ -382,8 +743,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-86f37670-5e5a-4ced-8c7d-c8c6e17f2f55@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20270106T100000
 DTEND;TZID=Asia/Riyadh:20270110T190000
 SUMMARY:أرض سكنية 479 م² – حي المعابدة، مكة ال
@@ -412,8 +773,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-937495a1-2aaa-4ef2-b0af-173615d64b35@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20270106T100000
 DTEND;TZID=Asia/Riyadh:20270110T182000
 SUMMARY:أرض سكنية 844 م² – الريان، مكة المكرمة
@@ -441,8 +802,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d801168d-2139-41a8-ba3a-89ead8503b4d@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20270106T100000
 DTEND;TZID=Asia/Riyadh:20270110T192000
 SUMMARY:أرض سكنية 663 م² – حي العزيزية الضفة ا
@@ -473,8 +834,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-dcaa9858-7bc2-4f7d-8a8f-bb7d9d2e5e0c@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20270106T100000
 DTEND;TZID=Asia/Riyadh:20270110T193000
 SUMMARY:أرض سكنية 195 م² – حي الروابي، مكة الم
@@ -503,8 +864,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-549dedd8-2712-432b-83b1-43cb829898ea@alwahhabi.com
-DTSTAMP:20261224T064000Z
-LAST-MODIFIED:20261224T064000Z
+DTSTAMP:20261224T084400Z
+LAST-MODIFIED:20261224T084400Z
 DTSTART;TZID=Asia/Riyadh:20270107T130000
 DTEND;TZID=Asia/Riyadh:20270110T173500
 SUMMARY:أرض سكنية 321 م² – وادي جليل، مكة المك
