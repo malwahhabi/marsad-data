@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:54+03:00",
+  "generated_at": "2026-12-25T07:02+03:00",
   "base": "https://malwahhabi.github.io/marsad-data/",
   "all": "auctions.ics",
   "feeds": [
@@ -7,8 +7,8 @@
       "id": "all",
       "path": "auctions.ics",
       "name": "مزادات العقار - محمد الوهابي",
-      "n": 1035,
-      "bytes": 1456285
+      "n": 1034,
+      "bytes": 1455056
     },
     {
       "id": "city:الرياض",
@@ -23,8 +23,8 @@
       "city": "رياض الخبراء",
       "path": "cal/city/riyadh-alkhabra.ics",
       "name": "مزادات رياض الخبراء - محمد الوهابي",
-      "n": 121,
-      "bytes": 179862
+      "n": 120,
+      "bytes": 178573
     },
     {
       "id": "city:المدينة المنورة",
@@ -72,7 +72,7 @@
       "path": "cal/city/taif.ics",
       "name": "مزادات الطائف - محمد الوهابي",
       "n": 36,
-      "bytes": 51862
+      "bytes": 51892
     },
     {
       "id": "city:بريدة",
@@ -536,7 +536,7 @@
       "path": "cal/city/al-hnakya.ics",
       "name": "مزادات الحناكية - محمد الوهابي",
       "n": 1,
-      "bytes": 2092
+      "bytes": 2122
     },
     {
       "id": "city:الخرمة",
@@ -720,7 +720,7 @@
       "path": "cal/type/residential-land.ics",
       "name": "مزادات أرض سكنية - محمد الوهابي",
       "n": 253,
-      "bytes": 361693
+      "bytes": 361753
     },
     {
       "id": "type:فيلا",
@@ -735,8 +735,8 @@
       "type": "أرض زراعية ومزارع",
       "path": "cal/type/farm-land.ics",
       "name": "مزادات أرض زراعية ومزارع - محمد الوهابي",
-      "n": 204,
-      "bytes": 300080
+      "n": 203,
+      "bytes": 298791
     },
     {
       "id": "type:عمارة",
@@ -839,8 +839,8 @@
       "type": "__land",
       "path": "cal/type/all-lands.ics",
       "name": "مزادات الأراضي - محمد الوهابي",
-      "n": 512,
-      "bytes": 741125
+      "n": 511,
+      "bytes": 739896
     },
     {
       "id": "type:__bld",
@@ -856,8 +856,8 @@
       "type": "أرض زراعية ومزارع",
       "path": "cal/city-type/riyadh-alkhabra-farm-land.ics",
       "name": "مزادات أرض زراعية ومزارع في رياض الخبراء - محمد الوهابي",
-      "n": 114,
-      "bytes": 169821
+      "n": 113,
+      "bytes": 168532
     },
     {
       "id": "city-type:الرياض|أرض سكنية",
@@ -1046,7 +1046,7 @@
       "path": "cal/city-type/taif-residential-land.ics",
       "name": "مزادات أرض سكنية في الطائف - محمد الوهابي",
       "n": 11,
-      "bytes": 16341
+      "bytes": 16371
     },
     {
       "id": "city-type:الطائف|عمارة",
@@ -1982,7 +1982,7 @@
       "path": "cal/city-type/al-hnakya-residential-land.ics",
       "name": "مزادات أرض سكنية في الحناكية - محمد الوهابي",
       "n": 1,
-      "bytes": 2115
+      "bytes": 2145
     },
     {
       "id": "city-type:الخبر|شقة",
@@ -3087,8 +3087,8 @@
       "src": "infath",
       "path": "cal/src/infath.ics",
       "name": "مزادات إنفاذ - محمد الوهابي",
-      "n": 943,
-      "bytes": 1337605
+      "n": 942,
+      "bytes": 1336376
     },
     {
       "id": "src:mobasher",
@@ -5787,12 +5787,12 @@
   ],
   "cities": {
     "غير محددة": "cal/city/unspecified.ics",
-    "رياض الخبراء": "cal/city/riyadh-alkhabra.ics",
     "جدة": "cal/city/jeddah.ics",
     "مكة المكرمة": "cal/city/makkah.ics",
     "الرياض": "cal/city/riyadh.ics",
     "تبوك": "cal/city/tabuk.ics",
     "تيماء": "cal/city/tayma.ics",
+    "رياض الخبراء": "cal/city/riyadh-alkhabra.ics",
     "وادي الدواسر": "cal/city/wadi-aldawasir.ics",
     "الأفلاج": "cal/city/aflaj.ics",
     "عفيف": "cal/city/afif.ics",
@@ -5877,8 +5877,8 @@
   },
   "types": {
     "محل ومعرض": "cal/type/shop.ics",
-    "أرض زراعية ومزارع": "cal/type/farm-land.ics",
     "أرض سكنية": "cal/type/residential-land.ics",
+    "أرض زراعية ومزارع": "cal/type/farm-land.ics",
     "عمارة": "cal/type/building.ics",
     "أرض تجارية": "cal/type/commercial-land.ics",
     "فندق": "cal/type/hotel.ics",
@@ -5896,7 +5896,6 @@
   },
   "cityTypes": {
     "غير محددة|محل ومعرض": "cal/city-type/unspecified-shop.ics",
-    "رياض الخبراء|أرض زراعية ومزارع": "cal/city-type/riyadh-alkhabra-farm-land.ics",
     "جدة|أرض سكنية": "cal/city-type/jeddah-residential-land.ics",
     "جدة|أرض زراعية ومزارع": "cal/city-type/jeddah-farm-land.ics",
     "مكة المكرمة|عمارة": "cal/city-type/makkah-building.ics",
@@ -5914,6 +5913,7 @@
     "تبوك|فيلا": "cal/city-type/tabuk-villa.ics",
     "تبوك|استراحة": "cal/city-type/tabuk-resthouse.ics",
     "تبوك|أرض سكنية": "cal/city-type/tabuk-residential-land.ics",
+    "رياض الخبراء|أرض زراعية ومزارع": "cal/city-type/riyadh-alkhabra-farm-land.ics",
     "الرياض|أرض تجارية": "cal/city-type/riyadh-commercial-land.ics",
     "وادي الدواسر|أرض زراعية ومزارع": "cal/city-type/wadi-aldawasir-farm-land.ics",
     "وادي الدواسر|أرض سكنية": "cal/city-type/wadi-aldawasir-residential-land.ics",
@@ -6156,12 +6156,12 @@
   "slugs": {
     "cities": {
       "غير محددة": "unspecified",
-      "رياض الخبراء": "riyadh-alkhabra",
       "جدة": "jeddah",
       "مكة المكرمة": "makkah",
       "الرياض": "riyadh",
       "تبوك": "tabuk",
       "تيماء": "tayma",
+      "رياض الخبراء": "riyadh-alkhabra",
       "وادي الدواسر": "wadi-aldawasir",
       "الأفلاج": "aflaj",
       "عفيف": "afif",
@@ -6246,8 +6246,8 @@
     },
     "types": {
       "محل ومعرض": "shop",
-      "أرض زراعية ومزارع": "farm-land",
       "أرض سكنية": "residential-land",
+      "أرض زراعية ومزارع": "farm-land",
       "عمارة": "building",
       "أرض تجارية": "commercial-land",
       "فندق": "hotel",
