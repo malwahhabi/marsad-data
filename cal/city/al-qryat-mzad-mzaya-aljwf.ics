@@ -1,0 +1,158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات القريات - مزاد مزايا الجوف -
+  محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في القريات - مزاد مزايا الجوف.
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-2206eb4f-dae7-4e84-8765-28f0eb464881@alwahhabi.com
+DTSTAMP:20261226T172500Z
+LAST-MODIFIED:20261226T172500Z
+DTSTART;TZID=Asia/Riyadh:20270106T100000
+DTEND;TZID=Asia/Riyadh:20270110T171000
+SUMMARY:فيلا – القريات - مزاد مزايا الجوف
+LOCATION:القريات - مزاد مزايا الجوف
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الق
+ ريات - مزاد مزايا الجوف\nالمنطقة: الجوف\nا
+ لافتتاح: 2027-01-06 10:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-10 17:10 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: مزايا الجوف\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/2206eb4f-dae7-4e84-8765-28f0eb464881\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2206eb4f-dae7-4e84-8765-28f0eb4
+ 64881
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  القريات - مزاد مزايا الجوف
+TRIGGER;VALUE=DATE-TIME:20270110T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-74f84740-c9c8-4658-843f-b60f48fca253@alwahhabi.com
+DTSTAMP:20261226T172500Z
+LAST-MODIFIED:20261226T172500Z
+DTSTART;TZID=Asia/Riyadh:20270106T100000
+DTEND;TZID=Asia/Riyadh:20270110T172000
+SUMMARY:دور – القريات - مزاد مزايا الجوف
+LOCATION:القريات - مزاد مزايا الجوف
+DESCRIPTION:نوع العقار: دور سكني\nالموقع: القري
+ ات - مزاد مزايا الجوف\nالمنطقة: الجوف\nالا
+ فتتاح: 2027-01-06 10:00 (توقيت الرياض)\nالإغلاق: 20
+ 27-01-10 17:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالم
+ زاد: مزايا الجوف\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/74f84740-c9c8-4658-843f-b60f48fca253\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/74f84740-c9c8-4658-843f-b60f48f
+ ca253
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور – 
+ القريات - مزاد مزايا الجوف
+TRIGGER;VALUE=DATE-TIME:20270110T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a1fbcfaa-cf99-4177-80dd-ef9e2e0dc7b8@alwahhabi.com
+DTSTAMP:20261226T172500Z
+LAST-MODIFIED:20261226T172500Z
+DTSTART;TZID=Asia/Riyadh:20270106T100000
+DTEND;TZID=Asia/Riyadh:20270110T170000
+SUMMARY:عمارة – القريات - مزاد مزايا الجوف
+LOCATION:القريات - مزاد مزايا الجوف
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: ال
+ قريات - مزاد مزايا الجوف\nالمنطقة: الجوف\n
+ الافتتاح: 2027-01-06 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2027-01-10 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ المزاد: مزايا الجوف\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/a1fbcfaa-cf99-4177-80dd-ef9e2e0dc7b8\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a1fbcfaa-cf99-4177-80dd-ef9e2e0
+ dc7b8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – القريات - مزاد مزايا الجوف
+TRIGGER;VALUE=DATE-TIME:20270110T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cc24309c-5cbb-4fe9-8267-9616d6619e5f@alwahhabi.com
+DTSTAMP:20261226T172500Z
+LAST-MODIFIED:20261226T172500Z
+DTSTART;TZID=Asia/Riyadh:20270106T100000
+DTEND;TZID=Asia/Riyadh:20270110T165000
+SUMMARY:عمارة – القريات - مزاد مزايا الجوف
+LOCATION:القريات - مزاد مزايا الجوف
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ وقع: القريات - مزاد مزايا الجوف\nالمنطقة: 
+ الجوف\nالافتتاح: 2027-01-06 10:00 (توقيت الرياض)\n
+ الإغلاق: 2027-01-10 16:50 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالمزاد: مزايا الجوف\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/cc24309c-5cbb-4fe9-8267-9616d6619e5f
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cc24309c-5cbb-4fe9-8267-9616d66
+ 19e5f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – القريات - مزاد مزايا الجوف
+TRIGGER;VALUE=DATE-TIME:20270110T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ecbe246a-b248-4f16-a4ce-88411a35a09a@alwahhabi.com
+DTSTAMP:20261226T172500Z
+LAST-MODIFIED:20261226T172500Z
+DTSTART;TZID=Asia/Riyadh:20270106T100000
+DTEND;TZID=Asia/Riyadh:20270110T164000
+SUMMARY:فيلا – القريات - مزاد مزايا الجوف
+LOCATION:القريات - مزاد مزايا الجوف
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الق
+ ريات - مزاد مزايا الجوف\nالمنطقة: الجوف\nا
+ لافتتاح: 2027-01-06 10:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-10 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: مزايا الجوف\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/ecbe246a-b248-4f16-a4ce-88411a35a09a\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ecbe246a-b248-4f16-a4ce-88411a3
+ 5a09a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  القريات - مزاد مزايا الجوف
+TRIGGER;VALUE=DATE-TIME:20270110T124000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR
