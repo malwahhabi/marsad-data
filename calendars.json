@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:25+03:00",
+  "generated_at": "2026-12-26T22:28+03:00",
   "base": "https://malwahhabi.github.io/marsad-data/",
   "all": "auctions.ics",
   "feeds": [
@@ -8,7 +8,7 @@
       "path": "auctions.ics",
       "name": "مزادات العقار - محمد الوهابي",
       "n": 1062,
-      "bytes": 1492752
+      "bytes": 1494729
     },
     {
       "id": "city:الرياض",
@@ -16,7 +16,7 @@
       "path": "cal/city/riyadh.ics",
       "name": "مزادات الرياض - محمد الوهابي",
       "n": 157,
-      "bytes": 217195
+      "bytes": 217949
     },
     {
       "id": "city:رياض الخبراء",
@@ -24,7 +24,7 @@
       "path": "cal/city/riyadh-alkhabra.ics",
       "name": "مزادات رياض الخبراء - محمد الوهابي",
       "n": 120,
-      "bytes": 178734
+      "bytes": 178764
     },
     {
       "id": "city:المدينة المنورة",
@@ -32,7 +32,7 @@
       "path": "cal/city/madinah.ics",
       "name": "مزادات المدينة المنورة - محمد الوهابي",
       "n": 100,
-      "bytes": 150325
+      "bytes": 150427
     },
     {
       "id": "city:مكة المكرمة",
@@ -48,7 +48,7 @@
       "path": "cal/city/jeddah.ics",
       "name": "مزادات جدة - محمد الوهابي",
       "n": 65,
-      "bytes": 88965
+      "bytes": 88998
     },
     {
       "id": "city:الأحساء",
@@ -232,7 +232,7 @@
       "path": "cal/city/tbrjl-mzad-mzaya-aljwf.ics",
       "name": "مزادات طبرجل - مزاد مزايا الجوف - محمد الوهابي",
       "n": 6,
-      "bytes": 8452
+      "bytes": 8872
     },
     {
       "id": "city:طريب",
@@ -272,7 +272,7 @@
       "path": "cal/city/al-qryat-mzad-mzaya-aljwf.ics",
       "name": "مزادات القريات - مزاد مزايا الجوف - محمد الوهابي",
       "n": 5,
-      "bytes": 7146
+      "bytes": 7496
     },
     {
       "id": "city:المزاحمية",
@@ -281,6 +281,14 @@
       "name": "مزادات المزاحمية - محمد الوهابي",
       "n": 5,
       "bytes": 7310
+    },
+    {
+      "id": "city:سكاكا",
+      "city": "سكاكا",
+      "path": "cal/city/sakaka.ics",
+      "name": "مزادات سكاكا - محمد الوهابي",
+      "n": 5,
+      "bytes": 7388
     },
     {
       "id": "city:عرعر",
@@ -323,14 +331,6 @@
       "bytes": 6050
     },
     {
-      "id": "city:سكاكا",
-      "city": "سكاكا",
-      "path": "cal/city/sakaka.ics",
-      "name": "مزادات سكاكا - محمد الوهابي",
-      "n": 4,
-      "bytes": 6048
-    },
-    {
       "id": "city:الأفلاج",
       "city": "الأفلاج",
       "path": "cal/city/aflaj.ics",
@@ -345,14 +345,6 @@
       "name": "مزادات تربة - محمد الوهابي",
       "n": 3,
       "bytes": 4886
-    },
-    {
-      "id": "city:سكاكا - مزاد مزايا الجوف",
-      "city": "سكاكا - مزاد مزايا الجوف",
-      "path": "cal/city/skaka-mzad-mzaya-aljwf.ics",
-      "name": "مزادات سكاكا - مزاد مزايا الجوف - محمد الوهابي",
-      "n": 3,
-      "bytes": 4533
     },
     {
       "id": "city:عيون الجواء",
@@ -473,6 +465,14 @@
       "name": "مزادات رماح - محمد الوهابي",
       "n": 2,
       "bytes": 3214
+    },
+    {
+      "id": "city:سكاكا - مزاد مزايا الجوف",
+      "city": "سكاكا - مزاد مزايا الجوف",
+      "path": "cal/city/skaka-mzad-mzaya-aljwf.ics",
+      "name": "مزادات سكاكا - مزاد مزايا الجوف - محمد الوهابي",
+      "n": 2,
+      "bytes": 3344
     },
     {
       "id": "city:شرورة",
@@ -688,7 +688,7 @@
       "path": "cal/city/dwma-aljndl-mzad-mzaya-aljwf.ics",
       "name": "مزادات دومة الجندل - مزاد مزايا الجوف - محمد الوهابي",
       "n": 1,
-      "bytes": 1978
+      "bytes": 2045
     },
     {
       "id": "city:رابغ",
@@ -712,7 +712,7 @@
       "path": "cal/city/zlwm-mzad-mzaya-aljwf.ics",
       "name": "مزادات زلوم - مزاد مزايا الجوف - محمد الوهابي",
       "n": 1,
-      "bytes": 1894
+      "bytes": 1964
     },
     {
       "id": "city:ساجر",
@@ -760,7 +760,7 @@
       "path": "cal/type/residential-land.ics",
       "name": "مزادات أرض سكنية - محمد الوهابي",
       "n": 256,
-      "bytes": 365861
+      "bytes": 366203
     },
     {
       "id": "type:فيلا",
@@ -768,7 +768,7 @@
       "path": "cal/type/villa.ics",
       "name": "مزادات فيلا - محمد الوهابي",
       "n": 231,
-      "bytes": 314038
+      "bytes": 314178
     },
     {
       "id": "type:أرض زراعية ومزارع",
@@ -776,7 +776,7 @@
       "path": "cal/type/farm-land.ics",
       "name": "مزادات أرض زراعية ومزارع - محمد الوهابي",
       "n": 207,
-      "bytes": 304461
+      "bytes": 304712
     },
     {
       "id": "type:عمارة",
@@ -784,15 +784,15 @@
       "path": "cal/type/building.ics",
       "name": "مزادات عمارة - محمد الوهابي",
       "n": 118,
-      "bytes": 164171
+      "bytes": 164311
     },
     {
       "id": "type:أرض تجارية",
       "type": "أرض تجارية",
       "path": "cal/type/commercial-land.ics",
       "name": "مزادات أرض تجارية - محمد الوهابي",
-      "n": 67,
-      "bytes": 96069
+      "n": 68,
+      "bytes": 98098
     },
     {
       "id": "type:شقة",
@@ -816,7 +816,7 @@
       "path": "cal/type/floor.ics",
       "name": "مزادات دور - محمد الوهابي",
       "n": 26,
-      "bytes": 34444
+      "bytes": 34514
     },
     {
       "id": "type:محل ومعرض",
@@ -840,7 +840,7 @@
       "path": "cal/type/premises.ics",
       "name": "مزادات مبنى - محمد الوهابي",
       "n": 12,
-      "bytes": 16578
+      "bytes": 16788
     },
     {
       "id": "type:محطة وقود",
@@ -863,8 +863,8 @@
       "type": "أخرى",
       "path": "cal/type/other.ics",
       "name": "مزادات أخرى - محمد الوهابي",
-      "n": 3,
-      "bytes": 4495
+      "n": 2,
+      "bytes": 3290
     },
     {
       "id": "type:قصر",
@@ -879,8 +879,8 @@
       "type": "__land",
       "path": "cal/type/all-lands.ics",
       "name": "مزادات الأراضي - محمد الوهابي",
-      "n": 530,
-      "bytes": 765243
+      "n": 531,
+      "bytes": 767865
     },
     {
       "id": "type:__bld",
@@ -888,7 +888,7 @@
       "path": "cal/type/buildings.ics",
       "name": "مزادات المباني والوحدات - محمد الوهابي",
       "n": 529,
-      "bytes": 724079
+      "bytes": 724639
     },
     {
       "id": "city-type:رياض الخبراء|أرض زراعية ومزارع",
@@ -897,7 +897,7 @@
       "path": "cal/city-type/riyadh-alkhabra-farm-land.ics",
       "name": "مزادات أرض زراعية ومزارع في رياض الخبراء - محمد الوهابي",
       "n": 113,
-      "bytes": 168693
+      "bytes": 168723
     },
     {
       "id": "city-type:الرياض|أرض سكنية",
@@ -923,8 +923,8 @@
       "type": "أرض تجارية",
       "path": "cal/city-type/riyadh-commercial-land.ics",
       "name": "مزادات أرض تجارية في الرياض - محمد الوهابي",
-      "n": 32,
-      "bytes": 44032
+      "n": 33,
+      "bytes": 45991
     },
     {
       "id": "city-type:مكة المكرمة|أرض سكنية",
@@ -969,7 +969,7 @@
       "path": "cal/city-type/jeddah-residential-land.ics",
       "name": "مزادات أرض سكنية في جدة - محمد الوهابي",
       "n": 24,
-      "bytes": 33873
+      "bytes": 33906
     },
     {
       "id": "city-type:المدينة المنورة|بيت",
@@ -987,7 +987,7 @@
       "path": "cal/city-type/madinah-residential-land.ics",
       "name": "مزادات أرض سكنية في المدينة المنورة - محمد الوهابي",
       "n": 21,
-      "bytes": 33590
+      "bytes": 33692
     },
     {
       "id": "city-type:حفر الباطن|فيلا",
@@ -1509,7 +1509,7 @@
       "path": "cal/city-type/tbrjl-mzad-mzaya-aljwf-farm-land.ics",
       "name": "مزادات أرض زراعية ومزارع في طبرجل - مزاد مزايا الجوف - محمد الوهابي",
       "n": 3,
-      "bytes": 4649
+      "bytes": 4859
     },
     {
       "id": "city-type:طبرجل - مزاد مزايا الجوف|مبنى",
@@ -1518,7 +1518,7 @@
       "path": "cal/city-type/tbrjl-mzad-mzaya-aljwf-premises.ics",
       "name": "مزادات مبنى في طبرجل - مزاد مزايا الجوف - محمد الوهابي",
       "n": 3,
-      "bytes": 4458
+      "bytes": 4668
     },
     {
       "id": "city-type:عنيزة|فيلا",
@@ -1680,7 +1680,7 @@
       "path": "cal/city-type/al-qryat-mzad-mzaya-aljwf-building.ics",
       "name": "مزادات عمارة في القريات - مزاد مزايا الجوف - محمد الوهابي",
       "n": 2,
-      "bytes": 3251
+      "bytes": 3391
     },
     {
       "id": "city-type:القريات - مزاد مزايا الجوف|فيلا",
@@ -1689,7 +1689,7 @@
       "path": "cal/city-type/al-qryat-mzad-mzaya-aljwf-villa.ics",
       "name": "مزادات فيلا في القريات - مزاد مزايا الجوف - محمد الوهابي",
       "n": 2,
-      "bytes": 3219
+      "bytes": 3359
     },
     {
       "id": "city-type:القويعية|فيلا",
@@ -2160,15 +2160,6 @@
       "bytes": 1941
     },
     {
-      "id": "city-type:الرياض|أخرى",
-      "city": "الرياض",
-      "type": "أخرى",
-      "path": "cal/city-type/riyadh-other.ics",
-      "name": "مزادات أخرى في الرياض - محمد الوهابي",
-      "n": 1,
-      "bytes": 1748
-    },
-    {
       "id": "city-type:الرياض|أرض زراعية ومزارع",
       "city": "الرياض",
       "type": "أرض زراعية ومزارع",
@@ -2364,7 +2355,7 @@
       "path": "cal/city-type/al-qryat-mzad-mzaya-aljwf-floor.ics",
       "name": "مزادات دور في القريات - مزاد مزايا الجوف - محمد الوهابي",
       "n": 1,
-      "bytes": 1904
+      "bytes": 1974
     },
     {
       "id": "city-type:القويعية|دور",
@@ -2850,7 +2841,7 @@
       "path": "cal/city-type/dwma-aljndl-mzad-mzaya-aljwf-residential-land.ics",
       "name": "مزادات أرض سكنية في دومة الجندل - مزاد مزايا الجوف - محمد الوهابي",
       "n": 1,
-      "bytes": 1998
+      "bytes": 2065
     },
     {
       "id": "city-type:رابغ|عمارة",
@@ -2904,7 +2895,7 @@
       "path": "cal/city-type/zlwm-mzad-mzaya-aljwf-residential-land.ics",
       "name": "مزادات أرض سكنية في زلوم - مزاد مزايا الجوف - محمد الوهابي",
       "n": 1,
-      "bytes": 1914
+      "bytes": 1984
     },
     {
       "id": "city-type:ساجر|فيلا",
@@ -2914,6 +2905,15 @@
       "name": "مزادات فيلا في ساجر - محمد الوهابي",
       "n": 1,
       "bytes": 1889
+    },
+    {
+      "id": "city-type:سكاكا|أرض زراعية ومزارع",
+      "city": "سكاكا",
+      "type": "أرض زراعية ومزارع",
+      "path": "cal/city-type/sakaka-farm-land.ics",
+      "name": "مزادات أرض زراعية ومزارع في سكاكا - محمد الوهابي",
+      "n": 1,
+      "bytes": 1927
     },
     {
       "id": "city-type:سكاكا|دور",
@@ -2940,16 +2940,7 @@
       "path": "cal/city-type/skaka-mzad-mzaya-aljwf-commercial-land.ics",
       "name": "مزادات أرض تجارية في سكاكا - مزاد مزايا الجوف - محمد الوهابي",
       "n": 1,
-      "bytes": 1936
-    },
-    {
-      "id": "city-type:سكاكا - مزاد مزايا الجوف|أرض زراعية ومزارع",
-      "city": "سكاكا - مزاد مزايا الجوف",
-      "type": "أرض زراعية ومزارع",
-      "path": "cal/city-type/skaka-mzad-mzaya-aljwf-farm-land.ics",
-      "name": "مزادات أرض زراعية ومزارع في سكاكا - مزاد مزايا الجوف - محمد الوهابي",
-      "n": 1,
-      "bytes": 1982
+      "bytes": 2006
     },
     {
       "id": "city-type:سكاكا - مزاد مزايا الجوف|أرض سكنية",
@@ -2958,7 +2949,7 @@
       "path": "cal/city-type/skaka-mzad-mzaya-aljwf-residential-land.ics",
       "name": "مزادات أرض سكنية في سكاكا - مزاد مزايا الجوف - محمد الوهابي",
       "n": 1,
-      "bytes": 1915
+      "bytes": 1985
     },
     {
       "id": "city-type:طبرجل|فيلا",
@@ -3227,7 +3218,7 @@
       "path": "cal/src/infath.ics",
       "name": "مزادات إنفاذ - محمد الوهابي",
       "n": 970,
-      "bytes": 1374072
+      "bytes": 1376049
     },
     {
       "id": "src:mobasher",
@@ -3276,6 +3267,26 @@
       "name": "مزادات زائد - محمد الوهابي",
       "n": 3,
       "bytes": 4826
+    },
+    {
+      "id": "city-type:الرياض|أخرى",
+      "city": "الرياض",
+      "type": "أخرى",
+      "path": "cal/city-type/riyadh-other.ics",
+      "name": "مزادات أخرى في الرياض - محمد الوهابي",
+      "n": 0,
+      "bytes": 628,
+      "empty": true
+    },
+    {
+      "id": "city-type:سكاكا - مزاد مزايا الجوف|أرض زراعية ومزارع",
+      "city": "سكاكا - مزاد مزايا الجوف",
+      "type": "أرض زراعية ومزارع",
+      "path": "cal/city-type/skaka-mzad-mzaya-aljwf-farm-land.ics",
+      "name": "مزادات أرض زراعية ومزارع في سكاكا - مزاد مزايا الجوف - محمد الوهابي",
+      "n": 0,
+      "bytes": 683,
+      "empty": true
     },
     {
       "id": "city-type:غير محددة|فيلا",
@@ -4210,16 +4221,6 @@
       "name": "مزادات بيت في حفر الباطن - محمد الوهابي",
       "n": 0,
       "bytes": 633,
-      "empty": true
-    },
-    {
-      "id": "city-type:سكاكا|أرض زراعية ومزارع",
-      "city": "سكاكا",
-      "type": "أرض زراعية ومزارع",
-      "path": "cal/city-type/sakaka-farm-land.ics",
-      "name": "مزادات أرض زراعية ومزارع في سكاكا - محمد الوهابي",
-      "n": 0,
-      "bytes": 650,
       "empty": true
     },
     {
@@ -6267,7 +6268,7 @@
     "سكاكا - مزاد مزايا الجوف|أرض سكنية": "cal/city-type/skaka-mzad-mzaya-aljwf-residential-land.ics",
     "طبرجل - مزاد مزايا الجوف|مبنى": "cal/city-type/tbrjl-mzad-mzaya-aljwf-premises.ics",
     "سكاكا - مزاد مزايا الجوف|أرض تجارية": "cal/city-type/skaka-mzad-mzaya-aljwf-commercial-land.ics",
-    "سكاكا - مزاد مزايا الجوف|أرض زراعية ومزارع": "cal/city-type/skaka-mzad-mzaya-aljwf-farm-land.ics",
+    "سكاكا|أرض زراعية ومزارع": "cal/city-type/sakaka-farm-land.ics",
     "دومة الجندل - مزاد مزايا الجوف|أرض سكنية": "cal/city-type/dwma-aljndl-mzad-mzaya-aljwf-residential-land.ics",
     "زلوم - مزاد مزايا الجوف|أرض سكنية": "cal/city-type/zlwm-mzad-mzaya-aljwf-residential-land.ics",
     "مكة المكرمة|أرض زراعية ومزارع": "cal/city-type/makkah-farm-land.ics",
@@ -6280,7 +6281,6 @@
     "طريب|دور": "cal/city-type/tryb-floor.ics",
     "بيشة|بيت": "cal/city-type/bisha-house.ics",
     "خيبر الجنوب|أرض سكنية": "cal/city-type/khybr-aljnwb-residential-land.ics",
-    "الرياض|أخرى": "cal/city-type/riyadh-other.ics",
     "نجران|أرض سكنية": "cal/city-type/najran-residential-land.ics",
     "طريب|أرض سكنية": "cal/city-type/tryb-residential-land.ics",
     "تثليث|محل ومعرض": "cal/city-type/tathlith-shop.ics",

@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-afdf5e31-1f51-48d2-bf3f-351959e63738@alwahhabi.com
-DTSTAMP:20261226T172500Z
-LAST-MODIFIED:20261226T172500Z
+DTSTAMP:20261226T192800Z
+LAST-MODIFIED:20261226T192800Z
 DTSTART;TZID=Asia/Riyadh:20270106T100000
 DTEND;TZID=Asia/Riyadh:20270110T183000
 SUMMARY:أرض سكنية – سكاكا - مزاد مزايا الجوف
@@ -30,11 +30,12 @@ LOCATION:سكاكا - مزاد مزايا الجوف
 DESCRIPTION:نوع العقار: أرض\nالموقع: سكاكا - مزا
  د مزايا الجوف\nالمنطقة: الجوف\nالافتتاح: 20
  27-01-06 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-10 18:30
-  (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: مزا
- يا الجوف\nصفحة المزاد: https://auctions.infath.gov.sa/auc
- tions/afdf5e31-1f51-48d2-bf3f-351959e63738\nمرصد المزادات: htt
- ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
- كد من صفحة المزاد قبل أي قرار.
+  (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤس
+ سة أوال المتحدة العقارية\nالمزاد: مزايا ا
+ لجوف\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/a
+ fdf5e31-1f51-48d2-bf3f-351959e63738\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/afdf5e31-1f51-48d2-bf3f-351959e
  63738
 STATUS:CONFIRMED
@@ -48,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-bbef2283-9482-49d1-bcd0-42ebef2a9cff@alwahhabi.com
-DTSTAMP:20261226T172500Z
-LAST-MODIFIED:20261226T172500Z
+DTSTAMP:20261226T192800Z
+LAST-MODIFIED:20261226T192800Z
 DTSTART;TZID=Asia/Riyadh:20270106T100000
 DTEND;TZID=Asia/Riyadh:20270110T181000
 SUMMARY:أرض تجارية – سكاكا - مزاد مزايا الجوف
@@ -57,11 +58,12 @@ LOCATION:سكاكا - مزاد مزايا الجوف
 DESCRIPTION:نوع العقار: أرض تجارية\nالموقع: سكا
  كا - مزاد مزايا الجوف\nالمنطقة: الجوف\nالا
  فتتاح: 2027-01-06 10:00 (توقيت الرياض)\nالإغلاق: 20
- 27-01-10 18:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالم
- زاد: مزايا الجوف\nصفحة المزاد: https://auctions.inf
- ath.gov.sa/auctions/bbef2283-9482-49d1-bcd0-42ebef2a9cff\nمرصد الم
- زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
- لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ 27-01-10 18:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: مؤسسة أوال المتحدة العقارية\nالمزاد:
+  مزايا الجوف\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/bbef2283-9482-49d1-bcd0-42ebef2a9cff\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/bbef2283-9482-49d1-bcd0-42ebef2
  a9cff
 STATUS:CONFIRMED
@@ -71,34 +73,6 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
  ارية – سكاكا - مزاد مزايا الجوف
 TRIGGER;VALUE=DATE-TIME:20270110T141000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-bc11b676-af85-4d31-97d7-840714f8751b@alwahhabi.com
-DTSTAMP:20261226T172500Z
-LAST-MODIFIED:20261226T172500Z
-DTSTART;TZID=Asia/Riyadh:20270106T100000
-DTEND;TZID=Asia/Riyadh:20270110T160000
-SUMMARY:أرض زراعية ومزارع – سكاكا - مزاد مزاي
- ا الجوف
-LOCATION:سكاكا - مزاد مزايا الجوف
-DESCRIPTION:نوع العقار: مزرعة\nالموقع: سكاكا - م
- زاد مزايا الجوف\nالمنطقة: الجوف\nالافتتاح
- : 2027-01-06 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-10 1
- 6:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: م
- زايا الجوف\nصفحة المزاد: https://auctions.infath.gov.sa
- /auctions/bc11b676-af85-4d31-97d7-840714f8751b\nمرصد المزادات:
-  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
- تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/bc11b676-af85-4d31-97d7-840714f
- 8751b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – سكاكا - مزاد مزايا الجوف
-TRIGGER;VALUE=DATE-TIME:20270110T120000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
