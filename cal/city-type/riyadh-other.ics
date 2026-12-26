@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أخرى في الرياض - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أخرى الجارية والقادمة في ا
+ لرياض.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-85cf41c5-86c1-4e59-82c7-2a9371408e03@alwahhabi.com
+DTSTAMP:20261226T152100Z
+LAST-MODIFIED:20261226T152100Z
+DTSTART;TZID=Asia/Riyadh:20270110T130000
+DTEND;TZID=Asia/Riyadh:20270113T170000
+SUMMARY:أخرى – الرياض
+LOCATION:الرياض
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض\nال
+ منطقة: الرياض\nالافتتاح: 2027-01-10 13:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-13 17:00 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالمزاد: نفائس الرياض\nسعر 
+ الافتتاح: 166\,000\,000 ر.س\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/85cf41c5-86c1-4e59-82c7-2a9371408e03\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/85cf41c5-86c1-4e59-82c7-2a93714
+ 08e03
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  الرياض
+TRIGGER;VALUE=DATE-TIME:20270113T130000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
