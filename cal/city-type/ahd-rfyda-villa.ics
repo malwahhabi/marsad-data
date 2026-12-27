@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في احد رفيدة - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ حد رفيدة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,60 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-00680206-8fad-494e-9f24-1874718df3cf@alwahhabi.com
+DTSTAMP:20261227T203900Z
+LAST-MODIFIED:20261227T203900Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T155000
+SUMMARY:فيلا 585 م² – احد رفيدة
+LOCATION:احد رفيدة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 585 
+ م²\nالموقع: احد رفيدة\nالمنطقة: عسير\nالاف
+ تتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغلاق: 2027
+ -01-13 15:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: شركة السدرة العقارية\nالمزاد: خير عسي
+ ر\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/0068020
+ 6-8fad-494e-9f24-1874718df3cf\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/00680206-8fad-494e-9f24-1874718
+ df3cf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 585
+  م² – احد رفيدة
+TRIGGER;VALUE=DATE-TIME:20270113T115000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7ff86a6d-67e4-40fb-8487-846ee9d2e0d7@alwahhabi.com
+DTSTAMP:20261227T203900Z
+LAST-MODIFIED:20261227T203900Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T154500
+SUMMARY:فيلا 700 م² – احد رفيدة
+LOCATION:احد رفيدة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 700 
+ م²\nالموقع: احد رفيدة\nالمنطقة: عسير\nالاف
+ تتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغلاق: 2027
+ -01-13 15:45 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: شركة السدرة العقارية\nالمزاد: خير عسي
+ ر\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/7ff86a6
+ d-67e4-40fb-8487-846ee9d2e0d7\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7ff86a6d-67e4-40fb-8487-846ee9d
+ 2e0d7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 700
+  م² – احد رفيدة
+TRIGGER;VALUE=DATE-TIME:20270113T114500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

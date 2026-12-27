@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-10153713-6712-40be-89ed-2f86be970a91@alwahhabi.com
-DTSTAMP:20261227T183600Z
-LAST-MODIFIED:20261227T183600Z
+DTSTAMP:20261227T203900Z
+LAST-MODIFIED:20261227T203900Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270104T185500
 SUMMARY:أرض زراعية ومزارع 77\,440 م² – حي مدينة 
@@ -51,8 +51,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3403caea-0706-4bba-82ce-882ff7ec644c@alwahhabi.com
-DTSTAMP:20261227T183600Z
-LAST-MODIFIED:20261227T183600Z
+DTSTAMP:20261227T203900Z
+LAST-MODIFIED:20261227T203900Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270104T184500
 SUMMARY:شقة 180 م² – حي الزهور، أبها
@@ -80,8 +80,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-6b262593-2f48-4722-8a68-6413a825f5d9@alwahhabi.com
-DTSTAMP:20261227T183600Z
-LAST-MODIFIED:20261227T183600Z
+DTSTAMP:20261227T203900Z
+LAST-MODIFIED:20261227T203900Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270104T183500
 SUMMARY:أرض زراعية ومزارع 39\,617 م² – حي الشرف،
@@ -110,8 +110,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7446cfbc-72f5-4b42-8e9b-95db14969cf1@alwahhabi.com
-DTSTAMP:20261227T183600Z
-LAST-MODIFIED:20261227T183600Z
+DTSTAMP:20261227T203900Z
+LAST-MODIFIED:20261227T203900Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270104T190000
 SUMMARY:أرض سكنية 35\,697 م² – حي حجلا، أبها
@@ -139,8 +139,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ab17d8f6-4092-476b-8510-f10f148f1335@alwahhabi.com
-DTSTAMP:20261227T183600Z
-LAST-MODIFIED:20261227T183600Z
+DTSTAMP:20261227T203900Z
+LAST-MODIFIED:20261227T203900Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270104T182000
 SUMMARY:أرض زراعية ومزارع 1\,768 م² – الخالدية،
@@ -169,8 +169,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d525e857-b071-40f6-a60a-ec1348043218@alwahhabi.com
-DTSTAMP:20261227T183600Z
-LAST-MODIFIED:20261227T183600Z
+DTSTAMP:20261227T203900Z
+LAST-MODIFIED:20261227T203900Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270104T181500
 SUMMARY:فيلا 300 م² – حي حجلا، أبها
@@ -198,8 +198,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e77bbee2-f12e-42ab-ba21-0e90d2dc555a@alwahhabi.com
-DTSTAMP:20261227T183600Z
-LAST-MODIFIED:20261227T183600Z
+DTSTAMP:20261227T203900Z
+LAST-MODIFIED:20261227T203900Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270104T183000
 SUMMARY:عمارة 313 م² – حي القابل، أبها
@@ -223,6 +223,90 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
  13 م² – حي القابل، أبها
 TRIGGER;VALUE=DATE-TIME:20270104T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4f2b18ab-c2d0-4a2f-809e-81391e003e88@alwahhabi.com
+DTSTAMP:20261227T203900Z
+LAST-MODIFIED:20261227T203900Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T150500
+SUMMARY:فيلا 373 م² – البديع، أبها
+LOCATION:أبها، البديع
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 373 
+ م²\nالموقع: أبها، البديع\nالمنطقة: عسير\nا
+ لافتتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-13 15:05 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: شركة السدرة العقارية\nالمزاد: خير 
+ عسير\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/4
+ f2b18ab-c2d0-4a2f-809e-81391e003e88\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4f2b18ab-c2d0-4a2f-809e-81391e0
+ 03e88
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 373
+  م² – البديع، أبها
+TRIGGER;VALUE=DATE-TIME:20270113T110500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-61062b87-e953-437b-ae14-01792a46402c@alwahhabi.com
+DTSTAMP:20261227T203900Z
+LAST-MODIFIED:20261227T203900Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T160500
+SUMMARY:أرض سكنية 90\,000 م² – أبها
+LOCATION:أبها
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 90\,000
+  م²\nالموقع: أبها\nالمنطقة: عسير\nالافتتاح:
+  2027-01-11 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-13 16
+ :05 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
+ ركة السدرة العقارية\nالمزاد: خير عسير\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/61062b87-e953-4
+ 37b-ae14-01792a46402c\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/61062b87-e953-437b-ae14-01792a4
+ 6402c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 90\,000 م² – أبها
+TRIGGER;VALUE=DATE-TIME:20270113T120500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b11c80b9-e903-4e78-befa-a535b737ee15@alwahhabi.com
+DTSTAMP:20261227T203900Z
+LAST-MODIFIED:20261227T203900Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T154000
+SUMMARY:فيلا 578 م² – الضباب، أبها
+LOCATION:أبها، الضباب
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 578 
+ م²\nالموقع: أبها، الضباب\nالمنطقة: عسير\nا
+ لافتتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-13 15:40 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: شركة السدرة العقارية\nالمزاد: خير 
+ عسير\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b
+ 11c80b9-e903-4e78-befa-a535b737ee15\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b11c80b9-e903-4e78-befa-a535b73
+ 7ee15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 578
+  م² – الضباب، أبها
+TRIGGER;VALUE=DATE-TIME:20270113T114000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

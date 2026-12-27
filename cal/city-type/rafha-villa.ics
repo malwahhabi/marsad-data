@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-b209174a-ab2d-4f8e-ae13-2cb9613a72da@alwahhabi.com
-DTSTAMP:20261227T183600Z
-LAST-MODIFIED:20261227T183600Z
+DTSTAMP:20261227T203900Z
+LAST-MODIFIED:20261227T203900Z
 DTSTART;TZID=Asia/Riyadh:20261229T110000
 DTEND;TZID=Asia/Riyadh:20261231T163000
 SUMMARY:فيلا 706 م² – رفحاء
@@ -46,6 +46,35 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 706
   م² – رفحاء
 TRIGGER;VALUE=DATE-TIME:20261231T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ca534125-55e1-473a-bc45-b42b0e290b20@alwahhabi.com
+DTSTAMP:20261227T203900Z
+LAST-MODIFIED:20261227T203900Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T162000
+SUMMARY:فيلا 735 م² – الورود، رفحاء
+LOCATION:رفحاء، الورود
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 735 
+ م²\nالموقع: رفحاء، الورود\nالمنطقة: الحدو
+ د الشمالية\nالافتتاح: 2027-01-09 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2027-01-11 16:20 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: شركة نحن العنوان للخ
+ دمات العقارية\nالمزاد: نفل الشمال\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/ca534125-55e1-473a-bc4
+ 5-b42b0e290b20\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ca534125-55e1-473a-bc45-b42b0e2
+ 90b20
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 735
+  م² – الورود، رفحاء
+TRIGGER;VALUE=DATE-TIME:20270111T122000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

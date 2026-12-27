@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-917cd7e9-6ff8-4c16-9751-0971304c8351@alwahhabi.com
-DTSTAMP:20261227T183600Z
-LAST-MODIFIED:20261227T183600Z
+DTSTAMP:20261227T203900Z
+LAST-MODIFIED:20261227T203900Z
 DTSTART;TZID=Asia/Riyadh:20261229T110000
 DTEND;TZID=Asia/Riyadh:20261231T165000
 SUMMARY:فيلا 720 م² – عرعر
@@ -45,6 +45,35 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 720
   م² – عرعر
 TRIGGER;VALUE=DATE-TIME:20261231T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3e04a3d1-eaf2-455a-8afc-9f28debbb4cd@alwahhabi.com
+DTSTAMP:20261227T203900Z
+LAST-MODIFIED:20261227T203900Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T172000
+SUMMARY:فيلا 540 م² – عرعر
+LOCATION:عرعر
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 540 
+ م²\nالموقع: عرعر\nالمنطقة: الحدود الشمالي
+ ة\nالافتتاح: 2027-01-09 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-11 17:20 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة نحن العنوان للخدمات العقا
+ رية\nالمزاد: نفل الشمال\nصفحة المزاد: https://
+ auctions.infath.gov.sa/auctions/3e04a3d1-eaf2-455a-8afc-9f28debbb4cd\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/3e04a3d1-eaf2-455a-8afc-9f28deb
+ bb4cd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 540
+  م² – عرعر
+TRIGGER;VALUE=DATE-TIME:20270111T132000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
