@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في غير محددة - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات شقة الجارية والقادمة في غي
+ ر محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,56 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-102d989a-5ad0-4303-b683-d7e91e5fe36f@alwahhabi.com
+DTSTAMP:20261227T141000Z
+LAST-MODIFIED:20261227T141000Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T160000
+SUMMARY:شقة 168 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 168 م
+ ²\nالافتتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-13 16:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: خير عسير\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/102d989a-5ad0-4303-b683-d7e91e5fe36f\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/102d989a-5ad0-4303-b683-d7e91e5
+ fe36f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 168 
+ م²
+TRIGGER;VALUE=DATE-TIME:20270113T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-78ac5cb8-176d-4152-b0fd-00abe7a3d9c9@alwahhabi.com
+DTSTAMP:20261227T141000Z
+LAST-MODIFIED:20261227T141000Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T155500
+SUMMARY:شقة 181 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 181 م
+ ²\nالافتتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-13 15:55 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: خير عسير\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/78ac5cb8-176d-4152-b0fd-00abe7a3d9c9\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/78ac5cb8-176d-4152-b0fd-00abe7a
+ 3d9c9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 181 
+ م²
+TRIGGER;VALUE=DATE-TIME:20270113T115500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
