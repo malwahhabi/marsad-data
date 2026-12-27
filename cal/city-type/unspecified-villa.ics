@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في غير محددة - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في غ
+ ير محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,85 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-3e04a3d1-eaf2-455a-8afc-9f28debbb4cd@alwahhabi.com
+DTSTAMP:20261227T100200Z
+LAST-MODIFIED:20261227T100200Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T172000
+SUMMARY:فيلا 540 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 540 
+ م²\nالافتتاح: 2027-01-09 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2027-01-11 17:20 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: نفل الشمال\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/3e04a3d1-eaf2-455a-8afc-9f28debbb4cd\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/3e04a3d1-eaf2-455a-8afc-9f28deb
+ bb4cd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 540
+  م²
+TRIGGER;VALUE=DATE-TIME:20270111T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7152fcea-0378-4d6f-83e4-67936d191d89@alwahhabi.com
+DTSTAMP:20261227T100200Z
+LAST-MODIFIED:20261227T100200Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T164000
+SUMMARY:فيلا 600 م² – العويقيلة
+LOCATION:العويقيلة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالموقع: العويقيلة\nالافتتاح: 2027-01-09 10:00
+  (توقيت الرياض)\nالإغلاق: 2027-01-11 16:40 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: نفل الشمال
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/7152fcea-
+ 0378-4d6f-83e4-67936d191d89\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7152fcea-0378-4d6f-83e4-67936d1
+ 91d89
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م² – العويقيلة
+TRIGGER;VALUE=DATE-TIME:20270111T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ca534125-55e1-473a-bc45-b42b0e290b20@alwahhabi.com
+DTSTAMP:20261227T100200Z
+LAST-MODIFIED:20261227T100200Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T162000
+SUMMARY:فيلا 735 م² – الورود
+LOCATION:الورود
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 735 
+ م²\nالموقع: الورود\nالافتتاح: 2027-01-09 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2027-01-11 16:20 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالمزاد: نفل الشمال\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/ca534125-55e1-4
+ 73a-bc45-b42b0e290b20\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ca534125-55e1-473a-bc45-b42b0e2
+ 90b20
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 735
+  م² – الورود
+TRIGGER;VALUE=DATE-TIME:20270111T122000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
