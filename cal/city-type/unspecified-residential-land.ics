@@ -20,9 +20,63 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-95679847-baad-4435-9d6c-056fdf64f4a4@alwahhabi.com
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T165000
+SUMMARY:أرض سكنية 660 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 660 م
+ ²\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-31 16:50 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مغانم نجد\nسعر الافتتاح: 101\,500 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/9567984
+ 7-baad-4435-9d6c-056fdf64f4a4\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/95679847-baad-4435-9d6c-056fdf6
+ 4f4a4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 660 م²
+TRIGGER;VALUE=DATE-TIME:20261231T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9c3ed78c-54e1-4839-b957-8e52284a83e1@alwahhabi.com
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T170000
+SUMMARY:أرض سكنية 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-31 17:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مغانم نجد\nسعر الافتتاح: 101\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/9c3ed78
+ c-54e1-4839-b957-8e52284a83e1\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9c3ed78c-54e1-4839-b957-8e52284
+ a83e1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م²
+TRIGGER;VALUE=DATE-TIME:20261231T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-71221577-41b4-4d95-900a-498d0c7b793d@alwahhabi.com
-DTSTAMP:20261227T100200Z
-LAST-MODIFIED:20261227T100200Z
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
 DTSTART;TZID=Asia/Riyadh:20270109T100000
 DTEND;TZID=Asia/Riyadh:20270111T170000
 SUMMARY:أرض سكنية 720 م²
@@ -48,8 +102,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c8a30ec5-04c8-4af9-a5b5-d49e1cde4423@alwahhabi.com
-DTSTAMP:20261227T100200Z
-LAST-MODIFIED:20261227T100200Z
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
 DTSTART;TZID=Asia/Riyadh:20270109T100000
 DTEND;TZID=Asia/Riyadh:20270111T160000
 SUMMARY:أرض سكنية 910 م²

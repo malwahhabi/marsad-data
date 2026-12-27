@@ -20,9 +20,64 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-8ebc285c-2e5b-4fe0-a2d3-a67d9550292d@alwahhabi.com
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T171000
+SUMMARY:فيلا 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-31 17:10 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: مغانم نجد\nسعر الافتتاح: 294\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/8ebc
+ 285c-2e5b-4fe0-a2d3-a67d9550292d\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8ebc285c-2e5b-4fe0-a2d3-a67d955
+ 0292d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م²
+TRIGGER;VALUE=DATE-TIME:20261231T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-aa4d0879-4bfb-49fd-a908-c09d87829e2d@alwahhabi.com
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T180000
+SUMMARY:فيلا 568 م² – الملك فهد
+LOCATION:الملك فهد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 568 
+ م²\nالموقع: الملك فهد\nالافتتاح: 2026-12-29 10:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-31 18:00 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: مغانم نجد\nس
+ عر الافتتاح: 332\,000 ر.س\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/aa4d0879-4bfb-49fd-a908-c09d87829e2d\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/aa4d0879-4bfb-49fd-a908-c09d878
+ 29e2d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 568
+  م² – الملك فهد
+TRIGGER;VALUE=DATE-TIME:20261231T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-3e04a3d1-eaf2-455a-8afc-9f28debbb4cd@alwahhabi.com
-DTSTAMP:20261227T100200Z
-LAST-MODIFIED:20261227T100200Z
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
 DTSTART;TZID=Asia/Riyadh:20270109T100000
 DTEND;TZID=Asia/Riyadh:20270111T172000
 SUMMARY:فيلا 540 م²
@@ -48,8 +103,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7152fcea-0378-4d6f-83e4-67936d191d89@alwahhabi.com
-DTSTAMP:20261227T100200Z
-LAST-MODIFIED:20261227T100200Z
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
 DTSTART;TZID=Asia/Riyadh:20270109T100000
 DTEND;TZID=Asia/Riyadh:20270111T164000
 SUMMARY:فيلا 600 م² – العويقيلة
@@ -75,8 +130,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ca534125-55e1-473a-bc45-b42b0e290b20@alwahhabi.com
-DTSTAMP:20261227T100200Z
-LAST-MODIFIED:20261227T100200Z
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
 DTSTART;TZID=Asia/Riyadh:20270109T100000
 DTEND;TZID=Asia/Riyadh:20270111T162000
 SUMMARY:فيلا 735 م² – الورود

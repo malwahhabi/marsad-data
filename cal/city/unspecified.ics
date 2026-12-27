@@ -19,38 +19,280 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:saudiauctions-48609@alwahhabi.com
-DTSTAMP:20261227T100200Z
-LAST-MODIFIED:20261227T100200Z
-DTSTART;TZID=Asia/Riyadh:20261220T130000
-DTEND;TZID=Asia/Riyadh:20261227T150000
-SUMMARY:محل ومعرض 1 م²
-LOCATION:السعودية للمزادات
-DESCRIPTION:نوع العقار: محل ومعرض\nالمساحة: 1 م²\
- nالافتتاح: 2026-12-20 13:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-27 15:00 (توقيت الرياض)\nالمنصة: السعو
- دية للمزادات\nالشركة: شركة الشرق الأوسط ل
- لمزاد العلني\nالمزاد: مزاد 285 شركة جواهر ا
- لحديد التجارية بالتعاون مع أمين الافلاس 
- راشد عبدالله عواجي - شركة رياندا للاستشا
- رات المهنية\nسعر الافتتاح: 900 ر.س\nصفحة الم
- زاد: https://auctions.com.sa/auction_live/33957\nمرصد المزاد
- ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
- ية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.com.sa/auction_live/33957
+UID:infath-26188952-2930-4021-b484-a602bdc18a8d@alwahhabi.com
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T164000
+SUMMARY:أرض زراعية ومزارع 69\,800 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 69\,800 م²\n
+ الافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2026-12-31 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ المزاد: مغانم نجد\nسعر الافتتاح: 1\,100\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/2618895
+ 2-2930-4021-b484-a602bdc18a8d\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/26188952-2930-4021-b484-a602bdc
+ 18a8d
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
- عرض 1 م²
-TRIGGER;VALUE=DATE-TIME:20261227T110000Z
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 69\,800 م²
+TRIGGER;VALUE=DATE-TIME:20261231T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-334b0ade-14d2-4a80-9fd5-9674aa1f791e@alwahhabi.com
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T172000
+SUMMARY:أخرى 792 م² – الملك فهد
+LOCATION:الملك فهد
+DESCRIPTION:نوع العقار: أخرى\nالمساحة: 792 م²\nالم
+ وقع: الملك فهد\nالافتتاح: 2026-12-29 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-31 17:20 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالمزاد: مغانم نجد\nسعر الا
+ فتتاح: 344\,000 ر.س\nصفحة المزاد: https://auctions.infath
+ .gov.sa/auctions/334b0ade-14d2-4a80-9fd5-9674aa1f791e\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/334b0ade-14d2-4a80-9fd5-9674aa1
+ f791e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 792
+  م² – الملك فهد
+TRIGGER;VALUE=DATE-TIME:20261231T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-54524623-2c26-4ac8-b995-910ceb9d30fd@alwahhabi.com
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T173000
+SUMMARY:بيت 227 م² – العزيزية
+LOCATION:العزيزية
+DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 227 م²\
+ nالموقع: العزيزية\nالافتتاح: 2026-12-29 10:00 (تو
+ قيت الرياض)\nالإغلاق: 2026-12-31 17:30 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالمزاد: مغانم نجد\nسعر
+  الافتتاح: 78\,500 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/54524623-2c26-4ac8-b995-910ceb9d30fd\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/54524623-2c26-4ac8-b995-910ceb9
+ d30fd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 227 
+ م² – العزيزية
+TRIGGER;VALUE=DATE-TIME:20261231T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-740b4b62-e823-4d23-81af-b77297ca0717@alwahhabi.com
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T175000
+SUMMARY:أرض زراعية ومزارع 1\,000\,000 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمس
+ احة: 1\,000\,000 م²\nالافتتاح: 2026-12-29 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-31 17:50 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالمزاد: مغانم نجد\nسعر الا
+ فتتاح: 3\,300\,000 ر.س\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/740b4b62-e823-4d23-81af-b77297ca0717\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/740b4b62-e823-4d23-81af-b77297c
+ a0717
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 1\,000\,000 م²
+TRIGGER;VALUE=DATE-TIME:20261231T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8ebc285c-2e5b-4fe0-a2d3-a67d9550292d@alwahhabi.com
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T171000
+SUMMARY:فيلا 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
+ م²\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-31 17:10 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: مغانم نجد\nسعر الافتتاح: 294\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/8ebc
+ 285c-2e5b-4fe0-a2d3-a67d9550292d\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8ebc285c-2e5b-4fe0-a2d3-a67d955
+ 0292d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
+  م²
+TRIGGER;VALUE=DATE-TIME:20261231T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-95679847-baad-4435-9d6c-056fdf64f4a4@alwahhabi.com
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T165000
+SUMMARY:أرض سكنية 660 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 660 م
+ ²\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-31 16:50 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مغانم نجد\nسعر الافتتاح: 101\,500 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/9567984
+ 7-baad-4435-9d6c-056fdf64f4a4\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/95679847-baad-4435-9d6c-056fdf6
+ 4f4a4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 660 م²
+TRIGGER;VALUE=DATE-TIME:20261231T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9c3ed78c-54e1-4839-b957-8e52284a83e1@alwahhabi.com
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T170000
+SUMMARY:أرض سكنية 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-31 17:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: مغانم نجد\nسعر الافتتاح: 101\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/9c3ed78
+ c-54e1-4839-b957-8e52284a83e1\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9c3ed78c-54e1-4839-b957-8e52284
+ a83e1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م²
+TRIGGER;VALUE=DATE-TIME:20261231T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-aa4d0879-4bfb-49fd-a908-c09d87829e2d@alwahhabi.com
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T180000
+SUMMARY:فيلا 568 م² – الملك فهد
+LOCATION:الملك فهد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 568 
+ م²\nالموقع: الملك فهد\nالافتتاح: 2026-12-29 10:00 
+ (توقيت الرياض)\nالإغلاق: 2026-12-31 18:00 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: مغانم نجد\nس
+ عر الافتتاح: 332\,000 ر.س\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/aa4d0879-4bfb-49fd-a908-c09d87829e2d\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/aa4d0879-4bfb-49fd-a908-c09d878
+ 29e2d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 568
+  م² – الملك فهد
+TRIGGER;VALUE=DATE-TIME:20261231T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e6f31f17-9071-4932-a4a3-5815b7021413@alwahhabi.com
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T163000
+SUMMARY:أرض زراعية ومزارع 100\,000 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 100\,000 م²\
+ nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-31 16:30 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالمزاد: مغانم نجد\nسعر الافتتاح: 2\,550\,000 ر
+ .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/e6f31f
+ 17-9071-4932-a4a3-5815b7021413\nمرصد المزادات: https://alwahha
+ bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e6f31f17-9071-4932-a4a3-5815b70
+ 21413
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 100\,000 م²
+TRIGGER;VALUE=DATE-TIME:20261231T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f14906fe-9b29-4e46-982b-fd24f00ed4f3@alwahhabi.com
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T174000
+SUMMARY:أرض زراعية ومزارع 50\,000 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض زراعية ومزارع\nالمس
+ احة: 50\,000 م²\nالافتتاح: 2026-12-29 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-31 17:40 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالمزاد: مغانم نجد\nسعر الافت
+ تاح: 1\,350\,000 ر.س\nصفحة المزاد: https://auctions.infath.
+ gov.sa/auctions/f14906fe-9b29-4e46-982b-fd24f00ed4f3\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f14906fe-9b29-4e46-982b-fd24f00
+ ed4f3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 50\,000 م²
+TRIGGER;VALUE=DATE-TIME:20261231T134000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3e04a3d1-eaf2-455a-8afc-9f28debbb4cd@alwahhabi.com
-DTSTAMP:20261227T100200Z
-LAST-MODIFIED:20261227T100200Z
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
 DTSTART;TZID=Asia/Riyadh:20270109T100000
 DTEND;TZID=Asia/Riyadh:20270111T172000
 SUMMARY:فيلا 540 م²
@@ -76,8 +318,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-71221577-41b4-4d95-900a-498d0c7b793d@alwahhabi.com
-DTSTAMP:20261227T100200Z
-LAST-MODIFIED:20261227T100200Z
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
 DTSTART;TZID=Asia/Riyadh:20270109T100000
 DTEND;TZID=Asia/Riyadh:20270111T170000
 SUMMARY:أرض سكنية 720 م²
@@ -103,8 +345,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7152fcea-0378-4d6f-83e4-67936d191d89@alwahhabi.com
-DTSTAMP:20261227T100200Z
-LAST-MODIFIED:20261227T100200Z
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
 DTSTART;TZID=Asia/Riyadh:20270109T100000
 DTEND;TZID=Asia/Riyadh:20270111T164000
 SUMMARY:فيلا 600 م² – العويقيلة
@@ -130,8 +372,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c8a30ec5-04c8-4af9-a5b5-d49e1cde4423@alwahhabi.com
-DTSTAMP:20261227T100200Z
-LAST-MODIFIED:20261227T100200Z
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
 DTSTART;TZID=Asia/Riyadh:20270109T100000
 DTEND;TZID=Asia/Riyadh:20270111T160000
 SUMMARY:أرض سكنية 910 م²
@@ -157,8 +399,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ca534125-55e1-473a-bc45-b42b0e290b20@alwahhabi.com
-DTSTAMP:20261227T100200Z
-LAST-MODIFIED:20261227T100200Z
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
 DTSTART;TZID=Asia/Riyadh:20270109T100000
 DTEND;TZID=Asia/Riyadh:20270111T162000
 SUMMARY:فيلا 735 م² – الورود

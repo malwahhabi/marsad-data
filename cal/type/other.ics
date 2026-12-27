@@ -19,9 +19,36 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:infath-334b0ade-14d2-4a80-9fd5-9674aa1f791e@alwahhabi.com
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T172000
+SUMMARY:أخرى 792 م² – الملك فهد
+LOCATION:الملك فهد
+DESCRIPTION:نوع العقار: أخرى\nالمساحة: 792 م²\nالم
+ وقع: الملك فهد\nالافتتاح: 2026-12-29 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2026-12-31 17:20 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالمزاد: مغانم نجد\nسعر الا
+ فتتاح: 344\,000 ر.س\nصفحة المزاد: https://auctions.infath
+ .gov.sa/auctions/334b0ade-14d2-4a80-9fd5-9674aa1f791e\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/334b0ade-14d2-4a80-9fd5-9674aa1
+ f791e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى 792
+  م² – الملك فهد
+TRIGGER;VALUE=DATE-TIME:20261231T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:saudiauctions-48745@alwahhabi.com
-DTSTAMP:20261227T100200Z
-LAST-MODIFIED:20261227T100200Z
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
 DTSTART;TZID=Asia/Riyadh:20270101T090000
 DTEND;TZID=Asia/Riyadh:20270107T220000
 SUMMARY:أخرى 4\,869 م² – مكة المكرمة
@@ -48,8 +75,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:zayid-F9ED34F0-E9C0-4901-4BE9-08DF5C30C596@alwahhabi.com
-DTSTAMP:20261227T100200Z
-LAST-MODIFIED:20261227T100200Z
+DTSTAMP:20261227T120600Z
+LAST-MODIFIED:20261227T120600Z
 DTSTART;TZID=Asia/Riyadh:20270318T140000
 DTEND;TZID=Asia/Riyadh:20270325T160000
 SUMMARY:أخرى 9\,234 م² – المدينة الصناعية، المد
