@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-35a2a016-7722-4834-8c8e-b078cab815fb@alwahhabi.com
-DTSTAMP:20261228T170900Z
-LAST-MODIFIED:20261228T170900Z
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:أرض زراعية ومزارع 5\,000\,000 م² – حي العف
@@ -51,8 +51,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-4ba0ad67-d030-4faa-9007-34a6c9cb3da9@alwahhabi.com
-DTSTAMP:20261228T170900Z
-LAST-MODIFIED:20261228T170900Z
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T155000
 SUMMARY:أرض زراعية ومزارع 378 م² – حي النهضة، 
@@ -81,8 +81,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7c527ee3-483f-412a-ad6b-3d72c679cd44@alwahhabi.com
-DTSTAMP:20261228T170900Z
-LAST-MODIFIED:20261228T170900Z
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T165000
 SUMMARY:أرض زراعية ومزارع 6\,000 م² – حي القطار
@@ -111,8 +111,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a75dca86-43d1-4c9a-b7c8-97156c6c2301@alwahhabi.com
-DTSTAMP:20261228T170900Z
-LAST-MODIFIED:20261228T170900Z
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T161000
 SUMMARY:أرض زراعية ومزارع 365 م² – حي الخالدية
@@ -141,8 +141,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b95bc116-99cd-47f6-af74-e041bcc476b4@alwahhabi.com
-DTSTAMP:20261228T170900Z
-LAST-MODIFIED:20261228T170900Z
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T162000
 SUMMARY:أرض زراعية ومزارع 230 م² – طريق، الخرج
@@ -170,20 +170,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3d087b7c-841b-4199-a3e3-e09d40a53106@alwahhabi.com
-DTSTAMP:20261228T170900Z
-LAST-MODIFIED:20261228T170900Z
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
 DTSTART;TZID=Asia/Riyadh:20270117T120000
 DTEND;TZID=Asia/Riyadh:20270119T180000
 SUMMARY:أرض زراعية ومزارع 454\,233 م² – الخرج
 LOCATION:الخرج
 DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 454\,233 م²\
- nالموقع: الخرج\nالافتتاح: 2027-01-17 12:00 (توقيت 
- الرياض)\nالإغلاق: 2027-01-19 18:00 (توقيت الرياض)\
- nالمنصة: إنفاذ\nالمزاد: مستقبل الخرج\nصفحة
-  المزاد: https://auctions.infath.gov.sa/auctions/3d087b7c-841b-4199-
- a3e3-e09d40a53106\nمرصد المزادات: https://alwahhabi.com/mazada
- t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
+ nالموقع: الخرج\nالمنطقة: الرياض\nالافتتاح:
+  2027-01-17 12:00 (توقيت الرياض)\nالإغلاق: 2027-01-19 18
+ :00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
+ ركة وصلت للخدمات العقارية\nالمزاد: مستقب
+ ل الخرج\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/3d087b7c-841b-4199-a3e3-e09d40a53106\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/3d087b7c-841b-4199-a3e3-e09d40a
  53106
 STATUS:CONFIRMED
@@ -196,75 +197,22 @@ TRIGGER;VALUE=DATE-TIME:20270119T140000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-4cf31cb2-1ffa-4347-8033-4816a40463bf@alwahhabi.com
-DTSTAMP:20261228T170900Z
-LAST-MODIFIED:20261228T170900Z
-DTSTART;TZID=Asia/Riyadh:20270117T120000
-DTEND;TZID=Asia/Riyadh:20270119T181000
-SUMMARY:أرض زراعية ومزارع 104\,000 م² – الخرج
-LOCATION:الخرج
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 104\,000 م²\
- nالموقع: الخرج\nالافتتاح: 2027-01-17 12:00 (توقيت 
- الرياض)\nالإغلاق: 2027-01-19 18:10 (توقيت الرياض)\
- nالمنصة: إنفاذ\nالمزاد: مستقبل الخرج\nصفحة
-  المزاد: https://auctions.infath.gov.sa/auctions/4cf31cb2-1ffa-4347-
- 8033-4816a40463bf\nمرصد المزادات: https://alwahhabi.com/mazada
- t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/4cf31cb2-1ffa-4347-8033-4816a40
- 463bf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 104\,000 م² – الخرج
-TRIGGER;VALUE=DATE-TIME:20270119T141000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-5bbd73f5-f35c-4e40-9aa2-f43afc09438d@alwahhabi.com
-DTSTAMP:20261228T170900Z
-LAST-MODIFIED:20261228T170900Z
-DTSTART;TZID=Asia/Riyadh:20270117T120000
-DTEND;TZID=Asia/Riyadh:20270119T183000
-SUMMARY:أرض سكنية 625 م² – الخرج
-LOCATION:الخرج
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 625 م
- ²\nالموقع: الخرج\nالافتتاح: 2027-01-17 12:00 (توقي
- ت الرياض)\nالإغلاق: 2027-01-19 18:30 (توقيت الريا
- ض)\nالمنصة: إنفاذ\nالمزاد: مستقبل الخرج\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/5bbd73f5-f35c-4
- e40-9aa2-f43afc09438d\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/5bbd73f5-f35c-4e40-9aa2-f43afc0
- 9438d
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 625 م² – الخرج
-TRIGGER;VALUE=DATE-TIME:20270119T143000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-6ce71450-5fef-41c0-9476-99923deadc17@alwahhabi.com
-DTSTAMP:20261228T170900Z
-LAST-MODIFIED:20261228T170900Z
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
 DTSTART;TZID=Asia/Riyadh:20270117T120000
 DTEND;TZID=Asia/Riyadh:20270119T181500
 SUMMARY:فيلا 526 م² – حي طويق، الخرج
 LOCATION:الخرج، حي طويق
 DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 526 
- م²\nالموقع: الخرج، حي طويق\nالافتتاح: 2027-01-
- 17 12:00 (توقيت الرياض)\nالإغلاق: 2027-01-19 18:15 (تو
- قيت الرياض)\nالمنصة: إنفاذ\nالمزاد: مستقبل
-  الخرج\nصفحة المزاد: https://auctions.infath.gov.sa/auction
- s/6ce71450-5fef-41c0-9476-99923deadc17\nمرصد المزادات: https:/
- /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
-  من صفحة المزاد قبل أي قرار.
+ م²\nالموقع: الخرج، حي طويق\nالمنطقة: الريا
+ ض\nالافتتاح: 2027-01-17 12:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-19 18:15 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة وصلت للخدمات العقارية\nال
+ مزاد: مستقبل الخرج\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/6ce71450-5fef-41c0-9476-99923deadc17\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/6ce71450-5fef-41c0-9476-99923de
  adc17
 STATUS:CONFIRMED
@@ -277,76 +225,23 @@ TRIGGER;VALUE=DATE-TIME:20270119T141500Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-d617b674-6f39-47b4-afd4-a416f439d7e7@alwahhabi.com
-DTSTAMP:20261228T170900Z
-LAST-MODIFIED:20261228T170900Z
-DTSTART;TZID=Asia/Riyadh:20270117T120000
-DTEND;TZID=Asia/Riyadh:20270119T182500
-SUMMARY:أرض سكنية 575 م² – الخرج
-LOCATION:الخرج
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 575 م
- ²\nالموقع: الخرج\nالافتتاح: 2027-01-17 12:00 (توقي
- ت الرياض)\nالإغلاق: 2027-01-19 18:25 (توقيت الريا
- ض)\nالمنصة: إنفاذ\nالمزاد: مستقبل الخرج\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/d617b674-6f39-4
- 7b4-afd4-a416f439d7e7\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d617b674-6f39-47b4-afd4-a416f43
- 9d7e7
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 575 م² – الخرج
-TRIGGER;VALUE=DATE-TIME:20270119T142500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-dc1f4d91-c972-4ab7-86b1-c0f6c3d04ea0@alwahhabi.com
-DTSTAMP:20261228T170900Z
-LAST-MODIFIED:20261228T170900Z
-DTSTART;TZID=Asia/Riyadh:20270117T120000
-DTEND;TZID=Asia/Riyadh:20270119T182000
-SUMMARY:بيت 107 م² – الخرج
-LOCATION:الخرج
-DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 107 م²\
- nالموقع: الخرج\nالافتتاح: 2027-01-17 12:00 (توقيت 
- الرياض)\nالإغلاق: 2027-01-19 18:20 (توقيت الرياض)\
- nالمنصة: إنفاذ\nالمزاد: مستقبل الخرج\nصفحة
-  المزاد: https://auctions.infath.gov.sa/auctions/dc1f4d91-c972-4ab7-
- 86b1-c0f6c3d04ea0\nمرصد المزادات: https://alwahhabi.com/mazada
- t-live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/dc1f4d91-c972-4ab7-86b1-c0f6c3d
- 04ea0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 107 
- م² – الخرج
-TRIGGER;VALUE=DATE-TIME:20270119T142000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-e0d782c4-5905-4ae3-9651-e648f644d11e@alwahhabi.com
-DTSTAMP:20261228T170900Z
-LAST-MODIFIED:20261228T170900Z
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
 DTSTART;TZID=Asia/Riyadh:20270117T120000
 DTEND;TZID=Asia/Riyadh:20270119T180500
 SUMMARY:أرض زراعية ومزارع 350\,450 م² – الريف، ا
  لخرج
 LOCATION:الخرج، الريف
 DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 350\,450 م²\
- nالموقع: الخرج، الريف\nالافتتاح: 2027-01-17 12:00
-  (توقيت الرياض)\nالإغلاق: 2027-01-19 18:05 (توقيت 
- الرياض)\nالمنصة: إنفاذ\nالمزاد: مستقبل الخ
- رج\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/e0d78
- 2c4-5905-4ae3-9651-e648f644d11e\nمرصد المزادات: https://alwahh
- abi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
+ nالموقع: الخرج، الريف\nالمنطقة: الرياض\nال
+ افتتاح: 2027-01-17 12:00 (توقيت الرياض)\nالإغلاق: 
+ 2027-01-19 18:05 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة وصلت للخدمات العقارية\nالمزاد:
+  مستقبل الخرج\nصفحة المزاد: https://auctions.infath.g
+ ov.sa/auctions/e0d782c4-5905-4ae3-9651-e648f644d11e\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/e0d782c4-5905-4ae3-9651-e648f64
  4d11e
 STATUS:CONFIRMED

@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-cc37c43c-7269-4a6f-9ce2-a564db32691a@alwahhabi.com
-DTSTAMP:20261228T170900Z
-LAST-MODIFIED:20261228T170900Z
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T185000
 SUMMARY:فيلا 400 م² – حي مرموثة، ابانات
@@ -46,6 +46,36 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
   م² – حي مرموثة، ابانات
 TRIGGER;VALUE=DATE-TIME:20261231T145000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c8abde10-51f8-4c61-9e22-807689ba2a44@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270111T130000
+DTEND;TZID=Asia/Riyadh:20270113T175000
+SUMMARY:فيلا – حي الواقع في بلدة أبا الحياص، 
+ ابانات
+LOCATION:ابانات، حي الواقع في بلدة أبا الحياص
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: ابا
+ نات، حي الواقع في بلدة أبا الحياص\nالمنطق
+ ة: القصيم\nالافتتاح: 2027-01-11 13:00 (توقيت الري
+ اض)\nالإغلاق: 2027-01-13 17:50 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: مؤسسة مزايا الفضيه ال
+ تجارية\nالمزاد: منارات القصيم\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/c8abde10-51f8-4c61-9e22-807689
+ ba2a44\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c8abde10-51f8-4c61-9e22-807689b
+ a2a44
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الواقع في بلدة أبا الحياص، ابانات
+TRIGGER;VALUE=DATE-TIME:20270113T135000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

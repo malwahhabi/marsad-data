@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في حوطة بني تميم -
   محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في حوطة بني تميم.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,60 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-5bbd73f5-f35c-4e40-9aa2-f43afc09438d@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270117T120000
+DTEND;TZID=Asia/Riyadh:20270119T183000
+SUMMARY:أرض سكنية 625 م² – حوطة بني تميم
+LOCATION:حوطة بني تميم
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 625 م
+ ²\nالموقع: حوطة بني تميم\nالمنطقة: الرياض\n
+ الافتتاح: 2027-01-17 12:00 (توقيت الرياض)\nالإغلا
+ ق: 2027-01-19 18:30 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: شركة وصلت للخدمات العقارية\nالمز
+ اد: مستقبل الخرج\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/5bbd73f5-f35c-4e40-9aa2-f43afc09438d\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5bbd73f5-f35c-4e40-9aa2-f43afc0
+ 9438d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 625 م² – حوطة بني تميم
+TRIGGER;VALUE=DATE-TIME:20270119T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d617b674-6f39-47b4-afd4-a416f439d7e7@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270117T120000
+DTEND;TZID=Asia/Riyadh:20270119T182500
+SUMMARY:أرض سكنية 575 م² – حوطة بني تميم
+LOCATION:حوطة بني تميم
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 575 م
+ ²\nالموقع: حوطة بني تميم\nالمنطقة: الرياض\n
+ الافتتاح: 2027-01-17 12:00 (توقيت الرياض)\nالإغلا
+ ق: 2027-01-19 18:25 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: شركة وصلت للخدمات العقارية\nالمز
+ اد: مستقبل الخرج\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/d617b674-6f39-47b4-afd4-a416f439d7e7\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d617b674-6f39-47b4-afd4-a416f43
+ 9d7e7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 575 م² – حوطة بني تميم
+TRIGGER;VALUE=DATE-TIME:20270119T142500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

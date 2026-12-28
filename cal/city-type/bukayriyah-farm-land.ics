@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في البكي
  رية - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في البكيرية.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,93 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-3802e001-674c-4f07-ab4e-02648a2e64cf@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270111T130000
+DTEND;TZID=Asia/Riyadh:20270113T160000
+SUMMARY:أرض زراعية ومزارع – حي جنوب شرق الهل
+ الية، البكيرية
+LOCATION:البكيرية، حي جنوب شرق الهلالية
+DESCRIPTION:نوع العقار: أرض زراعية\nالموقع: الب
+ كيرية، حي جنوب شرق الهلالية\nالمنطقة: الق
+ صيم\nالافتتاح: 2027-01-11 13:00 (توقيت الرياض)\nال
+ إغلاق: 2027-01-13 16:00 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: مؤسسة مزايا الفضيه التجارية\
+ nالمزاد: منارات القصيم\nصفحة المزاد: https://a
+ uctions.infath.gov.sa/auctions/3802e001-674c-4f07-ab4e-02648a2e64cf\nمر
+ صد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار
+  ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/3802e001-674c-4f07-ab4e-02648a2
+ e64cf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – حي جنوب شرق الهلالية، البك
+ يرية
+TRIGGER;VALUE=DATE-TIME:20270113T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-55a75c37-c18b-4133-aca4-7b86d43a2149@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270111T130000
+DTEND;TZID=Asia/Riyadh:20270113T161000
+SUMMARY:أرض زراعية ومزارع – حي الفويلق، البك
+ يرية
+LOCATION:البكيرية، حي الفويلق
+DESCRIPTION:نوع العقار: أرض زراعية\nالموقع: الب
+ كيرية، حي الفويلق\nالمنطقة: القصيم\nالافت
+ تاح: 2027-01-11 13:00 (توقيت الرياض)\nالإغلاق: 2027-0
+ 1-13 16:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: مؤسسة مزايا الفضيه التجارية\nالمزاد: م
+ نارات القصيم\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/55a75c37-c18b-4133-aca4-7b86d43a2149\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/55a75c37-c18b-4133-aca4-7b86d43
+ a2149
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – حي الفويلق، البكيرية
+TRIGGER;VALUE=DATE-TIME:20270113T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7e93d915-20c1-43a4-aa93-32d0d9228fb5@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270111T130000
+DTEND;TZID=Asia/Riyadh:20270113T162000
+SUMMARY:أرض زراعية ومزارع – شرق الهلالية، ال
+ بكيرية
+LOCATION:البكيرية، شرق الهلالية
+DESCRIPTION:نوع العقار: مزرعة\nالموقع: البكيرية
+ ، شرق الهلالية\nالمنطقة: القصيم\nالافتتاح
+ : 2027-01-11 13:00 (توقيت الرياض)\nالإغلاق: 2027-01-13 1
+ 6:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: م
+ ؤسسة مزايا الفضيه التجارية\nالمزاد: منار
+ ات القصيم\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/7e93d915-20c1-43a4-aa93-32d0d9228fb5\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7e93d915-20c1-43a4-aa93-32d0d92
+ 28fb5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – شرق الهلالية، البكيرية
+TRIGGER;VALUE=DATE-TIME:20270113T122000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

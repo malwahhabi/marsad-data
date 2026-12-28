@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-4787db8e-937b-453b-8b4d-2df772f0eb2d@alwahhabi.com
-DTSTAMP:20261228T170900Z
-LAST-MODIFIED:20261228T170900Z
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T202000
 SUMMARY:أرض سكنية 750 م² – حي النسيم، الرس
@@ -46,6 +46,34 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
  نية 750 م² – حي النسيم، الرس
 TRIGGER;VALUE=DATE-TIME:20261231T162000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1fdbb58d-47ad-4305-b5e9-7246cf70e9fb@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270111T130000
+DTEND;TZID=Asia/Riyadh:20270113T181000
+SUMMARY:أرض سكنية – وادى الرمة، الرس
+LOCATION:الرس، وادى الرمة
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: الرس
+ ، وادى الرمة\nالمنطقة: القصيم\nالافتتاح: 20
+ 27-01-11 13:00 (توقيت الرياض)\nالإغلاق: 2027-01-13 18:10
+  (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤس
+ سة مزايا الفضيه التجارية\nالمزاد: منارات 
+ القصيم\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/1fdbb58d-47ad-4305-b5e9-7246cf70e9fb\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1fdbb58d-47ad-4305-b5e9-7246cf7
+ 0e9fb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – وادى الرمة، الرس
+TRIGGER;VALUE=DATE-TIME:20270113T141000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

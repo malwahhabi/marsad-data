@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في خميس مشيط - محم
  د الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في خميس مشيط.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,472 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-07a6bd72-6506-4d92-80cd-7607188637f8@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T161500
+SUMMARY:أرض سكنية 438 م² – حسام رقم 2، خميس مشي
+ ط
+LOCATION:خميس مشيط، حسام رقم 2
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 438 م
+ ²\nالموقع: خميس مشيط، حسام رقم 2\nالمنطقة: 
+ عسير\nالافتتاح: 2027-01-07 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-10 16:15 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة الثروة الأولى العقاري
+ ة\nالمزاد: أصول الخميس\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/07a6bd72-6506-4d92-80cd-7607188637f8\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/07a6bd72-6506-4d92-80cd-7607188
+ 637f8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 438 م² – حسام رقم 2، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270110T121500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-132c9252-4ed8-4977-a840-1e55ef9bd7ec@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T162500
+SUMMARY:أرض سكنية 450 م² – حسام رقم 2، خميس مشي
+ ط
+LOCATION:خميس مشيط، حسام رقم 2
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 450 م
+ ²\nالموقع: خميس مشيط، حسام رقم 2\nالمنطقة: 
+ عسير\nالافتتاح: 2027-01-07 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-10 16:25 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة الثروة الأولى العقاري
+ ة\nالمزاد: أصول الخميس\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/132c9252-4ed8-4977-a840-1e55ef9bd7ec\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/132c9252-4ed8-4977-a840-1e55ef9
+ bd7ec
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 450 م² – حسام رقم 2، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270110T122500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-14a2ccf8-24b4-4d5f-a4f0-d99b9dbe672a@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T183000
+SUMMARY:أرض سكنية 49 م² – الموسى، خميس مشيط
+LOCATION:خميس مشيط، الموسى
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 49 م²
+ \nالموقع: خميس مشيط، الموسى\nالمنطقة: عسير
+ \nالافتتاح: 2027-01-07 10:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-10 18:30 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة الثروة الأولى العقارية\nال
+ مزاد: أصول الخميس\nصفحة المزاد: https://auctions.i
+ nfath.gov.sa/auctions/14a2ccf8-24b4-4d5f-a4f0-d99b9dbe672a\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/14a2ccf8-24b4-4d5f-a4f0-d99b9db
+ e672a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 49 م² – الموسى، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270110T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2370eee1-2c84-497c-b982-e9bb821b5cd4@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T182000
+SUMMARY:أرض سكنية 630 م² – جنوب غرب الحرابى، خ
+ ميس مشيط
+LOCATION:خميس مشيط، جنوب غرب الحرابى
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 630 م
+ ²\nالموقع: خميس مشيط، جنوب غرب الحرابى\nال
+ منطقة: عسير\nالافتتاح: 2027-01-07 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2027-01-10 18:20 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: شركة الثروة الأولى 
+ العقارية\nالمزاد: أصول الخميس\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/2370eee1-2c84-497c-b982-e9bb82
+ 1b5cd4\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2370eee1-2c84-497c-b982-e9bb821
+ b5cd4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 630 م² – جنوب غرب الحرابى، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270110T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3a30b7ce-a2d3-41be-8f38-eb2bd826ef15@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T170000
+SUMMARY:أرض سكنية 600 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالافت
+ تاح: 2027-01-07 10:00 (توقيت الرياض)\nالإغلاق: 2027-0
+ 1-10 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة الثروة الأولى العقارية\nالمزاد: أ
+ صول الخميس\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/3a30b7ce-a2d3-41be-8f38-eb2bd826ef15\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3a30b7ce-a2d3-41be-8f38-eb2bd82
+ 6ef15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270110T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3cd73d00-aed9-414a-97b0-887ca1b4d1b1@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T163500
+SUMMARY:أرض سكنية 450 م² – حسام رقم 2، خميس مشي
+ ط
+LOCATION:خميس مشيط، حسام رقم 2
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 450 م
+ ²\nالموقع: خميس مشيط، حسام رقم 2\nالمنطقة: 
+ عسير\nالافتتاح: 2027-01-07 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-10 16:35 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة الثروة الأولى العقاري
+ ة\nالمزاد: أصول الخميس\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/3cd73d00-aed9-414a-97b0-887ca1b4d1b1\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/3cd73d00-aed9-414a-97b0-887ca1b
+ 4d1b1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 450 م² – حسام رقم 2، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270110T123500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3f308cac-8545-4627-b466-a915057233e8@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T163000
+SUMMARY:أرض سكنية 450 م² – حسام رقم 2، خميس مشي
+ ط
+LOCATION:خميس مشيط، حسام رقم 2
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 450 م
+ ²\nالموقع: خميس مشيط، حسام رقم 2\nالمنطقة: 
+ عسير\nالافتتاح: 2027-01-07 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-10 16:30 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة الثروة الأولى العقاري
+ ة\nالمزاد: أصول الخميس\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/3f308cac-8545-4627-b466-a915057233e8\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/3f308cac-8545-4627-b466-a915057
+ 233e8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 450 م² – حسام رقم 2، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270110T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-422b140a-c69c-4f90-8ffa-60e08e170daa@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T181500
+SUMMARY:أرض سكنية 522 م² – طيبة، خميس مشيط
+LOCATION:خميس مشيط، طيبة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 522 م
+ ²\nالموقع: خميس مشيط، طيبة\nالمنطقة: عسير\n
+ الافتتاح: 2027-01-07 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2027-01-10 18:15 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: شركة الثروة الأولى العقارية\nالم
+ زاد: أصول الخميس\nصفحة المزاد: https://auctions.inf
+ ath.gov.sa/auctions/422b140a-c69c-4f90-8ffa-60e08e170daa\nمرصد الم
+ زادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست 
+ لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/422b140a-c69c-4f90-8ffa-60e08e1
+ 70daa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 522 م² – طيبة، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270110T141500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-42a7a287-544a-4c4e-81d8-08651150d52a@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T182500
+SUMMARY:أرض سكنية 630 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 630 م
+ ²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالافت
+ تاح: 2027-01-07 10:00 (توقيت الرياض)\nالإغلاق: 2027-0
+ 1-10 18:25 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة الثروة الأولى العقارية\nالمزاد: أ
+ صول الخميس\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/42a7a287-544a-4c4e-81d8-08651150d52a\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/42a7a287-544a-4c4e-81d8-0865115
+ 0d52a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 630 م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270110T142500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-44a36112-30f2-4c24-a67b-1c88641b36af@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T171500
+SUMMARY:أرض سكنية 596 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 596 م
+ ²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالافت
+ تاح: 2027-01-07 10:00 (توقيت الرياض)\nالإغلاق: 2027-0
+ 1-10 17:15 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة الثروة الأولى العقارية\nالمزاد: أ
+ صول الخميس\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/44a36112-30f2-4c24-a67b-1c88641b36af\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/44a36112-30f2-4c24-a67b-1c88641
+ b36af
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 596 م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270110T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-49a3e3db-95f6-48cb-a20b-018714ae6259@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T172500
+SUMMARY:أرض سكنية 626 م² – مخطط الامير عبدالله
+  بن سلمان الواقع بشعب ابو مساجد، خميس مشي
+ ط
+LOCATION:خميس مشيط، مخطط الامير عبدالله بن سل
+ مان الواقع بشعب ابو مساجد
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 626 م
+ ²\nالموقع: خميس مشيط، مخطط الامير عبدالله
+  بن سلمان الواقع بشعب ابو مساجد\nالمنطقة: 
+ عسير\nالافتتاح: 2027-01-07 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-10 17:25 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة الثروة الأولى العقاري
+ ة\nالمزاد: أصول الخميس\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/49a3e3db-95f6-48cb-a20b-018714ae6259\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/49a3e3db-95f6-48cb-a20b-018714a
+ e6259
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 626 م² – مخطط الامير عبدالله بن سلمان 
+ الواقع بشعب ابو مساجد، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270110T132500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-56f687b8-44ff-4134-8bd6-8cbc17221080@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T170500
+SUMMARY:أرض سكنية 600 م² – المعمورة، خميس مشيط
+LOCATION:خميس مشيط، المعمورة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالموقع: خميس مشيط، المعمورة\nالمنطقة: ع
+ سير\nالافتتاح: 2027-01-07 10:00 (توقيت الرياض)\nال
+ إغلاق: 2027-01-10 17:05 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة الثروة الأولى العقارية\
+ nالمزاد: أصول الخميس\nصفحة المزاد: https://aucti
+ ons.infath.gov.sa/auctions/56f687b8-44ff-4134-8bd6-8cbc17221080\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/56f687b8-44ff-4134-8bd6-8cbc172
+ 21080
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م² – المعمورة، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270110T130500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7d3cdaa9-c7a8-4f54-a762-84aa6249d5bc@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T171000
+SUMMARY:أرض سكنية 600 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالافت
+ تاح: 2027-01-07 10:00 (توقيت الرياض)\nالإغلاق: 2027-0
+ 1-10 17:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة الثروة الأولى العقارية\nالمزاد: أ
+ صول الخميس\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/7d3cdaa9-c7a8-4f54-a762-84aa6249d5bc\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7d3cdaa9-c7a8-4f54-a762-84aa624
+ 9d5bc
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270110T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b8113fa6-426c-498f-9df4-257d267a9755@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T164000
+SUMMARY:أرض سكنية 450 م² – حسام رقم 2، خميس مشي
+ ط
+LOCATION:خميس مشيط، حسام رقم 2
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 450 م
+ ²\nالموقع: خميس مشيط، حسام رقم 2\nالمنطقة: 
+ عسير\nالافتتاح: 2027-01-07 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-10 16:40 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة الثروة الأولى العقاري
+ ة\nالمزاد: أصول الخميس\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/b8113fa6-426c-498f-9df4-257d267a9755\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/b8113fa6-426c-498f-9df4-257d267
+ a9755
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 450 م² – حسام رقم 2، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270110T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b8668750-7dae-4c6c-82ad-9859384ab271@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T162000
+SUMMARY:أرض سكنية 450 م² – حسام رقم 2، خميس مشي
+ ط
+LOCATION:خميس مشيط، حسام رقم 2
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 450 م
+ ²\nالموقع: خميس مشيط، حسام رقم 2\nالمنطقة: 
+ عسير\nالافتتاح: 2027-01-07 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-10 16:20 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة الثروة الأولى العقاري
+ ة\nالمزاد: أصول الخميس\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/b8668750-7dae-4c6c-82ad-9859384ab271\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/b8668750-7dae-4c6c-82ad-9859384
+ ab271
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 450 م² – حسام رقم 2، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270110T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-eae49ce5-bdec-4f56-b273-d685470b20ce@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T172000
+SUMMARY:أرض سكنية 600 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالموقع: خميس مشيط\nالمنطقة: عسير\nالافت
+ تاح: 2027-01-07 10:00 (توقيت الرياض)\nالإغلاق: 2027-0
+ 1-10 17:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
+ ة: شركة الثروة الأولى العقارية\nالمزاد: أ
+ صول الخميس\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/eae49ce5-bdec-4f56-b273-d685470b20ce\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/eae49ce5-bdec-4f56-b273-d685470
+ b20ce
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270110T132000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

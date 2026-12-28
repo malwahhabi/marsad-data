@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات تبوك - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في تبوك.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-3775cd4f-8ffb-4269-959e-ea1ef9cea0d7@alwahhabi.com
+DTSTAMP:20261228T191300Z
+LAST-MODIFIED:20261228T191300Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T180000
+SUMMARY:شقة 114 م² – حي السلام، تبوك
+LOCATION:تبوك، حي السلام
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 114 م
+ ²\nالموقع: تبوك، حي السلام\nالمنطقة: تبوك\n
+ الافتتاح: 2027-01-09 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2027-01-11 18:00 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: شركة سما الشرقية\nالمزاد: سما تبو
+ ك\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3775cd4
+ f-8ffb-4269-959e-ea1ef9cea0d7\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3775cd4f-8ffb-4269-959e-ea1ef9c
+ ea0d7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 114 
+ م² – حي السلام، تبوك
+TRIGGER;VALUE=DATE-TIME:20270111T140000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
