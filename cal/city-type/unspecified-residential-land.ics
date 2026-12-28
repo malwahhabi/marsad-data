@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في غير محددة - محم
  د الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في غير محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,548 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-07a6bd72-6506-4d92-80cd-7607188637f8@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T161500
+SUMMARY:أرض سكنية 438 م² – حي حسام رقم
+LOCATION:حي حسام رقم
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 438 م
+ ²\nالموقع: حي حسام رقم\nالافتتاح: 2027-01-07 10:00
+  (توقيت الرياض)\nالإغلاق: 2027-01-10 16:15 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: أصول الخمي
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/07a6bd7
+ 2-6506-4d92-80cd-7607188637f8\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/07a6bd72-6506-4d92-80cd-7607188
+ 637f8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 438 م² – حي حسام رقم
+TRIGGER;VALUE=DATE-TIME:20270110T121500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-132c9252-4ed8-4977-a840-1e55ef9bd7ec@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T162500
+SUMMARY:أرض سكنية 450 م² – حي حسام رقم
+LOCATION:حي حسام رقم
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 450 م
+ ²\nالموقع: حي حسام رقم\nالافتتاح: 2027-01-07 10:00
+  (توقيت الرياض)\nالإغلاق: 2027-01-10 16:25 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: أصول الخمي
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/132c925
+ 2-4ed8-4977-a840-1e55ef9bd7ec\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/132c9252-4ed8-4977-a840-1e55ef9
+ bd7ec
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 450 م² – حي حسام رقم
+TRIGGER;VALUE=DATE-TIME:20270110T122500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-14a2ccf8-24b4-4d5f-a4f0-d99b9dbe672a@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T183000
+SUMMARY:أرض سكنية 49 م² – الموسى
+LOCATION:الموسى
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 49 م²
+ \nالموقع: الموسى\nالافتتاح: 2027-01-07 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-10 18:30 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالمزاد: أصول الخميس\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/14a2ccf8-24b4-4d5
+ f-a4f0-d99b9dbe672a\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/14a2ccf8-24b4-4d5f-a4f0-d99b9db
+ e672a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 49 م² – الموسى
+TRIGGER;VALUE=DATE-TIME:20270110T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2370eee1-2c84-497c-b982-e9bb821b5cd4@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T182000
+SUMMARY:أرض سكنية 630 م² – جنوب غرب الحرابى
+LOCATION:جنوب غرب الحرابى
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 630 م
+ ²\nالموقع: جنوب غرب الحرابى\nالافتتاح: 2027-0
+ 1-07 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-10 18:20 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: أصول 
+ الخميس\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/2370eee1-2c84-497c-b982-e9bb821b5cd4\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2370eee1-2c84-497c-b982-e9bb821
+ b5cd4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 630 م² – جنوب غرب الحرابى
+TRIGGER;VALUE=DATE-TIME:20270110T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3a30b7ce-a2d3-41be-8f38-eb2bd826ef15@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T170000
+SUMMARY:أرض سكنية 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالافتتاح: 2027-01-07 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-10 17:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: أصول الخميس\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/3a30b7ce-a2d3-41be-8f38-eb2bd826ef15\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/3a30b7ce-a2d3-41be-8f38-eb2bd82
+ 6ef15
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م²
+TRIGGER;VALUE=DATE-TIME:20270110T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3cd73d00-aed9-414a-97b0-887ca1b4d1b1@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T163500
+SUMMARY:أرض سكنية 450 م² – حي حسام رقم
+LOCATION:حي حسام رقم
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 450 م
+ ²\nالموقع: حي حسام رقم\nالافتتاح: 2027-01-07 10:00
+  (توقيت الرياض)\nالإغلاق: 2027-01-10 16:35 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: أصول الخمي
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3cd73d0
+ 0-aed9-414a-97b0-887ca1b4d1b1\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3cd73d00-aed9-414a-97b0-887ca1b
+ 4d1b1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 450 م² – حي حسام رقم
+TRIGGER;VALUE=DATE-TIME:20270110T123500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3f308cac-8545-4627-b466-a915057233e8@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T163000
+SUMMARY:أرض سكنية 450 م² – حي حسام رقم
+LOCATION:حي حسام رقم
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 450 م
+ ²\nالموقع: حي حسام رقم\nالافتتاح: 2027-01-07 10:00
+  (توقيت الرياض)\nالإغلاق: 2027-01-10 16:30 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: أصول الخمي
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3f308ca
+ c-8545-4627-b466-a915057233e8\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3f308cac-8545-4627-b466-a915057
+ 233e8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 450 م² – حي حسام رقم
+TRIGGER;VALUE=DATE-TIME:20270110T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-422b140a-c69c-4f90-8ffa-60e08e170daa@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T181500
+SUMMARY:أرض سكنية 522 م² – طيبة
+LOCATION:طيبة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 522 م
+ ²\nالموقع: طيبة\nالافتتاح: 2027-01-07 10:00 (توقيت
+  الرياض)\nالإغلاق: 2027-01-10 18:15 (توقيت الرياض)
+ \nالمنصة: إنفاذ\nالمزاد: أصول الخميس\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/422b140a-c69c-4f90-8
+ ffa-60e08e170daa\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/422b140a-c69c-4f90-8ffa-60e08e1
+ 70daa
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 522 م² – طيبة
+TRIGGER;VALUE=DATE-TIME:20270110T141500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-42a7a287-544a-4c4e-81d8-08651150d52a@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T182500
+SUMMARY:أرض سكنية 630 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 630 م
+ ²\nالافتتاح: 2027-01-07 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-10 18:25 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: أصول الخميس\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/42a7a287-544a-4c4e-81d8-08651150d52a\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/42a7a287-544a-4c4e-81d8-0865115
+ 0d52a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 630 م²
+TRIGGER;VALUE=DATE-TIME:20270110T142500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-44a36112-30f2-4c24-a67b-1c88641b36af@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T171500
+SUMMARY:أرض سكنية 596 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 596 م
+ ²\nالافتتاح: 2027-01-07 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-10 17:15 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: أصول الخميس\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/44a36112-30f2-4c24-a67b-1c88641b36af\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/44a36112-30f2-4c24-a67b-1c88641
+ b36af
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 596 م²
+TRIGGER;VALUE=DATE-TIME:20270110T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-49a3e3db-95f6-48cb-a20b-018714ae6259@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T172500
+SUMMARY:أرض سكنية 626 م² – مخطط الامير عبدالله
+  بن سلمان الواقع بشعب ابو مساجد
+LOCATION:مخطط الامير عبدالله بن سلمان الواقع 
+ بشعب ابو مساجد
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 626 م
+ ²\nالموقع: مخطط الامير عبدالله بن سلمان ا
+ لواقع بشعب ابو مساجد\nالافتتاح: 2027-01-07 10:00 
+ (توقيت الرياض)\nالإغلاق: 2027-01-10 17:25 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: أصول الخميس
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/49a3e3db-
+ 95f6-48cb-a20b-018714ae6259\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/49a3e3db-95f6-48cb-a20b-018714a
+ e6259
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 626 م² – مخطط الامير عبدالله بن سلمان 
+ الواقع بشعب ابو مساجد
+TRIGGER;VALUE=DATE-TIME:20270110T132500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-56f687b8-44ff-4134-8bd6-8cbc17221080@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T170500
+SUMMARY:أرض سكنية 600 م² – المعمورة
+LOCATION:المعمورة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالموقع: المعمورة\nالافتتاح: 2027-01-07 10:00 (ت
+ وقيت الرياض)\nالإغلاق: 2027-01-10 17:05 (توقيت ال
+ رياض)\nالمنصة: إنفاذ\nالمزاد: أصول الخميس\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/56f687b8-44
+ ff-4134-8bd6-8cbc17221080\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/56f687b8-44ff-4134-8bd6-8cbc172
+ 21080
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م² – المعمورة
+TRIGGER;VALUE=DATE-TIME:20270110T130500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7d3cdaa9-c7a8-4f54-a762-84aa6249d5bc@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T171000
+SUMMARY:أرض سكنية 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالافتتاح: 2027-01-07 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-10 17:10 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: أصول الخميس\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/7d3cdaa9-c7a8-4f54-a762-84aa6249d5bc\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/7d3cdaa9-c7a8-4f54-a762-84aa624
+ 9d5bc
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م²
+TRIGGER;VALUE=DATE-TIME:20270110T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b8113fa6-426c-498f-9df4-257d267a9755@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T164000
+SUMMARY:أرض سكنية 450 م² – حي حسام رقم
+LOCATION:حي حسام رقم
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 450 م
+ ²\nالموقع: حي حسام رقم\nالافتتاح: 2027-01-07 10:00
+  (توقيت الرياض)\nالإغلاق: 2027-01-10 16:40 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: أصول الخمي
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b8113fa
+ 6-426c-498f-9df4-257d267a9755\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b8113fa6-426c-498f-9df4-257d267
+ a9755
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 450 م² – حي حسام رقم
+TRIGGER;VALUE=DATE-TIME:20270110T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b8668750-7dae-4c6c-82ad-9859384ab271@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T162000
+SUMMARY:أرض سكنية 450 م² – حي حسام رقم
+LOCATION:حي حسام رقم
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 450 م
+ ²\nالموقع: حي حسام رقم\nالافتتاح: 2027-01-07 10:00
+  (توقيت الرياض)\nالإغلاق: 2027-01-10 16:20 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: أصول الخمي
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b866875
+ 0-7dae-4c6c-82ad-9859384ab271\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b8668750-7dae-4c6c-82ad-9859384
+ ab271
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 450 م² – حي حسام رقم
+TRIGGER;VALUE=DATE-TIME:20270110T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-eae49ce5-bdec-4f56-b273-d685470b20ce@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270107T100000
+DTEND;TZID=Asia/Riyadh:20270110T172000
+SUMMARY:أرض سكنية 600 م²
+LOCATION:إنفاذ
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
+ ²\nالافتتاح: 2027-01-07 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-10 17:20 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالمزاد: أصول الخميس\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/eae49ce5-bdec-4f56-b273-d685470b20ce\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/eae49ce5-bdec-4f56-b273-d685470
+ b20ce
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 600 م²
+TRIGGER;VALUE=DATE-TIME:20270110T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-0677938c-6480-4386-8c40-942b23c408ba@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270111T130000
+DTEND;TZID=Asia/Riyadh:20270113T165000
+SUMMARY:أرض سكنية – حي دخنة
+LOCATION:حي دخنة
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: حي دخ
+ نة\nالمنطقة: القصيم\nالافتتاح: 2027-01-11 13:00 (ت
+ وقيت الرياض)\nالإغلاق: 2027-01-13 16:50 (توقيت ال
+ رياض)\nالمنصة: إنفاذ\nالمزاد: منارات القصي
+ م\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/0677938
+ c-6480-4386-8c40-942b23c408ba\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0677938c-6480-4386-8c40-942b23c
+ 408ba
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – حي دخنة
+TRIGGER;VALUE=DATE-TIME:20270113T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1fdbb58d-47ad-4305-b5e9-7246cf70e9fb@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270111T130000
+DTEND;TZID=Asia/Riyadh:20270113T181000
+SUMMARY:أرض سكنية – حي وادى الرمة
+LOCATION:حي وادى الرمة
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: حي وا
+ دى الرمة\nالمنطقة: القصيم\nالافتتاح: 2027-01-1
+ 1 13:00 (توقيت الرياض)\nالإغلاق: 2027-01-13 18:10 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالمزاد: منارات
+  القصيم\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/1fdbb58d-47ad-4305-b5e9-7246cf70e9fb\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1fdbb58d-47ad-4305-b5e9-7246cf7
+ 0e9fb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – حي وادى الرمة
+TRIGGER;VALUE=DATE-TIME:20270113T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2f7bd3f7-bb0c-46c8-947c-74386e630678@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270111T130000
+DTEND;TZID=Asia/Riyadh:20270113T182000
+SUMMARY:أرض سكنية – حي ضليع رشيد
+LOCATION:حي ضليع رشيد
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: حي ضل
+ يع رشيد\nالمنطقة: القصيم\nالافتتاح: 2027-01-11 
+ 13:00 (توقيت الرياض)\nالإغلاق: 2027-01-13 18:20 (توق
+ يت الرياض)\nالمنصة: إنفاذ\nالمزاد: منارات 
+ القصيم\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/2f7bd3f7-bb0c-46c8-947c-74386e630678\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2f7bd3f7-bb0c-46c8-947c-74386e6
+ 30678
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – حي ضليع رشيد
+TRIGGER;VALUE=DATE-TIME:20270113T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b3d4c254-f00c-4557-ab0f-1065c4e8169b@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270111T130000
+DTEND;TZID=Asia/Riyadh:20270113T173000
+SUMMARY:أرض سكنية – حي أبانات
+LOCATION:حي أبانات
+DESCRIPTION:نوع العقار: أرض\nالموقع: حي أبانات\n
+ المنطقة: القصيم\nالافتتاح: 2027-01-11 13:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-13 17:30 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالمزاد: منارات القصيم\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/b3d4c254-f00c
+ -4557-ab0f-1065c4e8169b\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b3d4c254-f00c-4557-ab0f-1065c4e
+ 8169b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – حي أبانات
+TRIGGER;VALUE=DATE-TIME:20270113T133000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

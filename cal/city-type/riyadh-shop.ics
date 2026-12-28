@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-66898@alwahhabi.com
-DTSTAMP:20261228T085100Z
-LAST-MODIFIED:20261228T085100Z
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T164500
 SUMMARY:محل ومعرض 1\,125 م² – حي المروة، الرياض
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9f063203-83ea-4a3e-9b6b-20654e780705@alwahhabi.com
-DTSTAMP:20261228T085100Z
-LAST-MODIFIED:20261228T085100Z
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T213000
 SUMMARY:محل ومعرض 5\,031 م² – اليرموك، الرياض
@@ -74,6 +74,61 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
  عرض 5\,031 م² – اليرموك، الرياض
 TRIGGER;VALUE=DATE-TIME:20261230T173000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soum-16234@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270112T120000
+DTEND;TZID=Asia/Riyadh:20270114T161500
+SUMMARY:محل ومعرض 1\,150 م² – حي منفوحة، الرياض
+LOCATION:الرياض، حي منفوحة
+DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 1
+ \,150 م²\nالموقع: الرياض، حي منفوحة\nالمنطقة
+ : الرياض\nالافتتاح: 2027-01-12 12:00 (توقيت الريا
+ ض)\nالإغلاق: 2027-01-14 16:15 (توقيت الرياض)\nالمن
+ صة: سومتك\nالشركة: شركة سماية العقارية\nال
+ مزاد: مزاد نبض العمران\nصفحة المزاد: https://s
+ oum.tech/auctions/1282\nمرصد المزادات: https://alwahhabi.com/m
+ azadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://soum.tech/auctions/1282
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 1\,150 م² – حي منفوحة، الرياض
+TRIGGER;VALUE=DATE-TIME:20270114T121500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soum-16235@alwahhabi.com
+DTSTAMP:20261228T105800Z
+LAST-MODIFIED:20261228T105800Z
+DTSTART;TZID=Asia/Riyadh:20270112T120000
+DTEND;TZID=Asia/Riyadh:20270114T163000
+SUMMARY:محل ومعرض 1\,140 م² – حي الصناعية، الري
+ اض
+LOCATION:الرياض، حي الصناعية
+DESCRIPTION:نوع العقار: مستودع\nالمساحة: 1\,140 م²\
+ nالموقع: الرياض، حي الصناعية\nالمنطقة: ال
+ رياض\nالافتتاح: 2027-01-12 12:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-14 16:30 (توقيت الرياض)\nالمنصة: س
+ ومتك\nالشركة: شركة سماية العقارية\nالمزاد
+ : مزاد نبض العمران\nصفحة المزاد: https://soum.tech
+ /auctions/1282\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://soum.tech/auctions/1282
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 1\,140 م² – حي الصناعية، الرياض
+TRIGGER;VALUE=DATE-TIME:20270114T123000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
