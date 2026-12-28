@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في جدة - م
  حمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في جدة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,28 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-08ca249d-8121-4541-9449-812911d5505f@alwahhabi.com
-DTSTAMP:20261228T130200Z
-LAST-MODIFIED:20261228T130200Z
-DTSTART;TZID=Asia/Riyadh:20261224T100000
-DTEND;TZID=Asia/Riyadh:20261228T163000
-SUMMARY:أرض زراعية ومزارع 21\,681 م² – حي رهاط، 
- جدة
-LOCATION:جدة، حي رهاط
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 21\,6
- 81 م²\nالموقع: جدة، حي رهاط\nالمنطقة: مكة ال
- مكرمة\nالافتتاح: 2026-12-24 10:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-28 16:30 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: شركة ملهمة العقارية\nالمزا
- د: مزاد ثمار مكة\nسعر الافتتاح: 885\,000 ر.س\nص
- فحة المزاد: https://auctions.infath.gov.sa/auctions/08ca249d-8121
- -4541-9449-812911d5505f\nمرصد المزادات: https://alwahhabi.com/
- mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/08ca249d-8121-4541-9449-812911d
- 5505f
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

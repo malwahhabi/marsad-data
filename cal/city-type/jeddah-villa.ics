@@ -19,38 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-0ef1a863-0d96-445b-85b4-6d1f1f4e3dd2@alwahhabi.com
-DTSTAMP:20261228T130200Z
-LAST-MODIFIED:20261228T130200Z
-DTSTART;TZID=Asia/Riyadh:20261226T090000
-DTEND;TZID=Asia/Riyadh:20261228T173000
-SUMMARY:فيلا 564 م² – حي الصفا، جدة
-LOCATION:جدة، حي الصفا
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 564 
- م²\nالموقع: جدة، حي الصفا\nالمنطقة: مكة ال
- مكرمة\nالافتتاح: 2026-12-26 09:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-28 17:30 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: شركة يكد للعقارات محدوده\n
- المزاد: إيوان جدة\nسعر الافتتاح: 1\,100\,000 ر.
- س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/0ef1a86
- 3-0d96-445b-85b4-6d1f1f4e3dd2\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/0ef1a863-0d96-445b-85b4-6d1f1f4
- e3dd2
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 564
-  م² – حي الصفا، جدة
-TRIGGER;VALUE=DATE-TIME:20261228T133000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-3b9a64e6-40b3-484b-ac8f-cb66c49d0590@alwahhabi.com
-DTSTAMP:20261228T130200Z
-LAST-MODIFIED:20261228T130200Z
+DTSTAMP:20261228T145900Z
+LAST-MODIFIED:20261228T145900Z
 DTSTART;TZID=Asia/Riyadh:20261226T090000
 DTEND;TZID=Asia/Riyadh:20261228T184000
 SUMMARY:فيلا 339 م² – حي الربوة، جدة
@@ -69,17 +40,11 @@ URL:https://auctions.infath.gov.sa/auctions/3b9a64e6-40b3-484b-ac8f-cb66c49
  d0590
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 339
-  م² – حي الربوة، جدة
-TRIGGER;VALUE=DATE-TIME:20261228T144000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-58fb5ecd-79fd-43af-8a19-6b400f13477a@alwahhabi.com
-DTSTAMP:20261228T130200Z
-LAST-MODIFIED:20261228T130200Z
+DTSTAMP:20261228T145900Z
+LAST-MODIFIED:20261228T145900Z
 DTSTART;TZID=Asia/Riyadh:20261226T090000
 DTEND;TZID=Asia/Riyadh:20261228T183000
 SUMMARY:فيلا 960 م² – حي الفلاح، جدة
@@ -98,76 +63,11 @@ URL:https://auctions.infath.gov.sa/auctions/58fb5ecd-79fd-43af-8a19-6b400f1
  3477a
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 960
-  م² – حي الفلاح، جدة
-TRIGGER;VALUE=DATE-TIME:20261228T143000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-d48da994-78aa-4666-a157-2aade914ac94@alwahhabi.com
-DTSTAMP:20261228T130200Z
-LAST-MODIFIED:20261228T130200Z
-DTSTART;TZID=Asia/Riyadh:20261226T090000
-DTEND;TZID=Asia/Riyadh:20261228T174000
-SUMMARY:فيلا 625 م² – حي الفلاح، جدة
-LOCATION:جدة، حي الفلاح
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 625 
- م²\nالموقع: جدة، حي الفلاح\nالمنطقة: مكة ا
- لمكرمة\nالافتتاح: 2026-12-26 09:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-28 17:40 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: شركة يكد للعقارات محدوده\
- nالمزاد: إيوان جدة\nسعر الافتتاح: 1\,800\,000 ر.
- س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d48da99
- 4-78aa-4666-a157-2aade914ac94\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d48da994-78aa-4666-a157-2aade91
- 4ac94
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 625
-  م² – حي الفلاح، جدة
-TRIGGER;VALUE=DATE-TIME:20261228T134000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-efb26389-c3c0-4892-8c11-7619572e4ef9@alwahhabi.com
-DTSTAMP:20261228T130200Z
-LAST-MODIFIED:20261228T130200Z
-DTSTART;TZID=Asia/Riyadh:20261226T090000
-DTEND;TZID=Asia/Riyadh:20261228T171000
-SUMMARY:فيلا 435 م² – حي البغدادية الغربية، جد
- ة
-LOCATION:جدة، حي البغدادية الغربية
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 435 
- م²\nالموقع: جدة، حي البغدادية الغربية\nال
- منطقة: مكة المكرمة\nالافتتاح: 2026-12-26 09:00 (ت
- وقيت الرياض)\nالإغلاق: 2026-12-28 17:10 (توقيت ال
- رياض)\nالمنصة: إنفاذ\nالشركة: شركة يكد للع
- قارات محدوده\nالمزاد: إيوان جدة\nسعر الاف
- تتاح: 1\,100\,000 ر.س\nصفحة المزاد: https://auctions.infat
- h.gov.sa/auctions/efb26389-c3c0-4892-8c11-7619572e4ef9\nمرصد المز
- ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
- حظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/efb26389-c3c0-4892-8c11-7619572
- e4ef9
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 435
-  م² – حي البغدادية الغربية، جدة
-TRIGGER;VALUE=DATE-TIME:20261228T131000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-70fe2a0c-d151-4a3d-ba9e-2723b3e229f4@alwahhabi.com
-DTSTAMP:20261228T130200Z
-LAST-MODIFIED:20261228T130200Z
+DTSTAMP:20261228T145900Z
+LAST-MODIFIED:20261228T145900Z
 DTSTART;TZID=Asia/Riyadh:20261227T110000
 DTEND;TZID=Asia/Riyadh:20261229T203000
 SUMMARY:فيلا 400 م² – جدة
@@ -195,8 +95,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48695@alwahhabi.com
-DTSTAMP:20261228T130200Z
-LAST-MODIFIED:20261228T130200Z
+DTSTAMP:20261228T145900Z
+LAST-MODIFIED:20261228T145900Z
 DTSTART;TZID=Asia/Riyadh:20261230T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:فيلا 308 م² – جدة
@@ -222,8 +122,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48698@alwahhabi.com
-DTSTAMP:20261228T130200Z
-LAST-MODIFIED:20261228T130200Z
+DTSTAMP:20261228T145900Z
+LAST-MODIFIED:20261228T145900Z
 DTSTART;TZID=Asia/Riyadh:20261230T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:فيلا 200 م² – جدة
@@ -249,8 +149,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48699@alwahhabi.com
-DTSTAMP:20261228T130200Z
-LAST-MODIFIED:20261228T130200Z
+DTSTAMP:20261228T145900Z
+LAST-MODIFIED:20261228T145900Z
 DTSTART;TZID=Asia/Riyadh:20261230T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:فيلا 200 م² – جدة
@@ -276,8 +176,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2a79d36a-b254-4969-b26a-c9583c77135c@alwahhabi.com
-DTSTAMP:20261228T130200Z
-LAST-MODIFIED:20261228T130200Z
+DTSTAMP:20261228T145900Z
+LAST-MODIFIED:20261228T145900Z
 DTSTART;TZID=Asia/Riyadh:20270106T100000
 DTEND;TZID=Asia/Riyadh:20270110T195000
 SUMMARY:فيلا 111 م² – حي المعابدة، جدة
@@ -305,8 +205,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-60a8eebb-04ff-458f-973a-813fa4a2575e@alwahhabi.com
-DTSTAMP:20261228T130200Z
-LAST-MODIFIED:20261228T130200Z
+DTSTAMP:20261228T145900Z
+LAST-MODIFIED:20261228T145900Z
 DTSTART;TZID=Asia/Riyadh:20270106T100000
 DTEND;TZID=Asia/Riyadh:20270110T200000
 SUMMARY:فيلا 1\,250 م² – حي العزيزية، جدة

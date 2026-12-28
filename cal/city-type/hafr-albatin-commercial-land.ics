@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض تجارية في حفر الباطن - م
  حمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
- ة في حفر الباطن.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,55 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-37862bf6-f460-4a35-badb-bc2364289b58@alwahhabi.com
-DTSTAMP:20261228T130200Z
-LAST-MODIFIED:20261228T130200Z
-DTSTART;TZID=Asia/Riyadh:20261226T100000
-DTEND;TZID=Asia/Riyadh:20261228T164500
-SUMMARY:أرض تجارية 520 م² – حي السليمانية، حفر
-  الباطن
-LOCATION:حفر الباطن، حي السليمانية
-DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
- حة: 520 م²\nالموقع: حفر الباطن، حي السليمان
- ية\nالمنطقة: المنطقة الشرقية\nالافتتاح: 202
- 6-12-26 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-28 16:45 
- (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤس
- سة مبدعون الاتجاه للعقارات\nالمزاد: دانة 
- الحفر\nسعر الافتتاح: 257\,000 ر.س\nعدد المزايد
- ات: 1\nعدد المزايدين: 1\nأعلى مزايدة: 257\,000 ر.
- س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/37862bf
- 6-f460-4a35-badb-bc2364289b58\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/37862bf6-f460-4a35-badb-bc23642
- 89b58
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-9f1fa545-3d83-4518-b9b1-16c8e1778698@alwahhabi.com
-DTSTAMP:20261228T130200Z
-LAST-MODIFIED:20261228T130200Z
-DTSTART;TZID=Asia/Riyadh:20261226T100000
-DTEND;TZID=Asia/Riyadh:20261228T170000
-SUMMARY:أرض تجارية 338 م² – حي العزيزية، حفر ا
- لباطن
-LOCATION:حفر الباطن، حي العزيزية
-DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
- حة: 338 م²\nالموقع: حفر الباطن، حي العزيزية\
- nالمنطقة: المنطقة الشرقية\nالافتتاح: 2026-12-
- 26 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-28 17:00 (تو
- قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
- مبدعون الاتجاه للعقارات\nالمزاد: دانة ال
- حفر\nسعر الافتتاح: 166\,500 ر.س\nصفحة المزاد: ht
- tps://auctions.infath.gov.sa/auctions/9f1fa545-3d83-4518-b9b1-16c8e1778698
- \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
- عار ليست لحظية. تأكد من صفحة المزاد قبل أ
- ي قرار.
-URL:https://auctions.infath.gov.sa/auctions/9f1fa545-3d83-4518-b9b1-16c8e17
- 78698
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
