@@ -19,39 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-0ae0a95a-ac02-46c5-9b64-bbc38697710e@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
-DTSTART;TZID=Asia/Riyadh:20261224T100000
-DTEND;TZID=Asia/Riyadh:20261228T150500
-SUMMARY:عمارة 2\,112 م² – حي جعرانة، مكة المكرم
- ة
-LOCATION:مكة المكرمة، حي جعرانة
-DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
- ساحة: 2\,112 م²\nالموقع: مكة المكرمة، حي جعرا
- نة\nالمنطقة: مكة المكرمة\nالافتتاح: 2026-12-24 
- 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-28 15:05 (توق
- يت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة مل
- همة العقارية\nالمزاد: مزاد ثمار مكة\nسعر ا
- لافتتاح: 1\,600\,000 ر.س\nصفحة المزاد: https://auctions
- .infath.gov.sa/auctions/0ae0a95a-ac02-46c5-9b64-bbc38697710e\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/0ae0a95a-ac02-46c5-9b64-bbc3869
- 7710e
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
- \,112 م² – حي جعرانة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261228T110500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-364b8433-5a85-41e1-98ad-ab66e428c6e5@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261224T100000
 DTEND;TZID=Asia/Riyadh:20261228T162500
 SUMMARY:عمارة 750 م² – مخطط المعيصم المعتمد، م
@@ -72,50 +42,11 @@ URL:https://auctions.infath.gov.sa/auctions/364b8433-5a85-41e1-98ad-ab66e42
  8c6e5
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
- 50 م² – مخطط المعيصم المعتمد، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261228T122500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-3f4bc36a-52b6-42b9-88d8-75b3ab3bbac3@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
-DTSTART;TZID=Asia/Riyadh:20261224T100000
-DTEND;TZID=Asia/Riyadh:20261228T155500
-SUMMARY:عمارة 650 م² – المخطط العام للضفة الغر
- بية تقسيم، مكة المكرمة
-LOCATION:مكة المكرمة، المخطط العام للضفة الغ
- ربية تقسيم
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 650
-  م²\nالموقع: مكة المكرمة، المخطط العام لل
- ضفة الغربية تقسيم\nالمنطقة: مكة المكرمة\n
- الافتتاح: 2026-12-24 10:00 (توقيت الرياض)\nالإغلا
- ق: 2026-12-28 15:55 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: شركة ملهمة العقارية\nالمزاد: مزاد
-  ثمار مكة\nسعر الافتتاح: 3\,500\,000 ر.س\nصفحة ا
- لمزاد: https://auctions.infath.gov.sa/auctions/3f4bc36a-52b6-42b9-88d
- 8-75b3ab3bbac3\nمرصد المزادات: https://alwahhabi.com/mazadat-l
- ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
- اد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/3f4bc36a-52b6-42b9-88d8-75b3ab3
- bbac3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
- 50 م² – المخطط العام للضفة الغربية تقسيم،
-  مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261228T115500Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-59dce289-7129-42a0-87c0-842e07a802a3@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261224T100000
 DTEND;TZID=Asia/Riyadh:20261228T162000
 SUMMARY:عمارة 497 م² – حي بطحاء قريش، مكة المك
@@ -135,105 +66,11 @@ URL:https://auctions.infath.gov.sa/auctions/59dce289-7129-42a0-87c0-842e07a
  802a3
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
- 97 م² – حي بطحاء قريش، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261228T122000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-6a6e3092-a049-437f-89fa-69dabfed19b2@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
-DTSTART;TZID=Asia/Riyadh:20261224T100000
-DTEND;TZID=Asia/Riyadh:20261228T154000
-SUMMARY:عمارة 480 م² – حي بطحاء قريش، جدة
-LOCATION:جدة، حي بطحاء قريش
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 480
-  م²\nالموقع: جدة، حي بطحاء قريش\nالمنطقة: م
- كة المكرمة\nالافتتاح: 2026-12-24 10:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-28 15:40 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: شركة ملهمة العقارية\n
- المزاد: مزاد ثمار مكة\nسعر الافتتاح: 1\,900\,0
- 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/6
- a6e3092-a049-437f-89fa-69dabfed19b2\nمرصد المزادات: https://al
- wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/6a6e3092-a049-437f-89fa-69dabfe
- d19b2
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
- 80 م² – حي بطحاء قريش، جدة
-TRIGGER;VALUE=DATE-TIME:20261228T114000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-99c081c8-2920-42d4-8ad9-fd921d6dd7aa@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
-DTSTART;TZID=Asia/Riyadh:20261224T100000
-DTEND;TZID=Asia/Riyadh:20261228T151000
-SUMMARY:عمارة 525 م² – كدي، مكة المكرمة
-LOCATION:مكة المكرمة، كدي
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 525
-  م²\nالموقع: مكة المكرمة، كدي\nالمنطقة: مك
- ة المكرمة\nالافتتاح: 2026-12-24 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-28 15:10 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: شركة ملهمة العقارية\nا
- لمزاد: مزاد ثمار مكة\nسعر الافتتاح: 1\,650\,000
-  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/99c
- 081c8-2920-42d4-8ad9-fd921d6dd7aa\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/99c081c8-2920-42d4-8ad9-fd921d6
- dd7aa
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
- 25 م² – كدي، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261228T111000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-9e37176b-f132-4780-94d1-b4cc2aabb195@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
-DTSTART;TZID=Asia/Riyadh:20261224T100000
-DTEND;TZID=Asia/Riyadh:20261228T152000
-SUMMARY:عمارة 563 م² – حي المرسلات، مكة المكرم
- ة
-LOCATION:مكة المكرمة، حي المرسلات
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 563
-  م²\nالموقع: مكة المكرمة، حي المرسلات\nالم
- نطقة: مكة المكرمة\nالافتتاح: 2026-12-24 10:00 (تو
- قيت الرياض)\nالإغلاق: 2026-12-28 15:20 (توقيت الر
- ياض)\nالمنصة: إنفاذ\nالشركة: شركة ملهمة ال
- عقارية\nالمزاد: مزاد ثمار مكة\nسعر الافتت
- اح: 2\,800\,000 ر.س\nصفحة المزاد: https://auctions.infath.go
- v.sa/auctions/9e37176b-f132-4780-94d1-b4cc2aabb195\nمرصد المزاد
- ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
- ية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/9e37176b-f132-4780-94d1-b4cc2aa
- bb195
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
- 63 م² – حي المرسلات، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261228T112000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b462401b-cfab-4375-9e37-fe20763a998b@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261224T100000
 DTEND;TZID=Asia/Riyadh:20261228T165000
 SUMMARY:عمارة 600 م² – حي النوارية، مكة المكرم
@@ -253,194 +90,11 @@ URL:https://auctions.infath.gov.sa/auctions/b462401b-cfab-4375-9e37-fe20763
  a998b
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
- 00 م² – حي النوارية، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261228T125000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-b9a54ae1-c8a4-4152-8c13-daf42f7e66de@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
-DTSTART;TZID=Asia/Riyadh:20261224T100000
-DTEND;TZID=Asia/Riyadh:20261228T151500
-SUMMARY:عمارة 798 م² – حي بطحاء قريش، مكة المك
- رمة
-LOCATION:مكة المكرمة، حي بطحاء قريش
-DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
- ساحة: 798 م²\nالموقع: مكة المكرمة، حي بطحاء 
- قريش\nالمنطقة: مكة المكرمة\nالافتتاح: 2026-12
- -24 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-28 15:15 (ت
- وقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة 
- ملهمة العقارية\nالمزاد: مزاد ثمار مكة\nسع
- ر الافتتاح: 3\,000\,000 ر.س\nصفحة المزاد: https://auc
- tions.infath.gov.sa/auctions/b9a54ae1-c8a4-4152-8c13-daf42f7e66de\nمرص
- د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
- ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
-URL:https://auctions.infath.gov.sa/auctions/b9a54ae1-c8a4-4152-8c13-daf42f7
- e66de
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
- 98 م² – حي بطحاء قريش، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261228T111500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-cff46c7f-6650-4118-bfca-02326a491f87@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
-DTSTART;TZID=Asia/Riyadh:20261224T100000
-DTEND;TZID=Asia/Riyadh:20261228T155000
-SUMMARY:عمارة 917 م² – جدة
-LOCATION:جدة
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 917
-  م²\nالموقع: جدة\nالمنطقة: مكة المكرمة\nالا
- فتتاح: 2026-12-24 10:00 (توقيت الرياض)\nالإغلاق: 20
- 26-12-28 15:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
- ركة: شركة ملهمة العقارية\nالمزاد: مزاد ثم
- ار مكة\nسعر الافتتاح: 4\,800\,000 ر.س\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/cff46c7f-6650-4118-bfca-0232
- 6a491f87\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/cff46c7f-6650-4118-bfca-02326a4
- 91f87
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
- 17 م² – جدة
-TRIGGER;VALUE=DATE-TIME:20261228T115000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-e0c5bd21-62e9-4329-9fd6-936177365bbf@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
-DTSTART;TZID=Asia/Riyadh:20261224T100000
-DTEND;TZID=Asia/Riyadh:20261228T153500
-SUMMARY:عمارة 757 م² – جدة
-LOCATION:جدة
-DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
- ساحة: 757 م²\nالموقع: جدة\nالمنطقة: مكة المك
- رمة\nالافتتاح: 2026-12-24 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-28 15:35 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة ملهمة العقارية\nالمزاد: 
- مزاد ثمار مكة\nسعر الافتتاح: 1\,350\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/e0c5bd21-62e9-4
- 329-9fd6-936177365bbf\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e0c5bd21-62e9-4329-9fd6-9361773
- 65bbf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
- 57 م² – جدة
-TRIGGER;VALUE=DATE-TIME:20261228T113500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-e33424da-488f-4997-9882-42cbfaa347f6@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
-DTSTART;TZID=Asia/Riyadh:20261224T100000
-DTEND;TZID=Asia/Riyadh:20261228T153000
-SUMMARY:عمارة 1\,500 م² – جدة
-LOCATION:جدة
-DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
- ساحة: 1\,500 م²\nالموقع: جدة\nالمنطقة: مكة الم
- كرمة\nالافتتاح: 2026-12-24 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-28 15:30 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة ملهمة العقارية\nالمزاد
- : مزاد ثمار مكة\nسعر الافتتاح: 20\,000\,000 ر.س\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/e33424da-48
- 8f-4997-9882-42cbfaa347f6\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e33424da-488f-4997-9882-42cbfaa
- 347f6
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
- \,500 م² – جدة
-TRIGGER;VALUE=DATE-TIME:20261228T113000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-eef887da-76ec-46cb-a396-ed13f55ed1be@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
-DTSTART;TZID=Asia/Riyadh:20261224T100000
-DTEND;TZID=Asia/Riyadh:20261228T152500
-SUMMARY:عمارة 437 م² – حي الخالدية، مكة المكرم
- ة
-LOCATION:مكة المكرمة، حي الخالدية
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 437
-  م²\nالموقع: مكة المكرمة، حي الخالدية\nالم
- نطقة: مكة المكرمة\nالافتتاح: 2026-12-24 10:00 (تو
- قيت الرياض)\nالإغلاق: 2026-12-28 15:25 (توقيت الر
- ياض)\nالمنصة: إنفاذ\nالشركة: شركة ملهمة ال
- عقارية\nالمزاد: مزاد ثمار مكة\nسعر الافتت
- اح: 2\,350\,000 ر.س\nصفحة المزاد: https://auctions.infath.go
- v.sa/auctions/eef887da-76ec-46cb-a396-ed13f55ed1be\nمرصد المزاد
- ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
- ية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/eef887da-76ec-46cb-a396-ed13f55
- ed1be
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
- 37 م² – حي الخالدية، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261228T112500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-f3f03f6e-82e0-4d7a-858a-7df493886691@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
-DTSTART;TZID=Asia/Riyadh:20261224T100000
-DTEND;TZID=Asia/Riyadh:20261228T160000
-SUMMARY:عمارة 604 م² – حي الشوقية، مكة المكرمة
-LOCATION:مكة المكرمة، حي الشوقية
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 604
-  م²\nالموقع: مكة المكرمة، حي الشوقية\nالمن
- طقة: مكة المكرمة\nالافتتاح: 2026-12-24 10:00 (توق
- يت الرياض)\nالإغلاق: 2026-12-28 16:00 (توقيت الري
- اض)\nالمنصة: إنفاذ\nالشركة: شركة ملهمة الع
- قارية\nالمزاد: مزاد ثمار مكة\nسعر الافتتا
- ح: 1\,850\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.
- sa/auctions/f3f03f6e-82e0-4d7a-858a-7df493886691\nمرصد المزادا
- ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
- ة. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f3f03f6e-82e0-4d7a-858a-7df4938
- 86691
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
- 04 م² – حي الشوقية، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261228T120000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-34787e78-44bf-4a67-9278-7632cba86d53@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261224T110000
 DTEND;TZID=Asia/Riyadh:20261228T164000
 SUMMARY:عمارة 500 م² – حي الورود، تبوك
@@ -451,8 +105,8 @@ DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 500
  لاق: 2026-12-28 16:40 (توقيت الرياض)\nالمنصة: إنفا
  ذ\nالشركة: مؤسسة إمضاء العقارية\nالمزاد: م
  زاد مغنم تبوك\nسعر الافتتاح: 486\,000 ر.س\nعدد 
- المزايدات: 1\nعدد المزايدين: 3\nأعلى مزايدة
- : 486\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/au
+ المزايدات: 3\nعدد المزايدين: 4\nأعلى مزايدة
+ : 492\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/au
  ctions/34787e78-44bf-4a67-9278-7632cba86d53\nمرصد المزادات: ht
  tps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
  أكد من صفحة المزاد قبل أي قرار.
@@ -460,17 +114,11 @@ URL:https://auctions.infath.gov.sa/auctions/34787e78-44bf-4a67-9278-7632cba
  86d53
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
- 00 م² – حي الورود، تبوك
-TRIGGER;VALUE=DATE-TIME:20261228T124000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-81587235-418a-4827-85aa-4e0052bd9000@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261224T110000
 DTEND;TZID=Asia/Riyadh:20261228T170000
 SUMMARY:عمارة 600 م² – حي الفيصلية، تبوك
@@ -489,17 +137,11 @@ URL:https://auctions.infath.gov.sa/auctions/81587235-418a-4827-85aa-4e0052b
  d9000
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
- 00 م² – حي الفيصلية، تبوك
-TRIGGER;VALUE=DATE-TIME:20261228T130000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d631babd-d251-4171-a0c3-074771200186@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261224T110000
 DTEND;TZID=Asia/Riyadh:20261228T173000
 SUMMARY:عمارة 202 م² – حي البلدة القديمة، تبوك
@@ -527,8 +169,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-fe38c263-054b-4738-b972-3e7d2d315d0c@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261224T110000
 DTEND;TZID=Asia/Riyadh:20261228T181000
 SUMMARY:عمارة 189 م² – حي الفيصلية الجنوبية، ت
@@ -557,8 +199,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9eb01bdf-35d4-429c-aafe-253036c548dc@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T164000
 SUMMARY:عمارة 380 م² – حي خيف الأغوات، المدينة
@@ -578,17 +220,11 @@ URL:https://auctions.infath.gov.sa/auctions/9eb01bdf-35d4-429c-aafe-253036c
  548dc
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
- 80 م² – حي خيف الأغوات، المدينة المنورة
-TRIGGER;VALUE=DATE-TIME:20261228T124000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9f974119-5cee-46b9-b6de-907cb7027624@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T163000
 SUMMARY:عمارة 200 م² – قربان، المدينة المنورة
@@ -599,55 +235,20 @@ DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 200
  (توقيت الرياض)\nالإغلاق: 2026-12-28 16:30 (توقيت ا
  لرياض)\nالمنصة: إنفاذ\nالشركة: شركة مباشر 
  للتصميم\nالمزاد: ديار طيبة\nسعر الافتتاح: 
- 700\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auct
- ions/9f974119-5cee-46b9-b6de-907cb7027624\nمرصد المزادات: http
- s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
- كد من صفحة المزاد قبل أي قرار.
+ 700\,000 ر.س\nعدد المزايدين: 1\nصفحة المزاد: https
+ ://auctions.infath.gov.sa/auctions/9f974119-5cee-46b9-b6de-907cb7027624\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
 URL:https://auctions.infath.gov.sa/auctions/9f974119-5cee-46b9-b6de-907cb70
  27624
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
- 00 م² – قربان، المدينة المنورة
-TRIGGER;VALUE=DATE-TIME:20261228T123000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-a83ed6f9-649d-47ea-9fb4-f294f8d289fd@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
-DTSTART;TZID=Asia/Riyadh:20261226T100000
-DTEND;TZID=Asia/Riyadh:20261228T160000
-SUMMARY:عمارة 236 م² – حي بني ظفر، المدينة الم
- نورة
-LOCATION:المدينة المنورة، حي بني ظفر
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 236
-  م²\nالموقع: المدينة المنورة، حي بني ظفر\n
- المنطقة: المدينة المنورة\nالافتتاح: 2026-12-2
- 6 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-28 16:00 (تو
- قيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة م
- باشر للتصميم\nالمزاد: ديار طيبة\nسعر الاف
- تتاح: 580\,000 ر.س\nصفحة المزاد: https://auctions.infath.g
- ov.sa/auctions/a83ed6f9-649d-47ea-9fb4-f294f8d289fd\nمرصد المزاد
- ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
- ية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/a83ed6f9-649d-47ea-9fb4-f294f8d
- 289fd
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
- 36 م² – حي بني ظفر، المدينة المنورة
-TRIGGER;VALUE=DATE-TIME:20261228T120000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-aaf9ae13-be85-4893-95ae-205a3cb56974@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T171000
 SUMMARY:عمارة 2\,262 م² – العريض، المدينة المنو
@@ -676,8 +277,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b0b408bf-47d8-4015-b19e-482e1829f416@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261226T100000
 DTEND;TZID=Asia/Riyadh:20261228T161000
 SUMMARY:عمارة 258 م² – حي بني معاوية، المدينة 
@@ -697,17 +298,11 @@ URL:https://auctions.infath.gov.sa/auctions/b0b408bf-47d8-4015-b19e-482e182
  9f416
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
- 58 م² – حي بني معاوية، المدينة المنورة
-TRIGGER;VALUE=DATE-TIME:20261228T121000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dar-1389@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261231T180000
 SUMMARY:عمارة 650 م² – حي السلاهبة، رابغ
@@ -733,8 +328,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dar-1395@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:عمارة 445 م² – حي العزيزية، مكة المكرم
@@ -761,8 +356,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-10173d7f-031f-4807-9a6d-2f71ee200b46@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T173000
 SUMMARY:عمارة 1\,036 م² – حي شهار، الطائف
@@ -791,8 +386,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7fad1736-74e6-4f37-bd09-7501d025c883@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T164000
 SUMMARY:عمارة 2\,256 م² – حي المضباع، الطائف
@@ -821,8 +416,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a015f073-68f4-42a1-93e8-c8d053a5aeba@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T160000
 SUMMARY:عمارة 360 م² – حي الشهداء الجنوبية، ال
@@ -852,8 +447,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a0910398-9190-4ed0-b4b9-56511de3554b@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T170000
 SUMMARY:عمارة 546 م² – حي الهدا، الطائف
@@ -881,8 +476,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b3c7fc22-bbe9-4bdf-b950-42d41d27148d@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T175000
 SUMMARY:عمارة 166 م² – حي الشهداء الجنوبية، ال
@@ -912,8 +507,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c33fe3d4-34f6-4a8a-8a49-fa418ee659d9@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T172000
 SUMMARY:عمارة 360 م² – حي الشهداء الجنوبية، ال
@@ -943,8 +538,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d2fb6f2e-820a-462e-a6e0-236f755a0889@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T171000
 SUMMARY:عمارة 198 م² – حي الشهداء الشمالية، ال
@@ -974,8 +569,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ef59987a-4a1c-4bd9-92e3-e9f135c8825f@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T165000
 SUMMARY:عمارة 370 م² – حي الشطبة، الطائف
@@ -1003,8 +598,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ffa04e97-589d-4392-a6fe-31bd1ed9b0ec@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261229T161000
 SUMMARY:عمارة 1\,100 م² – حي الشعبة، تربة
@@ -1032,8 +627,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66895@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T160000
 SUMMARY:عمارة 1\,281 م² – حي غبيرة، الرياض
@@ -1060,8 +655,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66896@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T161500
 SUMMARY:عمارة 840 م² – حي العزيزية، الرياض
@@ -1088,8 +683,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66900@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T171500
 SUMMARY:عمارة 1\,090 م² – حي منفوحة، الرياض
@@ -1116,8 +711,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66901@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261227T120000
 DTEND;TZID=Asia/Riyadh:20261229T173000
 SUMMARY:عمارة 255 م² – حي منفوحة، الرياض
@@ -1144,8 +739,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-95246224-7260-4943-a3ae-966c71609ed4@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261228T090000
 DTEND;TZID=Asia/Riyadh:20261231T182000
 SUMMARY:عمارة 5\,160 م² – حي نجخ، الجمش
@@ -1173,8 +768,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-38335d1d-0917-4a46-885e-8a792dd21b55@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T171000
 SUMMARY:عمارة 824 م² – حي الشعب الاحمر، الطائف
@@ -1202,8 +797,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-88c942e1-0b13-4102-ade1-394a1366d740@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T193000
 SUMMARY:عمارة 1\,156 م² – قرطبة، الرياض
@@ -1232,8 +827,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f5f3e452-d036-4826-a910-a4d5d1a96b8f@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T170000
 SUMMARY:عمارة 1\,218 م² – حي السر، الطائف
@@ -1261,8 +856,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-fe3b21cb-5d81-40b2-97c6-1a0b30bb5726@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T171000
 SUMMARY:عمارة 630 م² – خباش
@@ -1290,8 +885,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66756@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T162000
 SUMMARY:عمارة 423 م² – حي العزيزية، جدة
@@ -1318,8 +913,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16207@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261228T163000
 DTEND;TZID=Asia/Riyadh:20261230T160000
 SUMMARY:عمارة 2\,000 م² – المروج، الرياض
@@ -1329,10 +924,11 @@ DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
  طقة: الرياض\nالافتتاح: 2026-12-28 16:30 (توقيت ال
  رياض)\nالإغلاق: 2026-12-30 16:00 (توقيت الرياض)\nا
  لمنصة: سومتك\nالشركة: شركة إبراهيم بن محم
- د القباع العقارية\nالمزاد: مزاد مداد\nصفح
- ة المزاد: https://soum.tech/auctions/1269\nمرصد المزادا
- ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
- ة. تأكد من صفحة المزاد قبل أي قرار.
+ د القباع العقارية\nالمزاد: مزاد مداد\nسعر 
+ الافتتاح: 20\,000\,000 ر.س\nصفحة المزاد: https://soum.
+ tech/auctions/1269\nمرصد المزادات: https://alwahhabi.com/mazad
+ at-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
 URL:https://soum.tech/auctions/1269
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1345,8 +941,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16208@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261228T163000
 DTEND;TZID=Asia/Riyadh:20261230T160000
 SUMMARY:عمارة 1\,850 م² – الرياض
@@ -1356,10 +952,10 @@ DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 1
  افتتاح: 2026-12-28 16:30 (توقيت الرياض)\nالإغلاق: 
  2026-12-30 16:00 (توقيت الرياض)\nالمنصة: سومتك\nال
  شركة: شركة إبراهيم بن محمد القباع العقار
- ية\nالمزاد: مزاد مداد\nصفحة المزاد: https://soum
- .tech/auctions/1269\nمرصد المزادات: https://alwahhabi.com/maza
- dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
- مزاد قبل أي قرار.
+ ية\nالمزاد: مزاد مداد\nسعر الافتتاح: 8\,000\,00
+ 0 ر.س\nصفحة المزاد: https://soum.tech/auctions/1269\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://soum.tech/auctions/1269
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1372,8 +968,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16209@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261228T163000
 DTEND;TZID=Asia/Riyadh:20261230T160000
 SUMMARY:عمارة 4\,056 م² – الربوة، الرياض
@@ -1383,10 +979,11 @@ DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 4
  لرياض\nالافتتاح: 2026-12-28 16:30 (توقيت الرياض)\n
  الإغلاق: 2026-12-30 16:00 (توقيت الرياض)\nالمنصة: 
  سومتك\nالشركة: شركة إبراهيم بن محمد القبا
- ع العقارية\nالمزاد: مزاد مداد\nصفحة المزا
- د: https://soum.tech/auctions/1269\nمرصد المزادات: https://al
- wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
+ ع العقارية\nالمزاد: مزاد مداد\nسعر الافتت
+ اح: 22\,000\,000 ر.س\nصفحة المزاد: https://soum.tech/auction
+ s/1269\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
 URL:https://soum.tech/auctions/1269
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1399,8 +996,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16211@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261228T163000
 DTEND;TZID=Asia/Riyadh:20261230T160000
 SUMMARY:عمارة 3\,000 م² – السويدي الغربي، الريا
@@ -1412,9 +1009,10 @@ DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
  توقيت الرياض)\nالإغلاق: 2026-12-30 16:00 (توقيت ا
  لرياض)\nالمنصة: سومتك\nالشركة: شركة إبراهي
  م بن محمد القباع العقارية\nالمزاد: مزاد م
- داد\nصفحة المزاد: https://soum.tech/auctions/1269\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+ داد\nسعر الافتتاح: 9\,000\,000 ر.س\nصفحة المزاد:
+  https://soum.tech/auctions/1269\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
 URL:https://soum.tech/auctions/1269
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1427,8 +1025,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16212@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261228T163000
 DTEND;TZID=Asia/Riyadh:20261230T160000
 SUMMARY:عمارة 837 م² – ظهرة البديعة، الرياض
@@ -1439,9 +1037,10 @@ DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
  ت الرياض)\nالإغلاق: 2026-12-30 16:00 (توقيت الريا
  ض)\nالمنصة: سومتك\nالشركة: شركة إبراهيم بن 
  محمد القباع العقارية\nالمزاد: مزاد مداد\n
- صفحة المزاد: https://soum.tech/auctions/1269\nمرصد المز
- ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
- حظية. تأكد من صفحة المزاد قبل أي قرار.
+ سعر الافتتاح: 1\,500\,000 ر.س\nصفحة المزاد: https:/
+ /soum.tech/auctions/1269\nمرصد المزادات: https://alwahhabi.com
+ /mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة
+  المزاد قبل أي قرار.
 URL:https://soum.tech/auctions/1269
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
@@ -1454,8 +1053,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-6ad52958-42ed-4a58-afb9-55c30bd80e73@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T181000
 SUMMARY:عمارة 920 م² – الجبالية، رياض الخبراء
@@ -1483,8 +1082,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-8433ce79-e3ef-4778-acb9-7655198c786c@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T180000
 SUMMARY:عمارة 500 م² – حي الضلفعة، البكيرية
@@ -1512,8 +1111,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b3f98b9f-149d-41d1-be90-ec1bd7ba8672@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T153000
 SUMMARY:عمارة 400 م² – العزيزية، القريات
@@ -1541,8 +1140,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ca8b74f1-795b-4ab6-b2d0-d04e5baa383b@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T141500
 SUMMARY:عمارة 420 م² – الرحمانية، سكاكا
@@ -1570,8 +1169,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2bd1be3d-466c-4748-8015-fed3ef713a24@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261229T110000
 DTEND;TZID=Asia/Riyadh:20261231T162000
 SUMMARY:عمارة 504 م² – عرعر
@@ -1599,8 +1198,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-adf090a7-70cf-45c0-a33f-09504253a48a@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T160000
 SUMMARY:عمارة 535 م² – الربيع، الباحة
@@ -1628,8 +1227,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48696@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261230T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:عمارة 699 م² – مكة المكرمة
@@ -1656,8 +1255,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48697@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261230T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:عمارة 800 م² – جدة
@@ -1683,8 +1282,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b2992c07-7118-41c7-9252-98e02396f05f@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270104T182500
 SUMMARY:عمارة 346 م² – حي قنا، محايل عسير
@@ -1712,8 +1311,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e77bbee2-f12e-42ab-ba21-0e90d2dc555a@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261231T100000
 DTEND;TZID=Asia/Riyadh:20270104T183000
 SUMMARY:عمارة 313 م² – حي القابل، أبها
@@ -1741,8 +1340,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c1475d87-e338-4893-9da2-d03be76eeb85@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261231T120000
 DTEND;TZID=Asia/Riyadh:20270104T160000
 SUMMARY:عمارة 138 م² – الشريبات، المدينة المن
@@ -1771,8 +1370,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-da80c74c-04cb-4c11-b1e0-5b169cbad170@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261231T120000
 DTEND;TZID=Asia/Riyadh:20270104T163000
 SUMMARY:عمارة 960 م² – حي المبعوث، المدينة الم
@@ -1802,8 +1401,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-09eef045-98c0-4cc7-a448-20b6d8925bf5@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261231T130000
 DTEND;TZID=Asia/Riyadh:20270104T174000
 SUMMARY:عمارة 550 م² – جدة
@@ -1831,8 +1430,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-1953d9bc-0b69-49b0-af1b-5ab2af75484f@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261231T130000
 DTEND;TZID=Asia/Riyadh:20270104T170000
 SUMMARY:عمارة 650 م² – جبل النور، مكة المكرمة
@@ -1860,8 +1459,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-2ae31967-afb1-43c2-9d46-8cec6eac91b8@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261231T130000
 DTEND;TZID=Asia/Riyadh:20270104T165000
 SUMMARY:عمارة 392 م² – السلام، مكة المكرمة
@@ -1889,8 +1488,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-76e29c0e-66e5-4da7-ad18-2bc0cf243cbf@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261231T130000
 DTEND;TZID=Asia/Riyadh:20270104T161000
 SUMMARY:عمارة 361 م² – الجامعة، مكة المكرمة
@@ -1918,8 +1517,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7abc77c3-0da8-4e24-beaf-7cac1b33e278@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261231T130000
 DTEND;TZID=Asia/Riyadh:20270104T175000
 SUMMARY:عمارة 540 م² – جدة
@@ -1947,8 +1546,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-7ee65a17-77d8-4e4a-aa60-d46179a2998a@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261231T130000
 DTEND;TZID=Asia/Riyadh:20270104T163000
 SUMMARY:عمارة 400 م² – جبل النور، مكة المكرمة
@@ -1976,8 +1575,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-adb8f59a-2bff-4a3a-a177-bcb3fdf07e7d@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261231T130000
 DTEND;TZID=Asia/Riyadh:20270104T173000
 SUMMARY:عمارة 845 م² – جدة
@@ -2005,8 +1604,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-b1756710-582c-4a8f-a20e-1dbe884af10c@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20261231T130000
 DTEND;TZID=Asia/Riyadh:20270104T172000
 SUMMARY:عمارة 1\,892 م² – جدة
@@ -2034,8 +1633,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3d21131e-3e53-413e-a5e0-6144f3d49c74@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270102T100000
 DTEND;TZID=Asia/Riyadh:20270104T182000
 SUMMARY:عمارة 700 م² – بيشة
@@ -2063,8 +1662,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3f8a433a-9947-49f1-80ac-2b57cd0e7fb5@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270102T100000
 DTEND;TZID=Asia/Riyadh:20270104T160000
 SUMMARY:عمارة 400 م² – القويعية
@@ -2092,8 +1691,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-5c22db6c-0bf6-41f0-925f-d66c2d7766ca@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270102T100000
 DTEND;TZID=Asia/Riyadh:20270106T165000
 SUMMARY:عمارة – حي الاسكان، المدينة المنورة
@@ -2120,8 +1719,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-5eeafe71-2d9c-401b-8bc0-25cc9c1699cd@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270102T100000
 DTEND;TZID=Asia/Riyadh:20270104T170000
 SUMMARY:عمارة 619 م² – القويعية
@@ -2149,8 +1748,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-78cf16c1-5480-487e-b6fb-970e77108bf0@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270102T100000
 DTEND;TZID=Asia/Riyadh:20270106T164000
 SUMMARY:عمارة – الراية، المدينة المنورة
@@ -2177,8 +1776,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d35c3572-3296-4fd1-87c8-5783cb09e3af@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270102T100000
 DTEND;TZID=Asia/Riyadh:20270104T164000
 SUMMARY:عمارة 500 م² – القويعية
@@ -2206,8 +1805,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-da8dd5d9-bd1b-45eb-82db-5c9d9180176f@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270102T100000
 DTEND;TZID=Asia/Riyadh:20270106T161500
 SUMMARY:عمارة – حي الراية، المدينة المنورة
@@ -2234,8 +1833,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e12826c1-ec0c-4526-b664-ec82c7df4a03@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270102T100000
 DTEND;TZID=Asia/Riyadh:20270106T153500
 SUMMARY:عمارة – حي الدفاع في ابيار علي، المد
@@ -2266,8 +1865,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-f9e0347c-d5c9-4212-a088-b80d8aebb74c@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270102T100000
 DTEND;TZID=Asia/Riyadh:20270104T161000
 SUMMARY:عمارة 400 م² – القويعية
@@ -2295,8 +1894,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ccd90386-c2cc-444d-9e38-cc6bfc31c231@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270102T130000
 DTEND;TZID=Asia/Riyadh:20270104T190000
 SUMMARY:عمارة 420 م² – حي التلال، حفر الباطن
@@ -2325,8 +1924,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-acc1ae34-7ad8-4d40-a7ab-32a54c9b06bd@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T090000
 DTEND;TZID=Asia/Riyadh:20270107T164500
 SUMMARY:عمارة 656 م² – حي الورود، الرياض
@@ -2354,8 +1953,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-206877ce-ebcf-49e0-9516-f9f1bbf3876f@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T175000
 SUMMARY:عمارة 1\,225 م² – حي النسيم الغربي، الر
@@ -2385,8 +1984,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9ec10380-b20c-4e41-a714-1bdd683c289a@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T161000
 SUMMARY:عمارة 2\,112 م² – حي قرطبة، الرياض
@@ -2414,8 +2013,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ce8fe068-bd4f-43bf-bff4-de42729c7dda@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T160000
 SUMMARY:عمارة 500 م² – الكلابية، الأحساء
@@ -2443,8 +2042,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66673@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T180000
 SUMMARY:عمارة 711 م² – حي الفيحاء، الدمام
@@ -2471,8 +2070,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66674@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T181500
 SUMMARY:عمارة 704 م² – حي الفيحاء، الدمام
@@ -2499,8 +2098,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66675@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T183000
 SUMMARY:عمارة 392 م² – حي غرناطة، الدمام
@@ -2527,8 +2126,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66676@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T184500
 SUMMARY:عمارة 450 م² – حي غرناطة، الدمام
@@ -2555,8 +2154,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-66677@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T190000
 SUMMARY:عمارة 500 م² – البيضاء
@@ -2583,8 +2182,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-67247@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T120000
 DTEND;TZID=Asia/Riyadh:20270105T160000
 SUMMARY:عمارة 2\,000 م² – حي الزهور، الدمام
@@ -2611,8 +2210,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-67248@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T120000
 DTEND;TZID=Asia/Riyadh:20270105T161500
 SUMMARY:عمارة 936 م² – حي الأثير، الدمام
@@ -2639,8 +2238,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-67249@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T120000
 DTEND;TZID=Asia/Riyadh:20270105T163000
 SUMMARY:عمارة 996 م² – حي الأثير، الدمام
@@ -2667,8 +2266,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-67250@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T120000
 DTEND;TZID=Asia/Riyadh:20270105T164500
 SUMMARY:عمارة 500 م² – حي النور، الدمام
@@ -2695,8 +2294,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-67251@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T120000
 DTEND;TZID=Asia/Riyadh:20270105T170000
 SUMMARY:عمارة 881 م² – حي الأثير، الدمام
@@ -2723,8 +2322,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-67252@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T120000
 DTEND;TZID=Asia/Riyadh:20270105T171500
 SUMMARY:عمارة 1\,040 م² – حي أحد، الدمام
@@ -2751,8 +2350,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-67253@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T120000
 DTEND;TZID=Asia/Riyadh:20270105T173000
 SUMMARY:عمارة 750 م² – حي الأثير، الدمام
@@ -2779,8 +2378,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-67254@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T120000
 DTEND;TZID=Asia/Riyadh:20270105T174500
 SUMMARY:عمارة 500 م² – حي الضباب، الدمام
@@ -2807,8 +2406,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-67255@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T120000
 DTEND;TZID=Asia/Riyadh:20270105T180000
 SUMMARY:عمارة 771 م² – حي الأثير، الدمام
@@ -2835,8 +2434,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-67256@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T120000
 DTEND;TZID=Asia/Riyadh:20270105T181500
 SUMMARY:عمارة 500 م² – حي النور، الدمام
@@ -2863,8 +2462,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mobasher-67257@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270103T120000
 DTEND;TZID=Asia/Riyadh:20270105T183000
 SUMMARY:عمارة 535 م² – حي الضباب، الدمام
@@ -2891,8 +2490,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-23088bc1-7b86-4c46-97af-5fe2e038ca25@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270105T100000
 DTEND;TZID=Asia/Riyadh:20270107T160000
 SUMMARY:عمارة – حي السوق، الباحة
@@ -2919,8 +2518,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-6acdf12e-04c6-4aa2-9657-0fa1de13ab5b@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270105T100000
 DTEND;TZID=Asia/Riyadh:20270107T164000
 SUMMARY:عمارة – حي بني عاصم، المخواة
@@ -2947,8 +2546,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-97d845fe-7948-4082-b513-a44b5b2d09a3@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270105T120000
 DTEND;TZID=Asia/Riyadh:20270107T173300
 SUMMARY:عمارة 379 م² – القيم الأعلى، الطائف
@@ -2976,8 +2575,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a1fbcfaa-cf99-4177-80dd-ef9e2e0dc7b8@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270106T100000
 DTEND;TZID=Asia/Riyadh:20270110T170000
 SUMMARY:عمارة – القريات - مزاد مزايا الجوف
@@ -3004,8 +2603,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-cc24309c-5cbb-4fe9-8267-9616d6619e5f@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270106T100000
 DTEND;TZID=Asia/Riyadh:20270110T165000
 SUMMARY:عمارة – القريات - مزاد مزايا الجوف
@@ -3033,8 +2632,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-0f42198d-df8c-4c24-b25c-aa782ae87833@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270107T090000
 DTEND;TZID=Asia/Riyadh:20270111T164500
 SUMMARY:عمارة 213 م² – خارج باب قباء، المدينة 
@@ -3063,8 +2662,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-162f9e9c-ea8c-4cd9-be5a-37e6fd06ebc9@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270107T090000
 DTEND;TZID=Asia/Riyadh:20270111T173500
 SUMMARY:عمارة 1\,430 م² – الملك فهد، المدينة ال
@@ -3093,8 +2692,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3fcfbb46-7ba0-4033-992e-9b9e1a89d5c6@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270107T090000
 DTEND;TZID=Asia/Riyadh:20270111T170000
 SUMMARY:عمارة 284 م² – شظاة، المدينة المنورة
@@ -3122,8 +2721,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-42b57c81-1d92-429c-bd14-f348235765e6@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270107T090000
 DTEND;TZID=Asia/Riyadh:20270111T164000
 SUMMARY:عمارة 825 م² – خط عروة من مخطط سمو الام
@@ -3155,8 +2754,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c05f9c09-406c-4d6a-a961-4f72c6c0128e@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270107T090000
 DTEND;TZID=Asia/Riyadh:20270111T170500
 SUMMARY:عمارة 793 م² – الروابي، المدينة المنو
@@ -3185,8 +2784,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e58b996a-715a-40f0-b642-f9fe10024414@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270107T090000
 DTEND;TZID=Asia/Riyadh:20270111T165000
 SUMMARY:عمارة 800 م² – نبلاء، المدينة المنورة
@@ -3214,8 +2813,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-327d5460-520d-4385-9989-1652bfecde78@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270107T130000
 DTEND;TZID=Asia/Riyadh:20270110T171500
 SUMMARY:عمارة 757 م² – الكعكية، مكة المكرمة
@@ -3243,8 +2842,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-40c39fbb-77f1-4d08-8ebe-0c970e41e9ed@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270107T130000
 DTEND;TZID=Asia/Riyadh:20270110T165500
 SUMMARY:عمارة 750 م² – معاد، مكة المكرمة
@@ -3272,8 +2871,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-79fada76-c87b-4b3d-8713-9a8c6678f5a3@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270107T130000
 DTEND;TZID=Asia/Riyadh:20270110T171000
 SUMMARY:عمارة 787 م² – حي الهجرة، مكة المكرمة
@@ -3301,8 +2900,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-a7dcb32f-b16a-45f2-839d-4d117751f6e4@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270107T130000
 DTEND;TZID=Asia/Riyadh:20270110T170000
 SUMMARY:عمارة 400 م² – الجامعه، مكة المكرمة
@@ -3330,8 +2929,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-afb0795c-6ca7-46ae-be16-2ec9b0ae3f9b@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270107T130000
 DTEND;TZID=Asia/Riyadh:20270110T173000
 SUMMARY:عمارة 200 م² – حي السنابل، مكة المكرمة
@@ -3359,8 +2958,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c03ec85d-57b0-434f-a34a-23be392cf2bf@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270107T130000
 DTEND;TZID=Asia/Riyadh:20270110T172000
 SUMMARY:عمارة 324 م² – حي العزيزية، مكة المكرم
@@ -3389,8 +2988,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c863eb2e-d5ed-4453-bfc7-627d48e185de@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270107T130000
 DTEND;TZID=Asia/Riyadh:20270110T170500
 SUMMARY:عمارة 504 م² – العمرة، مكة المكرمة
@@ -3418,8 +3017,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-cfecdd19-d66d-48b6-ba0c-04c58ee480fb@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270107T130000
 DTEND;TZID=Asia/Riyadh:20270110T172500
 SUMMARY:عمارة 254 م² – مكة المكرمة
@@ -3446,8 +3045,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:wasalt-6061948@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270109T090000
 DTEND;TZID=Asia/Riyadh:20270113T170000
 SUMMARY:عمارة 425 م² – حي العزيزية، جدة
@@ -3473,8 +3072,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dar-1390@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270114T180000
 SUMMARY:عمارة 567 م² – حي العمرة، مكة المكرمة
@@ -3500,8 +3099,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-11aa3ff5-6e62-47d8-9b9f-e808ce88250c@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270112T190000
 SUMMARY:عمارة 400 م² – شباعة، خميس مشيط
@@ -3529,8 +3128,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-26850b6b-b77e-4270-8032-dabde7a12689@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270112T182000
 SUMMARY:عمارة 750 م² – شباعة، خميس مشيط
@@ -3558,8 +3157,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-d5329861-4f7b-43ac-8188-8d0c73996eeb@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270112T192000
 SUMMARY:عمارة 1\,375 م² – خميس مشيط
@@ -3586,9 +3185,318 @@ TRIGGER;VALUE=DATE-TIME:20270112T152000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:soum-16244@alwahhabi.com
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270114T160000
+SUMMARY:عمارة 876 م² – حي أم حبلين الغربية، جد
+ ة
+LOCATION:جدة، حي أم حبلين الغربية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 876
+  م²\nالموقع: جدة، حي أم حبلين الغربية\nالم
+ نطقة: منطقة مكة المكرمة\nالافتتاح: 2027-01-10 1
+ 0:00 (توقيت الرياض)\nالإغلاق: 2027-01-14 16:00 (توقي
+ ت الرياض)\nالمنصة: سومتك\nالشركة: شركة ائت
+ لاف الخبرات المحدودة\nالمزاد: مزاد رونق ج
+ دة\nصفحة المزاد: https://soum.tech/auctions/1284\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://soum.tech/auctions/1284
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 8
+ 76 م² – حي أم حبلين الغربية، جدة
+TRIGGER;VALUE=DATE-TIME:20270114T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soum-16245@alwahhabi.com
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270114T161000
+SUMMARY:عمارة 870 م² – حي أم حبلين الغربية، جد
+ ة
+LOCATION:جدة، حي أم حبلين الغربية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 870
+  م²\nالموقع: جدة، حي أم حبلين الغربية\nالم
+ نطقة: منطقة مكة المكرمة\nالافتتاح: 2027-01-10 1
+ 0:00 (توقيت الرياض)\nالإغلاق: 2027-01-14 16:10 (توقي
+ ت الرياض)\nالمنصة: سومتك\nالشركة: شركة ائت
+ لاف الخبرات المحدودة\nالمزاد: مزاد رونق ج
+ دة\nصفحة المزاد: https://soum.tech/auctions/1284\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://soum.tech/auctions/1284
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 8
+ 70 م² – حي أم حبلين الغربية، جدة
+TRIGGER;VALUE=DATE-TIME:20270114T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soum-16246@alwahhabi.com
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270114T162000
+SUMMARY:عمارة 972 م² – حي أم حبلين الغربية، جد
+ ة
+LOCATION:جدة، حي أم حبلين الغربية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 972
+  م²\nالموقع: جدة، حي أم حبلين الغربية\nالم
+ نطقة: منطقة مكة المكرمة\nالافتتاح: 2027-01-10 1
+ 0:00 (توقيت الرياض)\nالإغلاق: 2027-01-14 16:20 (توقي
+ ت الرياض)\nالمنصة: سومتك\nالشركة: شركة ائت
+ لاف الخبرات المحدودة\nالمزاد: مزاد رونق ج
+ دة\nصفحة المزاد: https://soum.tech/auctions/1284\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://soum.tech/auctions/1284
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 72 م² – حي أم حبلين الغربية، جدة
+TRIGGER;VALUE=DATE-TIME:20270114T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soum-16247@alwahhabi.com
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270114T163000
+SUMMARY:عمارة 886 م² – حي أم حبلين الغربية، جد
+ ة
+LOCATION:جدة، حي أم حبلين الغربية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 886
+  م²\nالموقع: جدة، حي أم حبلين الغربية\nالم
+ نطقة: منطقة مكة المكرمة\nالافتتاح: 2027-01-10 1
+ 0:00 (توقيت الرياض)\nالإغلاق: 2027-01-14 16:30 (توقي
+ ت الرياض)\nالمنصة: سومتك\nالشركة: شركة ائت
+ لاف الخبرات المحدودة\nالمزاد: مزاد رونق ج
+ دة\nصفحة المزاد: https://soum.tech/auctions/1284\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://soum.tech/auctions/1284
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 8
+ 86 م² – حي أم حبلين الغربية، جدة
+TRIGGER;VALUE=DATE-TIME:20270114T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soum-16248@alwahhabi.com
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270114T164000
+SUMMARY:عمارة 972 م² – حي أم حبلين الغربية، جد
+ ة
+LOCATION:جدة، حي أم حبلين الغربية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 972
+  م²\nالموقع: جدة، حي أم حبلين الغربية\nالم
+ نطقة: منطقة مكة المكرمة\nالافتتاح: 2027-01-10 1
+ 0:00 (توقيت الرياض)\nالإغلاق: 2027-01-14 16:40 (توقي
+ ت الرياض)\nالمنصة: سومتك\nالشركة: شركة ائت
+ لاف الخبرات المحدودة\nالمزاد: مزاد رونق ج
+ دة\nصفحة المزاد: https://soum.tech/auctions/1284\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://soum.tech/auctions/1284
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 72 م² – حي أم حبلين الغربية، جدة
+TRIGGER;VALUE=DATE-TIME:20270114T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soum-16249@alwahhabi.com
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270114T165000
+SUMMARY:عمارة 900 م² – حي أم حبلين الغربية، جد
+ ة
+LOCATION:جدة، حي أم حبلين الغربية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 900
+  م²\nالموقع: جدة، حي أم حبلين الغربية\nالم
+ نطقة: منطقة مكة المكرمة\nالافتتاح: 2027-01-10 1
+ 0:00 (توقيت الرياض)\nالإغلاق: 2027-01-14 16:50 (توقي
+ ت الرياض)\nالمنصة: سومتك\nالشركة: شركة ائت
+ لاف الخبرات المحدودة\nالمزاد: مزاد رونق ج
+ دة\nصفحة المزاد: https://soum.tech/auctions/1284\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://soum.tech/auctions/1284
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 00 م² – حي أم حبلين الغربية، جدة
+TRIGGER;VALUE=DATE-TIME:20270114T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soum-16250@alwahhabi.com
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270114T170000
+SUMMARY:عمارة 972 م² – حي أم حبلين الغربية، جد
+ ة
+LOCATION:جدة، حي أم حبلين الغربية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 972
+  م²\nالموقع: جدة، حي أم حبلين الغربية\nالم
+ نطقة: منطقة مكة المكرمة\nالافتتاح: 2027-01-10 1
+ 0:00 (توقيت الرياض)\nالإغلاق: 2027-01-14 17:00 (توقي
+ ت الرياض)\nالمنصة: سومتك\nالشركة: شركة ائت
+ لاف الخبرات المحدودة\nالمزاد: مزاد رونق ج
+ دة\nصفحة المزاد: https://soum.tech/auctions/1284\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://soum.tech/auctions/1284
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 72 م² – حي أم حبلين الغربية، جدة
+TRIGGER;VALUE=DATE-TIME:20270114T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soum-16251@alwahhabi.com
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270114T171000
+SUMMARY:عمارة 909 م² – حي أم حبلين الغربية، جد
+ ة
+LOCATION:جدة، حي أم حبلين الغربية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 909
+  م²\nالموقع: جدة، حي أم حبلين الغربية\nالم
+ نطقة: منطقة مكة المكرمة\nالافتتاح: 2027-01-10 1
+ 0:00 (توقيت الرياض)\nالإغلاق: 2027-01-14 17:10 (توقي
+ ت الرياض)\nالمنصة: سومتك\nالشركة: شركة ائت
+ لاف الخبرات المحدودة\nالمزاد: مزاد رونق ج
+ دة\nصفحة المزاد: https://soum.tech/auctions/1284\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://soum.tech/auctions/1284
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 09 م² – حي أم حبلين الغربية، جدة
+TRIGGER;VALUE=DATE-TIME:20270114T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soum-16252@alwahhabi.com
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270114T172000
+SUMMARY:عمارة 991 م² – حي أم حبلين الغربية، جد
+ ة
+LOCATION:جدة، حي أم حبلين الغربية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 991
+  م²\nالموقع: جدة، حي أم حبلين الغربية\nالم
+ نطقة: منطقة مكة المكرمة\nالافتتاح: 2027-01-10 1
+ 0:00 (توقيت الرياض)\nالإغلاق: 2027-01-14 17:20 (توقي
+ ت الرياض)\nالمنصة: سومتك\nالشركة: شركة ائت
+ لاف الخبرات المحدودة\nالمزاد: مزاد رونق ج
+ دة\nصفحة المزاد: https://soum.tech/auctions/1284\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://soum.tech/auctions/1284
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 91 م² – حي أم حبلين الغربية، جدة
+TRIGGER;VALUE=DATE-TIME:20270114T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soum-16253@alwahhabi.com
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270114T173000
+SUMMARY:عمارة 15\,543 م² – حي أم حبلين الغربية، 
+ جدة
+LOCATION:جدة، حي أم حبلين الغربية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 15\
+ ,543 م²\nالموقع: جدة، حي أم حبلين الغربية\nا
+ لمنطقة: منطقة مكة المكرمة\nالافتتاح: 2027-01-
+ 10 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-14 17:30 (تو
+ قيت الرياض)\nالمنصة: سومتك\nالشركة: شركة ا
+ ئتلاف الخبرات المحدودة\nالمزاد: مزاد رون
+ ق جدة\nصفحة المزاد: https://soum.tech/auctions/1284\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://soum.tech/auctions/1284
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ 5\,543 م² – حي أم حبلين الغربية، جدة
+TRIGGER;VALUE=DATE-TIME:20270114T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:soum-16254@alwahhabi.com
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270114T174000
+SUMMARY:عمارة 7\,975 م² – حي أم حبلين الغربية، ج
+ دة
+LOCATION:جدة، حي أم حبلين الغربية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 7\,
+ 975 م²\nالموقع: جدة، حي أم حبلين الغربية\nال
+ منطقة: منطقة مكة المكرمة\nالافتتاح: 2027-01-10
+  10:00 (توقيت الرياض)\nالإغلاق: 2027-01-14 17:40 (توق
+ يت الرياض)\nالمنصة: سومتك\nالشركة: شركة ائ
+ تلاف الخبرات المحدودة\nالمزاد: مزاد رونق 
+ جدة\nصفحة المزاد: https://soum.tech/auctions/1284\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://soum.tech/auctions/1284
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ \,975 م² – حي أم حبلين الغربية، جدة
+TRIGGER;VALUE=DATE-TIME:20270114T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:infath-01ee54b5-f416-46db-980c-dd95921abf2b@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270110T110000
 DTEND;TZID=Asia/Riyadh:20270112T210000
 SUMMARY:عمارة 510 م² – الروشن، بيشة
@@ -3615,8 +3523,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16233@alwahhabi.com
-DTSTAMP:20261228T105800Z
-LAST-MODIFIED:20261228T105800Z
+DTSTAMP:20261228T130200Z
+LAST-MODIFIED:20261228T130200Z
 DTSTART;TZID=Asia/Riyadh:20270112T120000
 DTEND;TZID=Asia/Riyadh:20270114T160000
 SUMMARY:عمارة 875 م² – حي الدار، الرياض
