@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:13+03:00",
+  "generated_at": "2026-12-29T00:17+03:00",
   "base": "https://malwahhabi.github.io/marsad-data/",
   "all": "auctions.ics",
   "feeds": [
@@ -7,8 +7,8 @@
       "id": "all",
       "path": "auctions.ics",
       "name": "مزادات العقار - محمد الوهابي",
-      "n": 1052,
-      "bytes": 1478937
+      "n": 1092,
+      "bytes": 1525892
     },
     {
       "id": "city:الرياض",
@@ -65,6 +65,14 @@
       "name": "مزادات تثليث - محمد الوهابي",
       "n": 46,
       "bytes": 59855
+    },
+    {
+      "id": "city:غير محددة",
+      "city": "غير محددة",
+      "path": "cal/city/unspecified.ics",
+      "name": "مزادات غير محددة - محمد الوهابي",
+      "n": 40,
+      "bytes": 47503
     },
     {
       "id": "city:الطائف",
@@ -807,8 +815,8 @@
       "type": "أرض سكنية",
       "path": "cal/type/residential-land.ics",
       "name": "مزادات أرض سكنية - محمد الوهابي",
-      "n": 290,
-      "bytes": 412928
+      "n": 330,
+      "bytes": 459883
     },
     {
       "id": "type:فيلا",
@@ -927,8 +935,8 @@
       "type": "__land",
       "path": "cal/type/all-lands.ics",
       "name": "مزادات الأراضي - محمد الوهابي",
-      "n": 549,
-      "bytes": 791111
+      "n": 589,
+      "bytes": 838066
     },
     {
       "id": "type:__bld",
@@ -955,6 +963,15 @@
       "name": "مزادات أرض سكنية في الرياض - محمد الوهابي",
       "n": 66,
       "bytes": 94355
+    },
+    {
+      "id": "city-type:غير محددة|أرض سكنية",
+      "city": "غير محددة",
+      "type": "أرض سكنية",
+      "path": "cal/city-type/unspecified-residential-land.ics",
+      "name": "مزادات أرض سكنية في غير محددة - محمد الوهابي",
+      "n": 40,
+      "bytes": 47526
     },
     {
       "id": "city-type:الأحساء|أرض سكنية",
@@ -3346,8 +3363,8 @@
       "src": "infath",
       "path": "cal/src/infath.ics",
       "name": "مزادات إنفاذ - محمد الوهابي",
-      "n": 945,
-      "bytes": 1340494
+      "n": 985,
+      "bytes": 1387449
     },
     {
       "id": "src:mobasher",
@@ -3396,25 +3413,6 @@
       "name": "مزادات زائد - محمد الوهابي",
       "n": 3,
       "bytes": 4826
-    },
-    {
-      "id": "city:غير محددة",
-      "city": "غير محددة",
-      "path": "cal/city/unspecified.ics",
-      "name": "مزادات غير محددة - محمد الوهابي",
-      "n": 0,
-      "bytes": 616,
-      "empty": true
-    },
-    {
-      "id": "city-type:غير محددة|أرض سكنية",
-      "city": "غير محددة",
-      "type": "أرض سكنية",
-      "path": "cal/city-type/unspecified-residential-land.ics",
-      "name": "مزادات أرض سكنية في غير محددة - محمد الوهابي",
-      "n": 0,
-      "bytes": 642,
-      "empty": true
     },
     {
       "id": "city-type:غير محددة|أرض تجارية",
@@ -6084,6 +6082,7 @@
     "حريملاء": "cal/city/huraymila.ics",
     "قلوة": "cal/city/qilwah.ics",
     "الخرمة": "cal/city/khurmah.ics",
+    "غير محددة": "cal/city/unspecified.ics",
     "حبونا": "cal/city/hubuna.ics",
     "شرورة": "cal/city/sharurah.ics",
     "القريات - مزاد مزايا الجوف": "cal/city/al-qryat-mzad-mzaya-aljwf.ics",
@@ -6335,6 +6334,7 @@
     "بلجرشي|أرض سكنية": "cal/city-type/baljurashi-residential-land.ics",
     "الخرمة|أرض زراعية ومزارع": "cal/city-type/khurmah-farm-land.ics",
     "الطائف|محل ومعرض": "cal/city-type/taif-shop.ics",
+    "غير محددة|أرض سكنية": "cal/city-type/unspecified-residential-land.ics",
     "حبونا|فيلا": "cal/city-type/hubuna-villa.ics",
     "خباش|فيلا": "cal/city-type/khubash-villa.ics",
     "شرورة|فيلا": "cal/city-type/sharurah-villa.ics",
@@ -6483,6 +6483,7 @@
       "حريملاء": "huraymila",
       "قلوة": "qilwah",
       "الخرمة": "khurmah",
+      "غير محددة": "unspecified",
       "حبونا": "hubuna",
       "شرورة": "sharurah",
       "القريات - مزاد مزايا الجوف": "al-qryat-mzad-mzaya-aljwf",
