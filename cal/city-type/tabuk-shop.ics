@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محل ومعرض في تبوك - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
-  في تبوك.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-60f1bd18-426d-48fe-9eaf-37acf3952626@alwahhabi.com
-DTSTAMP:20261228T145900Z
-LAST-MODIFIED:20261228T145900Z
-DTSTART;TZID=Asia/Riyadh:20261224T110000
-DTEND;TZID=Asia/Riyadh:20261228T191000
-SUMMARY:محل ومعرض 646 م² – حي الربوة، تبوك
-LOCATION:تبوك، حي الربوة
-DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 6
- 46 م²\nالموقع: تبوك، حي الربوة\nالمنطقة: تب
- وك\nالافتتاح: 2026-12-24 11:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-28 19:10 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: مؤسسة إمضاء العقارية\nالمزاد: 
- مزاد مغنم تبوك\nسعر الافتتاح: 1\,300\,000 ر.س\nص
- فحة المزاد: https://auctions.infath.gov.sa/auctions/60f1bd18-426d
- -48fe-9eaf-37acf3952626\nمرصد المزادات: https://alwahhabi.com/
- mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/60f1bd18-426d-48fe-9eaf-37acf39
- 52626
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
- عرض 646 م² – حي الربوة، تبوك
-TRIGGER;VALUE=DATE-TIME:20261228T151000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

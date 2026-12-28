@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات الحناكية - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في الحناكية.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,29 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-52dcb5c7-5500-4b96-9042-e9fdf3730149@alwahhabi.com
-DTSTAMP:20261228T145900Z
-LAST-MODIFIED:20261228T145900Z
-DTSTART;TZID=Asia/Riyadh:20261226T100000
-DTEND;TZID=Asia/Riyadh:20261228T180000
-SUMMARY:أرض سكنية 540 م² – المخطط العام المعتم
- د، الحناكية
-LOCATION:الحناكية، المخطط العام المعتمد
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 540 م
- ²\nالموقع: الحناكية، المخطط العام المعتم
- د\nالمنطقة: المدينة المنورة\nالافتتاح: 2026-
- 12-26 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-28 18:00 (
- توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مكتب
-  الصرح الامثل للعقارات\nالمزاد: مساكن الم
- دينة\nسعر الافتتاح: 81\,000 ر.س\nعدد المزايدي
- ن: 2\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/52dc
- b5c7-5500-4b96-9042-e9fdf3730149\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/52dcb5c7-5500-4b96-9042-e9fdf37
- 30149
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

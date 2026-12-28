@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في تبوك - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
- تبوك.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,30 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-fe38c263-054b-4738-b972-3e7d2d315d0c@alwahhabi.com
-DTSTAMP:20261228T145900Z
-LAST-MODIFIED:20261228T145900Z
-DTSTART;TZID=Asia/Riyadh:20261224T110000
-DTEND;TZID=Asia/Riyadh:20261228T181000
-SUMMARY:عمارة 189 م² – حي الفيصلية الجنوبية، ت
- بوك
-LOCATION:تبوك، حي الفيصلية الجنوبية
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 189
-  م²\nالموقع: تبوك، حي الفيصلية الجنوبية\nا
- لمنطقة: تبوك\nالافتتاح: 2026-12-24 11:00 (توقيت ا
- لرياض)\nالإغلاق: 2026-12-28 18:10 (توقيت الرياض)\n
- المنصة: إنفاذ\nالشركة: مؤسسة إمضاء العقار
- ية\nالمزاد: مزاد مغنم تبوك\nسعر الافتتاح: 1
- 85\,500 ر.س\nعدد المزايدات: 1\nعدد المزايدين: 1\
- nأعلى مزايدة: 185\,500 ر.س\nصفحة المزاد: https://auc
- tions.infath.gov.sa/auctions/fe38c263-054b-4738-b972-3e7d2d315d0c\nمرص
- د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
- ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
-URL:https://auctions.infath.gov.sa/auctions/fe38c263-054b-4738-b972-3e7d2d3
- 15d0c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
