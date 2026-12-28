@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-3970fd98-5b6e-47da-a7fd-6d57922a8f35@alwahhabi.com
-DTSTAMP:20261227T203900Z
-LAST-MODIFIED:20261227T203900Z
+DTSTAMP:20261228T041600Z
+LAST-MODIFIED:20261228T041600Z
 DTSTART;TZID=Asia/Riyadh:20261228T090000
 DTEND;TZID=Asia/Riyadh:20261231T180000
 SUMMARY:فيلا 746 م² – نفي
@@ -45,34 +45,6 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 746
   م² – نفي
 TRIGGER;VALUE=DATE-TIME:20261231T140000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-d75bd87b-4ade-4a71-b874-7e78f5b74fb2@alwahhabi.com
-DTSTAMP:20261227T203900Z
-LAST-MODIFIED:20261227T203900Z
-DTSTART;TZID=Asia/Riyadh:20261228T090000
-DTEND;TZID=Asia/Riyadh:20261231T172000
-SUMMARY:أرض سكنية – نفي
-LOCATION:نفي
-DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: نفي\n
- المنطقة: الرياض\nالافتتاح: 2026-12-28 09:00 (توقي
- ت الرياض)\nالإغلاق: 2026-12-31 17:20 (توقيت الريا
- ض)\nالمنصة: إنفاذ\nالشركة: مؤسسة منصة سمح ا
- لعقارية\nالمزاد: مشارق نجد\nسعر الافتتاح: 
- 44\,500 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
- ons/d75bd87b-4ade-4a71-b874-7e78f5b74fb2\nمرصد المزادات: https
- ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
- د من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d75bd87b-4ade-4a71-b874-7e78f5b
- 74fb2
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية – نفي
-TRIGGER;VALUE=DATE-TIME:20261231T132000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
