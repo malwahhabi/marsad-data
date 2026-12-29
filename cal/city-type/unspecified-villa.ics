@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في غير محددة - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في غ
+ ير محددة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,112 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-8d5c26eb-d1ab-4bd3-adec-8f50c648d903@alwahhabi.com
+DTSTAMP:20261229T130100Z
+LAST-MODIFIED:20261229T130100Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T183000
+SUMMARY:فيلا – حي جرير
+LOCATION:حي جرير
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي ج
+ رير\nالافتتاح: 2027-01-10 10:00 (توقيت الرياض)\nال
+ إغلاق: 2027-01-12 18:30 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالمزاد: مزاد أفق\nسعر الافتتاح: 6\,300\,00
+ 0 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/8d
+ 5c26eb-d1ab-4bd3-adec-8f50c648d903\nمرصد المزادات: https://alw
+ ahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8d5c26eb-d1ab-4bd3-adec-8f50c64
+ 8d903
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي جرير
+TRIGGER;VALUE=DATE-TIME:20270112T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b173aae3-fcfc-42eb-a360-68c99f73d82e@alwahhabi.com
+DTSTAMP:20261229T130100Z
+LAST-MODIFIED:20261229T130100Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T175000
+SUMMARY:فيلا – حي القدس
+LOCATION:حي القدس
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي ا
+ لقدس\nالافتتاح: 2027-01-10 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-12 17:50 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالمزاد: مزاد أفق\nسعر الافتتاح: 3\,650\,
+ 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
+ b173aae3-fcfc-42eb-a360-68c99f73d82e\nمرصد المزادات: https://a
+ lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b173aae3-fcfc-42eb-a360-68c99f7
+ 3d82e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي القدس
+TRIGGER;VALUE=DATE-TIME:20270112T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e43cc4b5-ed64-4fdb-8b5b-ceab8e8c9f1b@alwahhabi.com
+DTSTAMP:20261229T130100Z
+LAST-MODIFIED:20261229T130100Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T182000
+SUMMARY:فيلا – حي الحمراء
+LOCATION:حي الحمراء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي ا
+ لحمراء\nالافتتاح: 2027-01-10 10:00 (توقيت الرياض)
+ \nالإغلاق: 2027-01-12 18:20 (توقيت الرياض)\nالمنصة
+ : إنفاذ\nالمزاد: مزاد أفق\nسعر الافتتاح: 9\,7
+ 00\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/e43cc4b5-ed64-4fdb-8b5b-ceab8e8c9f1b\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e43cc4b5-ed64-4fdb-8b5b-ceab8e8
+ c9f1b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي الحمراء
+TRIGGER;VALUE=DATE-TIME:20270112T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f00f3359-2d1f-48a7-a2f6-7ed06b7dc421@alwahhabi.com
+DTSTAMP:20261229T130100Z
+LAST-MODIFIED:20261229T130100Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T181000
+SUMMARY:فيلا – حي النظيم
+LOCATION:حي النظيم
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: حي ا
+ لنظيم\nالافتتاح: 2027-01-10 10:00 (توقيت الرياض)\n
+ الإغلاق: 2027-01-12 18:10 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالمزاد: مزاد أفق\nسعر الافتتاح: 1\,200
+ \,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
+ s/f00f3359-2d1f-48a7-a2f6-7ed06b7dc421\nمرصد المزادات: https:/
+ /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
+  من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f00f3359-2d1f-48a7-a2f6-7ed06b7
+ dc421
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي النظيم
+TRIGGER;VALUE=DATE-TIME:20270112T141000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
