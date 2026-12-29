@@ -20,34 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-15e79527-378c-43d3-b0d6-10c8c5fc6eaf@alwahhabi.com
-DTSTAMP:20261229T150600Z
-LAST-MODIFIED:20261229T150600Z
-DTSTART;TZID=Asia/Riyadh:20261227T100000
-DTEND;TZID=Asia/Riyadh:20261229T190000
-SUMMARY:فيلا 439 م² – حي الكوثر، الخبر
-LOCATION:الخبر، حي الكوثر
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 439 
- م²\nالموقع: الخبر، حي الكوثر\nالمنطقة: الم
- نطقة الشرقية\nالافتتاح: 2026-12-27 10:00 (توقيت ا
- لرياض)\nالإغلاق: 2026-12-29 19:00 (توقيت الرياض)\n
- المنصة: إنفاذ\nالشركة: مؤسسة ضاحية المساك
- ن العقارية\nالمزاد: ركائز الشرقية\nسعر ال
- افتتاح: 1\,100\,000 ر.س\nعدد المزايدات: 1\nعدد ال
- مزايدين: 1\nأعلى مزايدة: 1\,100\,000 ر.س\nصفحة ال
- مزاد: https://auctions.infath.gov.sa/auctions/15e79527-378c-43d3-b0d6-
- 10c8c5fc6eaf\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
- e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
- د قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/15e79527-378c-43d3-b0d6-10c8c5f
- c6eaf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:mobasher-66680@alwahhabi.com
-DTSTAMP:20261229T150600Z
-LAST-MODIFIED:20261229T150600Z
+DTSTAMP:20261229T170900Z
+LAST-MODIFIED:20261229T170900Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T194500
 SUMMARY:فيلا 846 م² – حي التحلية، الخبر
@@ -70,6 +45,34 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 846
   م² – حي التحلية، الخبر
 TRIGGER;VALUE=DATE-TIME:20270105T154500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:saudiauctions-48776@alwahhabi.com
+DTSTAMP:20261229T170900Z
+LAST-MODIFIED:20261229T170900Z
+DTSTART;TZID=Asia/Riyadh:20270110T110000
+DTEND;TZID=Asia/Riyadh:20270114T200000
+SUMMARY:فيلا 260 م² – حي الخزامى، الخبر
+LOCATION:الخبر، حي الخزامى
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 260 
+ م²\nالموقع: الخبر، حي الخزامى\nالمنطقة: ال
+ خبر\nالافتتاح: 2027-01-10 11:00 (توقيت الرياض)\nال
+ إغلاق: 2027-01-14 20:00 (توقيت الرياض)\nالمنصة: ال
+ سعودية للمزادات\nالشركة: شركة حمد غالب حم
+ د السعدون العقارية\nالمزاد: فيلا الخبر\nس
+ عر الافتتاح: 2\,300\,000 ر.س\nصفحة المزاد: https://a
+ uctions.com.sa/auction_live/34145\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.com.sa/auction_live/34145
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 260
+  م² – حي الخزامى، الخبر
+TRIGGER;VALUE=DATE-TIME:20270114T160000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
