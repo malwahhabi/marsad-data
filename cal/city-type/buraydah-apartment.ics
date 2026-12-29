@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في بريدة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات شقة الجارية والقادمة في بر
- يدة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,50 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-4a3ab372-fbdc-4ad0-929c-02000eeb8ff0@alwahhabi.com
-DTSTAMP:20261229T130100Z
-LAST-MODIFIED:20261229T130100Z
-DTSTART;TZID=Asia/Riyadh:20261227T090000
-DTEND;TZID=Asia/Riyadh:20261229T160600
-SUMMARY:شقة 55\,045 م² – الشقة، بريدة
-LOCATION:بريدة، الشقة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 55\,045
-  م²\nالموقع: بريدة، الشقة\nالمنطقة: القصيم
- \nالافتتاح: 2026-12-27 09:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-29 16:06 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالشركة: شركة مجموعة أماكن الدولية\nالمز
- اد: نوادر بريدة\nسعر الافتتاح: 2\,150\,000 ر.س\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/4a3ab372-fb
- dc-4ad0-929c-02000eeb8ff0\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/4a3ab372-fbdc-4ad0-929c-02000ee
- b8ff0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-c2baccc2-dd90-416f-bb7b-41b355165e05@alwahhabi.com
-DTSTAMP:20261229T130100Z
-LAST-MODIFIED:20261229T130100Z
-DTSTART;TZID=Asia/Riyadh:20261227T090000
-DTEND;TZID=Asia/Riyadh:20261229T165400
-SUMMARY:شقة 208 م² – الرابية، بريدة
-LOCATION:بريدة، الرابية
-DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 208 م
- ²\nالموقع: بريدة، الرابية\nالمنطقة: القصي
- م\nالافتتاح: 2026-12-27 09:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-29 16:54 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: شركة مجموعة أماكن الدولية\nالم
- زاد: نوادر بريدة\nسعر الافتتاح: 224\,000 ر.س\nص
- فحة المزاد: https://auctions.infath.gov.sa/auctions/c2baccc2-dd90
- -416f-bb7b-41b355165e05\nمرصد المزادات: https://alwahhabi.com/
- mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
- المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/c2baccc2-dd90-416f-bb7b-41b3551
- 65e05
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

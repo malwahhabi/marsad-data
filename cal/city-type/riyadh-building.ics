@@ -20,87 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:mobasher-66896@alwahhabi.com
-DTSTAMP:20261229T130100Z
-LAST-MODIFIED:20261229T130100Z
-DTSTART;TZID=Asia/Riyadh:20261227T120000
-DTEND;TZID=Asia/Riyadh:20261229T161500
-SUMMARY:عمارة 840 م² – حي العزيزية، الرياض
-LOCATION:الرياض، حي العزيزية
-DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
- ساحة: 840 م²\nالموقع: الرياض، حي العزيزية\nا
- لمنطقة: الرياض\nالافتتاح: 2026-12-27 12:00 (توقيت
-  الرياض)\nالإغلاق: 2026-12-29 16:15 (توقيت الرياض)
- \nالمنصة: مباشر\nالشركة: شركة سماية العقار
- ية\nالمزاد: مزاد عوائد العاصمة الثالث\nسع
- ر الافتتاح: 3\,900\,000 ر.س\nصفحة المزاد: https://mob
- asher.sa/auctions/t-container-details/5695\nمرصد المزادات: htt
- ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
- كد من صفحة المزاد قبل أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5695
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:mobasher-66900@alwahhabi.com
-DTSTAMP:20261229T130100Z
-LAST-MODIFIED:20261229T130100Z
-DTSTART;TZID=Asia/Riyadh:20261227T120000
-DTEND;TZID=Asia/Riyadh:20261229T171500
-SUMMARY:عمارة 1\,090 م² – حي منفوحة، الرياض
-LOCATION:الرياض، حي منفوحة
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 1\,
- 090 م²\nالموقع: الرياض، حي منفوحة\nالمنطقة: 
- الرياض\nالافتتاح: 2026-12-27 12:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-29 17:15 (توقيت الرياض)\nالمنصة
- : مباشر\nالشركة: شركة سماية العقارية\nالمز
- اد: مزاد عوائد العاصمة الثالث\nسعر الافتت
- اح: 3\,600\,000 ر.س\nصفحة المزاد: https://mobasher.sa/auctio
- ns/t-container-details/5695\nمرصد المزادات: https://alwahhabi.
- com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
- حة المزاد قبل أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5695
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
- \,090 م² – حي منفوحة، الرياض
-TRIGGER;VALUE=DATE-TIME:20261229T131500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mobasher-66901@alwahhabi.com
-DTSTAMP:20261229T130100Z
-LAST-MODIFIED:20261229T130100Z
-DTSTART;TZID=Asia/Riyadh:20261227T120000
-DTEND;TZID=Asia/Riyadh:20261229T173000
-SUMMARY:عمارة 255 م² – حي منفوحة، الرياض
-LOCATION:الرياض، حي منفوحة
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 255
-  م²\nالموقع: الرياض، حي منفوحة\nالمنطقة: ا
- لرياض\nالافتتاح: 2026-12-27 12:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-29 17:30 (توقيت الرياض)\nالمنصة: 
- مباشر\nالشركة: شركة سماية العقارية\nالمزا
- د: مزاد عوائد العاصمة الثالث\nسعر الافتتا
- ح: 1\,300\,000 ر.س\nصفحة المزاد: https://mobasher.sa/auctions
- /t-container-details/5695\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5695
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
- 55 م² – حي منفوحة، الرياض
-TRIGGER;VALUE=DATE-TIME:20261229T133000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-88c942e1-0b13-4102-ade1-394a1366d740@alwahhabi.com
-DTSTAMP:20261229T130100Z
-LAST-MODIFIED:20261229T130100Z
+DTSTAMP:20261229T150600Z
+LAST-MODIFIED:20261229T150600Z
 DTSTART;TZID=Asia/Riyadh:20261228T100000
 DTEND;TZID=Asia/Riyadh:20261230T193000
 SUMMARY:عمارة 1\,156 م² – قرطبة، الرياض
@@ -129,8 +51,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-acc1ae34-7ad8-4d40-a7ab-32a54c9b06bd@alwahhabi.com
-DTSTAMP:20261229T130100Z
-LAST-MODIFIED:20261229T130100Z
+DTSTAMP:20261229T150600Z
+LAST-MODIFIED:20261229T150600Z
 DTSTART;TZID=Asia/Riyadh:20270103T090000
 DTEND;TZID=Asia/Riyadh:20270107T164500
 SUMMARY:عمارة 656 م² – حي الورود، الرياض
@@ -158,8 +80,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-206877ce-ebcf-49e0-9516-f9f1bbf3876f@alwahhabi.com
-DTSTAMP:20261229T130100Z
-LAST-MODIFIED:20261229T130100Z
+DTSTAMP:20261229T150600Z
+LAST-MODIFIED:20261229T150600Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T175000
 SUMMARY:عمارة 1\,225 م² – حي النسيم الغربي، الر
@@ -189,8 +111,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-9ec10380-b20c-4e41-a714-1bdd683c289a@alwahhabi.com
-DTSTAMP:20261229T130100Z
-LAST-MODIFIED:20261229T130100Z
+DTSTAMP:20261229T150600Z
+LAST-MODIFIED:20261229T150600Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T161000
 SUMMARY:عمارة 2\,112 م² – حي قرطبة، الرياض
@@ -218,8 +140,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16233@alwahhabi.com
-DTSTAMP:20261229T130100Z
-LAST-MODIFIED:20261229T130100Z
+DTSTAMP:20261229T150600Z
+LAST-MODIFIED:20261229T150600Z
 DTSTART;TZID=Asia/Riyadh:20270112T120000
 DTEND;TZID=Asia/Riyadh:20270114T160000
 SUMMARY:عمارة 875 م² – حي الدار، الرياض
