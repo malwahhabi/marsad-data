@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات دور في القويعية - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات دور الجارية والقادمة في ال
- قويعية.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-75f4d97b-8cda-4136-9bc3-7d31d9b52c14@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270102T100000
-DTEND;TZID=Asia/Riyadh:20270104T165000
-SUMMARY:دور 587 م² – القويعية
-LOCATION:القويعية
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 587 م²\
- nالموقع: القويعية\nالمنطقة: الرياض\nالافت
- تاح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 2027-0
- 1-04 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
- ة: شركة رميز العقارية شركة شخص واحد\nالمز
- اد: رموز الرياض\nسعر الافتتاح: 109\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/75f4d97b-8cda-4
- 136-9bc3-7d31d9b52c14\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/75f4d97b-8cda-4136-9bc3-7d31d9b
- 52c14
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 587 
- م² – القويعية
-TRIGGER;VALUE=DATE-TIME:20270104T125000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

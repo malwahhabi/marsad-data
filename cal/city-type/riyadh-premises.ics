@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات مبنى في الرياض - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات مبنى الجارية والقادمة في ا
- لرياض.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,91 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-d84bf104-f246-4613-a1a0-ba5d067ec752@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261228T100000
-DTEND;TZID=Asia/Riyadh:20261230T194500
-SUMMARY:مبنى 9\,200 م² – الربوة، الرياض
-LOCATION:الرياض، الربوة
-DESCRIPTION:نوع العقار: مجمع تجاري سكني\nالمساح
- ة: 9\,200 م²\nالموقع: الرياض، الربوة\nالمنطقة
- : الرياض\nالافتتاح: 2026-12-28 10:00 (توقيت الريا
- ض)\nالإغلاق: 2026-12-30 19:45 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالشركة: مكتب أسس الريادة للخدم
- ات العقارية\nالمزاد: نخبة العاصمة\nسعر ال
- افتتاح: 39\,000\,000 ر.س\nعدد المزايدين: 1\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/d84bf104-f246-4613-a
- 1a0-ba5d067ec752\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d84bf104-f246-4613-a1a0-ba5d067
- ec752
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 9\,
- 200 م² – الربوة، الرياض
-TRIGGER;VALUE=DATE-TIME:20261230T154500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-7e7b2cea-ec5a-40d7-b753-2086f58b43ab@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270103T100000
-DTEND;TZID=Asia/Riyadh:20270105T171000
-SUMMARY:مبنى 1\,750 م² – العود، الرياض
-LOCATION:الرياض، العود
-DESCRIPTION:نوع العقار: مرفق تعليمي سكني\nالمسا
- حة: 1\,750 م²\nالموقع: الرياض، العود\nالمنطقة
- : الرياض\nالافتتاح: 2027-01-03 10:00 (توقيت الريا
- ض)\nالإغلاق: 2027-01-05 17:10 (توقيت الرياض)\nالمن
- صة: إنفاذ\nالشركة: شركة المحافظ العقارية 
- للعقارات\nالمزاد: رِباع الرياض\nسعر الافت
- تاح: 3\,350\,000 ر.س\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/7e7b2cea-ec5a-40d7-b753-2086f58b43ab\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/7e7b2cea-ec5a-40d7-b753-2086f58
- b43ab
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 1\,
- 750 م² – العود، الرياض
-TRIGGER;VALUE=DATE-TIME:20270105T131000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-d28d2615-c855-4c17-b168-58be2e064a15@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270114T100000
-DTEND;TZID=Asia/Riyadh:20270118T161000
-SUMMARY:مبنى – المونسية، الرياض
-LOCATION:الرياض، المونسية
-DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الر
- ياض، المونسية\nالمنطقة: الرياض\nالافتتاح:
-  2027-01-14 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-18 16
- :10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: م
- ؤسسة بقاع العقارية\nالمزاد: سنا العاصمة\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/d28d2615-c8
- 55-4c17-b168-58be2e064a15\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d28d2615-c855-4c17-b168-58be2e0
- 64a15
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى –
-  المونسية، الرياض
-TRIGGER;VALUE=DATE-TIME:20270118T121000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

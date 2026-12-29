@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في بلجرشي - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ب
- لجرشي.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,89 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-32120d38-185f-4e96-b525-be0d5038e323@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261229T120000
-DTEND;TZID=Asia/Riyadh:20261231T165000
-SUMMARY:فيلا 725 م² – بلجرشي
-LOCATION:بلجرشي
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 725 
- م²\nالموقع: بلجرشي\nالمنطقة: الباحة\nالافت
- تاح: 2026-12-29 12:00 (توقيت الرياض)\nالإغلاق: 2026-1
- 2-31 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
- ة: شركة تعاضد العقارية\nالمزاد: واجهات\nسع
- ر الافتتاح: 185\,000 ر.س\nصفحة المزاد: https://auctio
- ns.infath.gov.sa/auctions/32120d38-185f-4e96-b525-be0d5038e323\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/32120d38-185f-4e96-b525-be0d503
- 8e323
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 725
-  م² – بلجرشي
-TRIGGER;VALUE=DATE-TIME:20261231T125000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-690f6c2d-ee5c-4691-96bb-2460750cb529@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261231T100000
-DTEND;TZID=Asia/Riyadh:20270103T174500
-SUMMARY:فيلا 750 م² – بلجرشي
-LOCATION:بلجرشي
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 750 
- م²\nالموقع: بلجرشي\nالمنطقة: الباحة\nالافت
- تاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-0
- 1-03 17:45 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
- ة: اريز للاستثمار\nالمزاد: رواسي الباحة\nس
- عر الافتتاح: 154\,500 ر.س\nصفحة المزاد: https://auct
- ions.infath.gov.sa/auctions/690f6c2d-ee5c-4691-96bb-2460750cb529\nمرصد
-  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
- يست لحظية. تأكد من صفحة المزاد قبل أي قرا
- ر.
-URL:https://auctions.infath.gov.sa/auctions/690f6c2d-ee5c-4691-96bb-2460750
- cb529
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 750
-  م² – بلجرشي
-TRIGGER;VALUE=DATE-TIME:20270103T134500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-d775bc9d-fdb9-4952-a269-ae79f9378baa@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270105T100000
-DTEND;TZID=Asia/Riyadh:20270107T170000
-SUMMARY:فيلا – حي جرد، بلجرشي
-LOCATION:بلجرشي، حي جرد
-DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: بلج
- رشي، حي جرد\nالمنطقة: الباحة\nالافتتاح: 2027
- -01-05 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 17:00 (
- توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مكتب
-  ياسر عايد حمدان الشطيري للعقار\nالمزاد: 
- ربوة الباحة\nصفحة المزاد: https://auctions.infath.gov.
- sa/auctions/d775bc9d-fdb9-4952-a269-ae79f9378baa\nمرصد المزادا
- ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
- ة. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d775bc9d-fdb9-4952-a269-ae79f93
- 78baa
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
-  حي جرد، بلجرشي
-TRIGGER;VALUE=DATE-TIME:20270107T130000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

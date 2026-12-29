@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في مكة ال
  مكرمة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في مكة المكرمة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,34 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-790fa9f5-b145-4d42-b6a1-32f81d31e660@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270107T130000
-DTEND;TZID=Asia/Riyadh:20270110T165000
-SUMMARY:أرض زراعية ومزارع 147\,431 م² – مكة المك
- رمة
-LOCATION:مكة المكرمة
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 147\,
- 431 م²\nالموقع: مكة المكرمة\nالمنطقة: مكة ال
- مكرمة\nالافتتاح: 2027-01-07 13:00 (توقيت الرياض)\n
- الإغلاق: 2027-01-10 16:50 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: شركة تتمة العقارية\nالمزاد
- : مزاد مساكن مكة\nسعر الافتتاح: 4\,350\,000 ر.س\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/790fa9f5-b1
- 45-4d42-b6a1-32f81d31e660\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/790fa9f5-b145-4d42-b6a1-32f81d3
- 1e660
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 147\,431 م² – مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20270110T125000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

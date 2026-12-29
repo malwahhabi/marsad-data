@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في أبها - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات شقة الجارية والقادمة في أب
- ها.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,33 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-3403caea-0706-4bba-82ce-882ff7ec644c@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261231T100000
-DTEND;TZID=Asia/Riyadh:20270104T184500
-SUMMARY:شقة 180 م² – حي الزهور، أبها
-LOCATION:أبها، حي الزهور
-DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 180 م
- ²\nالموقع: أبها، حي الزهور\nالمنطقة: عسير\n
- الافتتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلا
- ق: 2027-01-04 18:45 (توقيت الرياض)\nالمنصة: إنفاذ\n
- الشركة: مجموعة تشابك الأعمال لادارة الأم
- لاك\nالمزاد: ضباب عسير\nسعر الافتتاح: 338\,000
-  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/340
- 3caea-0706-4bba-82ce-882ff7ec644c\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/3403caea-0706-4bba-82ce-882ff7e
- c644c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 180 
- م² – حي الزهور، أبها
-TRIGGER;VALUE=DATE-TIME:20270104T144500Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

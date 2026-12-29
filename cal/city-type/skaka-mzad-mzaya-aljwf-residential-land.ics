@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في سكاكا - مزاد مز
  ايا الجوف - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في سكاكا - مزاد مزايا الجوف.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-afdf5e31-1f51-48d2-bf3f-351959e63738@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270106T100000
-DTEND;TZID=Asia/Riyadh:20270110T183000
-SUMMARY:أرض سكنية – سكاكا - مزاد مزايا الجوف
-LOCATION:سكاكا - مزاد مزايا الجوف
-DESCRIPTION:نوع العقار: أرض\nالموقع: سكاكا - مزا
- د مزايا الجوف\nالمنطقة: الجوف\nالافتتاح: 20
- 27-01-06 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-10 18:30
-  (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤس
- سة أوال المتحدة العقارية\nالمزاد: مزايا ا
- لجوف\nسعر الافتتاح: 50\,000 ر.س\nصفحة المزاد: h
- ttps://auctions.infath.gov.sa/auctions/afdf5e31-1f51-48d2-bf3f-351959e6373
- 8\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/afdf5e31-1f51-48d2-bf3f-351959e
- 63738
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية – سكاكا - مزاد مزايا الجوف
-TRIGGER;VALUE=DATE-TIME:20270110T143000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات استراحة في جدة - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات استراحة الجارية والقادمة ف
- ي جدة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,32 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:mobasher-66755@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261228T100000
-DTEND;TZID=Asia/Riyadh:20261230T161500
-SUMMARY:استراحة 991 م² – حي الفضيلة، جدة
-LOCATION:جدة، حي الفضيلة
-DESCRIPTION:نوع العقار: استراحة\nالمساحة: 991 م²\n
- الموقع: جدة، حي الفضيلة\nالمنطقة: مكة الم
- كرمة\nالافتتاح: 2026-12-28 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-30 16:15 (توقيت الرياض)\nالمنصة: م
- باشر\nالشركة: شركة سلين العقارية\nالمزاد: 
- مزاد النزهة\nسعر الافتتاح: 2\,180\,000 ر.س\nصفح
- ة المزاد: https://mobasher.sa/auctions/t-container-details/5691\nم
- رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
- ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
- رار.
-URL:https://mobasher.sa/auctions/t-container-details/5691
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 991 م² – حي الفضيلة، جدة
-TRIGGER;VALUE=DATE-TIME:20261230T121500Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في ابانات - محمد ا
  لوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في ابانات.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,61 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-2f7bd3f7-bb0c-46c8-947c-74386e630678@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270111T130000
-DTEND;TZID=Asia/Riyadh:20270113T182000
-SUMMARY:أرض سكنية – حي ضليع رشيد، ابانات
-LOCATION:ابانات، حي ضليع رشيد
-DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: ابان
- ات، حي ضليع رشيد\nالمنطقة: القصيم\nالافتت
- اح: 2027-01-11 13:00 (توقيت الرياض)\nالإغلاق: 2027-01-
- 13 18:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
- : مؤسسة مزايا الفضيه التجارية\nالمزاد: من
- ارات القصيم\nسعر الافتتاح: 103\,500 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/2f7bd3f7-bb0c-46c8-9
- 47c-74386e630678\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/2f7bd3f7-bb0c-46c8-947c-74386e6
- 30678
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية – حي ضليع رشيد، ابانات
-TRIGGER;VALUE=DATE-TIME:20270113T142000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-b3d4c254-f00c-4557-ab0f-1065c4e8169b@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270111T130000
-DTEND;TZID=Asia/Riyadh:20270113T173000
-SUMMARY:أرض سكنية – ابانات
-LOCATION:ابانات
-DESCRIPTION:نوع العقار: أرض\nالموقع: ابانات\nالم
- نطقة: القصيم\nالافتتاح: 2027-01-11 13:00 (توقيت ا
- لرياض)\nالإغلاق: 2027-01-13 17:30 (توقيت الرياض)\n
- المنصة: إنفاذ\nالشركة: مؤسسة مزايا الفضيه
-  التجارية\nالمزاد: منارات القصيم\nسعر الا
- فتتاح: 270\,000 ر.س\nصفحة المزاد: https://auctions.infath
- .gov.sa/auctions/b3d4c254-f00c-4557-ab0f-1065c4e8169b\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/b3d4c254-f00c-4557-ab0f-1065c4e
- 8169b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية – ابانات
-TRIGGER;VALUE=DATE-TIME:20270113T133000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

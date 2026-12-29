@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محطة وقود في الطائف - محمد ا
  لوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات محطة وقود الجارية والقادمة
-  في الطائف.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-11e005ca-53a1-4341-89ae-e158fd5f6bcb@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261229T120000
-DTEND;TZID=Asia/Riyadh:20261231T163000
-SUMMARY:محطة وقود 1\,159 م² – الطائف
-LOCATION:الطائف
-DESCRIPTION:نوع العقار: مجمع تجاري سكني\nالمساح
- ة: 1\,159 م²\nالموقع: الطائف\nالمنطقة: مكة الم
- كرمة\nالافتتاح: 2026-12-29 12:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-31 16:30 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة تعاضد العقارية\nالمزاد
- : واجهات\nسعر الافتتاح: 1\,050\,000 ر.س\nصفحة ال
- مزاد: https://auctions.infath.gov.sa/auctions/11e005ca-53a1-4341-89ae-
- e158fd5f6bcb\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
- e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
- د قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/11e005ca-53a1-4341-89ae-e158fd5
- f6bcb
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
- قود 1\,159 م² – الطائف
-TRIGGER;VALUE=DATE-TIME:20261231T123000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

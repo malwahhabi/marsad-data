@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات استراحة في المدينة المنورة
   - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات استراحة الجارية والقادمة ف
- ي المدينة المنورة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,67 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-91acc563-4b2f-45dc-9e22-d64a649d3ef9@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270102T100000
-DTEND;TZID=Asia/Riyadh:20270106T160000
-SUMMARY:استراحة – حي البيداء ابيار علي، المد
- ينة المنورة
-LOCATION:المدينة المنورة، حي البيداء ابيار ع
- لي
-DESCRIPTION:نوع العقار: استراحة\nالموقع: المدين
- ة المنورة، حي البيداء ابيار علي\nالمنطقة:
-  المدينة المنورة\nالافتتاح: 2027-01-02 10:00 (توق
- يت الرياض)\nالإغلاق: 2027-01-06 16:00 (توقيت الري
- اض)\nالمنصة: إنفاذ\nالشركة: شركة تمت للمزا
- دات\nالمزاد: أصول المدينة\nسعر الافتتاح: 85
- 5\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
- ns/91acc563-4b2f-45dc-9e22-d64a649d3ef9\nمرصد المزادات: https:
- //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
- د من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/91acc563-4b2f-45dc-9e22-d64a649
- d3ef9
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة – حي البيداء ابيار علي، المدينة المنور
- ة
-TRIGGER;VALUE=DATE-TIME:20270106T120000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-7d3343cd-5931-470a-af7f-ff79a1eb166c@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270107T090000
-DTEND;TZID=Asia/Riyadh:20270111T172000
-SUMMARY:استراحة 237 م² – بني ظفر، المدينة المن
- ورة
-LOCATION:المدينة المنورة، بني ظفر
-DESCRIPTION:نوع العقار: استراحة\nالمساحة: 237 م²\n
- الموقع: المدينة المنورة، بني ظفر\nالمنطق
- ة: المدينة المنورة\nالافتتاح: 2027-01-07 09:00 (ت
- وقيت الرياض)\nالإغلاق: 2027-01-11 17:20 (توقيت ال
- رياض)\nالمنصة: إنفاذ\nالشركة: شركة أعمال ا
- لجود العقارية شركة شخص واحد\nالمزاد: مزاد
-  أصول المدينة\nسعر الافتتاح: 520\,000 ر.س\nصفح
- ة المزاد: https://auctions.infath.gov.sa/auctions/7d3343cd-5931-470
- a-af7f-ff79a1eb166c\nمرصد المزادات: https://alwahhabi.com/maza
- dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
- مزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/7d3343cd-5931-470a-af7f-ff79a1e
- b166c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
- ة 237 م² – بني ظفر، المدينة المنورة
-TRIGGER;VALUE=DATE-TIME:20270111T132000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محل ومعرض في احد رفيدة - محم
  د الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
-  في احد رفيدة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-5245dea2-42c9-4020-adcf-95acd08146c6@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270111T100000
-DTEND;TZID=Asia/Riyadh:20270113T153500
-SUMMARY:محل ومعرض 624 م² – قرية ال بوعوه، احد ر
- فيدة
-LOCATION:احد رفيدة، قرية ال بوعوه
-DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 6
- 24 م²\nالموقع: احد رفيدة، قرية ال بوعوه\nال
- منطقة: عسير\nالافتتاح: 2027-01-11 10:00 (توقيت ال
- رياض)\nالإغلاق: 2027-01-13 15:35 (توقيت الرياض)\nا
- لمنصة: إنفاذ\nالشركة: شركة السدرة العقاري
- ة\nالمزاد: خير عسير\nصفحة المزاد: https://auctions
- .infath.gov.sa/auctions/5245dea2-42c9-4020-adcf-95acd08146c6\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/5245dea2-42c9-4020-adcf-95acd08
- 146c6
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
- عرض 624 م² – قرية ال بوعوه، احد رفيدة
-TRIGGER;VALUE=DATE-TIME:20270113T113500Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

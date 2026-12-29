@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في المجمعة - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
- لمجمعة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,64 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-334b0ade-14d2-4a80-9fd5-9674aa1f791e@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T172000
-SUMMARY:فيلا 792 م² – الملك فهد، المجمعة
-LOCATION:المجمعة، الملك فهد
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 792 
- م²\nالموقع: المجمعة، الملك فهد\nالمنطقة: ا
- لرياض\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-31 17:20 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: مؤسسة فائز محمد سلمان المط
- رفى للخدمات العقارية\nالمزاد: مغانم نجد\n
- سعر الافتتاح: 344\,000 ر.س\nصفحة المزاد: https://au
- ctions.infath.gov.sa/auctions/334b0ade-14d2-4a80-9fd5-9674aa1f791e\nمرص
- د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
- ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
-URL:https://auctions.infath.gov.sa/auctions/334b0ade-14d2-4a80-9fd5-9674aa1
- f791e
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 792
-  م² – الملك فهد، المجمعة
-TRIGGER;VALUE=DATE-TIME:20261231T132000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-aa4d0879-4bfb-49fd-a908-c09d87829e2d@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T180000
-SUMMARY:فيلا 568 م² – الملك فهد، المجمعة
-LOCATION:المجمعة، الملك فهد
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 568 
- م²\nالموقع: المجمعة، الملك فهد\nالمنطقة: ا
- لرياض\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\n
- الإغلاق: 2026-12-31 18:00 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالشركة: مؤسسة فائز محمد سلمان المط
- رفى للخدمات العقارية\nالمزاد: مغانم نجد\n
- سعر الافتتاح: 332\,000 ر.س\nصفحة المزاد: https://au
- ctions.infath.gov.sa/auctions/aa4d0879-4bfb-49fd-a908-c09d87829e2d\nمرص
- د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
- ليست لحظية. تأكد من صفحة المزاد قبل أي قر
- ار.
-URL:https://auctions.infath.gov.sa/auctions/aa4d0879-4bfb-49fd-a908-c09d878
- 29e2d
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 568
-  م² – الملك فهد، المجمعة
-TRIGGER;VALUE=DATE-TIME:20261231T140000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

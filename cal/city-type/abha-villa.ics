@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في أبها - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في أ
- بها.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,89 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-d525e857-b071-40f6-a60a-ec1348043218@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261231T100000
-DTEND;TZID=Asia/Riyadh:20270104T181500
-SUMMARY:فيلا 300 م² – حي حجلا، أبها
-LOCATION:أبها، حي حجلا
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 300 
- م²\nالموقع: أبها، حي حجلا\nالمنطقة: عسير\nا
- لافتتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق
- : 2027-01-04 18:15 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: مجموعة تشابك الأعمال لادارة الأمل
- اك\nالمزاد: ضباب عسير\nسعر الافتتاح: 810\,000 
- ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d525
- e857-b071-40f6-a60a-ec1348043218\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d525e857-b071-40f6-a60a-ec13480
- 43218
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 300
-  م² – حي حجلا، أبها
-TRIGGER;VALUE=DATE-TIME:20270104T141500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-4f2b18ab-c2d0-4a2f-809e-81391e003e88@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270111T100000
-DTEND;TZID=Asia/Riyadh:20270113T150500
-SUMMARY:فيلا 373 م² – البديع، أبها
-LOCATION:أبها، البديع
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 373 
- م²\nالموقع: أبها، البديع\nالمنطقة: عسير\nا
- لافتتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغلاق
- : 2027-01-13 15:05 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: شركة السدرة العقارية\nالمزاد: خير 
- عسير\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/4
- f2b18ab-c2d0-4a2f-809e-81391e003e88\nمرصد المزادات: https://al
- wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/4f2b18ab-c2d0-4a2f-809e-81391e0
- 03e88
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 373
-  م² – البديع، أبها
-TRIGGER;VALUE=DATE-TIME:20270113T110500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-b11c80b9-e903-4e78-befa-a535b737ee15@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270111T100000
-DTEND;TZID=Asia/Riyadh:20270113T154000
-SUMMARY:فيلا 578 م² – الضباب، أبها
-LOCATION:أبها، الضباب
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 578 
- م²\nالموقع: أبها، الضباب\nالمنطقة: عسير\nا
- لافتتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإغلاق
- : 2027-01-13 15:40 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: شركة السدرة العقارية\nالمزاد: خير 
- عسير\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b
- 11c80b9-e903-4e78-befa-a535b737ee15\nمرصد المزادات: https://al
- wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/b11c80b9-e903-4e78-befa-a535b73
- 7ee15
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 578
-  م² – الضباب، أبها
-TRIGGER;VALUE=DATE-TIME:20270113T114000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

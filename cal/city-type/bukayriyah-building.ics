@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في البكيرية - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
- البكيرية.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-8433ce79-e3ef-4778-acb9-7655198c786c@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T180000
-SUMMARY:عمارة 500 م² – حي الضلفعة، البكيرية
-LOCATION:البكيرية، حي الضلفعة
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 500
-  م²\nالموقع: البكيرية، حي الضلفعة\nالمنطق
- ة: القصيم\nالافتتاح: 2026-12-29 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 18:00 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: شركة رواسه المحدودة\nا
- لمزاد: مزاد أعالي القصيم\nسعر الافتتاح: 700
- \,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
- s/8433ce79-e3ef-4778-acb9-7655198c786c\nمرصد المزادات: https:/
- /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
-  من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/8433ce79-e3ef-4778-acb9-7655198
- c786c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
- 00 م² – حي الضلفعة، البكيرية
-TRIGGER;VALUE=DATE-TIME:20261231T140000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

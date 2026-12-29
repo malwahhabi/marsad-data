@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في القريات - مزاد مزاي
  ا الجوف - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
- لقريات - مزاد مزايا الجوف.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,62 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-2206eb4f-dae7-4e84-8765-28f0eb464881@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270106T100000
-DTEND;TZID=Asia/Riyadh:20270110T171000
-SUMMARY:فيلا – القريات - مزاد مزايا الجوف
-LOCATION:القريات - مزاد مزايا الجوف
-DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الق
- ريات - مزاد مزايا الجوف\nالمنطقة: الجوف\nا
- لافتتاح: 2027-01-06 10:00 (توقيت الرياض)\nالإغلاق
- : 2027-01-10 17:10 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: مؤسسة أوال المتحدة العقارية\nالمز
- اد: مزايا الجوف\nسعر الافتتاح: 418\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/2206eb4f-dae7-4
- e84-8765-28f0eb464881\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/2206eb4f-dae7-4e84-8765-28f0eb4
- 64881
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
-  القريات - مزاد مزايا الجوف
-TRIGGER;VALUE=DATE-TIME:20270110T131000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-ecbe246a-b248-4f16-a4ce-88411a35a09a@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270106T100000
-DTEND;TZID=Asia/Riyadh:20270110T164000
-SUMMARY:فيلا – القريات - مزاد مزايا الجوف
-LOCATION:القريات - مزاد مزايا الجوف
-DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الق
- ريات - مزاد مزايا الجوف\nالمنطقة: الجوف\nا
- لافتتاح: 2027-01-06 10:00 (توقيت الرياض)\nالإغلاق
- : 2027-01-10 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: مؤسسة أوال المتحدة العقارية\nالمز
- اد: مزايا الجوف\nسعر الافتتاح: 635\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/ecbe246a-b248-4
- f16-a4ce-88411a35a09a\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/ecbe246a-b248-4f16-a4ce-88411a3
- 5a09a
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
-  القريات - مزاد مزايا الجوف
-TRIGGER;VALUE=DATE-TIME:20270110T124000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

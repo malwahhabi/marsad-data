@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48691@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
+DTSTAMP:20261229T191300Z
+LAST-MODIFIED:20261229T191300Z
 DTSTART;TZID=Asia/Riyadh:20261230T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:فيلا 250 م² – الدمام
@@ -44,34 +44,6 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 250
   م² – الدمام
 TRIGGER;VALUE=DATE-TIME:20261231T130000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:mobasher-66679@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270103T100000
-DTEND;TZID=Asia/Riyadh:20270105T193000
-SUMMARY:فيلا 510 م² – حي الشاطئ، الدمام
-LOCATION:الدمام، حي الشاطئ
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 510 
- م²\nالموقع: الدمام، حي الشاطئ\nالمنطقة: ال
- منطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقيت 
- الرياض)\nالإغلاق: 2027-01-05 19:30 (توقيت الرياض)\
- nالمنصة: مباشر\nالشركة: شركة بوابة أوان\nا
- لمزاد: مزاد ثروات الشرقية العقارية\nسعر ا
- لافتتاح: 1\,250\,000 ر.س\nصفحة المزاد: https://mobasher
- .sa/auctions/t-container-details/5685\nمرصد المزادات: https://
- alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5685
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 510
-  م² – حي الشاطئ، الدمام
-TRIGGER;VALUE=DATE-TIME:20270105T153000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

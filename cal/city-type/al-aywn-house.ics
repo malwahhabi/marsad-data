@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في العيون - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات بيت الجارية والقادمة في ال
- عيون.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-9db9f5b8-4a6c-44a3-8c1a-391694e4860e@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270101T150000
-DTEND;TZID=Asia/Riyadh:20270105T184000
-SUMMARY:بيت – العيون
-LOCATION:العيون
-DESCRIPTION:نوع العقار: بيت شعبي\nالموقع: العيو
- ن\nالمنطقة: المنطقة الشرقية\nالافتتاح: 2027-
- 01-01 15:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 18:40 (
- توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة
-  دليل التنفيذ للمزادات\nالمزاد: واحات الأ
- حساء\nسعر الافتتاح: 176\,000 ر.س\nصفحة المزاد: 
- https://auctions.infath.gov.sa/auctions/9db9f5b8-4a6c-44a3-8c1a-391694e486
- 0e\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/9db9f5b8-4a6c-44a3-8c1a-391694e
- 4860e
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت – 
- العيون
-TRIGGER;VALUE=DATE-TIME:20270105T144000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

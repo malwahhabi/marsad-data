@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في البيضاء - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
- البيضاء.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,32 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:mobasher-66677@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270103T100000
-DTEND;TZID=Asia/Riyadh:20270105T190000
-SUMMARY:عمارة 500 م² – البيضاء
-LOCATION:البيضاء
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 500
-  م²\nالموقع: البيضاء\nالمنطقة: الباحة\nالا
- فتتاح: 2027-01-03 10:00 (توقيت الرياض)\nالإغلاق: 20
- 27-01-05 19:00 (توقيت الرياض)\nالمنصة: مباشر\nالش
- ركة: شركة بوابة أوان\nالمزاد: مزاد ثروات ا
- لشرقية العقارية\nسعر الافتتاح: 1\,500\,000 ر.س\
- nصفحة المزاد: https://mobasher.sa/auctions/t-container-details/5
- 685\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
- أسعار ليست لحظية. تأكد من صفحة المزاد قبل
-  أي قرار.
-URL:https://mobasher.sa/auctions/t-container-details/5685
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
- 00 م² – البيضاء
-TRIGGER;VALUE=DATE-TIME:20270105T150000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

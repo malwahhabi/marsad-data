@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في غير محددة - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات شقة الجارية والقادمة في غي
- ر محددة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-8a720ca6-f91c-49f7-ad2a-49c74f2d7266@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270110T100000
-DTEND;TZID=Asia/Riyadh:20270112T170000
-SUMMARY:شقة – حي الحمراء
-LOCATION:حي الحمراء
-DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: حي ال
- حمراء\nالافتتاح: 2027-01-10 10:00 (توقيت الرياض)\n
- الإغلاق: 2027-01-12 17:00 (توقيت الرياض)\nالمنصة: 
- إنفاذ\nالمزاد: مزاد أفق\nسعر الافتتاح: 496\,0
- 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/8
- a720ca6-f91c-49f7-ad2a-49c74f2d7266\nمرصد المزادات: https://al
- wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/8a720ca6-f91c-49f7-ad2a-49c74f2
- d7266
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
- حي الحمراء
-TRIGGER;VALUE=DATE-TIME:20270112T130000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محل ومعرض في جدة - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
-  في جدة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-15df6cf1-bdb6-42c5-a267-43f9216161ac@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261227T090000
-DTEND;TZID=Asia/Riyadh:20261229T205000
-SUMMARY:محل ومعرض 668 م² – حي الأصالة، جدة
-LOCATION:جدة، حي الأصالة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 668 م
- ²\nالموقع: جدة، حي الأصالة\nالمنطقة: مكة ا
- لمكرمة\nالافتتاح: 2026-12-27 09:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-29 20:50 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: شركة تفاوت للاستثمار وال
- تطوير العقاري\nالمزاد: أراضي جدة\nسعر الا
- فتتاح: 590\,000 ر.س\nصفحة المزاد: https://auctions.infath
- .gov.sa/auctions/15df6cf1-bdb6-42c5-a267-43f9216161ac\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/15df6cf1-bdb6-42c5-a267-43f9216
- 161ac
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

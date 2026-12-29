@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات مبنى في الفيضة - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات مبنى الجارية والقادمة في ا
- لفيضة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-abe6bba4-547e-4681-bc0b-9b063be9792e@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270111T130000
-DTEND;TZID=Asia/Riyadh:20270113T172000
-SUMMARY:مبنى – حي فيضة السر، الفيضة
-LOCATION:الفيضة، حي فيضة السر
-DESCRIPTION:نوع العقار: دور سكني\nالموقع: الفيض
- ة، حي فيضة السر\nالمنطقة: القصيم\nالافتتا
- ح: 2027-01-11 13:00 (توقيت الرياض)\nالإغلاق: 2027-01-13
-  17:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
- مؤسسة مزايا الفضيه التجارية\nالمزاد: منا
- رات القصيم\nسعر الافتتاح: 219\,000 ر.س\nصفحة ا
- لمزاد: https://auctions.infath.gov.sa/auctions/abe6bba4-547e-4681-bc0
- b-9b063be9792e\nمرصد المزادات: https://alwahhabi.com/mazadat-l
- ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
- اد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/abe6bba4-547e-4681-bc0b-9b063be
- 9792e
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى –
-  حي فيضة السر، الفيضة
-TRIGGER;VALUE=DATE-TIME:20270113T132000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

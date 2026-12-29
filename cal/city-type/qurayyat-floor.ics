@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات دور في القريات - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات دور الجارية والقادمة في ال
- قريات.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,62 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-3c12d17b-c637-4bd8-8123-0da9cbd4c4ba@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T154500
-SUMMARY:دور 320 م² – حصيدة، القريات
-LOCATION:القريات، حصيدة
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 320 م²\
- nالموقع: القريات، حصيدة\nالمنطقة: الجوف\nا
- لافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-31 15:45 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: شركة تاج المهارة للخدمات العقارية
- \nالمزاد: فرص الشمال\nسعر الافتتاح: 129\,000 ر.
- س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3c12d17
- b-c637-4bd8-8123-0da9cbd4c4ba\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/3c12d17b-c637-4bd8-8123-0da9cbd
- 4c4ba
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 320 
- م² – حصيدة، القريات
-TRIGGER;VALUE=DATE-TIME:20261231T114500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-69d56d3b-11d6-4b6f-a820-bf0df01e39cf@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T174500
-SUMMARY:دور 660 م² – الخزامى، القريات
-LOCATION:القريات، الخزامى
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 660 م²\
- nالموقع: القريات، الخزامى\nالمنطقة: الجوف
- \nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-31 17:45 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالشركة: شركة تاج المهارة للخدمات العقار
- ية\nالمزاد: فرص الشمال\nسعر الافتتاح: 515\,000
-  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/69d
- 56d3b-11d6-4b6f-a820-bf0df01e39cf\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/69d56d3b-11d6-4b6f-a820-bf0df01
- e39cf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 660 
- م² – الخزامى، القريات
-TRIGGER;VALUE=DATE-TIME:20261231T134500Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

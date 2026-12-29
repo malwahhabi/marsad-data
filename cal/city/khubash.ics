@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات خباش - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في خباش.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,62 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-fe3b21cb-5d81-40b2-97c6-1a0b30bb5726@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261228T100000
-DTEND;TZID=Asia/Riyadh:20261230T171000
-SUMMARY:عمارة 630 م² – خباش
-LOCATION:خباش
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 630
-  م²\nالموقع: خباش\nالمنطقة: نجران\nالافتتا
- ح: 2026-12-28 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-30
-  17:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
- مكتب راية المخطط للعقارات\nالمزاد: راية ن
- جران\nسعر الافتتاح: 310\,000 ر.س\nصفحة المزاد: 
- https://auctions.infath.gov.sa/auctions/fe3b21cb-5d81-40b2-97c6-1a0b30bb57
- 26\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/fe3b21cb-5d81-40b2-97c6-1a0b30b
- b5726
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
- 30 م² – خباش
-TRIGGER;VALUE=DATE-TIME:20261230T131000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-149301e8-fe5c-4634-bf1c-cf966ace78ff@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270105T130000
-DTEND;TZID=Asia/Riyadh:20270107T181000
-SUMMARY:فيلا 630 م² – خباش
-LOCATION:خباش
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 630 
- م²\nالموقع: خباش\nالمنطقة: نجران\nالافتتاح
- : 2027-01-05 13:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 1
- 8:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
- ركة عقار ون للعقار\nالمزاد: أرياف نجران\nس
- عر الافتتاح: 191\,000 ر.س\nصفحة المزاد: https://auct
- ions.infath.gov.sa/auctions/149301e8-fe5c-4634-bf1c-cf966ace78ff\nمرصد
-  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
- يست لحظية. تأكد من صفحة المزاد قبل أي قرا
- ر.
-URL:https://auctions.infath.gov.sa/auctions/149301e8-fe5c-4634-bf1c-cf966ac
- e78ff
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 630
-  م² – خباش
-TRIGGER;VALUE=DATE-TIME:20270107T141000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

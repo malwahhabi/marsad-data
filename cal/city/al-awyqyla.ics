@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات العويقيلة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في العويقيلة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,33 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-7152fcea-0378-4d6f-83e4-67936d191d89@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270109T100000
-DTEND;TZID=Asia/Riyadh:20270111T164000
-SUMMARY:فيلا 600 م² – العويقيلة
-LOCATION:العويقيلة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
- م²\nالموقع: العويقيلة\nالمنطقة: الحدود ال
- شمالية\nالافتتاح: 2027-01-09 10:00 (توقيت الرياض)
- \nالإغلاق: 2027-01-11 16:40 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: شركة نحن العنوان للخدمات 
- العقارية\nالمزاد: نفل الشمال\nسعر الافتتا
- ح: 292\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
- auctions/7152fcea-0378-4d6f-83e4-67936d191d89\nمرصد المزادات: 
- https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
- تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/7152fcea-0378-4d6f-83e4-67936d1
- 91d89
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 600
-  م² – العويقيلة
-TRIGGER;VALUE=DATE-TIME:20270111T124000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في الأسياح - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات بيت الجارية والقادمة في ال
- أسياح.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-c80e7bef-a4b7-496b-a79b-0a08c19c8351@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261231T100000
-DTEND;TZID=Asia/Riyadh:20270103T184500
-SUMMARY:بيت 1\,126 م² – الأسياح
-LOCATION:الأسياح
-DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 1\,126 م
- ²\nالموقع: الأسياح\nالمنطقة: القصيم\nالافت
- تاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلاق: 2027-0
- 1-03 18:45 (توقيت الرياض)\nالمنصة: إنفاذ\nالشرك
- ة: شركة قنوات العقارية\nالمزاد: قنوات الق
- صيم\nسعر الافتتاح: 291\,000 ر.س\nصفحة المزاد: ht
- tps://auctions.infath.gov.sa/auctions/c80e7bef-a4b7-496b-a79b-0a08c19c8351
- \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
- عار ليست لحظية. تأكد من صفحة المزاد قبل أ
- ي قرار.
-URL:https://auctions.infath.gov.sa/auctions/c80e7bef-a4b7-496b-a79b-0a08c19
- c8351
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 1\,12
- 6 م² – الأسياح
-TRIGGER;VALUE=DATE-TIME:20270103T144500Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

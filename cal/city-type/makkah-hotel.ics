@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فندق في مكة المكرمة - محمد ا
  لوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فندق الجارية والقادمة في م
- كة المكرمة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-038d513d-55b4-4a25-aa98-392ab28c5211@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261231T130000
-DTEND;TZID=Asia/Riyadh:20270104T180000
-SUMMARY:فندق 842 م² – المسفلة، مكة المكرمة
-LOCATION:مكة المكرمة، المسفلة
-DESCRIPTION:نوع العقار: فندق\nالمساحة: 842 م²\nالم
- وقع: مكة المكرمة، المسفلة\nالمنطقة: مكة ا
- لمكرمة\nالافتتاح: 2026-12-31 13:00 (توقيت الرياض)
- \nالإغلاق: 2027-01-04 18:00 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: وكالة شرق أبها للمزادات\n
- المزاد: بركات مكه\nسعر الافتتاح: 39\,500\,000 ر.
- س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/038d513
- d-55b4-4a25-aa98-392ab28c5211\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/038d513d-55b4-4a25-aa98-392ab28
- c5211
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فندق 842
-  م² – المسفلة، مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20270104T140000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

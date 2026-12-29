@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات مبنى في طبرجل - مزاد مزايا ا
  لجوف - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات مبنى الجارية والقادمة في ط
- برجل - مزاد مزايا الجوف.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,91 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-b9a77c7b-b359-44d9-9c9b-55494c18d519@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270106T100000
-DTEND;TZID=Asia/Riyadh:20270110T174000
-SUMMARY:مبنى – طبرجل - مزاد مزايا الجوف
-LOCATION:طبرجل - مزاد مزايا الجوف
-DESCRIPTION:نوع العقار: دور سكني\nالموقع: طبرجل 
- - مزاد مزايا الجوف\nالمنطقة: الجوف\nالافتت
- اح: 2027-01-06 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
- 10 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
- : مؤسسة أوال المتحدة العقارية\nالمزاد: مز
- ايا الجوف\nسعر الافتتاح: 350\,000 ر.س\nصفحة ال
- مزاد: https://auctions.infath.gov.sa/auctions/b9a77c7b-b359-44d9-9c9b-
- 55494c18d519\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
- e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
- د قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/b9a77c7b-b359-44d9-9c9b-55494c1
- 8d519
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى –
-  طبرجل - مزاد مزايا الجوف
-TRIGGER;VALUE=DATE-TIME:20270110T134000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-c967d434-2fc3-42ed-ae4f-96f0eaad413b@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270106T100000
-DTEND;TZID=Asia/Riyadh:20270110T175000
-SUMMARY:مبنى – طبرجل - مزاد مزايا الجوف
-LOCATION:طبرجل - مزاد مزايا الجوف
-DESCRIPTION:نوع العقار: دور سكني\nالموقع: طبرجل 
- - مزاد مزايا الجوف\nالمنطقة: الجوف\nالافتت
- اح: 2027-01-06 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
- 10 17:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
- : مؤسسة أوال المتحدة العقارية\nالمزاد: مز
- ايا الجوف\nسعر الافتتاح: 307\,000 ر.س\nصفحة ال
- مزاد: https://auctions.infath.gov.sa/auctions/c967d434-2fc3-42ed-ae4f-
- 96f0eaad413b\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
- e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
- د قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/c967d434-2fc3-42ed-ae4f-96f0eaa
- d413b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى –
-  طبرجل - مزاد مزايا الجوف
-TRIGGER;VALUE=DATE-TIME:20270110T135000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-e184bc25-19a5-4fbf-b96b-4c129b3ba936@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20270106T100000
-DTEND;TZID=Asia/Riyadh:20270110T180000
-SUMMARY:مبنى – طبرجل - مزاد مزايا الجوف
-LOCATION:طبرجل - مزاد مزايا الجوف
-DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: طبر
- جل - مزاد مزايا الجوف\nالمنطقة: الجوف\nالا
- فتتاح: 2027-01-06 10:00 (توقيت الرياض)\nالإغلاق: 20
- 27-01-10 18:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
- ركة: مؤسسة أوال المتحدة العقارية\nالمزاد:
-  مزايا الجوف\nسعر الافتتاح: 221\,000 ر.س\nصفحة 
- المزاد: https://auctions.infath.gov.sa/auctions/e184bc25-19a5-4fbf-b
- 96b-4c129b3ba936\nمرصد المزادات: https://alwahhabi.com/mazadat
- -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
- زاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e184bc25-19a5-4fbf-b96b-4c129b3
- ba936
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى –
-  طبرجل - مزاد مزايا الجوف
-TRIGGER;VALUE=DATE-TIME:20270110T140000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

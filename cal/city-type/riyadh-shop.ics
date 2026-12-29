@@ -20,38 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-9f063203-83ea-4a3e-9b6b-20654e780705@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
-DTSTART;TZID=Asia/Riyadh:20261228T100000
-DTEND;TZID=Asia/Riyadh:20261230T213000
-SUMMARY:محل ومعرض 5\,031 م² – اليرموك، الرياض
-LOCATION:الرياض، اليرموك
-DESCRIPTION:نوع العقار: محلات تجارية\nالمساحة: 5
- \,031 م²\nالموقع: الرياض، اليرموك\nالمنطقة: 
- الرياض\nالافتتاح: 2026-12-28 10:00 (توقيت الرياض)
- \nالإغلاق: 2026-12-30 21:30 (توقيت الرياض)\nالمنصة
- : إنفاذ\nالشركة: مكتب أسس الريادة للخدمات 
- العقارية\nالمزاد: نخبة العاصمة\nسعر الافت
- تاح: 23\,500\,000 ر.س\nصفحة المزاد: https://auctions.infath
- .gov.sa/auctions/9f063203-83ea-4a3e-9b6b-20654e780705\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/9f063203-83ea-4a3e-9b6b-20654e7
- 80705
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
- عرض 5\,031 م² – اليرموك، الرياض
-TRIGGER;VALUE=DATE-TIME:20261230T173000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:soum-16234@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
+DTSTAMP:20261229T191300Z
+LAST-MODIFIED:20261229T191300Z
 DTSTART;TZID=Asia/Riyadh:20270112T120000
 DTEND;TZID=Asia/Riyadh:20270114T161500
 SUMMARY:محل ومعرض 1\,150 م² – منفوحة، الرياض
@@ -77,8 +48,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16235@alwahhabi.com
-DTSTAMP:20261229T170900Z
-LAST-MODIFIED:20261229T170900Z
+DTSTAMP:20261229T191300Z
+LAST-MODIFIED:20261229T191300Z
 DTSTART;TZID=Asia/Riyadh:20270112T120000
 DTEND;TZID=Asia/Riyadh:20270114T163000
 SUMMARY:محل ومعرض 1\,140 م² – حي الصناعية، الري
