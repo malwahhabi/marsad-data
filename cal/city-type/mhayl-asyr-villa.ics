@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في محايل عسير - محمد ال
  وهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في م
+ حايل عسير.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-7a3e9dab-a2fe-4e09-8770-a7593c70a47f@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270104T184000
+SUMMARY:فيلا 350 م² – حي السلامة، محايل عسير
+LOCATION:محايل عسير، حي السلامة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 350 
+ م²\nالموقع: محايل عسير، حي السلامة\nالمنط
+ قة: عسير\nالافتتاح: 2026-12-31 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2027-01-04 18:40 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مجموعة تشابك الأعمال ل
+ ادارة الأملاك\nالمزاد: ضباب عسير\nسعر الا
+ فتتاح: 740\,000 ر.س\nصفحة المزاد: https://auctions.infath
+ .gov.sa/auctions/7a3e9dab-a2fe-4e09-8770-a7593c70a47f\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7a3e9dab-a2fe-4e09-8770-a7593c7
+ 0a47f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 350
+  م² – حي السلامة، محايل عسير
+TRIGGER;VALUE=DATE-TIME:20270104T144000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

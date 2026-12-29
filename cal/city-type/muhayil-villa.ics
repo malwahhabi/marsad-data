@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في محايل - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في م
+ حايل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,60 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-6247b85f-e482-40ea-b440-b70d2d9eac2d@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T152000
+SUMMARY:فيلا 1\,010 م² – محايل
+LOCATION:محايل
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,01
+ 0 م²\nالموقع: محايل\nالمنطقة: عسير\nالافتتا
+ ح: 2027-01-11 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-13
+  15:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ شركة السدرة العقارية\nالمزاد: خير عسير\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/6247b85f-e482
+ -40ea-b440-b70d2d9eac2d\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6247b85f-e482-40ea-b440-b70d2d9
+ eac2d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 010 م² – محايل
+TRIGGER;VALUE=DATE-TIME:20270113T112000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-99229903-faa6-465b-8b8a-1d6791df4f76@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T151500
+SUMMARY:فيلا 1\,788 م² – الياسمين، محايل
+LOCATION:محايل، الياسمين
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,78
+ 8 م²\nالموقع: محايل، الياسمين\nالمنطقة: عس
+ ير\nالافتتاح: 2027-01-11 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2027-01-13 15:15 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة السدرة العقارية\nالمزاد: 
+ خير عسير\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/99229903-faa6-465b-8b8a-1d6791df4f76\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/99229903-faa6-465b-8b8a-1d6791d
+ f4f76
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 1\,
+ 788 م² – الياسمين، محايل
+TRIGGER;VALUE=DATE-TIME:20270113T111500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

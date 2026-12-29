@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في الأحساء - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لأحساء.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,62 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-eb789592-84ff-45f5-89d1-b5809b1fc314@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270101T150000
+DTEND;TZID=Asia/Riyadh:20270105T170000
+SUMMARY:فيلا – الأحساء
+LOCATION:الأحساء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الأ
+ حساء\nالمنطقة: المنطقة الشرقية\nالافتتاح:
+  2027-01-01 15:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 17
+ :00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
+ ركة دليل التنفيذ للمزادات\nالمزاد: واحات 
+ الأحساء\nسعر الافتتاح: 465\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/eb789592-84ff-45f5-89d1-b580
+ 9b1fc314\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/eb789592-84ff-45f5-89d1-b5809b1
+ fc314
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الأحساء
+TRIGGER;VALUE=DATE-TIME:20270105T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-eaddaa92-8af8-4506-accd-886f30bfbdba@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T161000
+SUMMARY:فيلا 407 م² – الأحساء
+LOCATION:الأحساء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 407 
+ م²\nالموقع: الأحساء\nالمنطقة: المنطقة الش
+ رقية\nالافتتاح: 2027-01-03 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-05 16:10 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: مكتب أجمل سكن للخدمات العقا
+ رية\nالمزاد: خيرات الأحساء\nسعر الافتتاح: 
+ 1\,100\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/eaddaa92-8af8-4506-accd-886f30bfbdba\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/eaddaa92-8af8-4506-accd-886f30b
+ fbdba
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 407
+  م² – الأحساء
+TRIGGER;VALUE=DATE-TIME:20270105T121000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

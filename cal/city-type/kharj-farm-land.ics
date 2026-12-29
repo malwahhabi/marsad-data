@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في الخرج 
  - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في الخرج.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,211 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-35a2a016-7722-4834-8c8e-b078cab815fb@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T170000
+SUMMARY:أرض زراعية ومزارع 5\,000\,000 م² – حي العف
+ جة بالرفاع، الخرج
+LOCATION:الخرج، حي العفجة بالرفاع
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 5\,00
+ 0\,000 م²\nالموقع: الخرج، حي العفجة بالرفاع\n
+ المنطقة: الرياض\nالافتتاح: 2026-12-29 12:00 (توقي
+ ت الرياض)\nالإغلاق: 2026-12-31 17:00 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مكان المس
+ تثمر للتجارة\nالمزاد: مزارع الخرج\nسعر ال
+ افتتاح: 29\,500\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/35a2a016-7722-4834-8c8e-b078cab815fb\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/35a2a016-7722-4834-8c8e-b078cab
+ 815fb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 5\,000\,000 م² – حي العفجة بالرفا
+ ع، الخرج
+TRIGGER;VALUE=DATE-TIME:20261231T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4ba0ad67-d030-4faa-9007-34a6c9cb3da9@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T155000
+SUMMARY:أرض زراعية ومزارع 378 م² – حي النهضة، 
+ الخرج
+LOCATION:الخرج، حي النهضة
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 378 م
+ ²\nالموقع: الخرج، حي النهضة\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-29 12:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-31 15:50 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: مؤسسة مكان المستثمر للتجارة\n
+ المزاد: مزارع الخرج\nسعر الافتتاح: 214\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/4ba0ad6
+ 7-d030-4faa-9007-34a6c9cb3da9\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4ba0ad67-d030-4faa-9007-34a6c9c
+ b3da9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 378 م² – حي النهضة، الخرج
+TRIGGER;VALUE=DATE-TIME:20261231T115000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7c527ee3-483f-412a-ad6b-3d72c679cd44@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T165000
+SUMMARY:أرض زراعية ومزارع 6\,000 م² – حي القطار
+ ، الخرج
+LOCATION:الخرج، حي القطار
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 6\,000 م
+ ²\nالموقع: الخرج، حي القطار\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-29 12:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-31 16:50 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: مؤسسة مكان المستثمر للتجارة\n
+ المزاد: مزارع الخرج\nسعر الافتتاح: 505\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/7c527ee
+ 3-483f-412a-ad6b-3d72c679cd44\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7c527ee3-483f-412a-ad6b-3d72c67
+ 9cd44
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 6\,000 م² – حي القطار، الخرج
+TRIGGER;VALUE=DATE-TIME:20261231T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a75dca86-43d1-4c9a-b7c8-97156c6c2301@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T161000
+SUMMARY:أرض زراعية ومزارع 365 م² – حي الخالدية
+ ، الخرج
+LOCATION:الخرج، حي الخالدية
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 365 م²\n
+ الموقع: الخرج، حي الخالدية\nالمنطقة: الري
+ اض\nالافتتاح: 2026-12-29 12:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-31 16:10 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: مؤسسة مكان المستثمر للتجارة\n
+ المزاد: مزارع الخرج\nسعر الافتتاح: 334\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/a75dca8
+ 6-43d1-4c9a-b7c8-97156c6c2301\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a75dca86-43d1-4c9a-b7c8-97156c6
+ c2301
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 365 م² – حي الخالدية، الخرج
+TRIGGER;VALUE=DATE-TIME:20261231T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b95bc116-99cd-47f6-af74-e041bcc476b4@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T162000
+SUMMARY:أرض زراعية ومزارع 230 م² – طريق، الخرج
+LOCATION:الخرج، طريق
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 230 م²\
+ nالموقع: الخرج، طريق\nالمنطقة: الرياض\nالا
+ فتتاح: 2026-12-29 12:00 (توقيت الرياض)\nالإغلاق: 20
+ 26-12-31 16:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: مؤسسة مكان المستثمر للتجارة\nالمزاد:
+  مزارع الخرج\nسعر الافتتاح: 258\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/b95bc116-99cd-47f6-a
+ f74-e041bcc476b4\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b95bc116-99cd-47f6-af74-e041bcc
+ 476b4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 230 م² – طريق، الخرج
+TRIGGER;VALUE=DATE-TIME:20261231T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3d087b7c-841b-4199-a3e3-e09d40a53106@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270117T120000
+DTEND;TZID=Asia/Riyadh:20270119T180000
+SUMMARY:أرض زراعية ومزارع 454\,233 م² – الخرج
+LOCATION:الخرج
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 454\,233 م²\
+ nالموقع: الخرج\nالمنطقة: الرياض\nالافتتاح:
+  2027-01-17 12:00 (توقيت الرياض)\nالإغلاق: 2027-01-19 18
+ :00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
+ ركة وصلت للخدمات العقارية\nالمزاد: مستقب
+ ل الخرج\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/3d087b7c-841b-4199-a3e3-e09d40a53106\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3d087b7c-841b-4199-a3e3-e09d40a
+ 53106
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 454\,233 م² – الخرج
+TRIGGER;VALUE=DATE-TIME:20270119T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e0d782c4-5905-4ae3-9651-e648f644d11e@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270117T120000
+DTEND;TZID=Asia/Riyadh:20270119T180500
+SUMMARY:أرض زراعية ومزارع 350\,450 م² – الريف، ا
+ لخرج
+LOCATION:الخرج، الريف
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 350\,450 م²\
+ nالموقع: الخرج، الريف\nالمنطقة: الرياض\nال
+ افتتاح: 2027-01-17 12:00 (توقيت الرياض)\nالإغلاق: 
+ 2027-01-19 18:05 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة وصلت للخدمات العقارية\nالمزاد:
+  مستقبل الخرج\nصفحة المزاد: https://auctions.infath.g
+ ov.sa/auctions/e0d782c4-5905-4ae3-9651-e648f644d11e\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e0d782c4-5905-4ae3-9651-e648f64
+ 4d11e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 350\,450 م² – الريف، الخرج
+TRIGGER;VALUE=DATE-TIME:20270119T140500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

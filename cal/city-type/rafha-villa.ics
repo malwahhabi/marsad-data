@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في رفحاء - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ر
+ فحاء.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,62 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-b209174a-ab2d-4f8e-ae13-2cb9613a72da@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T110000
+DTEND;TZID=Asia/Riyadh:20261231T163000
+SUMMARY:فيلا 706 م² – رفحاء
+LOCATION:رفحاء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 706 
+ م²\nالموقع: رفحاء\nالمنطقة: الحدود الشمال
+ ية\nالافتتاح: 2026-12-29 11:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-31 16:30 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة الأصول الذكية العقارية\n
+ المزاد: أصول الشمالية\nسعر الافتتاح: 640\,000
+  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b20
+ 9174a-ab2d-4f8e-ae13-2cb9613a72da\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b209174a-ab2d-4f8e-ae13-2cb9613
+ a72da
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 706
+  م² – رفحاء
+TRIGGER;VALUE=DATE-TIME:20261231T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ca534125-55e1-473a-bc45-b42b0e290b20@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T162000
+SUMMARY:فيلا 735 م² – الورود، رفحاء
+LOCATION:رفحاء، الورود
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 735 
+ م²\nالموقع: رفحاء، الورود\nالمنطقة: الحدو
+ د الشمالية\nالافتتاح: 2027-01-09 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2027-01-11 16:20 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: شركة نحن العنوان للخ
+ دمات العقارية\nالمزاد: نفل الشمال\nسعر ال
+ افتتاح: 481\,000 ر.س\nصفحة المزاد: https://auctions.infa
+ th.gov.sa/auctions/ca534125-55e1-473a-bc45-b42b0e290b20\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ca534125-55e1-473a-bc45-b42b0e2
+ 90b20
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 735
+  م² – الورود، رفحاء
+TRIGGER;VALUE=DATE-TIME:20270111T122000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

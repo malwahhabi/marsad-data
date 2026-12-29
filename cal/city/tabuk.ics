@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات تبوك - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في تبوك.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,285 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-1381c959-7c92-4ef6-8963-c2f6ee22fba8@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T160000
+SUMMARY:عمارة – سلطانة، تبوك
+LOCATION:تبوك، سلطانة
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ وقع: تبوك، سلطانة\nالمنطقة: تبوك\nالافتتا
+ ح: 2027-01-09 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-11
+  16:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ شركة سما الشرقية\nالمزاد: سما تبوك\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/1381c959-7c92-4ef6-896
+ 3-c2f6ee22fba8\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1381c959-7c92-4ef6-8963-c2f6ee2
+ 2fba8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – سلطانة، تبوك
+TRIGGER;VALUE=DATE-TIME:20270111T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2529780b-bfec-4b70-93ba-cea2c9ce3229@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T181500
+SUMMARY:أرض سكنية – حي شمال الجامعة، تبوك
+LOCATION:تبوك، حي شمال الجامعة
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: تبوك
+ ، حي شمال الجامعة\nالمنطقة: تبوك\nالافتتا
+ ح: 2027-01-09 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-11
+  18:15 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ شركة سما الشرقية\nالمزاد: سما تبوك\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/2529780b-bfec-4b70-93b
+ a-cea2c9ce3229\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2529780b-bfec-4b70-93ba-cea2c9c
+ e3229
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – حي شمال الجامعة، تبوك
+TRIGGER;VALUE=DATE-TIME:20270111T141500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-306724ec-5be4-422f-aef1-d2a72cc2c464@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T164500
+SUMMARY:شقة 168 م² – حي الصفاء، تبوك
+LOCATION:تبوك، حي الصفاء
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 168 م
+ ²\nالموقع: تبوك، حي الصفاء\nالمنطقة: تبوك\n
+ الافتتاح: 2027-01-09 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2027-01-11 16:45 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: شركة سما الشرقية\nالمزاد: سما تبو
+ ك\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/306724e
+ c-5be4-422f-aef1-d2a72cc2c464\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/306724ec-5be4-422f-aef1-d2a72cc
+ 2c464
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 168 
+ م² – حي الصفاء، تبوك
+TRIGGER;VALUE=DATE-TIME:20270111T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3775cd4f-8ffb-4269-959e-ea1ef9cea0d7@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T180000
+SUMMARY:شقة 114 م² – حي السلام، تبوك
+LOCATION:تبوك، حي السلام
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 114 م
+ ²\nالموقع: تبوك، حي السلام\nالمنطقة: تبوك\n
+ الافتتاح: 2027-01-09 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2027-01-11 18:00 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: شركة سما الشرقية\nالمزاد: سما تبو
+ ك\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3775cd4
+ f-8ffb-4269-959e-ea1ef9cea0d7\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3775cd4f-8ffb-4269-959e-ea1ef9c
+ ea0d7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 114 
+ م² – حي السلام، تبوك
+TRIGGER;VALUE=DATE-TIME:20270111T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-59c9c67d-dd0b-4fcd-910f-9fc8c20c3ea0@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T174500
+SUMMARY:شقة – حي المصيف، تبوك
+LOCATION:تبوك، حي المصيف
+DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: تبوك
+ ، حي المصيف\nالمنطقة: تبوك\nالافتتاح: 2027-01-
+ 09 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-11 17:45 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة س
+ ما الشرقية\nالمزاد: سما تبوك\nصفحة المزاد:
+  https://auctions.infath.gov.sa/auctions/59c9c67d-dd0b-4fcd-910f-9fc8c20c3
+ ea0\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/59c9c67d-dd0b-4fcd-910f-9fc8c20
+ c3ea0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
+ حي المصيف، تبوك
+TRIGGER;VALUE=DATE-TIME:20270111T134500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-635100e6-fd45-4062-a3c7-eb1bd3e83f61@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T173000
+SUMMARY:شقة – حي الريان، تبوك
+LOCATION:تبوك، حي الريان
+DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: تبوك
+ ، حي الريان\nالمنطقة: تبوك\nالافتتاح: 2027-01-
+ 09 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-11 17:30 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة س
+ ما الشرقية\nالمزاد: سما تبوك\nصفحة المزاد:
+  https://auctions.infath.gov.sa/auctions/635100e6-fd45-4062-a3c7-eb1bd3e83
+ f61\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/635100e6-fd45-4062-a3c7-eb1bd3e
+ 83f61
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
+ حي الريان، تبوك
+TRIGGER;VALUE=DATE-TIME:20270111T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6b1f2c65-6fe6-440e-9d1c-93b65405e0b5@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T171500
+SUMMARY:شقة 172 م² – حي اليرموك، تبوك
+LOCATION:تبوك، حي اليرموك
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 172 م
+ ²\nالموقع: تبوك، حي اليرموك\nالمنطقة: تبوك
+ \nالافتتاح: 2027-01-09 10:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-11 17:15 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة سما الشرقية\nالمزاد: سما تب
+ وك\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/6b1f2
+ c65-6fe6-440e-9d1c-93b65405e0b5\nمرصد المزادات: https://alwahh
+ abi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6b1f2c65-6fe6-440e-9d1c-93b6540
+ 5e0b5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 172 
+ م² – حي اليرموك، تبوك
+TRIGGER;VALUE=DATE-TIME:20270111T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b893b3c1-a0e4-42d3-9cf7-a2af65ce1fc2@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T163000
+SUMMARY:فيلا 640 م² – حي الشفاء، تبوك
+LOCATION:تبوك، حي الشفاء
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 640 
+ م²\nالموقع: تبوك، حي الشفاء\nالمنطقة: تبوك
+ \nالافتتاح: 2027-01-09 10:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-11 16:30 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة سما الشرقية\nالمزاد: سما تب
+ وك\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/b893b
+ 3c1-a0e4-42d3-9cf7-a2af65ce1fc2\nمرصد المزادات: https://alwahh
+ abi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b893b3c1-a0e4-42d3-9cf7-a2af65c
+ e1fc2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 640
+  م² – حي الشفاء، تبوك
+TRIGGER;VALUE=DATE-TIME:20270111T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-da638fec-671e-4769-a2e3-c3e2392b12d9@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T183000
+SUMMARY:أرض زراعية ومزارع 100\,000 م² – الفنار، 
+ تبوك
+LOCATION:تبوك، الفنار
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 100\,
+ 000 م²\nالموقع: تبوك، الفنار\nالمنطقة: تبوك\
+ nالافتتاح: 2027-01-09 10:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-11 18:30 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة سما الشرقية\nالمزاد: سما تب
+ وك\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/da638
+ fec-671e-4769-a2e3-c3e2392b12d9\nمرصد المزادات: https://alwahh
+ abi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/da638fec-671e-4769-a2e3-c3e2392
+ b12d9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 100\,000 م² – الفنار، تبوك
+TRIGGER;VALUE=DATE-TIME:20270111T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e41c246d-e7a5-4de2-a48c-529d8def9051@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T170000
+SUMMARY:شقة 170 م² – حي النظيم، تبوك
+LOCATION:تبوك، حي النظيم
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 170 م
+ ²\nالموقع: تبوك، حي النظيم\nالمنطقة: تبوك\n
+ الافتتاح: 2027-01-09 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2027-01-11 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: شركة سما الشرقية\nالمزاد: سما تبو
+ ك\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/e41c246
+ d-e7a5-4de2-a48c-529d8def9051\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e41c246d-e7a5-4de2-a48c-529d8de
+ f9051
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 170 
+ م² – حي النظيم، تبوك
+TRIGGER;VALUE=DATE-TIME:20270111T130000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

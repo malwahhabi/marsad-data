@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في تبوك - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ تبوك.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-1381c959-7c92-4ef6-8963-c2f6ee22fba8@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T160000
+SUMMARY:عمارة – سلطانة، تبوك
+LOCATION:تبوك، سلطانة
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ وقع: تبوك، سلطانة\nالمنطقة: تبوك\nالافتتا
+ ح: 2027-01-09 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-11
+  16:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ شركة سما الشرقية\nالمزاد: سما تبوك\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/1381c959-7c92-4ef6-896
+ 3-c2f6ee22fba8\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1381c959-7c92-4ef6-8963-c2f6ee2
+ 2fba8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – سلطانة، تبوك
+TRIGGER;VALUE=DATE-TIME:20270111T120000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

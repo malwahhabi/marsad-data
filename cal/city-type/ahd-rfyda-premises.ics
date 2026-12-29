@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات مبنى في احد رفيدة - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات مبنى الجارية والقادمة في ا
+ حد رفيدة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-49f869b1-0b0e-4840-98c2-9c262071be80@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270111T100000
+DTEND;TZID=Asia/Riyadh:20270113T152500
+SUMMARY:مبنى 600 م² – احد رفيدة
+LOCATION:احد رفيدة
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 600 م²\
+ nالموقع: احد رفيدة\nالمنطقة: عسير\nالافتتا
+ ح: 2027-01-11 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-13
+  15:25 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ شركة السدرة العقارية\nالمزاد: خير عسير\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/49f869b1-0b0e
+ -4840-98c2-9c262071be80\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/49f869b1-0b0e-4840-98c2-9c26207
+ 1be80
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 600
+  م² – احد رفيدة
+TRIGGER;VALUE=DATE-TIME:20270113T112500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

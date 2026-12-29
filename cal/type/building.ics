@@ -20,8 +20,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dar-1389@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261231T180000
 SUMMARY:عمارة 650 م² – حي السلاهبة، رابغ
@@ -47,8 +47,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dar-1395@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:عمارة 445 م² – حي العزيزية، مكة المكرم
@@ -74,9 +74,357 @@ TRIGGER;VALUE=DATE-TIME:20261231T130000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-95246224-7260-4943-a3ae-966c71609ed4@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261228T090000
+DTEND;TZID=Asia/Riyadh:20261231T182000
+SUMMARY:عمارة 5\,160 م² – حي نجخ، الجمش
+LOCATION:الجمش، حي نجخ
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 5\,160 م²\nالموقع: الجمش، حي نجخ\nالمنط
+ قة: الرياض\nالافتتاح: 2026-12-28 09:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-31 18:20 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: مؤسسة منصة سمح العقا
+ رية\nالمزاد: مشارق نجد\nسعر الافتتاح: 343\,000
+  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/952
+ 46224-7260-4943-a3ae-966c71609ed4\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/95246224-7260-4943-a3ae-966c716
+ 09ed4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ \,160 م² – حي نجخ، الجمش
+TRIGGER;VALUE=DATE-TIME:20261231T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-38335d1d-0917-4a46-885e-8a792dd21b55@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T171000
+SUMMARY:عمارة 824 م² – حي الشعب الاحمر، الطائف
+LOCATION:الطائف، حي الشعب الاحمر
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 824 م²\
+ nالموقع: الطائف، حي الشعب الاحمر\nالمنطقة
+ : مكة المكرمة\nالافتتاح: 2026-12-28 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2026-12-30 17:10 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: مؤسسة روابط العاصم
+ ة العقارية\nالمزاد: مزاد رسيم الطائف\nسعر 
+ الافتتاح: 725\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/38335d1d-0917-4a46-885e-8a792dd21b55\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/38335d1d-0917-4a46-885e-8a792dd
+ 21b55
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 8
+ 24 م² – حي الشعب الاحمر، الطائف
+TRIGGER;VALUE=DATE-TIME:20261230T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-88c942e1-0b13-4102-ade1-394a1366d740@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T193000
+SUMMARY:عمارة 1\,156 م² – قرطبة، الرياض
+LOCATION:الرياض، قرطبة
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 1\,156 م²\nالموقع: الرياض، قرطبة\nالمنط
+ قة: الرياض\nالافتتاح: 2026-12-28 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2026-12-30 19:30 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: مكتب أسس الريادة للخ
+ دمات العقارية\nالمزاد: نخبة العاصمة\nسعر 
+ الافتتاح: 8\,600\,000 ر.س\nعدد المزايدين: 1\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/88c942e1-0b13-410
+ 2-ade1-394a1366d740\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/88c942e1-0b13-4102-ade1-394a136
+ 6d740
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,156 م² – قرطبة، الرياض
+TRIGGER;VALUE=DATE-TIME:20261230T153000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f5f3e452-d036-4826-a910-a4d5d1a96b8f@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T170000
+SUMMARY:عمارة 1\,218 م² – حي السر، الطائف
+LOCATION:الطائف، حي السر
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,21
+ 8 م²\nالموقع: الطائف، حي السر\nالمنطقة: مكة
+  المكرمة\nالافتتاح: 2026-12-28 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2026-12-30 17:00 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: مؤسسة روابط العاصمة ال
+ عقارية\nالمزاد: مزاد رسيم الطائف\nسعر الا
+ فتتاح: 635\,000 ر.س\nصفحة المزاد: https://auctions.infath
+ .gov.sa/auctions/f5f3e452-d036-4826-a910-a4d5d1a96b8f\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f5f3e452-d036-4826-a910-a4d5d1a
+ 96b8f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,218 م² – حي السر، الطائف
+TRIGGER;VALUE=DATE-TIME:20261230T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fe3b21cb-5d81-40b2-97c6-1a0b30bb5726@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T171000
+SUMMARY:عمارة 630 م² – خباش
+LOCATION:خباش
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 630
+  م²\nالموقع: خباش\nالمنطقة: نجران\nالافتتا
+ ح: 2026-12-28 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-30
+  17:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ مكتب راية المخطط للعقارات\nالمزاد: راية ن
+ جران\nسعر الافتتاح: 310\,000 ر.س\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/fe3b21cb-5d81-40b2-97c6-1a0b30bb57
+ 26\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/fe3b21cb-5d81-40b2-97c6-1a0b30b
+ b5726
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 30 م² – خباش
+TRIGGER;VALUE=DATE-TIME:20261230T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66756@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T162000
+SUMMARY:عمارة 423 م² – حي العزيزية، جدة
+LOCATION:جدة، حي العزيزية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 423
+  م²\nالموقع: جدة، حي العزيزية\nالمنطقة: مك
+ ة المكرمة\nالافتتاح: 2026-12-28 10:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-30 16:20 (توقيت الرياض)\nالم
+ نصة: مباشر\nالشركة: شركة سلين العقارية\nال
+ مزاد: مزاد النزهة\nسعر الافتتاح: 2\,100\,000 ر.
+ س\nصفحة المزاد: https://mobasher.sa/auctions/t-container-detail
+ s/5691\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5691
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 23 م² – حي العزيزية، جدة
+TRIGGER;VALUE=DATE-TIME:20261230T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6ad52958-42ed-4a58-afb9-55c30bd80e73@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T181000
+SUMMARY:عمارة 920 م² – الجبالية، رياض الخبراء
+LOCATION:رياض الخبراء، الجبالية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 920
+  م²\nالموقع: رياض الخبراء، الجبالية\nالمن
+ طقة: القصيم\nالافتتاح: 2026-12-29 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-31 18:10 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: شركة رواسه المحدودة
+ \nالمزاد: مزاد أعالي القصيم\nسعر الافتتاح:
+  268\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/6ad52958-42ed-4a58-afb9-55c30bd80e73\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6ad52958-42ed-4a58-afb9-55c30bd
+ 80e73
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 20 م² – الجبالية، رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261231T141000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-8433ce79-e3ef-4778-acb9-7655198c786c@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T180000
+SUMMARY:عمارة 500 م² – حي الضلفعة، البكيرية
+LOCATION:البكيرية، حي الضلفعة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 500
+  م²\nالموقع: البكيرية، حي الضلفعة\nالمنطق
+ ة: القصيم\nالافتتاح: 2026-12-29 10:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-31 18:00 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: شركة رواسه المحدودة\nا
+ لمزاد: مزاد أعالي القصيم\nسعر الافتتاح: 700
+ \,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
+ s/8433ce79-e3ef-4778-acb9-7655198c786c\nمرصد المزادات: https:/
+ /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
+  من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8433ce79-e3ef-4778-acb9-7655198
+ c786c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 00 م² – حي الضلفعة، البكيرية
+TRIGGER;VALUE=DATE-TIME:20261231T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b3f98b9f-149d-41d1-be90-ec1bd7ba8672@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T153000
+SUMMARY:عمارة 400 م² – العزيزية، القريات
+LOCATION:القريات، العزيزية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 400
+  م²\nالموقع: القريات، العزيزية\nالمنطقة: ا
+ لجوف\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-31 15:30 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة تاج المهارة للخدمات ال
+ عقارية\nالمزاد: فرص الشمال\nسعر الافتتاح: 
+ 276\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auct
+ ions/b3f98b9f-149d-41d1-be90-ec1bd7ba8672\nمرصد المزادات: http
+ s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b3f98b9f-149d-41d1-be90-ec1bd7b
+ a8672
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 00 م² – العزيزية، القريات
+TRIGGER;VALUE=DATE-TIME:20261231T113000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ca8b74f1-795b-4ab6-b2d0-d04e5baa383b@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T141500
+SUMMARY:عمارة 420 م² – الرحمانية، سكاكا
+LOCATION:سكاكا، الرحمانية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 420
+  م²\nالموقع: سكاكا، الرحمانية\nالمنطقة: ال
+ جوف\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-31 14:15 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة تاج المهارة للخدمات الع
+ قارية\nالمزاد: فرص الشمال\nسعر الافتتاح: 41
+ 5\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/ca8b74f1-795b-4ab6-b2d0-d04e5baa383b\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ca8b74f1-795b-4ab6-b2d0-d04e5ba
+ a383b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 20 م² – الرحمانية، سكاكا
+TRIGGER;VALUE=DATE-TIME:20261231T101500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2bd1be3d-466c-4748-8015-fed3ef713a24@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T110000
+DTEND;TZID=Asia/Riyadh:20261231T162000
+SUMMARY:عمارة 504 م² – عرعر
+LOCATION:عرعر
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 504
+  م²\nالموقع: عرعر\nالمنطقة: الحدود الشمالي
+ ة\nالافتتاح: 2026-12-29 11:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-31 16:20 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة الأصول الذكية العقارية\nا
+ لمزاد: أصول الشمالية\nسعر الافتتاح: 675\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/2bd1
+ be3d-466c-4748-8015-fed3ef713a24\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2bd1be3d-466c-4748-8015-fed3ef7
+ 13a24
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 04 م² – عرعر
+TRIGGER;VALUE=DATE-TIME:20261231T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-adf090a7-70cf-45c0-a33f-09504253a48a@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T120000
+DTEND;TZID=Asia/Riyadh:20261231T160000
+SUMMARY:عمارة 535 م² – الربيع، الباحة
+LOCATION:الباحة، الربيع
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 535
+  م²\nالموقع: الباحة، الربيع\nالمنطقة: البا
+ حة\nالافتتاح: 2026-12-29 12:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-31 16:00 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة تعاضد العقارية\nالمزاد: و
+ اجهات\nسعر الافتتاح: 875\,000 ر.س\nصفحة المزاد
+ : https://auctions.infath.gov.sa/auctions/adf090a7-70cf-45c0-a33f-09504253
+ a48a\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/adf090a7-70cf-45c0-a33f-0950425
+ 3a48a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 35 م² – الربيع، الباحة
+TRIGGER;VALUE=DATE-TIME:20261231T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:saudiauctions-48696@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20261230T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:عمارة 699 م² – مكة المكرمة
@@ -103,8 +451,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48697@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20261230T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:عمارة 800 م² – جدة
@@ -129,9 +477,1784 @@ TRIGGER;VALUE=DATE-TIME:20261231T130000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-b2992c07-7118-41c7-9252-98e02396f05f@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270104T182500
+SUMMARY:عمارة 346 م² – حي قنا، محايل عسير
+LOCATION:محايل عسير، حي قنا
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 346
+  م²\nالموقع: محايل عسير، حي قنا\nالمنطقة: ع
+ سير\nالافتتاح: 2026-12-31 10:00 (توقيت الرياض)\nال
+ إغلاق: 2027-01-04 18:25 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: مجموعة تشابك الأعمال لادارة 
+ الأملاك\nالمزاد: ضباب عسير\nسعر الافتتاح: 
+ 360\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auct
+ ions/b2992c07-7118-41c7-9252-98e02396f05f\nمرصد المزادات: http
+ s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b2992c07-7118-41c7-9252-98e0239
+ 6f05f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 46 م² – حي قنا، محايل عسير
+TRIGGER;VALUE=DATE-TIME:20270104T142500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e77bbee2-f12e-42ab-ba21-0e90d2dc555a@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270104T183000
+SUMMARY:عمارة 313 م² – حي القابل، أبها
+LOCATION:أبها، حي القابل
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 313
+  م²\nالموقع: أبها، حي القابل\nالمنطقة: عسي
+ ر\nالافتتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-04 18:30 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مجموعة تشابك الأعمال لادارة ال
+ أملاك\nالمزاد: ضباب عسير\nسعر الافتتاح: 550\
+ ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /e77bbee2-f12e-42ab-ba21-0e90d2dc555a\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e77bbee2-f12e-42ab-ba21-0e90d2d
+ c555a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 13 م² – حي القابل، أبها
+TRIGGER;VALUE=DATE-TIME:20270104T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c1475d87-e338-4893-9da2-d03be76eeb85@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T120000
+DTEND;TZID=Asia/Riyadh:20270104T160000
+SUMMARY:عمارة 138 م² – الشريبات، المدينة المن
+ ورة
+LOCATION:المدينة المنورة، الشريبات
+DESCRIPTION:نوع العقار: عمارة\nالمساحة: 138 م²\nال
+ موقع: المدينة المنورة، الشريبات\nالمنطقة
+ : المدينة المنورة\nالافتتاح: 2026-12-31 12:00 (تو
+ قيت الرياض)\nالإغلاق: 2027-01-04 16:00 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مكان ال
+ مستثمر للتجارة\nالمزاد: عقار المدينة\nسعر
+  الافتتاح: 505\,000 ر.س\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/c1475d87-e338-4893-9da2-d03be76eeb85\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c1475d87-e338-4893-9da2-d03be76
+ eeb85
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ 38 م² – الشريبات، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270104T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-da80c74c-04cb-4c11-b1e0-5b169cbad170@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T120000
+DTEND;TZID=Asia/Riyadh:20270104T163000
+SUMMARY:عمارة 960 م² – حي المبعوث، المدينة الم
+ نورة
+LOCATION:المدينة المنورة، حي المبعوث
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 960
+  م²\nالموقع: المدينة المنورة، حي المبعوث\n
+ المنطقة: المدينة المنورة\nالافتتاح: 2026-12-3
+ 1 12:00 (توقيت الرياض)\nالإغلاق: 2027-01-04 16:30 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة 
+ مكان المستثمر للتجارة\nالمزاد: عقار المد
+ ينة\nسعر الافتتاح: 2\,800\,000 ر.س\nعدد المزايد
+ ين: 1\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/da
+ 80c74c-04cb-4c11-b1e0-5b169cbad170\nمرصد المزادات: https://alw
+ ahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/da80c74c-04cb-4c11-b1e0-5b169cb
+ ad170
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 60 م² – حي المبعوث، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270104T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-09eef045-98c0-4cc7-a448-20b6d8925bf5@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T130000
+DTEND;TZID=Asia/Riyadh:20270104T174000
+SUMMARY:عمارة 550 م² – جدة
+LOCATION:جدة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 550
+  م²\nالموقع: جدة\nالمنطقة: مكة المكرمة\nالا
+ فتتاح: 2026-12-31 13:00 (توقيت الرياض)\nالإغلاق: 20
+ 27-01-04 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: وكالة شرق أبها للمزادات\nالمزاد: برك
+ ات مكه\nسعر الافتتاح: 1\,700\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/09eef045-98c0-4cc7-a448-20b6
+ d8925bf5\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/09eef045-98c0-4cc7-a448-20b6d89
+ 25bf5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 50 م² – جدة
+TRIGGER;VALUE=DATE-TIME:20270104T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1953d9bc-0b69-49b0-af1b-5ab2af75484f@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T130000
+DTEND;TZID=Asia/Riyadh:20270104T170000
+SUMMARY:عمارة 650 م² – جبل النور، مكة المكرمة
+LOCATION:مكة المكرمة، جبل النور
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 650 م²\nالموقع: مكة المكرمة، جبل النو
+ ر\nالمنطقة: مكة المكرمة\nالافتتاح: 2026-12-31 13
+ :00 (توقيت الرياض)\nالإغلاق: 2027-01-04 17:00 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: وكالة شر
+ ق أبها للمزادات\nالمزاد: بركات مكه\nسعر ال
+ افتتاح: 1\,900\,000 ر.س\nصفحة المزاد: https://auctions.i
+ nfath.gov.sa/auctions/1953d9bc-0b69-49b0-af1b-5ab2af75484f\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1953d9bc-0b69-49b0-af1b-5ab2af7
+ 5484f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 50 م² – جبل النور، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270104T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2ae31967-afb1-43c2-9d46-8cec6eac91b8@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T130000
+DTEND;TZID=Asia/Riyadh:20270104T165000
+SUMMARY:عمارة 392 م² – السلام، مكة المكرمة
+LOCATION:مكة المكرمة، السلام
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 392
+  م²\nالموقع: مكة المكرمة، السلام\nالمنطقة:
+  مكة المكرمة\nالافتتاح: 2026-12-31 13:00 (توقيت ا
+ لرياض)\nالإغلاق: 2027-01-04 16:50 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: وكالة شرق أبها للم
+ زادات\nالمزاد: بركات مكه\nسعر الافتتاح: 820\
+ ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /2ae31967-afb1-43c2-9d46-8cec6eac91b8\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2ae31967-afb1-43c2-9d46-8cec6ea
+ c91b8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 92 م² – السلام، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270104T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-76e29c0e-66e5-4da7-ad18-2bc0cf243cbf@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T130000
+DTEND;TZID=Asia/Riyadh:20270104T161000
+SUMMARY:عمارة 361 م² – الجامعة، مكة المكرمة
+LOCATION:مكة المكرمة، الجامعة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 361
+  م²\nالموقع: مكة المكرمة، الجامعة\nالمنطق
+ ة: مكة المكرمة\nالافتتاح: 2026-12-31 13:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-04 16:10 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: وكالة شرق أبها للم
+ زادات\nالمزاد: بركات مكه\nسعر الافتتاح: 1\,8
+ 50\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/76e29c0e-66e5-4da7-ad18-2bc0cf243cbf\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/76e29c0e-66e5-4da7-ad18-2bc0cf2
+ 43cbf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 61 م² – الجامعة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270104T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7abc77c3-0da8-4e24-beaf-7cac1b33e278@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T130000
+DTEND;TZID=Asia/Riyadh:20270104T175000
+SUMMARY:عمارة 540 م² – جدة
+LOCATION:جدة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 540
+  م²\nالموقع: جدة\nالمنطقة: مكة المكرمة\nالا
+ فتتاح: 2026-12-31 13:00 (توقيت الرياض)\nالإغلاق: 20
+ 27-01-04 17:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: وكالة شرق أبها للمزادات\nالمزاد: برك
+ ات مكه\nسعر الافتتاح: 870\,000 ر.س\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/7abc77c3-0da8-4e24-beaf-7cac1b
+ 33e278\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7abc77c3-0da8-4e24-beaf-7cac1b3
+ 3e278
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 40 م² – جدة
+TRIGGER;VALUE=DATE-TIME:20270104T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7ee65a17-77d8-4e4a-aa60-d46179a2998a@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T130000
+DTEND;TZID=Asia/Riyadh:20270104T163000
+SUMMARY:عمارة 400 م² – جبل النور، مكة المكرمة
+LOCATION:مكة المكرمة، جبل النور
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: مكة المكرمة، جبل النور\nالمنط
+ قة: مكة المكرمة\nالافتتاح: 2026-12-31 13:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-04 16:30 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: وكالة شرق أبها ل
+ لمزادات\nالمزاد: بركات مكه\nسعر الافتتاح: 
+ 710\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auct
+ ions/7ee65a17-77d8-4e4a-aa60-d46179a2998a\nمرصد المزادات: http
+ s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7ee65a17-77d8-4e4a-aa60-d46179a
+ 2998a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 00 م² – جبل النور، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270104T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-adb8f59a-2bff-4a3a-a177-bcb3fdf07e7d@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T130000
+DTEND;TZID=Asia/Riyadh:20270104T173000
+SUMMARY:عمارة 845 م² – جدة
+LOCATION:جدة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 845
+  م²\nالموقع: جدة\nالمنطقة: مكة المكرمة\nالا
+ فتتاح: 2026-12-31 13:00 (توقيت الرياض)\nالإغلاق: 20
+ 27-01-04 17:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: وكالة شرق أبها للمزادات\nالمزاد: برك
+ ات مكه\nسعر الافتتاح: 950\,000 ر.س\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/adb8f59a-2bff-4a3a-a177-bcb3fd
+ f07e7d\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/adb8f59a-2bff-4a3a-a177-bcb3fdf
+ 07e7d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 8
+ 45 م² – جدة
+TRIGGER;VALUE=DATE-TIME:20270104T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-b1756710-582c-4a8f-a20e-1dbe884af10c@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T130000
+DTEND;TZID=Asia/Riyadh:20270104T172000
+SUMMARY:عمارة 1\,892 م² – جدة
+LOCATION:جدة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 1\,
+ 892 م²\nالموقع: جدة\nالمنطقة: مكة المكرمة\nا
+ لافتتاح: 2026-12-31 13:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-04 17:20 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: وكالة شرق أبها للمزادات\nالمزاد: ب
+ ركات مكه\nسعر الافتتاح: 12\,000\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/b1756710-582c-4a8f-a20
+ e-1dbe884af10c\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b1756710-582c-4a8f-a20e-1dbe884
+ af10c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,892 م² – جدة
+TRIGGER;VALUE=DATE-TIME:20270104T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3d21131e-3e53-413e-a5e0-6144f3d49c74@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T182000
+SUMMARY:عمارة 700 م² – بيشة
+LOCATION:بيشة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 700
+  م²\nالموقع: بيشة\nالمنطقة: عسير\nالافتتاح:
+  2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-04 18
+ :20 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: م
+ ؤسسة نافذة الريادة العقارية\nالمزاد: شما
+ ل عسير\nسعر الافتتاح: 1\,250\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/3d21131e-3e53-413e-a5e0-6144
+ f3d49c74\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3d21131e-3e53-413e-a5e0-6144f3d
+ 49c74
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 00 م² – بيشة
+TRIGGER;VALUE=DATE-TIME:20270104T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3f8a433a-9947-49f1-80ac-2b57cd0e7fb5@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T160000
+SUMMARY:عمارة 400 م² – القويعية
+LOCATION:القويعية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 400
+  م²\nالموقع: القويعية\nالمنطقة: الرياض\nال
+ افتتاح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2027-01-04 16:00 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة رميز العقارية شركة شخص واحد\nا
+ لمزاد: رموز الرياض\nسعر الافتتاح: 457\,000 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3f8a433a-
+ 9947-49f1-80ac-2b57cd0e7fb5\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3f8a433a-9947-49f1-80ac-2b57cd0
+ e7fb5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 00 م² – القويعية
+TRIGGER;VALUE=DATE-TIME:20270104T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5c22db6c-0bf6-41f0-925f-d66c2d7766ca@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270106T165000
+SUMMARY:عمارة – حي الاسكان، المدينة المنورة
+LOCATION:المدينة المنورة، حي الاسكان
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: ال
+ مدينة المنورة، حي الاسكان\nالمنطقة: المد
+ ينة المنورة\nالافتتاح: 2027-01-02 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2027-01-06 16:50 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: شركة تمت للمزادات\nا
+ لمزاد: أصول المدينة\nسعر الافتتاح: 1\,250\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/5c22
+ db6c-0bf6-41f0-925f-d66c2d7766ca\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5c22db6c-0bf6-41f0-925f-d66c2d7
+ 766ca
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – حي الاسكان، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270106T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-5eeafe71-2d9c-401b-8bc0-25cc9c1699cd@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T170000
+SUMMARY:عمارة 619 م² – القويعية
+LOCATION:القويعية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 619
+  م²\nالموقع: القويعية\nالمنطقة: الرياض\nال
+ افتتاح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2027-01-04 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة رميز العقارية شركة شخص واحد\nا
+ لمزاد: رموز الرياض\nسعر الافتتاح: 845\,000 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/5eeafe71-
+ 2d9c-401b-8bc0-25cc9c1699cd\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/5eeafe71-2d9c-401b-8bc0-25cc9c1
+ 699cd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 19 م² – القويعية
+TRIGGER;VALUE=DATE-TIME:20270104T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-78cf16c1-5480-487e-b6fb-970e77108bf0@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270106T164000
+SUMMARY:عمارة – الراية، المدينة المنورة
+LOCATION:المدينة المنورة، الراية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: ال
+ مدينة المنورة، الراية\nالمنطقة: المدينة 
+ المنورة\nالافتتاح: 2027-01-02 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2027-01-06 16:40 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة تمت للمزادات\nالمز
+ اد: أصول المدينة\nسعر الافتتاح: 3\,100\,000 ر.س\
+ nصفحة المزاد: https://auctions.infath.gov.sa/auctions/78cf16c1-5
+ 480-487e-b6fb-970e77108bf0\nمرصد المزادات: https://alwahhabi.c
+ om/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/78cf16c1-5480-487e-b6fb-970e771
+ 08bf0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – الراية، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270106T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d35c3572-3296-4fd1-87c8-5783cb09e3af@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T164000
+SUMMARY:عمارة 500 م² – القويعية
+LOCATION:القويعية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 500
+  م²\nالموقع: القويعية\nالمنطقة: الرياض\nال
+ افتتاح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2027-01-04 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة رميز العقارية شركة شخص واحد\nا
+ لمزاد: رموز الرياض\nسعر الافتتاح: 205\,000 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d35c3572-
+ 3296-4fd1-87c8-5783cb09e3af\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d35c3572-3296-4fd1-87c8-5783cb0
+ 9e3af
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 00 م² – القويعية
+TRIGGER;VALUE=DATE-TIME:20270104T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-da8dd5d9-bd1b-45eb-82db-5c9d9180176f@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270106T161500
+SUMMARY:عمارة – حي الراية، المدينة المنورة
+LOCATION:المدينة المنورة، حي الراية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: ال
+ مدينة المنورة، حي الراية\nالمنطقة: المدي
+ نة المنورة\nالافتتاح: 2027-01-02 10:00 (توقيت الر
+ ياض)\nالإغلاق: 2027-01-06 16:15 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: شركة تمت للمزادات\nال
+ مزاد: أصول المدينة\nسعر الافتتاح: 333\,000 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/da8dd5d9-
+ bd1b-45eb-82db-5c9d9180176f\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/da8dd5d9-bd1b-45eb-82db-5c9d918
+ 0176f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – حي الراية، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270106T121500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e12826c1-ec0c-4526-b664-ec82c7df4a03@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270106T153500
+SUMMARY:عمارة – حي الدفاع في ابيار علي، المد
+ ينة المنورة
+LOCATION:المدينة المنورة، حي الدفاع في ابيار 
+ علي
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: ال
+ مدينة المنورة، حي الدفاع في ابيار علي\nال
+ منطقة: المدينة المنورة\nالافتتاح: 2027-01-02 10
+ :00 (توقيت الرياض)\nالإغلاق: 2027-01-06 15:35 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة تمت 
+ للمزادات\nالمزاد: أصول المدينة\nسعر الافت
+ تاح: 955\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/e12826c1-ec0c-4526-b664-ec82c7df4a03\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e12826c1-ec0c-4526-b664-ec82c7d
+ f4a03
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – حي الدفاع في ابيار علي، المدينة المنور
+ ة
+TRIGGER;VALUE=DATE-TIME:20270106T113500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f9e0347c-d5c9-4212-a088-b80d8aebb74c@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T161000
+SUMMARY:عمارة 400 م² – القويعية
+LOCATION:القويعية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 400
+  م²\nالموقع: القويعية\nالمنطقة: الرياض\nال
+ افتتاح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2027-01-04 16:10 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة رميز العقارية شركة شخص واحد\nا
+ لمزاد: رموز الرياض\nسعر الافتتاح: 457\,000 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/f9e0347c-
+ d5c9-4212-a088-b80d8aebb74c\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f9e0347c-d5c9-4212-a088-b80d8ae
+ bb74c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 00 م² – القويعية
+TRIGGER;VALUE=DATE-TIME:20270104T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ccd90386-c2cc-444d-9e38-cc6bfc31c231@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270102T130000
+DTEND;TZID=Asia/Riyadh:20270104T190000
+SUMMARY:عمارة 420 م² – حي التلال، حفر الباطن
+LOCATION:حفر الباطن، حي التلال
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 420
+  م²\nالموقع: حفر الباطن، حي التلال\nالمنطق
+ ة: المنطقة الشرقية\nالافتتاح: 2027-01-02 13:00 (ت
+ وقيت الرياض)\nالإغلاق: 2027-01-04 19:00 (توقيت ال
+ رياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة طوابق 
+ العمران العقارية\nالمزاد: مدار الشرقية\nس
+ عر الافتتاح: 550\,000 ر.س\nصفحة المزاد: https://auct
+ ions.infath.gov.sa/auctions/ccd90386-c2cc-444d-9e38-cc6bfc31c231\nمرصد
+  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
+ يست لحظية. تأكد من صفحة المزاد قبل أي قرا
+ ر.
+URL:https://auctions.infath.gov.sa/auctions/ccd90386-c2cc-444d-9e38-cc6bfc3
+ 1c231
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 20 م² – حي التلال، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20270104T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-acc1ae34-7ad8-4d40-a7ab-32a54c9b06bd@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T090000
+DTEND;TZID=Asia/Riyadh:20270107T164500
+SUMMARY:عمارة 656 م² – حي الورود، الرياض
+LOCATION:الرياض، حي الورود
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 656 م²\nالموقع: الرياض، حي الورود\nالم
+ نطقة: الرياض\nالافتتاح: 2027-01-03 09:00 (توقيت ا
+ لرياض)\nالإغلاق: 2027-01-07 16:45 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: شركة عقارنا العقار
+ ية\nالمزاد: مزاد استثمار الرياض\nسعر الاف
+ تتاح: 6\,600\,000 ر.س\nصفحة المزاد: https://auctions.infat
+ h.gov.sa/auctions/acc1ae34-7ad8-4d40-a7ab-32a54c9b06bd\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/acc1ae34-7ad8-4d40-a7ab-32a54c9
+ b06bd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 56 م² – حي الورود، الرياض
+TRIGGER;VALUE=DATE-TIME:20270107T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-206877ce-ebcf-49e0-9516-f9f1bbf3876f@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T175000
+SUMMARY:عمارة 1\,225 م² – حي النسيم الغربي، الر
+ ياض
+LOCATION:الرياض، حي النسيم الغربي
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 1\,225 م²\nالموقع: الرياض، حي النسيم ال
+ غربي\nالمنطقة: الرياض\nالافتتاح: 2027-01-03 10:00
+  (توقيت الرياض)\nالإغلاق: 2027-01-05 17:50 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة أكنا
+ ف المدائن التجارية\nالمزاد: مدار العاصمة\
+ nسعر الافتتاح: 3\,500\,000 ر.س\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/206877ce-ebcf-49e0-9516-f9f1bbf3876f\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/206877ce-ebcf-49e0-9516-f9f1bbf
+ 3876f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,225 م² – حي النسيم الغربي، الرياض
+TRIGGER;VALUE=DATE-TIME:20270105T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9ec10380-b20c-4e41-a714-1bdd683c289a@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T161000
+SUMMARY:عمارة 2\,112 م² – حي قرطبة، الرياض
+LOCATION:الرياض، حي قرطبة
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 2\,112 م²\nالموقع: الرياض، حي قرطبة\nال
+ منطقة: الرياض\nالافتتاح: 2027-01-03 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-05 16:10 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: مؤسسة أكناف المدا
+ ئن التجارية\nالمزاد: مدار العاصمة\nسعر ال
+ افتتاح: 18\,000\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/9ec10380-b20c-4e41-a714-1bdd683c289a\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9ec10380-b20c-4e41-a714-1bdd683
+ c289a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ \,112 م² – حي قرطبة، الرياض
+TRIGGER;VALUE=DATE-TIME:20270105T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ce8fe068-bd4f-43bf-bff4-de42729c7dda@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T160000
+SUMMARY:عمارة 500 م² – الكلابية، الأحساء
+LOCATION:الأحساء، الكلابية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 500
+  م²\nالموقع: الأحساء، الكلابية\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 16:00 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: مكتب أجمل سكن لل
+ خدمات العقارية\nالمزاد: خيرات الأحساء\nسع
+ ر الافتتاح: 765\,000 ر.س\nعدد المزايدين: 1\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/ce8fe068-bd4f-43b
+ f-bff4-de42729c7dda\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ce8fe068-bd4f-43bf-bff4-de42729
+ c7dda
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 00 م² – الكلابية، الأحساء
+TRIGGER;VALUE=DATE-TIME:20270105T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66673@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T180000
+SUMMARY:عمارة 711 م² – حي الفيحاء، الدمام
+LOCATION:الدمام، حي الفيحاء
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 711
+  م²\nالموقع: الدمام، حي الفيحاء\nالمنطقة: 
+ المنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-05 18:00 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: شركة بوابة أوا
+ ن\nالمزاد: مزاد ثروات الشرقية العقارية\nس
+ عر الافتتاح: 2\,900\,000 ر.س\nصفحة المزاد: https://m
+ obasher.sa/auctions/t-container-details/5685\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 11 م² – حي الفيحاء، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66674@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T181500
+SUMMARY:عمارة 704 م² – حي الفيحاء، الدمام
+LOCATION:الدمام، حي الفيحاء
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 704
+  م²\nالموقع: الدمام، حي الفيحاء\nالمنطقة: 
+ المنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-05 18:15 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: شركة بوابة أوا
+ ن\nالمزاد: مزاد ثروات الشرقية العقارية\nس
+ عر الافتتاح: 2\,500\,000 ر.س\nصفحة المزاد: https://m
+ obasher.sa/auctions/t-container-details/5685\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 04 م² – حي الفيحاء، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T141500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66675@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T183000
+SUMMARY:عمارة 392 م² – حي غرناطة، الدمام
+LOCATION:الدمام، حي غرناطة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 392
+  م²\nالموقع: الدمام، حي غرناطة\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 18:30 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة بوابة أوان\
+ nالمزاد: مزاد ثروات الشرقية العقارية\nسعر
+  الافتتاح: 1\,100\,000 ر.س\nصفحة المزاد: https://mobas
+ her.sa/auctions/t-container-details/5685\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 92 م² – حي غرناطة، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66676@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T184500
+SUMMARY:عمارة 450 م² – حي غرناطة، الدمام
+LOCATION:الدمام، حي غرناطة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 450
+  م²\nالموقع: الدمام، حي غرناطة\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 18:45 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة بوابة أوان\
+ nالمزاد: مزاد ثروات الشرقية العقارية\nسعر
+  الافتتاح: 1\,000\,000 ر.س\nصفحة المزاد: https://mobas
+ her.sa/auctions/t-container-details/5685\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 50 م² – حي غرناطة، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T144500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66677@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T190000
+SUMMARY:عمارة 500 م² – البيضاء
+LOCATION:البيضاء
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 500
+  م²\nالموقع: البيضاء\nالمنطقة: الباحة\nالا
+ فتتاح: 2027-01-03 10:00 (توقيت الرياض)\nالإغلاق: 20
+ 27-01-05 19:00 (توقيت الرياض)\nالمنصة: مباشر\nالش
+ ركة: شركة بوابة أوان\nالمزاد: مزاد ثروات ا
+ لشرقية العقارية\nسعر الافتتاح: 1\,500\,000 ر.س\
+ nصفحة المزاد: https://mobasher.sa/auctions/t-container-details/5
+ 685\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 00 م² – البيضاء
+TRIGGER;VALUE=DATE-TIME:20270105T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67247@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T160000
+SUMMARY:عمارة 2\,000 م² – حي الزهور، الدمام
+LOCATION:الدمام، حي الزهور
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 2
+ \,000 م²\nالموقع: الدمام، حي الزهور\nالمنطقة
+ : المنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (تو
+ قيت الرياض)\nالإغلاق: 2027-01-05 16:00 (توقيت الر
+ ياض)\nالمنصة: مباشر\nالشركة: شركة سماية ال
+ عقارية\nالمزاد: مزاد عوائد الشرقية\nسعر ا
+ لافتتاح: 9\,000\,000 ر.س\nصفحة المزاد: https://mobasher
+ .sa/auctions/t-container-details/5729\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ \,000 م² – حي الزهور، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67248@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T161500
+SUMMARY:عمارة 936 م² – حي الأثير، الدمام
+LOCATION:الدمام، حي الأثير
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 9
+ 36 م²\nالموقع: الدمام، حي الأثير\nالمنطقة: 
+ المنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-05 16:15 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: شركة سماية الع
+ قارية\nالمزاد: مزاد عوائد الشرقية\nسعر ال
+ افتتاح: 4\,000\,000 ر.س\nصفحة المزاد: https://mobasher.s
+ a/auctions/t-container-details/5729\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 36 م² – حي الأثير، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T121500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67249@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T163000
+SUMMARY:عمارة 996 م² – حي الأثير، الدمام
+LOCATION:الدمام، حي الأثير
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 9
+ 96 م²\nالموقع: الدمام، حي الأثير\nالمنطقة: 
+ المنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-05 16:30 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: شركة سماية الع
+ قارية\nالمزاد: مزاد عوائد الشرقية\nسعر ال
+ افتتاح: 4\,500\,000 ر.س\nصفحة المزاد: https://mobasher.s
+ a/auctions/t-container-details/5729\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 96 م² – حي الأثير، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67250@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T164500
+SUMMARY:عمارة 500 م² – حي النور، الدمام
+LOCATION:الدمام، حي النور
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 5
+ 00 م²\nالموقع: الدمام، حي النور\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 16:45 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة سماية العق
+ ارية\nالمزاد: مزاد عوائد الشرقية\nسعر الا
+ فتتاح: 2\,350\,000 ر.س\nصفحة المزاد: https://mobasher.sa/
+ auctions/t-container-details/5729\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 00 م² – حي النور، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67251@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T170000
+SUMMARY:عمارة 881 م² – حي الأثير، الدمام
+LOCATION:الدمام، حي الأثير
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 8
+ 81 م²\nالموقع: الدمام، حي الأثير\nالمنطقة: 
+ المنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-05 17:00 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: شركة سماية الع
+ قارية\nالمزاد: مزاد عوائد الشرقية\nسعر ال
+ افتتاح: 3\,900\,000 ر.س\nصفحة المزاد: https://mobasher.s
+ a/auctions/t-container-details/5729\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 8
+ 81 م² – حي الأثير، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67252@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T171500
+SUMMARY:عمارة 1\,040 م² – حي أحد، الدمام
+LOCATION:الدمام، حي أحد
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 1
+ \,040 م²\nالموقع: الدمام، حي أحد\nالمنطقة: ال
+ منطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-05 17:15 (توقيت الرياض)\
+ nالمنصة: مباشر\nالشركة: شركة سماية العقار
+ ية\nالمزاد: مزاد عوائد الشرقية\nسعر الافت
+ تاح: 5\,950\,000 ر.س\nصفحة المزاد: https://mobasher.sa/auct
+ ions/t-container-details/5729\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,040 م² – حي أحد، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67253@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T173000
+SUMMARY:عمارة 750 م² – حي الأثير، الدمام
+LOCATION:الدمام، حي الأثير
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 750
+  م²\nالموقع: الدمام، حي الأثير\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 17:30 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة سماية العق
+ ارية\nالمزاد: مزاد عوائد الشرقية\nسعر الا
+ فتتاح: 3\,000\,000 ر.س\nصفحة المزاد: https://mobasher.sa/
+ auctions/t-container-details/5729\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 50 م² – حي الأثير، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67254@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T174500
+SUMMARY:عمارة 500 م² – حي الضباب، الدمام
+LOCATION:الدمام، حي الضباب
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 500
+  م²\nالموقع: الدمام، حي الضباب\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 17:45 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة سماية العق
+ ارية\nالمزاد: مزاد عوائد الشرقية\nسعر الا
+ فتتاح: 1\,800\,000 ر.س\nصفحة المزاد: https://mobasher.sa/
+ auctions/t-container-details/5729\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 00 م² – حي الضباب، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T134500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67255@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T180000
+SUMMARY:عمارة 771 م² – حي الأثير، الدمام
+LOCATION:الدمام، حي الأثير
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 771
+  م²\nالموقع: الدمام، حي الأثير\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 18:00 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة سماية العق
+ ارية\nالمزاد: مزاد عوائد الشرقية\nسعر الا
+ فتتاح: 3\,050\,000 ر.س\nصفحة المزاد: https://mobasher.sa/
+ auctions/t-container-details/5729\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 71 م² – حي الأثير، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67256@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T181500
+SUMMARY:عمارة 500 م² – حي النور، الدمام
+LOCATION:الدمام، حي النور
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 5
+ 00 م²\nالموقع: الدمام، حي النور\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 18:15 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة سماية العق
+ ارية\nالمزاد: مزاد عوائد الشرقية\nسعر الا
+ فتتاح: 2\,250\,000 ر.س\nصفحة المزاد: https://mobasher.sa/
+ auctions/t-container-details/5729\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 00 م² – حي النور، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T141500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67257@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T183000
+SUMMARY:عمارة 535 م² – حي الضباب، الدمام
+LOCATION:الدمام، حي الضباب
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 535
+  م²\nالموقع: الدمام، حي الضباب\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 18:30 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة سماية العق
+ ارية\nالمزاد: مزاد عوائد الشرقية\nسعر الا
+ فتتاح: 1\,750\,000 ر.س\nصفحة المزاد: https://mobasher.sa/
+ auctions/t-container-details/5729\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 35 م² – حي الضباب، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-23088bc1-7b86-4c46-97af-5fe2e038ca25@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270105T100000
+DTEND;TZID=Asia/Riyadh:20270107T160000
+SUMMARY:عمارة – حي السوق، الباحة
+LOCATION:الباحة، حي السوق
+DESCRIPTION:نوع العقار: عمارة\nالموقع: الباحة، 
+ حي السوق\nالمنطقة: الباحة\nالافتتاح: 2027-01-0
+ 5 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-07 16:00 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: مكتب ي
+ اسر عايد حمدان الشطيري للعقار\nالمزاد: رب
+ وة الباحة\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/23088bc1-7b86-4c46-97af-5fe2e038ca25\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/23088bc1-7b86-4c46-97af-5fe2e03
+ 8ca25
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – حي السوق، الباحة
+TRIGGER;VALUE=DATE-TIME:20270107T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6acdf12e-04c6-4aa2-9657-0fa1de13ab5b@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270105T100000
+DTEND;TZID=Asia/Riyadh:20270107T164000
+SUMMARY:عمارة – حي بني عاصم، المخواة
+LOCATION:المخواة، حي بني عاصم
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: ال
+ مخواة، حي بني عاصم\nالمنطقة: الباحة\nالاف
+ تتاح: 2027-01-05 10:00 (توقيت الرياض)\nالإغلاق: 2027
+ -01-07 16:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشر
+ كة: مكتب ياسر عايد حمدان الشطيري للعقار\n
+ المزاد: ربوة الباحة\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/6acdf12e-04c6-4aa2-9657-0fa1de13ab5b\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6acdf12e-04c6-4aa2-9657-0fa1de1
+ 3ab5b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – حي بني عاصم، المخواة
+TRIGGER;VALUE=DATE-TIME:20270107T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-97d845fe-7948-4082-b513-a44b5b2d09a3@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270105T120000
+DTEND;TZID=Asia/Riyadh:20270107T173300
+SUMMARY:عمارة 379 م² – القيم الأعلى، الطائف
+LOCATION:الطائف، القيم الأعلى
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 379 م
+ ²\nالموقع: الطائف، القيم الأعلى\nالمنطقة: 
+ مكة المكرمة\nالافتتاح: 2027-01-05 12:00 (توقيت ال
+ رياض)\nالإغلاق: 2027-01-07 17:33 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: مؤسسة رواق الاولى ا
+ لعقارية\nالمزاد: هدا الطائف\nسعر الافتتاح
+ : 447\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/au
+ ctions/97d845fe-7948-4082-b513-a44b5b2d09a3\nمرصد المزادات: ht
+ tps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/97d845fe-7948-4082-b513-a44b5b2
+ d09a3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 79 م² – القيم الأعلى، الطائف
+TRIGGER;VALUE=DATE-TIME:20270107T133300Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a1fbcfaa-cf99-4177-80dd-ef9e2e0dc7b8@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270106T100000
+DTEND;TZID=Asia/Riyadh:20270110T170000
+SUMMARY:عمارة – القريات - مزاد مزايا الجوف
+LOCATION:القريات - مزاد مزايا الجوف
+DESCRIPTION:نوع العقار: عمارة سكنية\nالموقع: ال
+ قريات - مزاد مزايا الجوف\nالمنطقة: الجوف\n
+ الافتتاح: 2027-01-06 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2027-01-10 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: مؤسسة أوال المتحدة العقارية\nالم
+ زاد: مزايا الجوف\nسعر الافتتاح: 454\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/a1fbcfaa-cf99
+ -4177-80dd-ef9e2e0dc7b8\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a1fbcfaa-cf99-4177-80dd-ef9e2e0
+ dc7b8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – القريات - مزاد مزايا الجوف
+TRIGGER;VALUE=DATE-TIME:20270110T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cc24309c-5cbb-4fe9-8267-9616d6619e5f@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270106T100000
+DTEND;TZID=Asia/Riyadh:20270110T165000
+SUMMARY:عمارة – القريات - مزاد مزايا الجوف
+LOCATION:القريات - مزاد مزايا الجوف
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ وقع: القريات - مزاد مزايا الجوف\nالمنطقة: 
+ الجوف\nالافتتاح: 2027-01-06 10:00 (توقيت الرياض)\n
+ الإغلاق: 2027-01-10 16:50 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: مؤسسة أوال المتحدة العقار
+ ية\nالمزاد: مزايا الجوف\nسعر الافتتاح: 490\,0
+ 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/c
+ c24309c-5cbb-4fe9-8267-9616d6619e5f\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cc24309c-5cbb-4fe9-8267-9616d66
+ 19e5f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – القريات - مزاد مزايا الجوف
+TRIGGER;VALUE=DATE-TIME:20270110T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-0f42198d-df8c-4c24-b25c-aa782ae87833@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T090000
+DTEND;TZID=Asia/Riyadh:20270111T164500
+SUMMARY:عمارة 213 م² – خارج باب قباء، المدينة 
+ المنورة
+LOCATION:المدينة المنورة، خارج باب قباء
+DESCRIPTION:نوع العقار: عمارة\nالمساحة: 213 م²\nال
+ موقع: المدينة المنورة، خارج باب قباء\nالم
+ نطقة: المدينة المنورة\nالافتتاح: 2027-01-07 09:0
+ 0 (توقيت الرياض)\nالإغلاق: 2027-01-11 16:45 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالشركة: شركة أعمال
+  الجود العقارية شركة شخص واحد\nالمزاد: مز
+ اد أصول المدينة\nسعر الافتتاح: 1\,300\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/0f42198d-df
+ 8c-4c24-b25c-aa782ae87833\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/0f42198d-df8c-4c24-b25c-aa782ae
+ 87833
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ 13 م² – خارج باب قباء، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270111T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-162f9e9c-ea8c-4cd9-be5a-37e6fd06ebc9@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T090000
+DTEND;TZID=Asia/Riyadh:20270111T173500
+SUMMARY:عمارة 1\,430 م² – الملك فهد، المدينة ال
+ منورة
+LOCATION:المدينة المنورة، الملك فهد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 1\,43
+ 0 م²\nالموقع: المدينة المنورة، الملك فهد\n
+ المنطقة: المدينة المنورة\nالافتتاح: 2027-01-0
+ 7 09:00 (توقيت الرياض)\nالإغلاق: 2027-01-11 17:35 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة أ
+ عمال الجود العقارية شركة شخص واحد\nالمزا
+ د: مزاد أصول المدينة\nسعر الافتتاح: 2\,250\,000
+  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/162
+ f9e9c-ea8c-4cd9-be5a-37e6fd06ebc9\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/162f9e9c-ea8c-4cd9-be5a-37e6fd0
+ 6ebc9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,430 م² – الملك فهد، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270111T133500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3fcfbb46-7ba0-4033-992e-9b9e1a89d5c6@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T090000
+DTEND;TZID=Asia/Riyadh:20270111T170000
+SUMMARY:عمارة 284 م² – شظاة، المدينة المنورة
+LOCATION:المدينة المنورة، شظاة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 284
+  م²\nالموقع: المدينة المنورة، شظاة\nالمنط
+ قة: المدينة المنورة\nالافتتاح: 2027-01-07 09:00 (
+ توقيت الرياض)\nالإغلاق: 2027-01-11 17:00 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة أعمال 
+ الجود العقارية شركة شخص واحد\nالمزاد: مزا
+ د أصول المدينة\nسعر الافتتاح: 685\,000 ر.س\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/3fcfbb46-7ba0-4
+ 033-992e-9b9e1a89d5c6\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3fcfbb46-7ba0-4033-992e-9b9e1a8
+ 9d5c6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ 84 م² – شظاة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270111T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-42b57c81-1d92-429c-bd14-f348235765e6@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T090000
+DTEND;TZID=Asia/Riyadh:20270111T164000
+SUMMARY:عمارة 825 م² – خط عروة من مخطط سمو الام
+ ير نايف بن عبدالعزيز، المدينة المنورة
+LOCATION:المدينة المنورة، خط عروة من مخطط سمو
+  الامير نايف بن عبدالعزيز
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 825 م²\nالموقع: المدينة المنورة، خط ع
+ روة من مخطط سمو الامير نايف بن عبدالعزيز\
+ nالمنطقة: المدينة المنورة\nالافتتاح: 2027-01-
+ 07 09:00 (توقيت الرياض)\nالإغلاق: 2027-01-11 16:40 (تو
+ قيت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة أ
+ عمال الجود العقارية شركة شخص واحد\nالمزا
+ د: مزاد أصول المدينة\nسعر الافتتاح: 2\,700\,000
+  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/42b
+ 57c81-1d92-429c-bd14-f348235765e6\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/42b57c81-1d92-429c-bd14-f348235
+ 765e6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 8
+ 25 م² – خط عروة من مخطط سمو الامير نايف بن 
+ عبدالعزيز، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270111T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c05f9c09-406c-4d6a-a961-4f72c6c0128e@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T090000
+DTEND;TZID=Asia/Riyadh:20270111T170500
+SUMMARY:عمارة 793 م² – الروابي، المدينة المنو
+ رة
+LOCATION:المدينة المنورة، الروابي
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 793
+  م²\nالموقع: المدينة المنورة، الروابي\nال
+ منطقة: المدينة المنورة\nالافتتاح: 2027-01-07 09
+ :00 (توقيت الرياض)\nالإغلاق: 2027-01-11 17:05 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة أعم
+ ال الجود العقارية شركة شخص واحد\nالمزاد: 
+ مزاد أصول المدينة\nسعر الافتتاح: 2\,150\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/c05f9c0
+ 9-406c-4d6a-a961-4f72c6c0128e\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c05f9c09-406c-4d6a-a961-4f72c6c
+ 0128e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 93 م² – الروابي، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270111T130500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-e58b996a-715a-40f0-b642-f9fe10024414@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T090000
+DTEND;TZID=Asia/Riyadh:20270111T165000
+SUMMARY:عمارة 800 م² – نبلاء، المدينة المنورة
+LOCATION:المدينة المنورة، نبلاء
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 800
+  م²\nالموقع: المدينة المنورة، نبلاء\nالمن
+ طقة: المدينة المنورة\nالافتتاح: 2027-01-07 09:00 
+ (توقيت الرياض)\nالإغلاق: 2027-01-11 16:50 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: شركة أعمال 
+ الجود العقارية شركة شخص واحد\nالمزاد: مزا
+ د أصول المدينة\nسعر الافتتاح: 1\,250\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/e58b996a-715a
+ -40f0-b642-f9fe10024414\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e58b996a-715a-40f0-b642-f9fe100
+ 24414
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 8
+ 00 م² – نبلاء، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270111T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-327d5460-520d-4385-9989-1652bfecde78@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T130000
+DTEND;TZID=Asia/Riyadh:20270110T171500
+SUMMARY:عمارة 757 م² – الكعكية، مكة المكرمة
+LOCATION:مكة المكرمة، الكعكية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 757
+  م²\nالموقع: مكة المكرمة، الكعكية\nالمنطق
+ ة: مكة المكرمة\nالافتتاح: 2027-01-07 13:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-10 17:15 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: شركة تتمة العقاري
+ ة\nالمزاد: مزاد مساكن مكة\nسعر الافتتاح: 3\,
+ 100\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auct
+ ions/327d5460-520d-4385-9989-1652bfecde78\nمرصد المزادات: http
+ s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/327d5460-520d-4385-9989-1652bfe
+ cde78
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 57 م² – الكعكية، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-40c39fbb-77f1-4d08-8ebe-0c970e41e9ed@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T130000
+DTEND;TZID=Asia/Riyadh:20270110T165500
+SUMMARY:عمارة 750 م² – معاد، مكة المكرمة
+LOCATION:مكة المكرمة، معاد
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 750
+  م²\nالموقع: مكة المكرمة، معاد\nالمنطقة: م
+ كة المكرمة\nالافتتاح: 2027-01-07 13:00 (توقيت الر
+ ياض)\nالإغلاق: 2027-01-10 16:55 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: شركة تتمة العقارية\nا
+ لمزاد: مزاد مساكن مكة\nسعر الافتتاح: 3\,300\,0
+ 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/4
+ 0c39fbb-77f1-4d08-8ebe-0c970e41e9ed\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/40c39fbb-77f1-4d08-8ebe-0c970e4
+ 1e9ed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 50 م² – معاد، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T125500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-79fada76-c87b-4b3d-8713-9a8c6678f5a3@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T130000
+DTEND;TZID=Asia/Riyadh:20270110T171000
+SUMMARY:عمارة 787 م² – حي الهجرة، مكة المكرمة
+LOCATION:مكة المكرمة، حي الهجرة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 787
+  م²\nالموقع: مكة المكرمة، حي الهجرة\nالمنط
+ قة: مكة المكرمة\nالافتتاح: 2027-01-07 13:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-10 17:10 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: شركة تتمة العقا
+ رية\nالمزاد: مزاد مساكن مكة\nسعر الافتتاح:
+  3\,300\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/79fada76-c87b-4b3d-8713-9a8c6678f5a3\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/79fada76-c87b-4b3d-8713-9a8c667
+ 8f5a3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 87 م² – حي الهجرة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a7dcb32f-b16a-45f2-839d-4d117751f6e4@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T130000
+DTEND;TZID=Asia/Riyadh:20270110T170000
+SUMMARY:عمارة 400 م² – الجامعه، مكة المكرمة
+LOCATION:مكة المكرمة، الجامعه
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 400
+  م²\nالموقع: مكة المكرمة، الجامعه\nالمنطق
+ ة: مكة المكرمة\nالافتتاح: 2027-01-07 13:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-10 17:00 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: شركة تتمة العقاري
+ ة\nالمزاد: مزاد مساكن مكة\nسعر الافتتاح: 2\,
+ 800\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auct
+ ions/a7dcb32f-b16a-45f2-839d-4d117751f6e4\nمرصد المزادات: http
+ s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a7dcb32f-b16a-45f2-839d-4d11775
+ 1f6e4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 00 م² – الجامعه، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-afb0795c-6ca7-46ae-be16-2ec9b0ae3f9b@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T130000
+DTEND;TZID=Asia/Riyadh:20270110T173000
+SUMMARY:عمارة 200 م² – حي السنابل، مكة المكرمة
+LOCATION:مكة المكرمة، حي السنابل
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 200
+  م²\nالموقع: مكة المكرمة، حي السنابل\nالمن
+ طقة: مكة المكرمة\nالافتتاح: 2027-01-07 13:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-10 17:30 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالشركة: شركة تتمة العق
+ ارية\nالمزاد: مزاد مساكن مكة\nسعر الافتتا
+ ح: 705\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/afb0795c-6ca7-46ae-be16-2ec9b0ae3f9b\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/afb0795c-6ca7-46ae-be16-2ec9b0a
+ e3f9b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ 00 م² – حي السنابل، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c03ec85d-57b0-434f-a34a-23be392cf2bf@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T130000
+DTEND;TZID=Asia/Riyadh:20270110T172000
+SUMMARY:عمارة 324 م² – حي العزيزية، مكة المكرم
+ ة
+LOCATION:مكة المكرمة، حي العزيزية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 324
+  م²\nالموقع: مكة المكرمة، حي العزيزية\nالم
+ نطقة: مكة المكرمة\nالافتتاح: 2027-01-07 13:00 (تو
+ قيت الرياض)\nالإغلاق: 2027-01-10 17:20 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالشركة: شركة تتمة الع
+ قارية\nالمزاد: مزاد مساكن مكة\nسعر الافتت
+ اح: 1\,400\,000 ر.س\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/c03ec85d-57b0-434f-a34a-23be392cf2bf\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c03ec85d-57b0-434f-a34a-23be392
+ cf2bf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 24 م² – حي العزيزية، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c863eb2e-d5ed-4453-bfc7-627d48e185de@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T130000
+DTEND;TZID=Asia/Riyadh:20270110T170500
+SUMMARY:عمارة 504 م² – العمرة، مكة المكرمة
+LOCATION:مكة المكرمة، العمرة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 504
+  م²\nالموقع: مكة المكرمة، العمرة\nالمنطقة:
+  مكة المكرمة\nالافتتاح: 2027-01-07 13:00 (توقيت ا
+ لرياض)\nالإغلاق: 2027-01-10 17:05 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: شركة تتمة العقارية
+ \nالمزاد: مزاد مساكن مكة\nسعر الافتتاح: 1\,80
+ 0\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/c863eb2e-d5ed-4453-bfc7-627d48e185de\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c863eb2e-d5ed-4453-bfc7-627d48e
+ 185de
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 04 م² – العمرة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T130500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cfecdd19-d66d-48b6-ba0c-04c58ee480fb@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T130000
+DTEND;TZID=Asia/Riyadh:20270110T172500
+SUMMARY:عمارة 254 م² – مكة المكرمة
+LOCATION:مكة المكرمة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 254
+  م²\nالموقع: مكة المكرمة\nالمنطقة: مكة الم
+ كرمة\nالافتتاح: 2027-01-07 13:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-10 17:25 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة تتمة العقارية\nالمزاد: 
+ مزاد مساكن مكة\nسعر الافتتاح: 389\,000 ر.س\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/cfecdd19-d66d-4
+ 8b6-ba0c-04c58ee480fb\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cfecdd19-d66d-48b6-ba0c-04c58ee
+ 480fb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ 54 م² – مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T132500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:wasalt-6061948@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270109T090000
 DTEND;TZID=Asia/Riyadh:20270113T170000
 SUMMARY:عمارة 425 م² – حي العزيزية، جدة
@@ -156,9 +2279,65 @@ TRIGGER;VALUE=DATE-TIME:20270113T130000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-1381c959-7c92-4ef6-8963-c2f6ee22fba8@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T160000
+SUMMARY:عمارة – سلطانة، تبوك
+LOCATION:تبوك، سلطانة
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ وقع: تبوك، سلطانة\nالمنطقة: تبوك\nالافتتا
+ ح: 2027-01-09 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-11
+  16:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: 
+ شركة سما الشرقية\nالمزاد: سما تبوك\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/1381c959-7c92-4ef6-896
+ 3-c2f6ee22fba8\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1381c959-7c92-4ef6-8963-c2f6ee2
+ 2fba8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – سلطانة، تبوك
+TRIGGER;VALUE=DATE-TIME:20270111T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-32989e21-973d-4254-918f-843e84a062d3@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270109T100000
+DTEND;TZID=Asia/Riyadh:20270111T161500
+SUMMARY:عمارة 660 م² – حي الرحمانية، تيماء
+LOCATION:تيماء، حي الرحمانية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 660
+  م²\nالموقع: تيماء، حي الرحمانية\nالمنطقة:
+  تبوك\nالافتتاح: 2027-01-09 10:00 (توقيت الرياض)\n
+ الإغلاق: 2027-01-11 16:15 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة سما الشرقية\nالمزاد: س
+ ما تبوك\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/32989e21-973d-4254-918f-843e84a062d3\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/32989e21-973d-4254-918f-843e84a
+ 062d3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 60 م² – حي الرحمانية، تيماء
+TRIGGER;VALUE=DATE-TIME:20270111T121500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dar-1390@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270114T180000
 SUMMARY:عمارة 567 م² – حي العمرة، مكة المكرمة
@@ -183,9 +2362,96 @@ TRIGGER;VALUE=DATE-TIME:20270114T140000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-11aa3ff5-6e62-47d8-9b9f-e808ce88250c@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T190000
+SUMMARY:عمارة 400 م² – شباعة، خميس مشيط
+LOCATION:خميس مشيط، شباعة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 400
+  م²\nالموقع: خميس مشيط، شباعة\nالمنطقة: عس
+ ير\nالافتتاح: 2027-01-10 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2027-01-12 19:00 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة بوابة اوان للعقارات شركة
+  شخص واحد\nالمزاد: صفوة عسير\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/11aa3ff5-6e62-47d8-9b9f-e808ce8825
+ 0c\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/11aa3ff5-6e62-47d8-9b9f-e808ce8
+ 8250c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 00 م² – شباعة، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270112T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-26850b6b-b77e-4270-8032-dabde7a12689@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T182000
+SUMMARY:عمارة 750 م² – شباعة، خميس مشيط
+LOCATION:خميس مشيط، شباعة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 750
+  م²\nالموقع: خميس مشيط، شباعة\nالمنطقة: عس
+ ير\nالافتتاح: 2027-01-10 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2027-01-12 18:20 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة بوابة اوان للعقارات شركة
+  شخص واحد\nالمزاد: صفوة عسير\nصفحة المزاد: 
+ https://auctions.infath.gov.sa/auctions/26850b6b-b77e-4270-8032-dabde7a126
+ 89\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
+ سعار ليست لحظية. تأكد من صفحة المزاد قبل 
+ أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/26850b6b-b77e-4270-8032-dabde7a
+ 12689
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 50 م² – شباعة، خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270112T142000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d5329861-4f7b-43ac-8188-8d0c73996eeb@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T192000
+SUMMARY:عمارة 1\,375 م² – خميس مشيط
+LOCATION:خميس مشيط
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 1\,
+ 375 م²\nالموقع: خميس مشيط\nالمنطقة: عسير\nال
+ افتتاح: 2027-01-10 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2027-01-12 19:20 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة بوابة اوان للعقارات شركة شخص و
+ احد\nالمزاد: صفوة عسير\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/d5329861-4f7b-43ac-8188-8d0c73996eeb\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/d5329861-4f7b-43ac-8188-8d0c739
+ 96eeb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,375 م² – خميس مشيط
+TRIGGER;VALUE=DATE-TIME:20270112T152000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:soum-16244@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270114T160000
 SUMMARY:عمارة 876 م² – حي أم حبلين الغربية، جد
@@ -212,8 +2478,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16245@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270114T161000
 SUMMARY:عمارة 870 م² – حي أم حبلين الغربية، جد
@@ -240,8 +2506,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16246@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270114T162000
 SUMMARY:عمارة 972 م² – حي أم حبلين الغربية، جد
@@ -268,8 +2534,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16247@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270114T163000
 SUMMARY:عمارة 886 م² – حي أم حبلين الغربية، جد
@@ -296,8 +2562,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16248@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270114T164000
 SUMMARY:عمارة 972 م² – حي أم حبلين الغربية، جد
@@ -324,8 +2590,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16249@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270114T165000
 SUMMARY:عمارة 900 م² – حي أم حبلين الغربية، جد
@@ -352,8 +2618,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16250@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270114T170000
 SUMMARY:عمارة 972 م² – حي أم حبلين الغربية، جد
@@ -380,8 +2646,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16251@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270114T171000
 SUMMARY:عمارة 909 م² – حي أم حبلين الغربية، جد
@@ -408,8 +2674,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16252@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270114T172000
 SUMMARY:عمارة 991 م² – حي أم حبلين الغربية، جد
@@ -436,8 +2702,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16253@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270114T173000
 SUMMARY:عمارة 15\,543 م² – حي أم حبلين الغربية، 
@@ -465,8 +2731,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:soum-16254@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270114T174000
 SUMMARY:عمارة 7\,975 م² – حي أم حبلين الغربية، ج
@@ -492,30 +2758,57 @@ TRIGGER;VALUE=DATE-TIME:20270114T134000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-01ee54b5-f416-46db-980c-dd95921abf2b@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270110T110000
+DTEND;TZID=Asia/Riyadh:20270112T210000
+SUMMARY:عمارة 510 م² – الروشن، بيشة
+LOCATION:بيشة، الروشن
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 510
+  م²\nالموقع: بيشة، الروشن\nالمنطقة: عسير\nا
+ لافتتاح: 2027-01-10 11:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-12 21:00 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: شركة مكعب الاصول العقارية\nالمزاد:
+  زمرد عسير\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/01ee54b5-f416-46db-980c-dd95921abf2b\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/01ee54b5-f416-46db-980c-dd95921
+ abf2b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 10 م² – الروشن، بيشة
+TRIGGER;VALUE=DATE-TIME:20270112T170000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:soum-16233@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270112T120000
 DTEND;TZID=Asia/Riyadh:20270114T160000
-SUMMARY:عمارة 875 م² – حي الدار البيضاء، الريا
- ض
-LOCATION:الرياض، حي الدار البيضاء
+SUMMARY:عمارة 875 م² – حي الدار، الرياض
+LOCATION:الرياض، حي الدار
 DESCRIPTION:نوع العقار: أرض\nالمساحة: 875 م²\nالمو
- قع: الرياض، حي الدار البيضاء\nالمنطقة: ال
- رياض\nالافتتاح: 2027-01-12 12:00 (توقيت الرياض)\nا
- لإغلاق: 2027-01-14 16:00 (توقيت الرياض)\nالمنصة: س
- ومتك\nالشركة: شركة سماية العقارية\nالمزاد
- : مزاد نبض العمران\nصفحة المزاد: https://soum.tech
- /auctions/1282\nمرصد المزادات: https://alwahhabi.com/mazadat-l
- ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
- اد قبل أي قرار.
+ قع: الرياض، حي الدار\nالمنطقة: الرياض\nالا
+ فتتاح: 2027-01-12 12:00 (توقيت الرياض)\nالإغلاق: 20
+ 27-01-14 16:00 (توقيت الرياض)\nالمنصة: سومتك\nالش
+ ركة: شركة سماية العقارية\nالمزاد: مزاد نب
+ ض العمران\nصفحة المزاد: https://soum.tech/auctions/1282\
+ nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
 URL:https://soum.tech/auctions/1282
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 8
- 75 م² – حي الدار البيضاء، الرياض
+ 75 م² – حي الدار، الرياض
 TRIGGER;VALUE=DATE-TIME:20270114T120000Z
 END:VALARM
 END:VEVENT

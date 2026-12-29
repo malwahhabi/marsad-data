@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في سكاكا 
  - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في سكاكا.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-bc11b676-af85-4d31-97d7-840714f8751b@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270106T100000
+DTEND;TZID=Asia/Riyadh:20270110T160000
+SUMMARY:أرض زراعية ومزارع – الصالحية، سكاكا
+LOCATION:سكاكا، الصالحية
+DESCRIPTION:نوع العقار: مزرعة\nالموقع: سكاكا، ا
+ لصالحية\nالمنطقة: الجوف\nالافتتاح: 2027-01-06 1
+ 0:00 (توقيت الرياض)\nالإغلاق: 2027-01-10 16:00 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة أو
+ ال المتحدة العقارية\nالمزاد: مزايا الجوف\
+ nسعر الافتتاح: 2\,350\,000 ر.س\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/bc11b676-af85-4d31-97d7-840714f8751b\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/bc11b676-af85-4d31-97d7-840714f
+ 8751b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – الصالحية، سكاكا
+TRIGGER;VALUE=DATE-TIME:20270110T120000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

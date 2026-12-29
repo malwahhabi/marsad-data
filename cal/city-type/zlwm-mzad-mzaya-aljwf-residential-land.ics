@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في زلوم - مزاد مزا
  يا الجوف - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
+  في زلوم - مزاد مزايا الجوف.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-ea8ca46a-059f-4a5a-b23b-ddac4f0301f4@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270106T100000
+DTEND;TZID=Asia/Riyadh:20270110T173000
+SUMMARY:أرض سكنية – زلوم - مزاد مزايا الجوف
+LOCATION:زلوم - مزاد مزايا الجوف
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: زلوم 
+ - مزاد مزايا الجوف\nالمنطقة: الجوف\nالافتت
+ اح: 2027-01-06 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-
+ 10 17:30 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مؤسسة أوال المتحدة العقارية\nالمزاد: مز
+ ايا الجوف\nسعر الافتتاح: 309\,000 ر.س\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/ea8ca46a-059f-4a5a-b23b-
+ ddac4f0301f4\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ea8ca46a-059f-4a5a-b23b-ddac4f0
+ 301f4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – زلوم - مزاد مزايا الجوف
+TRIGGER;VALUE=DATE-TIME:20270110T133000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

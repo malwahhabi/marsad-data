@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في الريا
  ض - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في الرياض.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,34 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-c92e1be8-c996-4197-9b02-f98048c2e656@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T175000
+SUMMARY:أرض زراعية ومزارع 40\,896 م² – نمار، الر
+ ياض
+LOCATION:الرياض، نمار
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 40\,8
+ 96 م²\nالموقع: الرياض، نمار\nالمنطقة: الريا
+ ض\nالافتتاح: 2027-01-03 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-05 17:50 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة المحافظ العقارية للعقارا
+ ت\nالمزاد: رِباع الرياض\nسعر الافتتاح: 10\,50
+ 0\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/c92e1be8-c996-4197-9b02-f98048c2e656\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c92e1be8-c996-4197-9b02-f98048c
+ 2e656
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 40\,896 م² – نمار، الرياض
+TRIGGER;VALUE=DATE-TIME:20270105T135000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

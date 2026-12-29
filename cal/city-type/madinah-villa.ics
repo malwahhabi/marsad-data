@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في المدينة المنورة - م
  حمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لمدينة المنورة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,156 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-3f046508-358e-4f22-aa4b-a4183551beab@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270106T153000
+SUMMARY:فيلا – الرانوناء بمنطقة الهجرة، الم
+ دينة المنورة
+LOCATION:المدينة المنورة، الرانوناء بمنطقة ا
+ لهجرة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الم
+ دينة المنورة، الرانوناء بمنطقة الهجرة\nا
+ لمنطقة: المدينة المنورة\nالافتتاح: 2027-01-02 
+ 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-06 15:30 (توق
+ يت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة تم
+ ت للمزادات\nالمزاد: أصول المدينة\nسعر الا
+ فتتاح: 775\,000 ر.س\nصفحة المزاد: https://auctions.infath
+ .gov.sa/auctions/3f046508-358e-4f22-aa4b-a4183551beab\nمرصد المزا
+ دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
+ ظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3f046508-358e-4f22-aa4b-a418355
+ 1beab
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الرانوناء بمنطقة الهجرة، المدينة المنو
+ رة
+TRIGGER;VALUE=DATE-TIME:20270106T113000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9e54c441-b644-4adf-a192-f6b869d7a78c@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270106T161000
+SUMMARY:فيلا – حي العزيزية، المدينة المنورة
+LOCATION:المدينة المنورة، حي العزيزية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الم
+ دينة المنورة، حي العزيزية\nالمنطقة: المد
+ ينة المنورة\nالافتتاح: 2027-01-02 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2027-01-06 16:10 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: شركة تمت للمزادات\nا
+ لمزاد: أصول المدينة\nسعر الافتتاح: 560\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/9e54c44
+ 1-b644-4adf-a192-f6b869d7a78c\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9e54c441-b644-4adf-a192-f6b869d
+ 7a78c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي العزيزية، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270106T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cb86b63a-f397-4e15-9324-f687a75fd2f7@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270106T163000
+SUMMARY:فيلا – الشافية، المدينة المنورة
+LOCATION:المدينة المنورة، الشافية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الم
+ دينة المنورة، الشافية\nالمنطقة: المدينة 
+ المنورة\nالافتتاح: 2027-01-02 10:00 (توقيت الريا
+ ض)\nالإغلاق: 2027-01-06 16:30 (توقيت الرياض)\nالمن
+ صة: إنفاذ\nالشركة: شركة تمت للمزادات\nالمز
+ اد: أصول المدينة\nسعر الافتتاح: 499\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/cb86b63a-f397
+ -4e15-9324-f687a75fd2f7\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cb86b63a-f397-4e15-9324-f687a75
+ fd2f7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  الشافية، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270106T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6a99278b-1b3a-4670-9bda-918fae1c5959@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T201000
+SUMMARY:فيلا 400 م² – حي مهزور، المدينة المنور
+ ة
+LOCATION:المدينة المنورة، حي مهزور
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: المدينة المنورة، حي مهزور\nال
+ منطقة: المدينة المنورة\nالافتتاح: 2027-01-03 16
+ :00 (توقيت الرياض)\nالإغلاق: 2027-01-05 20:10 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: مكتب خال
+ د عبدالله المحمادي الحربي للمزادات\nالمز
+ اد: البدر\nسعر الافتتاح: 870\,000 ر.س\nصفحة الم
+ زاد: https://auctions.infath.gov.sa/auctions/6a99278b-1b3a-4670-9bda-91
+ 8fae1c5959\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
+ \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
+ قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6a99278b-1b3a-4670-9bda-918fae1
+ c5959
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 400
+  م² – حي مهزور، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T161000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c9149ca6-18e7-4262-ba24-83694fa859ef@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T160000
+DTEND;TZID=Asia/Riyadh:20270105T202000
+SUMMARY:فيلا 500 م² – حي الصهوة، المدينة المنو
+ رة
+LOCATION:المدينة المنورة، حي الصهوة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 500 
+ م²\nالموقع: المدينة المنورة، حي الصهوة\nا
+ لمنطقة: المدينة المنورة\nالافتتاح: 2027-01-03 
+ 16:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 20:20 (توق
+ يت الرياض)\nالمنصة: إنفاذ\nالشركة: مكتب خا
+ لد عبدالله المحمادي الحربي للمزادات\nالم
+ زاد: البدر\nسعر الافتتاح: 670\,000 ر.س\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/c9149ca6-18e7-4262-ba24-
+ 83694fa859ef\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c9149ca6-18e7-4262-ba24-83694fa
+ 859ef
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 500
+  م² – حي الصهوة، المدينة المنورة
+TRIGGER;VALUE=DATE-TIME:20270105T162000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

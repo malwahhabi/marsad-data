@@ -19,9 +19,93 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:mobasher-66680@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T194500
+SUMMARY:فيلا 846 م² – حي التحلية، الخبر
+LOCATION:الخبر، حي التحلية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 846 
+ م²\nالموقع: الخبر، حي التحلية\nالمنطقة: ال
+ منطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-05 19:45 (توقيت الرياض)\
+ nالمنصة: مباشر\nالشركة: شركة بوابة أوان\nا
+ لمزاد: مزاد ثروات الشرقية العقارية\nسعر ا
+ لافتتاح: 2\,700\,000 ر.س\nصفحة المزاد: https://mobasher
+ .sa/auctions/t-container-details/5685\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 846
+  م² – حي التحلية، الخبر
+TRIGGER;VALUE=DATE-TIME:20270105T154500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66681@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T200000
+SUMMARY:شقة 122 م² – حي الحمراء، الخبر
+LOCATION:الخبر، حي الحمراء
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 122 م
+ ²\nالموقع: الخبر، حي الحمراء\nالمنطقة: الم
+ نطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2027-01-05 20:00 (توقيت الرياض)\n
+ المنصة: مباشر\nالشركة: شركة بوابة أوان\nال
+ مزاد: مزاد ثروات الشرقية العقارية\nسعر ال
+ افتتاح: 550\,000 ر.س\nصفحة المزاد: https://mobasher.sa/a
+ uctions/t-container-details/5685\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 122 
+ م² – حي الحمراء، الخبر
+TRIGGER;VALUE=DATE-TIME:20270105T160000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66682@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T201500
+SUMMARY:أرض سكنية 400 م² – حي الشراع، الخبر
+LOCATION:الخبر، حي الشراع
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 400 م
+ ²\nالموقع: الخبر، حي الشراع\nالمنطقة: المن
+ طقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2027-01-05 20:15 (توقيت الرياض)\nا
+ لمنصة: مباشر\nالشركة: شركة بوابة أوان\nالم
+ زاد: مزاد ثروات الشرقية العقارية\nسعر الا
+ فتتاح: 600\,000 ر.س\nصفحة المزاد: https://mobasher.sa/auc
+ tions/t-container-details/5685\nمرصد المزادات: https://alwahha
+ bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 400 م² – حي الشراع، الخبر
+TRIGGER;VALUE=DATE-TIME:20270105T161500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:saudiauctions-48776@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270110T110000
 DTEND;TZID=Asia/Riyadh:20270114T200000
 SUMMARY:فيلا 260 م² – حي الخزامى، الخبر

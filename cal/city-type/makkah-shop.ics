@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محل ومعرض في مكة المكرمة - م
  حمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات محل ومعرض الجارية والقادمة
+  في مكة المكرمة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-d956e1a4-c44d-4fd4-96b1-4994bba075a6@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T130000
+DTEND;TZID=Asia/Riyadh:20270104T162000
+SUMMARY:محل ومعرض 300 م² – قرطبة، مكة المكرمة
+LOCATION:مكة المكرمة، قرطبة
+DESCRIPTION:نوع العقار: مستودع صناعي\nالمساحة: 3
+ 00 م²\nالموقع: مكة المكرمة، قرطبة\nالمنطقة:
+  مكة المكرمة\nالافتتاح: 2026-12-31 13:00 (توقيت ا
+ لرياض)\nالإغلاق: 2027-01-04 16:20 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: وكالة شرق أبها للم
+ زادات\nالمزاد: بركات مكه\nسعر الافتتاح: 515\
+ ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /d956e1a4-c44d-4fd4-96b1-4994bba075a6\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d956e1a4-c44d-4fd4-96b1-4994bba
+ 075a6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محل وم
+ عرض 300 م² – قرطبة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270104T122000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

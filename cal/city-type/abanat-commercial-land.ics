@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض تجارية في ابانات - محمد 
  الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
+ ة في ابانات.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-67508861-5c50-4859-9ca9-cce2167c5fc0@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270111T130000
+DTEND;TZID=Asia/Riyadh:20270113T180000
+SUMMARY:أرض تجارية – ابانات
+LOCATION:ابانات
+DESCRIPTION:نوع العقار: أرض تجارية\nالموقع: ابا
+ نات\nالمنطقة: القصيم\nالافتتاح: 2027-01-11 13:00 (
+ توقيت الرياض)\nالإغلاق: 2027-01-13 18:00 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة مزايا
+  الفضيه التجارية\nالمزاد: منارات القصيم\n
+ سعر الافتتاح: 201\,000 ر.س\nصفحة المزاد: https://au
+ ctions.infath.gov.sa/auctions/67508861-5c50-4859-9ca9-cce2167c5fc0\nمرص
+ د المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار 
+ ليست لحظية. تأكد من صفحة المزاد قبل أي قر
+ ار.
+URL:https://auctions.infath.gov.sa/auctions/67508861-5c50-4859-9ca9-cce2167
+ c5fc0
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية – ابانات
+TRIGGER;VALUE=DATE-TIME:20270113T140000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

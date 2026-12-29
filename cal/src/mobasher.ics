@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات مباشر - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة على منصة مباشر.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,732 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:mobasher-66755@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T161500
+SUMMARY:استراحة 991 م² – حي الفضيلة، جدة
+LOCATION:جدة، حي الفضيلة
+DESCRIPTION:نوع العقار: استراحة\nالمساحة: 991 م²\n
+ الموقع: جدة، حي الفضيلة\nالمنطقة: مكة الم
+ كرمة\nالافتتاح: 2026-12-28 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2026-12-30 16:15 (توقيت الرياض)\nالمنصة: م
+ باشر\nالشركة: شركة سلين العقارية\nالمزاد: 
+ مزاد النزهة\nسعر الافتتاح: 2\,180\,000 ر.س\nصفح
+ ة المزاد: https://mobasher.sa/auctions/t-container-details/5691\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://mobasher.sa/auctions/t-container-details/5691
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: استراح
+ ة 991 م² – حي الفضيلة، جدة
+TRIGGER;VALUE=DATE-TIME:20261230T121500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66756@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T162000
+SUMMARY:عمارة 423 م² – حي العزيزية، جدة
+LOCATION:جدة، حي العزيزية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 423
+  م²\nالموقع: جدة، حي العزيزية\nالمنطقة: مك
+ ة المكرمة\nالافتتاح: 2026-12-28 10:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-30 16:20 (توقيت الرياض)\nالم
+ نصة: مباشر\nالشركة: شركة سلين العقارية\nال
+ مزاد: مزاد النزهة\nسعر الافتتاح: 2\,100\,000 ر.
+ س\nصفحة المزاد: https://mobasher.sa/auctions/t-container-detail
+ s/5691\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5691
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 23 م² – حي العزيزية، جدة
+TRIGGER;VALUE=DATE-TIME:20261230T122000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66757@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261228T100000
+DTEND;TZID=Asia/Riyadh:20261230T163000
+SUMMARY:أرض سكنية 900 م² – حي الشرائع، ثول
+LOCATION:ثول، حي الشرائع
+DESCRIPTION:نوع العقار: أرض\nالمساحة: 900 م²\nالمو
+ قع: ثول، حي الشرائع\nالمنطقة: مكة المكرمة\
+ nالافتتاح: 2026-12-28 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-30 16:30 (توقيت الرياض)\nالمنصة: مباشر
+ \nالشركة: شركة سلين العقارية\nالمزاد: مزاد
+  النزهة\nسعر الافتتاح: 400\,000 ر.س\nصفحة المز
+ اد: https://mobasher.sa/auctions/t-container-details/5691\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5691
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 900 م² – حي الشرائع، ثول
+TRIGGER;VALUE=DATE-TIME:20261230T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66673@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T180000
+SUMMARY:عمارة 711 م² – حي الفيحاء، الدمام
+LOCATION:الدمام، حي الفيحاء
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 711
+  م²\nالموقع: الدمام، حي الفيحاء\nالمنطقة: 
+ المنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-05 18:00 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: شركة بوابة أوا
+ ن\nالمزاد: مزاد ثروات الشرقية العقارية\nس
+ عر الافتتاح: 2\,900\,000 ر.س\nصفحة المزاد: https://m
+ obasher.sa/auctions/t-container-details/5685\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 11 م² – حي الفيحاء، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66674@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T181500
+SUMMARY:عمارة 704 م² – حي الفيحاء، الدمام
+LOCATION:الدمام، حي الفيحاء
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 704
+  م²\nالموقع: الدمام، حي الفيحاء\nالمنطقة: 
+ المنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-05 18:15 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: شركة بوابة أوا
+ ن\nالمزاد: مزاد ثروات الشرقية العقارية\nس
+ عر الافتتاح: 2\,500\,000 ر.س\nصفحة المزاد: https://m
+ obasher.sa/auctions/t-container-details/5685\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 04 م² – حي الفيحاء، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T141500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66675@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T183000
+SUMMARY:عمارة 392 م² – حي غرناطة، الدمام
+LOCATION:الدمام، حي غرناطة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 392
+  م²\nالموقع: الدمام، حي غرناطة\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 18:30 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة بوابة أوان\
+ nالمزاد: مزاد ثروات الشرقية العقارية\nسعر
+  الافتتاح: 1\,100\,000 ر.س\nصفحة المزاد: https://mobas
+ her.sa/auctions/t-container-details/5685\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 92 م² – حي غرناطة، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T143000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66676@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T184500
+SUMMARY:عمارة 450 م² – حي غرناطة، الدمام
+LOCATION:الدمام، حي غرناطة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 450
+  م²\nالموقع: الدمام، حي غرناطة\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 18:45 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة بوابة أوان\
+ nالمزاد: مزاد ثروات الشرقية العقارية\nسعر
+  الافتتاح: 1\,000\,000 ر.س\nصفحة المزاد: https://mobas
+ her.sa/auctions/t-container-details/5685\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 50 م² – حي غرناطة، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T144500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66677@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T190000
+SUMMARY:عمارة 500 م² – البيضاء
+LOCATION:البيضاء
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 500
+  م²\nالموقع: البيضاء\nالمنطقة: الباحة\nالا
+ فتتاح: 2027-01-03 10:00 (توقيت الرياض)\nالإغلاق: 20
+ 27-01-05 19:00 (توقيت الرياض)\nالمنصة: مباشر\nالش
+ ركة: شركة بوابة أوان\nالمزاد: مزاد ثروات ا
+ لشرقية العقارية\nسعر الافتتاح: 1\,500\,000 ر.س\
+ nصفحة المزاد: https://mobasher.sa/auctions/t-container-details/5
+ 685\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 00 م² – البيضاء
+TRIGGER;VALUE=DATE-TIME:20270105T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66678@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T191500
+SUMMARY:مبنى 475 م² – حي البديع، الدمام
+LOCATION:الدمام، حي البديع
+DESCRIPTION:نوع العقار: مبنى سكني\nالمساحة: 475 م
+ ²\nالموقع: الدمام، حي البديع\nالمنطقة: الم
+ نطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2027-01-05 19:15 (توقيت الرياض)\n
+ المنصة: مباشر\nالشركة: شركة بوابة أوان\nال
+ مزاد: مزاد ثروات الشرقية العقارية\nسعر ال
+ افتتاح: 1\,700\,000 ر.س\nصفحة المزاد: https://mobasher.s
+ a/auctions/t-container-details/5685\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 475
+  م² – حي البديع، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T151500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66679@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T193000
+SUMMARY:فيلا 510 م² – حي الشاطئ، الدمام
+LOCATION:الدمام، حي الشاطئ
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 510 
+ م²\nالموقع: الدمام، حي الشاطئ\nالمنطقة: ال
+ منطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-05 19:30 (توقيت الرياض)\
+ nالمنصة: مباشر\nالشركة: شركة بوابة أوان\nا
+ لمزاد: مزاد ثروات الشرقية العقارية\nسعر ا
+ لافتتاح: 1\,250\,000 ر.س\nصفحة المزاد: https://mobasher
+ .sa/auctions/t-container-details/5685\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 510
+  م² – حي الشاطئ، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T153000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66680@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T194500
+SUMMARY:فيلا 846 م² – حي التحلية، الخبر
+LOCATION:الخبر، حي التحلية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 846 
+ م²\nالموقع: الخبر، حي التحلية\nالمنطقة: ال
+ منطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-05 19:45 (توقيت الرياض)\
+ nالمنصة: مباشر\nالشركة: شركة بوابة أوان\nا
+ لمزاد: مزاد ثروات الشرقية العقارية\nسعر ا
+ لافتتاح: 2\,700\,000 ر.س\nصفحة المزاد: https://mobasher
+ .sa/auctions/t-container-details/5685\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 846
+  م² – حي التحلية، الخبر
+TRIGGER;VALUE=DATE-TIME:20270105T154500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66681@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T200000
+SUMMARY:شقة 122 م² – حي الحمراء، الخبر
+LOCATION:الخبر، حي الحمراء
+DESCRIPTION:نوع العقار: شقة سكنية\nالمساحة: 122 م
+ ²\nالموقع: الخبر، حي الحمراء\nالمنطقة: الم
+ نطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2027-01-05 20:00 (توقيت الرياض)\n
+ المنصة: مباشر\nالشركة: شركة بوابة أوان\nال
+ مزاد: مزاد ثروات الشرقية العقارية\nسعر ال
+ افتتاح: 550\,000 ر.س\nصفحة المزاد: https://mobasher.sa/a
+ uctions/t-container-details/5685\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة 122 
+ م² – حي الحمراء، الخبر
+TRIGGER;VALUE=DATE-TIME:20270105T160000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66682@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T201500
+SUMMARY:أرض سكنية 400 م² – حي الشراع، الخبر
+LOCATION:الخبر، حي الشراع
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 400 م
+ ²\nالموقع: الخبر، حي الشراع\nالمنطقة: المن
+ طقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2027-01-05 20:15 (توقيت الرياض)\nا
+ لمنصة: مباشر\nالشركة: شركة بوابة أوان\nالم
+ زاد: مزاد ثروات الشرقية العقارية\nسعر الا
+ فتتاح: 600\,000 ر.س\nصفحة المزاد: https://mobasher.sa/auc
+ tions/t-container-details/5685\nمرصد المزادات: https://alwahha
+ bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 400 م² – حي الشراع، الخبر
+TRIGGER;VALUE=DATE-TIME:20270105T161500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66683@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T203000
+SUMMARY:مبنى 338 م² – حي العزيزية، حفر الباطن
+LOCATION:حفر الباطن، حي العزيزية
+DESCRIPTION:نوع العقار: مبنى سكني\nالمساحة: 338 م
+ ²\nالموقع: حفر الباطن، حي العزيزية\nالمنط
+ قة: المنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (
+ توقيت الرياض)\nالإغلاق: 2027-01-05 20:30 (توقيت ا
+ لرياض)\nالمنصة: مباشر\nالشركة: شركة بوابة 
+ أوان\nالمزاد: مزاد ثروات الشرقية العقاري
+ ة\nسعر الافتتاح: 650\,000 ر.س\nصفحة المزاد: https:
+ //mobasher.sa/auctions/t-container-details/5685\nمرصد المزادات
+ : https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية.
+  تأكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: مبنى 338
+  م² – حي العزيزية، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20270105T163000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-66684@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T204500
+SUMMARY:أرض زراعية ومزارع 100\,000 م² – حي العقي
+ ر، العيون
+LOCATION:العيون، حي العقير
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 100\,
+ 000 م²\nالموقع: العيون، حي العقير\nالمنطقة: 
+ المنطقة الشرقية\nالافتتاح: 2027-01-03 10:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-05 20:45 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: شركة بوابة أوا
+ ن\nالمزاد: مزاد ثروات الشرقية العقارية\nس
+ عر الافتتاح: 1\,500\,000 ر.س\nصفحة المزاد: https://m
+ obasher.sa/auctions/t-container-details/5685\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5685
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 100\,000 م² – حي العقير، العيون
+TRIGGER;VALUE=DATE-TIME:20270105T164500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67247@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T160000
+SUMMARY:عمارة 2\,000 م² – حي الزهور، الدمام
+LOCATION:الدمام، حي الزهور
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 2
+ \,000 م²\nالموقع: الدمام، حي الزهور\nالمنطقة
+ : المنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (تو
+ قيت الرياض)\nالإغلاق: 2027-01-05 16:00 (توقيت الر
+ ياض)\nالمنصة: مباشر\nالشركة: شركة سماية ال
+ عقارية\nالمزاد: مزاد عوائد الشرقية\nسعر ا
+ لافتتاح: 9\,000\,000 ر.س\nصفحة المزاد: https://mobasher
+ .sa/auctions/t-container-details/5729\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ \,000 م² – حي الزهور، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67248@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T161500
+SUMMARY:عمارة 936 م² – حي الأثير، الدمام
+LOCATION:الدمام، حي الأثير
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 9
+ 36 م²\nالموقع: الدمام، حي الأثير\nالمنطقة: 
+ المنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-05 16:15 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: شركة سماية الع
+ قارية\nالمزاد: مزاد عوائد الشرقية\nسعر ال
+ افتتاح: 4\,000\,000 ر.س\nصفحة المزاد: https://mobasher.s
+ a/auctions/t-container-details/5729\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 36 م² – حي الأثير، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T121500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67249@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T163000
+SUMMARY:عمارة 996 م² – حي الأثير، الدمام
+LOCATION:الدمام، حي الأثير
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 9
+ 96 م²\nالموقع: الدمام، حي الأثير\nالمنطقة: 
+ المنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-05 16:30 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: شركة سماية الع
+ قارية\nالمزاد: مزاد عوائد الشرقية\nسعر ال
+ افتتاح: 4\,500\,000 ر.س\nصفحة المزاد: https://mobasher.s
+ a/auctions/t-container-details/5729\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 96 م² – حي الأثير، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67250@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T164500
+SUMMARY:عمارة 500 م² – حي النور، الدمام
+LOCATION:الدمام، حي النور
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 5
+ 00 م²\nالموقع: الدمام، حي النور\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 16:45 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة سماية العق
+ ارية\nالمزاد: مزاد عوائد الشرقية\nسعر الا
+ فتتاح: 2\,350\,000 ر.س\nصفحة المزاد: https://mobasher.sa/
+ auctions/t-container-details/5729\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 00 م² – حي النور، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67251@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T170000
+SUMMARY:عمارة 881 م² – حي الأثير، الدمام
+LOCATION:الدمام، حي الأثير
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 8
+ 81 م²\nالموقع: الدمام، حي الأثير\nالمنطقة: 
+ المنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-05 17:00 (توقيت الري
+ اض)\nالمنصة: مباشر\nالشركة: شركة سماية الع
+ قارية\nالمزاد: مزاد عوائد الشرقية\nسعر ال
+ افتتاح: 3\,900\,000 ر.س\nصفحة المزاد: https://mobasher.s
+ a/auctions/t-container-details/5729\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 8
+ 81 م² – حي الأثير، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67252@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T171500
+SUMMARY:عمارة 1\,040 م² – حي أحد، الدمام
+LOCATION:الدمام، حي أحد
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 1
+ \,040 م²\nالموقع: الدمام، حي أحد\nالمنطقة: ال
+ منطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-05 17:15 (توقيت الرياض)\
+ nالمنصة: مباشر\nالشركة: شركة سماية العقار
+ ية\nالمزاد: مزاد عوائد الشرقية\nسعر الافت
+ تاح: 5\,950\,000 ر.س\nصفحة المزاد: https://mobasher.sa/auct
+ ions/t-container-details/5729\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 1
+ \,040 م² – حي أحد، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67253@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T173000
+SUMMARY:عمارة 750 م² – حي الأثير، الدمام
+LOCATION:الدمام، حي الأثير
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 750
+  م²\nالموقع: الدمام، حي الأثير\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 17:30 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة سماية العق
+ ارية\nالمزاد: مزاد عوائد الشرقية\nسعر الا
+ فتتاح: 3\,000\,000 ر.س\nصفحة المزاد: https://mobasher.sa/
+ auctions/t-container-details/5729\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 50 م² – حي الأثير، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67254@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T174500
+SUMMARY:عمارة 500 م² – حي الضباب، الدمام
+LOCATION:الدمام، حي الضباب
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 500
+  م²\nالموقع: الدمام، حي الضباب\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 17:45 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة سماية العق
+ ارية\nالمزاد: مزاد عوائد الشرقية\nسعر الا
+ فتتاح: 1\,800\,000 ر.س\nصفحة المزاد: https://mobasher.sa/
+ auctions/t-container-details/5729\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 00 م² – حي الضباب، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T134500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67255@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T180000
+SUMMARY:عمارة 771 م² – حي الأثير، الدمام
+LOCATION:الدمام، حي الأثير
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 771
+  م²\nالموقع: الدمام، حي الأثير\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 18:00 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة سماية العق
+ ارية\nالمزاد: مزاد عوائد الشرقية\nسعر الا
+ فتتاح: 3\,050\,000 ر.س\nصفحة المزاد: https://mobasher.sa/
+ auctions/t-container-details/5729\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 71 م² – حي الأثير، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T140000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67256@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T181500
+SUMMARY:عمارة 500 م² – حي النور، الدمام
+LOCATION:الدمام، حي النور
+DESCRIPTION:نوع العقار: عمارة تجارية\nالمساحة: 5
+ 00 م²\nالموقع: الدمام، حي النور\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 18:15 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة سماية العق
+ ارية\nالمزاد: مزاد عوائد الشرقية\nسعر الا
+ فتتاح: 2\,250\,000 ر.س\nصفحة المزاد: https://mobasher.sa/
+ auctions/t-container-details/5729\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 00 م² – حي النور، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T141500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:mobasher-67257@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T120000
+DTEND;TZID=Asia/Riyadh:20270105T183000
+SUMMARY:عمارة 535 م² – حي الضباب، الدمام
+LOCATION:الدمام، حي الضباب
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 535
+  م²\nالموقع: الدمام، حي الضباب\nالمنطقة: ا
+ لمنطقة الشرقية\nالافتتاح: 2027-01-03 12:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-05 18:30 (توقيت الريا
+ ض)\nالمنصة: مباشر\nالشركة: شركة سماية العق
+ ارية\nالمزاد: مزاد عوائد الشرقية\nسعر الا
+ فتتاح: 1\,750\,000 ر.س\nصفحة المزاد: https://mobasher.sa/
+ auctions/t-container-details/5729\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://mobasher.sa/auctions/t-container-details/5729
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 35 م² – حي الضباب، الدمام
+TRIGGER;VALUE=DATE-TIME:20270105T143000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

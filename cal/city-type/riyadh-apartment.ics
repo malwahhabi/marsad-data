@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:saudiauctions-48791@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270109T090000
 DTEND;TZID=Asia/Riyadh:20270110T170000
 SUMMARY:شقة 116 م² – الرياض
@@ -48,8 +48,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48792@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270109T090000
 DTEND;TZID=Asia/Riyadh:20270110T170000
 SUMMARY:شقة 116 م² – الرياض
@@ -74,9 +74,37 @@ TRIGGER;VALUE=DATE-TIME:20270110T130000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-8a720ca6-f91c-49f7-ad2a-49c74f2d7266@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T170000
+SUMMARY:شقة – حي الحمراء، الرياض
+LOCATION:الرياض، حي الحمراء
+DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: الري
+ اض، حي الحمراء\nالمنطقة: الرياض\nالافتتاح
+ : 2027-01-10 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-12 1
+ 7:00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: ش
+ ركة ديوان العقارية\nالمزاد: مزاد أفق\nسعر 
+ الافتتاح: 496\,000 ر.س\nصفحة المزاد: https://auctions.
+ infath.gov.sa/auctions/8a720ca6-f91c-49f7-ad2a-49c74f2d7266\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8a720ca6-f91c-49f7-ad2a-49c74f2
+ d7266
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
+ حي الحمراء، الرياض
+TRIGGER;VALUE=DATE-TIME:20270112T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:saudiauctions-48793@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270112T090000
 DTEND;TZID=Asia/Riyadh:20270113T170000
 SUMMARY:شقة 116 م² – الرياض

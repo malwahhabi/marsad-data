@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في الطائف - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لطائف.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,63 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-e33d3eee-64f2-4a8f-a0cd-2a6bf8a1756c@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T185000
+SUMMARY:فيلا 554 م² – حي الوسام، الطائف
+LOCATION:الطائف، حي الوسام
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 554 
+ م²\nالموقع: الطائف، حي الوسام\nالمنطقة: مك
+ ة المكرمة\nالافتتاح: 2026-12-29 10:00 (توقيت الري
+ اض)\nالإغلاق: 2026-12-31 18:50 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: مؤسسة رمال الجزيرة ال
+ ذهبية للخدمات التجارية\nالمزاد: سيام الغ
+ ربية\nسعر الافتتاح: 1\,250\,000 ر.س\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/e33d3eee-64f2-4a8f-a0cd-2a6bf8
+ a1756c\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/e33d3eee-64f2-4a8f-a0cd-2a6bf8a
+ 1756c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 554
+  م² – حي الوسام، الطائف
+TRIGGER;VALUE=DATE-TIME:20261231T145000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-203ff397-0075-4546-8f2d-ea33cc1793d1@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270105T120000
+DTEND;TZID=Asia/Riyadh:20270107T170700
+SUMMARY:فيلا 420 م² – الطائف
+LOCATION:الطائف
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 420 
+ م²\nالموقع: الطائف\nالمنطقة: مكة المكرمة\n
+ الافتتاح: 2027-01-05 12:00 (توقيت الرياض)\nالإغلا
+ ق: 2027-01-07 17:07 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: مؤسسة رواق الاولى العقارية\nالمز
+ اد: هدا الطائف\nسعر الافتتاح: 510\,000 ر.س\nصفح
+ ة المزاد: https://auctions.infath.gov.sa/auctions/203ff397-0075-454
+ 6-8f2d-ea33cc1793d1\nمرصد المزادات: https://alwahhabi.com/maza
+ dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
+ مزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/203ff397-0075-4546-8f2d-ea33cc1
+ 793d1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 420
+  م² – الطائف
+TRIGGER;VALUE=DATE-TIME:20270107T130700Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

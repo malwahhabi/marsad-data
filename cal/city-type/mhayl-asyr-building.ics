@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في محايل عسير - محمد ا
  لوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ محايل عسير.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-b2992c07-7118-41c7-9252-98e02396f05f@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270104T182500
+SUMMARY:عمارة 346 م² – حي قنا، محايل عسير
+LOCATION:محايل عسير، حي قنا
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 346
+  م²\nالموقع: محايل عسير، حي قنا\nالمنطقة: ع
+ سير\nالافتتاح: 2026-12-31 10:00 (توقيت الرياض)\nال
+ إغلاق: 2027-01-04 18:25 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: مجموعة تشابك الأعمال لادارة 
+ الأملاك\nالمزاد: ضباب عسير\nسعر الافتتاح: 
+ 360\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auct
+ ions/b2992c07-7118-41c7-9252-98e02396f05f\nمرصد المزادات: http
+ s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/b2992c07-7118-41c7-9252-98e0239
+ 6f05f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 46 م² – حي قنا، محايل عسير
+TRIGGER;VALUE=DATE-TIME:20270104T142500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

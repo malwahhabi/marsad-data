@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات المزاحمية - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في المزاحمية.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,332 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-7eeb10bb-6e8a-4d17-b808-95d2d3a13bb6@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270102T100000
+DTEND;TZID=Asia/Riyadh:20270104T154000
+SUMMARY:أرض سكنية 660 م² – المزاحمية
+LOCATION:المزاحمية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 660 م
+ ²\nالموقع: المزاحمية\nالمنطقة: الرياض\nالا
+ فتتاح: 2027-01-02 10:00 (توقيت الرياض)\nالإغلاق: 20
+ 27-01-04 15:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: شركة رميز العقارية شركة شخص واحد\nال
+ مزاد: رموز الرياض\nسعر الافتتاح: 171\,000 ر.س\n
+ صفحة المزاد: https://auctions.infath.gov.sa/auctions/7eeb10bb-6e
+ 8a-4d17-b808-95d2d3a13bb6\nمرصد المزادات: https://alwahhabi.co
+ m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
+ ة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7eeb10bb-6e8a-4d17-b808-95d2d3a
+ 13bb6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 660 م² – المزاحمية
+TRIGGER;VALUE=DATE-TIME:20270104T114000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-13277940-08a4-43b6-89c1-24e90d4b8ef6@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T193000
+SUMMARY:فيلا 750 م² – غرناطة، المزاحمية
+LOCATION:المزاحمية، غرناطة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 750 
+ م²\nالموقع: المزاحمية، غرناطة\nالمنطقة: ا
+ لرياض\nالافتتاح: 2027-01-03 10:00 (توقيت الرياض)\n
+ الإغلاق: 2027-01-05 19:30 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: شركة اليمني والماجد العقا
+ رية\nالمزاد: مزاد طويق\nسعر الافتتاح: 965\,000
+  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/132
+ 77940-08a4-43b6-89c1-24e90d4b8ef6\nمرصد المزادات: https://alwa
+ hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
+  صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/13277940-08a4-43b6-89c1-24e90d4
+ b8ef6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 750
+  م² – غرناطة، المزاحمية
+TRIGGER;VALUE=DATE-TIME:20270105T153000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a92f33b0-4190-44ef-b3a8-b09172c11a65@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T184000
+SUMMARY:بيت 232 م² – الحزيمية، المزاحمية
+LOCATION:المزاحمية، الحزيمية
+DESCRIPTION:نوع العقار: بيت سكني\nالمساحة: 232 م²\
+ nالموقع: المزاحمية، الحزيمية\nالمنطقة: ال
+ رياض\nالافتتاح: 2027-01-03 10:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-05 18:40 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة اليمني والماجد العقار
+ ية\nالمزاد: مزاد طويق\nسعر الافتتاح: 275\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/a92f
+ 33b0-4190-44ef-b3a8-b09172c11a65\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a92f33b0-4190-44ef-b3a8-b09172c
+ 11a65
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 232 
+ م² – الحزيمية، المزاحمية
+TRIGGER;VALUE=DATE-TIME:20270105T144000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f03a537b-2930-4258-b5c6-90235c1859fd@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T192000
+SUMMARY:أرض سكنية 630 م² – المزاحمية
+LOCATION:المزاحمية
+DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 630 م
+ ²\nالموقع: المزاحمية\nالمنطقة: الرياض\nالا
+ فتتاح: 2027-01-03 10:00 (توقيت الرياض)\nالإغلاق: 20
+ 27-01-05 19:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: شركة اليمني والماجد العقارية\nالمزا
+ د: مزاد طويق\nسعر الافتتاح: 45\,500 ر.س\nعدد ال
+ مزايدين: 1\nصفحة المزاد: https://auctions.infath.gov.sa/a
+ uctions/f03a537b-2930-4258-b5c6-90235c1859fd\nمرصد المزادات: h
+ ttps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f03a537b-2930-4258-b5c6-90235c1
+ 859fd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية 630 م² – المزاحمية
+TRIGGER;VALUE=DATE-TIME:20270105T152000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-39102d3a-57a2-4d15-80ca-142c3fbf5574@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T164000
+SUMMARY:أرض زراعية ومزارع – حي الربيع الثاني
+ ، المزاحمية
+LOCATION:المزاحمية، حي الربيع الثاني
+DESCRIPTION:نوع العقار: أرض زراعية\nالموقع: الم
+ زاحمية، حي الربيع الثاني\nالمنطقة: الريا
+ ض\nالافتتاح: 2027-01-10 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-12 16:40 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة وامر العقارية\nالمزاد: زرا
+ عي ديراب والمزاحمية\nسعر الافتتاح: 289\,000 ر
+ .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/39102d
+ 3a-57a2-4d15-80ca-142c3fbf5574\nمرصد المزادات: https://alwahha
+ bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/39102d3a-57a2-4d15-80ca-142c3fb
+ f5574
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – حي الربيع الثاني، المزاحم
+ ية
+TRIGGER;VALUE=DATE-TIME:20270112T124000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4017814f-598f-46f9-bcae-6f521323c34e@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T170000
+SUMMARY:أرض زراعية ومزارع – حي الربيع الثاني
+ ، المزاحمية
+LOCATION:المزاحمية، حي الربيع الثاني
+DESCRIPTION:نوع العقار: أرض زراعية\nالموقع: الم
+ زاحمية، حي الربيع الثاني\nالمنطقة: الريا
+ ض\nالافتتاح: 2027-01-10 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-12 17:00 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة وامر العقارية\nالمزاد: زرا
+ عي ديراب والمزاحمية\nسعر الافتتاح: 289\,000 ر
+ .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/401781
+ 4f-598f-46f9-bcae-6f521323c34e\nمرصد المزادات: https://alwahha
+ bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4017814f-598f-46f9-bcae-6f52132
+ 3c34e
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – حي الربيع الثاني، المزاحم
+ ية
+TRIGGER;VALUE=DATE-TIME:20270112T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-59155290-9bb8-41e8-9c27-e0ed2db6da00@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T165000
+SUMMARY:أرض زراعية ومزارع – حي الربيع الثاني
+ ، المزاحمية
+LOCATION:المزاحمية، حي الربيع الثاني
+DESCRIPTION:نوع العقار: أرض زراعية\nالموقع: الم
+ زاحمية، حي الربيع الثاني\nالمنطقة: الريا
+ ض\nالافتتاح: 2027-01-10 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-12 16:50 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة وامر العقارية\nالمزاد: زرا
+ عي ديراب والمزاحمية\nسعر الافتتاح: 289\,000 ر
+ .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/591552
+ 90-9bb8-41e8-9c27-e0ed2db6da00\nمرصد المزادات: https://alwahha
+ bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/59155290-9bb8-41e8-9c27-e0ed2db
+ 6da00
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – حي الربيع الثاني، المزاحم
+ ية
+TRIGGER;VALUE=DATE-TIME:20270112T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6dd53c63-05e4-4443-82bf-32f038f9a09c@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T171000
+SUMMARY:أرض زراعية ومزارع – حي الربيع الثاني
+ ، المزاحمية
+LOCATION:المزاحمية، حي الربيع الثاني
+DESCRIPTION:نوع العقار: أرض زراعية\nالموقع: الم
+ زاحمية، حي الربيع الثاني\nالمنطقة: الريا
+ ض\nالافتتاح: 2027-01-10 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-12 17:10 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة وامر العقارية\nالمزاد: زرا
+ عي ديراب والمزاحمية\nسعر الافتتاح: 289\,000 ر
+ .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/6dd53c
+ 63-05e4-4443-82bf-32f038f9a09c\nمرصد المزادات: https://alwahha
+ bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6dd53c63-05e4-4443-82bf-32f038f
+ 9a09c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – حي الربيع الثاني، المزاحم
+ ية
+TRIGGER;VALUE=DATE-TIME:20270112T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6fac967a-a1a3-4e4c-b001-b2729777fb9f@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T163000
+SUMMARY:أرض زراعية ومزارع – المزاحمية
+LOCATION:المزاحمية
+DESCRIPTION:نوع العقار: أرض زراعية\nالموقع: الم
+ زاحمية\nالمنطقة: الرياض\nالافتتاح: 2027-01-10 1
+ 0:00 (توقيت الرياض)\nالإغلاق: 2027-01-12 16:30 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة وام
+ ر العقارية\nالمزاد: خام طريق مكة\nسعر الاف
+ تتاح: 20\,000\,000 ر.س\nصفحة المزاد: https://auctions.infa
+ th.gov.sa/auctions/6fac967a-a1a3-4e4c-b001-b2729777fb9f\nمرصد المز
+ ادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست ل
+ حظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6fac967a-a1a3-4e4c-b001-b272977
+ 7fb9f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – المزاحمية
+TRIGGER;VALUE=DATE-TIME:20270112T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-f0f1768c-bfb7-4a72-8a3c-1332a54644e3@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T163000
+SUMMARY:أرض زراعية ومزارع – حي الربيع الثاني
+ ، المزاحمية
+LOCATION:المزاحمية، حي الربيع الثاني
+DESCRIPTION:نوع العقار: أرض زراعية\nالموقع: الم
+ زاحمية، حي الربيع الثاني\nالمنطقة: الريا
+ ض\nالافتتاح: 2027-01-10 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-12 16:30 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة وامر العقارية\nالمزاد: زرا
+ عي ديراب والمزاحمية\nسعر الافتتاح: 316\,000 ر
+ .س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/f0f176
+ 8c-bfb7-4a72-8a3c-1332a54644e3\nمرصد المزادات: https://alwahha
+ bi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/f0f1768c-bfb7-4a72-8a3c-1332a54
+ 644e3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – حي الربيع الثاني، المزاحم
+ ية
+TRIGGER;VALUE=DATE-TIME:20270112T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-fc194b40-b197-4ca4-8595-7f0bf72ba162@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270110T100000
+DTEND;TZID=Asia/Riyadh:20270112T184000
+SUMMARY:أرض زراعية ومزارع – المزاحمية
+LOCATION:المزاحمية
+DESCRIPTION:نوع العقار: أرض زراعية\nالموقع: الم
+ زاحمية\nالمنطقة: الرياض\nالافتتاح: 2027-01-10 1
+ 0:00 (توقيت الرياض)\nالإغلاق: 2027-01-12 18:40 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة وام
+ ر العقارية\nالمزاد: زراعي ديراب والمزاحم
+ ية\nسعر الافتتاح: 195\,000 ر.س\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/fc194b40-b197-4ca4-8595-7f0bf72ba162\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/fc194b40-b197-4ca4-8595-7f0bf72
+ ba162
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – المزاحمية
+TRIGGER;VALUE=DATE-TIME:20270112T144000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

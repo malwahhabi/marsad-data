@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات دور في القريات - مزاد مزايا 
  الجوف - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات دور الجارية والقادمة في ال
+ قريات - مزاد مزايا الجوف.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-74f84740-c9c8-4658-843f-b60f48fca253@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270106T100000
+DTEND;TZID=Asia/Riyadh:20270110T172000
+SUMMARY:دور – القريات - مزاد مزايا الجوف
+LOCATION:القريات - مزاد مزايا الجوف
+DESCRIPTION:نوع العقار: دور سكني\nالموقع: القري
+ ات - مزاد مزايا الجوف\nالمنطقة: الجوف\nالا
+ فتتاح: 2027-01-06 10:00 (توقيت الرياض)\nالإغلاق: 20
+ 27-01-10 17:20 (توقيت الرياض)\nالمنصة: إنفاذ\nالش
+ ركة: مؤسسة أوال المتحدة العقارية\nالمزاد:
+  مزايا الجوف\nسعر الافتتاح: 459\,000 ر.س\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/74f84740-c9c8-4658-8
+ 43f-b60f48fca253\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/74f84740-c9c8-4658-843f-b60f48f
+ ca253
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور – 
+ القريات - مزاد مزايا الجوف
+TRIGGER;VALUE=DATE-TIME:20270110T132000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

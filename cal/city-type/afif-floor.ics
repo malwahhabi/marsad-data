@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات دور في عفيف - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات دور الجارية والقادمة في عف
+ يف.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-a3abf67a-46c8-4230-90e3-edf3e2f2fcbb@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261226T100000
+DTEND;TZID=Asia/Riyadh:20261230T163500
+SUMMARY:دور 350 م² – حي الوسام، عفيف
+LOCATION:عفيف، حي الوسام
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 350 م²\
+ nالموقع: عفيف، حي الوسام\nالمنطقة: الرياض\
+ nالافتتاح: 2026-12-26 10:00 (توقيت الرياض)\nالإغل
+ اق: 2026-12-30 16:35 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: شركة قدرة العقارية شركة شخص واح
+ د\nالمزاد: درر عفيف\nسعر الافتتاح: 305\,000 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/a3abf67a-
+ 46c8-4230-90e3-edf3e2f2fcbb\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a3abf67a-46c8-4230-90e3-edf3e2f
+ 2fcbb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 350 
+ م² – حي الوسام، عفيف
+TRIGGER;VALUE=DATE-TIME:20261230T123500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

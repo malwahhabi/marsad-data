@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في بريدة 
  - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في بريدة.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,34 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-98622375-71ec-4e85-a529-a735c35f663a@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270103T185500
+SUMMARY:أرض زراعية ومزارع 67\,315 م² – اليتيمة، 
+ بريدة
+LOCATION:بريدة، اليتيمة
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 67\,315 م²\n
+ الموقع: بريدة، اليتيمة\nالمنطقة: القصيم\n
+ الافتتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2027-01-03 18:55 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: شركة قنوات العقارية\nالمزاد: قنوا
+ ت القصيم\nسعر الافتتاح: 1\,400\,000 ر.س\nصفحة ال
+ مزاد: https://auctions.infath.gov.sa/auctions/98622375-71ec-4e85-a529-
+ a735c35f663a\nمرصد المزادات: https://alwahhabi.com/mazadat-liv
+ e/\nالأسعار ليست لحظية. تأكد من صفحة المزا
+ د قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/98622375-71ec-4e85-a529-a735c35
+ f663a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 67\,315 م² – اليتيمة، بريدة
+TRIGGER;VALUE=DATE-TIME:20270103T145500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

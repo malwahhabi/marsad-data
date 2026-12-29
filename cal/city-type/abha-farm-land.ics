@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في أبها - 
  محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في أبها.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,95 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-10153713-6712-40be-89ed-2f86be970a91@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270104T185500
+SUMMARY:أرض زراعية ومزارع 77\,440 م² – حي مدينة 
+ سلطان، أبها
+LOCATION:أبها، حي مدينة سلطان
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 77\,440 م²\n
+ الموقع: أبها، حي مدينة سلطان\nالمنطقة: عس
+ ير\nالافتتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2027-01-04 18:55 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: مجموعة تشابك الأعمال لادارة ا
+ لأملاك\nالمزاد: ضباب عسير\nسعر الافتتاح: 11
+ \,500\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/au
+ ctions/10153713-6712-40be-89ed-2f86be970a91\nمرصد المزادات: ht
+ tps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. ت
+ أكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/10153713-6712-40be-89ed-2f86be9
+ 70a91
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 77\,440 م² – حي مدينة سلطان، أبه
+ ا
+TRIGGER;VALUE=DATE-TIME:20270104T145500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-6b262593-2f48-4722-8a68-6413a825f5d9@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270104T183500
+SUMMARY:أرض زراعية ومزارع 39\,617 م² – حي الشرف،
+  أبها
+LOCATION:أبها، حي الشرف
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 39\,6
+ 17 م²\nالموقع: أبها، حي الشرف\nالمنطقة: عسي
+ ر\nالافتتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-04 18:35 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مجموعة تشابك الأعمال لادارة ال
+ أملاك\nالمزاد: ضباب عسير\nسعر الافتتاح: 9\,8
+ 50\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/6b262593-2f48-4722-8a68-6413a825f5d9\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6b262593-2f48-4722-8a68-6413a82
+ 5f5d9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 39\,617 م² – حي الشرف، أبها
+TRIGGER;VALUE=DATE-TIME:20270104T143500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ab17d8f6-4092-476b-8510-f10f148f1335@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T100000
+DTEND;TZID=Asia/Riyadh:20270104T182000
+SUMMARY:أرض زراعية ومزارع 1\,768 م² – الخالدية،
+  أبها
+LOCATION:أبها، الخالدية
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 1\,76
+ 8 م²\nالموقع: أبها، الخالدية\nالمنطقة: عسي
+ ر\nالافتتاح: 2026-12-31 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-04 18:20 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: مجموعة تشابك الأعمال لادارة ال
+ أملاك\nالمزاد: ضباب عسير\nسعر الافتتاح: 383\
+ ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /ab17d8f6-4092-476b-8510-f10f148f1335\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ab17d8f6-4092-476b-8510-f10f148
+ f1335
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 1\,768 م² – الخالدية، أبها
+TRIGGER;VALUE=DATE-TIME:20270104T142000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

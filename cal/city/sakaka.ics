@@ -5,9 +5,8 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات سكاكا - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:المزادات العقارية الجارية والقاد
+ مة في سكاكا.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,4 +18,149 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-8ff37ceb-a595-43f5-933c-7ff3e78e41e1@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T164500
+SUMMARY:دور 609 م² – سكاكا
+LOCATION:سكاكا
+DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 609 م²\
+ nالموقع: سكاكا\nالمنطقة: الجوف\nالافتتاح: 2
+ 026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 16:4
+ 5 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شر
+ كة تاج المهارة للخدمات العقارية\nالمزاد: 
+ فرص الشمال\nسعر الافتتاح: 327\,000 ر.س\nصفحة ا
+ لمزاد: https://auctions.infath.gov.sa/auctions/8ff37ceb-a595-43f5-933
+ c-7ff3e78e41e1\nمرصد المزادات: https://alwahhabi.com/mazadat-l
+ ive/\nالأسعار ليست لحظية. تأكد من صفحة المز
+ اد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/8ff37ceb-a595-43f5-933c-7ff3e78
+ e41e1
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 609 
+ م² – سكاكا
+TRIGGER;VALUE=DATE-TIME:20261231T124500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-9e31a5bc-2e6a-423d-b0ab-1f74be0424f6@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T163000
+SUMMARY:فيلا 500 م² – الناصرية، سكاكا
+LOCATION:سكاكا، الناصرية
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 500 
+ م²\nالموقع: سكاكا، الناصرية\nالمنطقة: الج
+ وف\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2026-12-31 16:30 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالشركة: شركة تاج المهارة للخدمات العق
+ ارية\nالمزاد: فرص الشمال\nسعر الافتتاح: 256\
+ ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /9e31a5bc-2e6a-423d-b0ab-1f74be0424f6\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/9e31a5bc-2e6a-423d-b0ab-1f74be0
+ 424f6
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 500
+  م² – الناصرية، سكاكا
+TRIGGER;VALUE=DATE-TIME:20261231T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c800929a-3507-43e1-9a54-543bf56750d7@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T144500
+SUMMARY:فيلا 594 م² – الروابي، سكاكا
+LOCATION:سكاكا، الروابي
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 594 
+ م²\nالموقع: سكاكا، الروابي\nالمنطقة: الجو
+ ف\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغ
+ لاق: 2026-12-31 14:45 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة تاج المهارة للخدمات العقا
+ رية\nالمزاد: فرص الشمال\nسعر الافتتاح: 415\,0
+ 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/c
+ 800929a-3507-43e1-9a54-543bf56750d7\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c800929a-3507-43e1-9a54-543bf56
+ 750d7
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 594
+  م² – الروابي، سكاكا
+TRIGGER;VALUE=DATE-TIME:20261231T104500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ca8b74f1-795b-4ab6-b2d0-d04e5baa383b@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T141500
+SUMMARY:عمارة 420 م² – الرحمانية، سكاكا
+LOCATION:سكاكا، الرحمانية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 420
+  م²\nالموقع: سكاكا، الرحمانية\nالمنطقة: ال
+ جوف\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nال
+ إغلاق: 2026-12-31 14:15 (توقيت الرياض)\nالمنصة: إن
+ فاذ\nالشركة: شركة تاج المهارة للخدمات الع
+ قارية\nالمزاد: فرص الشمال\nسعر الافتتاح: 41
+ 5\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/ca8b74f1-795b-4ab6-b2d0-d04e5baa383b\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ca8b74f1-795b-4ab6-b2d0-d04e5ba
+ a383b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 20 م² – الرحمانية، سكاكا
+TRIGGER;VALUE=DATE-TIME:20261231T101500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-bc11b676-af85-4d31-97d7-840714f8751b@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270106T100000
+DTEND;TZID=Asia/Riyadh:20270110T160000
+SUMMARY:أرض زراعية ومزارع – الصالحية، سكاكا
+LOCATION:سكاكا، الصالحية
+DESCRIPTION:نوع العقار: مزرعة\nالموقع: سكاكا، ا
+ لصالحية\nالمنطقة: الجوف\nالافتتاح: 2027-01-06 1
+ 0:00 (توقيت الرياض)\nالإغلاق: 2027-01-10 16:00 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤسسة أو
+ ال المتحدة العقارية\nالمزاد: مزايا الجوف\
+ nسعر الافتتاح: 2\,350\,000 ر.س\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/bc11b676-af85-4d31-97d7-840714f8751b\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/bc11b676-af85-4d31-97d7-840714f
+ 8751b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – الصالحية، سكاكا
+TRIGGER;VALUE=DATE-TIME:20270110T120000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

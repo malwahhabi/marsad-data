@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في الأحس
  اء - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
+ والقادمة في الأحساء.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,62 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-67d87590-02e9-4590-8a85-bc0f209a0bbd@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270101T150000
+DTEND;TZID=Asia/Riyadh:20270105T172000
+SUMMARY:أرض زراعية ومزارع – الأحساء
+LOCATION:الأحساء
+DESCRIPTION:نوع العقار: بيت شعبي\nالموقع: الأحس
+ اء\nالمنطقة: المنطقة الشرقية\nالافتتاح: 202
+ 7-01-01 15:00 (توقيت الرياض)\nالإغلاق: 2027-01-05 17:20 
+ (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: شرك
+ ة دليل التنفيذ للمزادات\nالمزاد: واحات ال
+ أحساء\nسعر الافتتاح: 1\,250\,000 ر.س\nصفحة المز
+ اد: https://auctions.infath.gov.sa/auctions/67d87590-02e9-4590-8a85-bc0f
+ 209a0bbd\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
+ الأسعار ليست لحظية. تأكد من صفحة المزاد ق
+ بل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/67d87590-02e9-4590-8a85-bc0f209
+ a0bbd
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع – الأحساء
+TRIGGER;VALUE=DATE-TIME:20270105T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-024bc8de-ae17-4a3c-bb1e-f4814ee72d42@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270103T100000
+DTEND;TZID=Asia/Riyadh:20270105T163000
+SUMMARY:أرض زراعية ومزارع 7\,749 م² – الأحساء
+LOCATION:الأحساء
+DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 7\,74
+ 9 م²\nالموقع: الأحساء\nالمنطقة: المنطقة ال
+ شرقية\nالافتتاح: 2027-01-03 10:00 (توقيت الرياض)\n
+ الإغلاق: 2027-01-05 16:30 (توقيت الرياض)\nالمنصة: 
+ إنفاذ\nالشركة: مكتب أجمل سكن للخدمات العق
+ ارية\nالمزاد: خيرات الأحساء\nسعر الافتتاح
+ : 2\,650\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa
+ /auctions/024bc8de-ae17-4a3c-bb1e-f4814ee72d42\nمرصد المزادات:
+  https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/024bc8de-ae17-4a3c-bb1e-f4814ee
+ 72d42
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 7\,749 م² – الأحساء
+TRIGGER;VALUE=DATE-TIME:20270105T123000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

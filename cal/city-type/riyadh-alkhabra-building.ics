@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في رياض الخبراء - محم
  د الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
+ رياض الخبراء.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,33 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-6ad52958-42ed-4a58-afb9-55c30bd80e73@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261229T100000
+DTEND;TZID=Asia/Riyadh:20261231T181000
+SUMMARY:عمارة 920 م² – الجبالية، رياض الخبراء
+LOCATION:رياض الخبراء، الجبالية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 920
+  م²\nالموقع: رياض الخبراء، الجبالية\nالمن
+ طقة: القصيم\nالافتتاح: 2026-12-29 10:00 (توقيت ال
+ رياض)\nالإغلاق: 2026-12-31 18:10 (توقيت الرياض)\nا
+ لمنصة: إنفاذ\nالشركة: شركة رواسه المحدودة
+ \nالمزاد: مزاد أعالي القصيم\nسعر الافتتاح:
+  268\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auc
+ tions/6ad52958-42ed-4a58-afb9-55c30bd80e73\nمرصد المزادات: htt
+ ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6ad52958-42ed-4a58-afb9-55c30bd
+ 80e73
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 9
+ 20 م² – الجبالية، رياض الخبراء
+TRIGGER;VALUE=DATE-TIME:20261231T141000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

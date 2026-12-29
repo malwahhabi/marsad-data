@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في الخرج - محمد الوهاب
  ي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
+ لخرج.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-6ce71450-5fef-41c0-9476-99923deadc17@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270117T120000
+DTEND;TZID=Asia/Riyadh:20270119T181500
+SUMMARY:فيلا 526 م² – حي طويق، الخرج
+LOCATION:الخرج، حي طويق
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 526 
+ م²\nالموقع: الخرج، حي طويق\nالمنطقة: الريا
+ ض\nالافتتاح: 2027-01-17 12:00 (توقيت الرياض)\nالإغ
+ لاق: 2027-01-19 18:15 (توقيت الرياض)\nالمنصة: إنفا
+ ذ\nالشركة: شركة وصلت للخدمات العقارية\nال
+ مزاد: مستقبل الخرج\nصفحة المزاد: https://auctions
+ .infath.gov.sa/auctions/6ce71450-5fef-41c0-9476-99923deadc17\nمرصد ا
+ لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
+ ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6ce71450-5fef-41c0-9476-99923de
+ adc17
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 526
+  م² – حي طويق، الخرج
+TRIGGER;VALUE=DATE-TIME:20270119T141500Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

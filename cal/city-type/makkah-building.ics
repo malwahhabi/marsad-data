@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:dar-1395@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20261227T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:عمارة 445 م² – حي العزيزية، مكة المكرم
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48696@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20261230T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:عمارة 699 م² – مكة المكرمة
@@ -76,9 +76,358 @@ TRIGGER;VALUE=DATE-TIME:20261231T130000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:infath-1953d9bc-0b69-49b0-af1b-5ab2af75484f@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T130000
+DTEND;TZID=Asia/Riyadh:20270104T170000
+SUMMARY:عمارة 650 م² – جبل النور، مكة المكرمة
+LOCATION:مكة المكرمة، جبل النور
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ ساحة: 650 م²\nالموقع: مكة المكرمة، جبل النو
+ ر\nالمنطقة: مكة المكرمة\nالافتتاح: 2026-12-31 13
+ :00 (توقيت الرياض)\nالإغلاق: 2027-01-04 17:00 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالشركة: وكالة شر
+ ق أبها للمزادات\nالمزاد: بركات مكه\nسعر ال
+ افتتاح: 1\,900\,000 ر.س\nصفحة المزاد: https://auctions.i
+ nfath.gov.sa/auctions/1953d9bc-0b69-49b0-af1b-5ab2af75484f\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/1953d9bc-0b69-49b0-af1b-5ab2af7
+ 5484f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 6
+ 50 م² – جبل النور، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270104T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-2ae31967-afb1-43c2-9d46-8cec6eac91b8@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T130000
+DTEND;TZID=Asia/Riyadh:20270104T165000
+SUMMARY:عمارة 392 م² – السلام، مكة المكرمة
+LOCATION:مكة المكرمة، السلام
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 392
+  م²\nالموقع: مكة المكرمة، السلام\nالمنطقة:
+  مكة المكرمة\nالافتتاح: 2026-12-31 13:00 (توقيت ا
+ لرياض)\nالإغلاق: 2027-01-04 16:50 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: وكالة شرق أبها للم
+ زادات\nالمزاد: بركات مكه\nسعر الافتتاح: 820\
+ ,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
+ /2ae31967-afb1-43c2-9d46-8cec6eac91b8\nمرصد المزادات: https://
+ alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
+ من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/2ae31967-afb1-43c2-9d46-8cec6ea
+ c91b8
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 92 م² – السلام، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270104T125000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-76e29c0e-66e5-4da7-ad18-2bc0cf243cbf@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T130000
+DTEND;TZID=Asia/Riyadh:20270104T161000
+SUMMARY:عمارة 361 م² – الجامعة، مكة المكرمة
+LOCATION:مكة المكرمة، الجامعة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 361
+  م²\nالموقع: مكة المكرمة، الجامعة\nالمنطق
+ ة: مكة المكرمة\nالافتتاح: 2026-12-31 13:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-04 16:10 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: وكالة شرق أبها للم
+ زادات\nالمزاد: بركات مكه\nسعر الافتتاح: 1\,8
+ 50\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/aucti
+ ons/76e29c0e-66e5-4da7-ad18-2bc0cf243cbf\nمرصد المزادات: https
+ ://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/76e29c0e-66e5-4da7-ad18-2bc0cf2
+ 43cbf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 61 م² – الجامعة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270104T121000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-7ee65a17-77d8-4e4a-aa60-d46179a2998a@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20261231T130000
+DTEND;TZID=Asia/Riyadh:20270104T163000
+SUMMARY:عمارة 400 م² – جبل النور، مكة المكرمة
+LOCATION:مكة المكرمة، جبل النور
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 400 
+ م²\nالموقع: مكة المكرمة، جبل النور\nالمنط
+ قة: مكة المكرمة\nالافتتاح: 2026-12-31 13:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-04 16:30 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: وكالة شرق أبها ل
+ لمزادات\nالمزاد: بركات مكه\nسعر الافتتاح: 
+ 710\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auct
+ ions/7ee65a17-77d8-4e4a-aa60-d46179a2998a\nمرصد المزادات: http
+ s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/7ee65a17-77d8-4e4a-aa60-d46179a
+ 2998a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 00 م² – جبل النور، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270104T123000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-327d5460-520d-4385-9989-1652bfecde78@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T130000
+DTEND;TZID=Asia/Riyadh:20270110T171500
+SUMMARY:عمارة 757 م² – الكعكية، مكة المكرمة
+LOCATION:مكة المكرمة، الكعكية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 757
+  م²\nالموقع: مكة المكرمة، الكعكية\nالمنطق
+ ة: مكة المكرمة\nالافتتاح: 2027-01-07 13:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-10 17:15 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: شركة تتمة العقاري
+ ة\nالمزاد: مزاد مساكن مكة\nسعر الافتتاح: 3\,
+ 100\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auct
+ ions/327d5460-520d-4385-9989-1652bfecde78\nمرصد المزادات: http
+ s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/327d5460-520d-4385-9989-1652bfe
+ cde78
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 57 م² – الكعكية، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T131500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-40c39fbb-77f1-4d08-8ebe-0c970e41e9ed@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T130000
+DTEND;TZID=Asia/Riyadh:20270110T165500
+SUMMARY:عمارة 750 م² – معاد، مكة المكرمة
+LOCATION:مكة المكرمة، معاد
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 750
+  م²\nالموقع: مكة المكرمة، معاد\nالمنطقة: م
+ كة المكرمة\nالافتتاح: 2027-01-07 13:00 (توقيت الر
+ ياض)\nالإغلاق: 2027-01-10 16:55 (توقيت الرياض)\nال
+ منصة: إنفاذ\nالشركة: شركة تتمة العقارية\nا
+ لمزاد: مزاد مساكن مكة\nسعر الافتتاح: 3\,300\,0
+ 00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/4
+ 0c39fbb-77f1-4d08-8ebe-0c970e41e9ed\nمرصد المزادات: https://al
+ wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
+ ن صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/40c39fbb-77f1-4d08-8ebe-0c970e4
+ 1e9ed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 50 م² – معاد، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T125500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-79fada76-c87b-4b3d-8713-9a8c6678f5a3@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T130000
+DTEND;TZID=Asia/Riyadh:20270110T171000
+SUMMARY:عمارة 787 م² – حي الهجرة، مكة المكرمة
+LOCATION:مكة المكرمة، حي الهجرة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 787
+  م²\nالموقع: مكة المكرمة، حي الهجرة\nالمنط
+ قة: مكة المكرمة\nالافتتاح: 2027-01-07 13:00 (توقي
+ ت الرياض)\nالإغلاق: 2027-01-10 17:10 (توقيت الريا
+ ض)\nالمنصة: إنفاذ\nالشركة: شركة تتمة العقا
+ رية\nالمزاد: مزاد مساكن مكة\nسعر الافتتاح:
+  3\,300\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/79fada76-c87b-4b3d-8713-9a8c6678f5a3\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/79fada76-c87b-4b3d-8713-9a8c667
+ 8f5a3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 7
+ 87 م² – حي الهجرة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T131000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a7dcb32f-b16a-45f2-839d-4d117751f6e4@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T130000
+DTEND;TZID=Asia/Riyadh:20270110T170000
+SUMMARY:عمارة 400 م² – الجامعه، مكة المكرمة
+LOCATION:مكة المكرمة، الجامعه
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 400
+  م²\nالموقع: مكة المكرمة، الجامعه\nالمنطق
+ ة: مكة المكرمة\nالافتتاح: 2027-01-07 13:00 (توقيت 
+ الرياض)\nالإغلاق: 2027-01-10 17:00 (توقيت الرياض)\
+ nالمنصة: إنفاذ\nالشركة: شركة تتمة العقاري
+ ة\nالمزاد: مزاد مساكن مكة\nسعر الافتتاح: 2\,
+ 800\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auct
+ ions/a7dcb32f-b16a-45f2-839d-4d117751f6e4\nمرصد المزادات: http
+ s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
+ كد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a7dcb32f-b16a-45f2-839d-4d11775
+ 1f6e4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
+ 00 م² – الجامعه، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-afb0795c-6ca7-46ae-be16-2ec9b0ae3f9b@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T130000
+DTEND;TZID=Asia/Riyadh:20270110T173000
+SUMMARY:عمارة 200 م² – حي السنابل، مكة المكرمة
+LOCATION:مكة المكرمة، حي السنابل
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 200
+  م²\nالموقع: مكة المكرمة، حي السنابل\nالمن
+ طقة: مكة المكرمة\nالافتتاح: 2027-01-07 13:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-10 17:30 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالشركة: شركة تتمة العق
+ ارية\nالمزاد: مزاد مساكن مكة\nسعر الافتتا
+ ح: 705\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/
+ auctions/afb0795c-6ca7-46ae-be16-2ec9b0ae3f9b\nمرصد المزادات: 
+ https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. 
+ تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/afb0795c-6ca7-46ae-be16-2ec9b0a
+ e3f9b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ 00 م² – حي السنابل، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T133000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c03ec85d-57b0-434f-a34a-23be392cf2bf@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T130000
+DTEND;TZID=Asia/Riyadh:20270110T172000
+SUMMARY:عمارة 324 م² – حي العزيزية، مكة المكرم
+ ة
+LOCATION:مكة المكرمة، حي العزيزية
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 324
+  م²\nالموقع: مكة المكرمة، حي العزيزية\nالم
+ نطقة: مكة المكرمة\nالافتتاح: 2027-01-07 13:00 (تو
+ قيت الرياض)\nالإغلاق: 2027-01-10 17:20 (توقيت الر
+ ياض)\nالمنصة: إنفاذ\nالشركة: شركة تتمة الع
+ قارية\nالمزاد: مزاد مساكن مكة\nسعر الافتت
+ اح: 1\,400\,000 ر.س\nصفحة المزاد: https://auctions.infath.go
+ v.sa/auctions/c03ec85d-57b0-434f-a34a-23be392cf2bf\nمرصد المزاد
+ ات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظ
+ ية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c03ec85d-57b0-434f-a34a-23be392
+ cf2bf
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 3
+ 24 م² – حي العزيزية، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T132000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c863eb2e-d5ed-4453-bfc7-627d48e185de@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T130000
+DTEND;TZID=Asia/Riyadh:20270110T170500
+SUMMARY:عمارة 504 م² – العمرة، مكة المكرمة
+LOCATION:مكة المكرمة، العمرة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 504
+  م²\nالموقع: مكة المكرمة، العمرة\nالمنطقة:
+  مكة المكرمة\nالافتتاح: 2027-01-07 13:00 (توقيت ا
+ لرياض)\nالإغلاق: 2027-01-10 17:05 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالشركة: شركة تتمة العقارية
+ \nالمزاد: مزاد مساكن مكة\nسعر الافتتاح: 1\,80
+ 0\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/c863eb2e-d5ed-4453-bfc7-627d48e185de\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c863eb2e-d5ed-4453-bfc7-627d48e
+ 185de
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 5
+ 04 م² – العمرة، مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T130500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-cfecdd19-d66d-48b6-ba0c-04c58ee480fb@alwahhabi.com
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
+DTSTART;TZID=Asia/Riyadh:20270107T130000
+DTEND;TZID=Asia/Riyadh:20270110T172500
+SUMMARY:عمارة 254 م² – مكة المكرمة
+LOCATION:مكة المكرمة
+DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 254
+  م²\nالموقع: مكة المكرمة\nالمنطقة: مكة الم
+ كرمة\nالافتتاح: 2027-01-07 13:00 (توقيت الرياض)\nا
+ لإغلاق: 2027-01-10 17:25 (توقيت الرياض)\nالمنصة: إ
+ نفاذ\nالشركة: شركة تتمة العقارية\nالمزاد: 
+ مزاد مساكن مكة\nسعر الافتتاح: 389\,000 ر.س\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/cfecdd19-d66d-4
+ 8b6-ba0c-04c58ee480fb\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/cfecdd19-d66d-48b6-ba0c-04c58ee
+ 480fb
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 2
+ 54 م² – مكة المكرمة
+TRIGGER;VALUE=DATE-TIME:20270110T132500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:dar-1390@alwahhabi.com
-DTSTAMP:20261229T191300Z
-LAST-MODIFIED:20261229T191300Z
+DTSTAMP:20261229T212500Z
+LAST-MODIFIED:20261229T212500Z
 DTSTART;TZID=Asia/Riyadh:20270110T100000
 DTEND;TZID=Asia/Riyadh:20270114T180000
 SUMMARY:عمارة 567 م² – حي العمرة، مكة المكرمة
