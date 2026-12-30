@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أخرى في الرياض - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أخرى الجارية والقادمة في ا
+ لرياض.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,31 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-725f8cbb-5e40-45d2-878d-8f4185b02aec@alwahhabi.com
+DTSTAMP:20261230T100500Z
+LAST-MODIFIED:20261230T100500Z
+DTSTART;TZID=Asia/Riyadh:20270114T090000
+DTEND;TZID=Asia/Riyadh:20270118T161000
+SUMMARY:أخرى – الفاروق، الرياض
+LOCATION:الرياض، الفاروق
+DESCRIPTION:نوع العقار: أخرى\nالموقع: الرياض، ا
+ لفاروق\nالمنطقة: الرياض\nالافتتاح: 2027-01-14 0
+ 9:00 (توقيت الرياض)\nالإغلاق: 2027-01-18 16:10 (توقي
+ ت الرياض)\nالمنصة: إنفاذ\nالمزاد: مزاد صرو
+ ح الرابع عشر\nصفحة المزاد: https://auctions.infath.gov
+ .sa/auctions/725f8cbb-5e40-45d2-878d-8f4185b02aec\nمرصد المزادا
+ ت: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظي
+ ة. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/725f8cbb-5e40-45d2-878d-8f4185b
+ 02aec
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أخرى –
+  الفاروق، الرياض
+TRIGGER;VALUE=DATE-TIME:20270118T121000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR
