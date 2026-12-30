@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-ccd90386-c2cc-444d-9e38-cc6bfc31c231@alwahhabi.com
-DTSTAMP:20261230T100500Z
-LAST-MODIFIED:20261230T100500Z
+DTSTAMP:20261230T132700Z
+LAST-MODIFIED:20261230T132700Z
 DTSTART;TZID=Asia/Riyadh:20270102T130000
 DTEND;TZID=Asia/Riyadh:20270104T190000
 SUMMARY:عمارة 420 م² – حي التلال، حفر الباطن
@@ -47,6 +47,34 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
  20 م² – حي التلال، حفر الباطن
 TRIGGER;VALUE=DATE-TIME:20270104T150000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4a4c3859-7148-4a73-b8ae-546178a075ed@alwahhabi.com
+DTSTAMP:20261230T132700Z
+LAST-MODIFIED:20261230T132700Z
+DTSTART;TZID=Asia/Riyadh:20270110T130000
+DTEND;TZID=Asia/Riyadh:20270113T215900
+SUMMARY:عمارة – حي الصفاء، حفر الباطن
+LOCATION:حفر الباطن، حي الصفاء
+DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
+ وقع: حفر الباطن، حي الصفاء\nالافتتاح: 2027-01
+ -10 13:00 (توقيت الرياض)\nالإغلاق: 2027-01-13 21:59 (ت
+ وقيت الرياض)\nالمنصة: إنفاذ\nالمزاد: مدار 
+ الباطن\nسعر الافتتاح: 960\,000 ر.س\nصفحة المزا
+ د: https://auctions.infath.gov.sa/auctions/4a4c3859-7148-4a73-b8ae-546178
+ a075ed\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
+ لأسعار ليست لحظية. تأكد من صفحة المزاد قب
+ ل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/4a4c3859-7148-4a73-b8ae-546178a
+ 075ed
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 
+ – حي الصفاء، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20270113T175900Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

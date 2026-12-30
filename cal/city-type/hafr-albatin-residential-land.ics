@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-09a6e528-d8b8-4efd-abb9-b49acfcd19aa@alwahhabi.com
-DTSTAMP:20261230T100500Z
-LAST-MODIFIED:20261230T100500Z
+DTSTAMP:20261230T132700Z
+LAST-MODIFIED:20261230T132700Z
 DTSTART;TZID=Asia/Riyadh:20270102T130000
 DTEND;TZID=Asia/Riyadh:20270104T160000
 SUMMARY:أرض سكنية 465 م² – حي السليمانية، حفر 
@@ -48,6 +48,62 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
  نية 465 م² – حي السليمانية، حفر الباطن
 TRIGGER;VALUE=DATE-TIME:20270104T120000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-1f533de1-09a8-41bc-8fe9-08b6be890bca@alwahhabi.com
+DTSTAMP:20261230T132700Z
+LAST-MODIFIED:20261230T132700Z
+DTSTART;TZID=Asia/Riyadh:20270110T130000
+DTEND;TZID=Asia/Riyadh:20270113T200000
+SUMMARY:أرض سكنية – حي السليمانية، حفر الباط
+ ن
+LOCATION:حفر الباطن، حي السليمانية
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: حفر ا
+ لباطن، حي السليمانية\nالافتتاح: 2027-01-10 13:00
+  (توقيت الرياض)\nالإغلاق: 2027-01-13 20:00 (توقيت 
+ الرياض)\nالمنصة: إنفاذ\nالمزاد: مدار الباط
+ ن\nسعر الافتتاح: 169\,500 ر.س\nصفحة المزاد: https:
+ //auctions.infath.gov.sa/auctions/1f533de1-09a8-41bc-8fe9-08b6be890bca\nم
+ رصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسعا
+ ر ليست لحظية. تأكد من صفحة المزاد قبل أي ق
+ رار.
+URL:https://auctions.infath.gov.sa/auctions/1f533de1-09a8-41bc-8fe9-08b6be8
+ 90bca
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – حي السليمانية، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20270113T160000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-de281d7c-7a36-4f11-8089-dac26f8401b3@alwahhabi.com
+DTSTAMP:20261230T132700Z
+LAST-MODIFIED:20261230T132700Z
+DTSTART;TZID=Asia/Riyadh:20270110T130000
+DTEND;TZID=Asia/Riyadh:20270113T210000
+SUMMARY:أرض سكنية – حي الباطن، حفر الباطن
+LOCATION:حفر الباطن، حي الباطن
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: حفر ا
+ لباطن، حي الباطن\nالافتتاح: 2027-01-10 13:00 (توق
+ يت الرياض)\nالإغلاق: 2027-01-13 21:00 (توقيت الري
+ اض)\nالمنصة: إنفاذ\nالمزاد: مدار الباطن\nسع
+ ر الافتتاح: 157\,000 ر.س\nصفحة المزاد: https://auctio
+ ns.infath.gov.sa/auctions/de281d7c-7a36-4f11-8089-dac26f8401b3\nمرصد 
+ المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
+ ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/de281d7c-7a36-4f11-8089-dac26f8
+ 401b3
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – حي الباطن، حفر الباطن
+TRIGGER;VALUE=DATE-TIME:20270113T170000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
