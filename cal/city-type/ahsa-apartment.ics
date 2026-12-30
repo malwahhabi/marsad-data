@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات شقة في الأحساء - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات شقة الجارية والقادمة في ال
+ أحساء.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-d69f3161-3fc2-436f-b431-ad0f881d6d12@alwahhabi.com
+DTSTAMP:20261230T073700Z
+LAST-MODIFIED:20261230T073700Z
+DTSTART;TZID=Asia/Riyadh:20270111T100100
+DTEND;TZID=Asia/Riyadh:20270113T155000
+SUMMARY:شقة – حي البندرية، الأحساء
+LOCATION:الأحساء، حي البندرية
+DESCRIPTION:نوع العقار: شقة سكنية\nالموقع: الأح
+ ساء، حي البندرية\nالمنطقة: المنطقة الشرق
+ ية\nالافتتاح: 2027-01-11 10:01 (توقيت الرياض)\nالإ
+ غلاق: 2027-01-13 15:50 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: روابي الأحساء\nسعر الافتتاح: 39
+ 4\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
+ ns/d69f3161-3fc2-436f-b431-ad0f881d6d12\nمرصد المزادات: https:
+ //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
+ د من صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d69f3161-3fc2-436f-b431-ad0f881
+ d6d12
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: شقة – 
+ حي البندرية، الأحساء
+TRIGGER;VALUE=DATE-TIME:20270113T115000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

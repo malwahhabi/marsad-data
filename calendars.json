@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T08:00+03:00",
+  "generated_at": "2026-12-30T10:37+03:00",
   "base": "https://malwahhabi.github.io/marsad-data/",
   "all": "auctions.ics",
   "feeds": [
@@ -7,8 +7,8 @@
       "id": "all",
       "path": "auctions.ics",
       "name": "مزادات العقار - محمد الوهابي",
-      "n": 943,
-      "bytes": 1326288
+      "n": 958,
+      "bytes": 1346831
     },
     {
       "id": "city:الرياض",
@@ -35,6 +35,14 @@
       "bytes": 105572
     },
     {
+      "id": "city:الأحساء",
+      "city": "الأحساء",
+      "path": "cal/city/ahsa.ics",
+      "name": "مزادات الأحساء - محمد الوهابي",
+      "n": 54,
+      "bytes": 76070
+    },
+    {
       "id": "city:رياض الخبراء",
       "city": "رياض الخبراء",
       "path": "cal/city/riyadh-alkhabra.ics",
@@ -57,14 +65,6 @@
       "name": "مزادات حوطة بني تميم - محمد الوهابي",
       "n": 44,
       "bytes": 62430
-    },
-    {
-      "id": "city:الأحساء",
-      "city": "الأحساء",
-      "path": "cal/city/ahsa.ics",
-      "name": "مزادات الأحساء - محمد الوهابي",
-      "n": 39,
-      "bytes": 55814
     },
     {
       "id": "city:جدة",
@@ -136,7 +136,7 @@
       "path": "cal/city/yadamah.ics",
       "name": "مزادات يدمة - محمد الوهابي",
       "n": 14,
-      "bytes": 18713
+      "bytes": 18918
     },
     {
       "id": "city:المزاحمية",
@@ -496,7 +496,7 @@
       "path": "cal/city/sharurah.ics",
       "name": "مزادات شرورة - محمد الوهابي",
       "n": 2,
-      "bytes": 3298
+      "bytes": 3380
     },
     {
       "id": "city:محايل",
@@ -799,16 +799,16 @@
       "type": "أرض سكنية",
       "path": "cal/type/residential-land.ics",
       "name": "مزادات أرض سكنية - محمد الوهابي",
-      "n": 293,
-      "bytes": 417982
+      "n": 302,
+      "bytes": 430120
     },
     {
       "id": "type:فيلا",
       "type": "فيلا",
       "path": "cal/type/villa.ics",
       "name": "مزادات فيلا - محمد الوهابي",
-      "n": 221,
-      "bytes": 301779
+      "n": 224,
+      "bytes": 306131
     },
     {
       "id": "type:أرض زراعية ومزارع",
@@ -839,8 +839,8 @@
       "type": "شقة",
       "path": "cal/type/apartment.ics",
       "name": "مزادات شقة - محمد الوهابي",
-      "n": 35,
-      "bytes": 47532
+      "n": 36,
+      "bytes": 48860
     },
     {
       "id": "type:دور",
@@ -855,8 +855,8 @@
       "type": "بيت",
       "path": "cal/type/house.ics",
       "name": "مزادات بيت - محمد الوهابي",
-      "n": 17,
-      "bytes": 24359
+      "n": 18,
+      "bytes": 25665
     },
     {
       "id": "type:استراحة",
@@ -879,8 +879,8 @@
       "type": "محل ومعرض",
       "path": "cal/type/shop.ics",
       "name": "مزادات محل ومعرض - محمد الوهابي",
-      "n": 13,
-      "bytes": 18801
+      "n": 14,
+      "bytes": 20220
     },
     {
       "id": "type:محطة وقود",
@@ -919,16 +919,16 @@
       "type": "__land",
       "path": "cal/type/all-lands.ics",
       "name": "مزادات الأراضي - محمد الوهابي",
-      "n": 498,
-      "bytes": 717576
+      "n": 507,
+      "bytes": 729714
     },
     {
       "id": "type:__bld",
       "type": "__bld",
       "path": "cal/type/buildings.ics",
       "name": "مزادات المباني والوحدات - محمد الوهابي",
-      "n": 443,
-      "bytes": 606487
+      "n": 449,
+      "bytes": 614892
     },
     {
       "id": "city-type:الرياض|أرض سكنية",
@@ -938,6 +938,15 @@
       "name": "مزادات أرض سكنية في الرياض - محمد الوهابي",
       "n": 70,
       "bytes": 99746
+    },
+    {
+      "id": "city-type:الأحساء|أرض سكنية",
+      "city": "الأحساء",
+      "type": "أرض سكنية",
+      "path": "cal/city-type/ahsa-residential-land.ics",
+      "name": "مزادات أرض سكنية في الأحساء - محمد الوهابي",
+      "n": 43,
+      "bytes": 61026
     },
     {
       "id": "city-type:رياض الخبراء|أرض زراعية ومزارع",
@@ -956,15 +965,6 @@
       "name": "مزادات أرض سكنية في حوطة بني تميم - محمد الوهابي",
       "n": 42,
       "bytes": 59626
-    },
-    {
-      "id": "city-type:الأحساء|أرض سكنية",
-      "city": "الأحساء",
-      "type": "أرض سكنية",
-      "path": "cal/city-type/ahsa-residential-land.ics",
-      "name": "مزادات أرض سكنية في الأحساء - محمد الوهابي",
-      "n": 34,
-      "bytes": 48929
     },
     {
       "id": "city-type:الرياض|فيلا",
@@ -1108,7 +1108,7 @@
       "path": "cal/city-type/yadamah-villa.ics",
       "name": "مزادات فيلا في يدمة - محمد الوهابي",
       "n": 12,
-      "bytes": 16064
+      "bytes": 16228
     },
     {
       "id": "city-type:الطائف|أرض سكنية",
@@ -1235,6 +1235,15 @@
       "name": "مزادات فيلا في نجران - محمد الوهابي",
       "n": 6,
       "bytes": 8718
+    },
+    {
+      "id": "city-type:الأحساء|فيلا",
+      "city": "الأحساء",
+      "type": "فيلا",
+      "path": "cal/city-type/ahsa-villa.ics",
+      "name": "مزادات فيلا في الأحساء - محمد الوهابي",
+      "n": 5,
+      "bytes": 7319
     },
     {
       "id": "city-type:الرياض|عمارة",
@@ -1624,15 +1633,6 @@
       "bytes": 3365
     },
     {
-      "id": "city-type:الأحساء|فيلا",
-      "city": "الأحساء",
-      "type": "فيلا",
-      "path": "cal/city-type/ahsa-villa.ics",
-      "name": "مزادات فيلا في الأحساء - محمد الوهابي",
-      "n": 2,
-      "bytes": 3213
-    },
-    {
       "id": "city-type:الباحة|أرض سكنية",
       "city": "الباحة",
       "type": "أرض سكنية",
@@ -1864,7 +1864,7 @@
       "path": "cal/city-type/sharurah-villa.ics",
       "name": "مزادات فيلا في شرورة - محمد الوهابي",
       "n": 2,
-      "bytes": 3303
+      "bytes": 3385
     },
     {
       "id": "city-type:عرعر|فيلا",
@@ -1909,7 +1909,7 @@
       "path": "cal/city-type/yadamah-residential-land.ics",
       "name": "مزادات أرض سكنية في يدمة - محمد الوهابي",
       "n": 2,
-      "bytes": 3204
+      "bytes": 3245
     },
     {
       "id": "city-type:أبها|شقة",
@@ -1957,6 +1957,24 @@
       "bytes": 1980
     },
     {
+      "id": "city-type:الأحساء|بيت",
+      "city": "الأحساء",
+      "type": "بيت",
+      "path": "cal/city-type/ahsa-house.ics",
+      "name": "مزادات بيت في الأحساء - محمد الوهابي",
+      "n": 1,
+      "bytes": 1849
+    },
+    {
+      "id": "city-type:الأحساء|شقة",
+      "city": "الأحساء",
+      "type": "شقة",
+      "path": "cal/city-type/ahsa-apartment.ics",
+      "name": "مزادات شقة في الأحساء - محمد الوهابي",
+      "n": 1,
+      "bytes": 1871
+    },
+    {
       "id": "city-type:الأحساء|عمارة",
       "city": "الأحساء",
       "type": "عمارة",
@@ -1964,6 +1982,15 @@
       "name": "مزادات عمارة في الأحساء - محمد الوهابي",
       "n": 1,
       "bytes": 2023
+    },
+    {
+      "id": "city-type:الأحساء|محل ومعرض",
+      "city": "الأحساء",
+      "type": "محل ومعرض",
+      "path": "cal/city-type/ahsa-shop.ics",
+      "name": "مزادات محل ومعرض في الأحساء - محمد الوهابي",
+      "n": 1,
+      "bytes": 1984
     },
     {
       "id": "city-type:الأسياح|أرض سكنية",
@@ -3230,8 +3257,8 @@
       "src": "infath",
       "path": "cal/src/infath.ics",
       "name": "مزادات إنفاذ - محمد الوهابي",
-      "n": 851,
-      "bytes": 1207139
+      "n": 866,
+      "bytes": 1227682
     },
     {
       "id": "src:soum",
@@ -3414,16 +3441,6 @@
       "name": "مزادات فيلا في بريدة - محمد الوهابي",
       "n": 0,
       "bytes": 626,
-      "empty": true
-    },
-    {
-      "id": "city-type:الأحساء|بيت",
-      "city": "الأحساء",
-      "type": "بيت",
-      "path": "cal/city-type/ahsa-house.ics",
-      "name": "مزادات بيت في الأحساء - محمد الوهابي",
-      "n": 0,
-      "bytes": 628,
       "empty": true
     },
     {
@@ -4269,16 +4286,6 @@
       "name": "مزادات رياض الخبراء حي المروج - محمد الوهابي",
       "n": 0,
       "bytes": 643,
-      "empty": true
-    },
-    {
-      "id": "city-type:الأحساء|شقة",
-      "city": "الأحساء",
-      "type": "شقة",
-      "path": "cal/city-type/ahsa-apartment.ics",
-      "name": "مزادات شقة في الأحساء - محمد الوهابي",
-      "n": 0,
-      "bytes": 628,
       "empty": true
     },
     {
@@ -6395,6 +6402,9 @@
     "تثليث|محل ومعرض": "cal/city-type/tathlith-shop.ics",
     "تثليث|أرض تجارية": "cal/city-type/tathlith-commercial-land.ics",
     "بيشة|شقة": "cal/city-type/bisha-apartment.ics",
+    "الأحساء|محل ومعرض": "cal/city-type/ahsa-shop.ics",
+    "الأحساء|بيت": "cal/city-type/ahsa-house.ics",
+    "الأحساء|شقة": "cal/city-type/ahsa-apartment.ics",
     "دخنة|أرض سكنية": "cal/city-type/dkhna-residential-land.ics",
     "الرس|فيلا": "cal/city-type/rass-villa.ics",
     "ابانات|أرض سكنية": "cal/city-type/abanat-residential-land.ics",
