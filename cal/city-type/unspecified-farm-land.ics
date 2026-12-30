@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في غير مح
  ددة - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في غير محددة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,31 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-bb88e771-edfb-438f-af0a-95936a59a7bf@alwahhabi.com
-DTSTAMP:20261230T174900Z
-LAST-MODIFIED:20261230T174900Z
-DTSTART;TZID=Asia/Riyadh:20270110T090000
-DTEND;TZID=Asia/Riyadh:20270113T170000
-SUMMARY:أرض زراعية ومزارع 143\,524 م²
-LOCATION:إنفاذ
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 143\,524 م²\
- nالافتتاح: 2027-01-10 09:00 (توقيت الرياض)\nالإغل
- اق: 2027-01-13 17:00 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالمزاد: نخبة القصيم\nصفحة المزاد: https://auct
- ions.infath.gov.sa/auctions/bb88e771-edfb-438f-af0a-95936a59a7bf\nمرصد
-  المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ل
- يست لحظية. تأكد من صفحة المزاد قبل أي قرا
- ر.
-URL:https://auctions.infath.gov.sa/auctions/bb88e771-edfb-438f-af0a-95936a5
- 9a7bf
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 143\,524 م²
-TRIGGER;VALUE=DATE-TIME:20270113T130000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

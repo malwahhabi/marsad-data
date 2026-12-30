@@ -21,15 +21,17 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-9b85c629-0bbc-48ab-853a-2ea3a96480ca@alwahhabi.com
-DTSTAMP:20261230T174900Z
-LAST-MODIFIED:20261230T174900Z
+DTSTAMP:20261230T195300Z
+LAST-MODIFIED:20261230T195300Z
 DTSTART;TZID=Asia/Riyadh:20270110T090000
 DTEND;TZID=Asia/Riyadh:20270113T155000
-SUMMARY:أرض زراعية ومزارع – المذنب
+SUMMARY:أرض زراعية ومزارع 1\,997\,590 م² – المذنب
 LOCATION:المذنب
-DESCRIPTION:نوع العقار: مزرعة\nالموقع: المذنب\nا
- لافتتاح: 2027-01-10 09:00 (توقيت الرياض)\nالإغلاق
- : 2027-01-13 15:50 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 1\,997\,590 م
+ ²\nالموقع: المذنب\nالمنطقة: القصيم\nالافتت
+ اح: 2027-01-10 09:00 (توقيت الرياض)\nالإغلاق: 2027-01-
+ 13 15:50 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
+ : مجموعة صالح رجب محمد القرشي العقارية\nا
  لمزاد: نخبة القصيم\nصفحة المزاد: https://auctions
  .infath.gov.sa/auctions/9b85c629-0bbc-48ab-853a-2ea3a96480ca\nمرصد ا
  لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
@@ -41,7 +43,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – المذنب
+ اعية ومزارع 1\,997\,590 م² – المذنب
 TRIGGER;VALUE=DATE-TIME:20270113T115000Z
 END:VALARM
 END:VEVENT
