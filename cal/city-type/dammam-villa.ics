@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-66679@alwahhabi.com
-DTSTAMP:20261231T171400Z
-LAST-MODIFIED:20261231T171400Z
+DTSTAMP:20261231T191800Z
+LAST-MODIFIED:20261231T191800Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T193000
 SUMMARY:فيلا 510 م² – حي الشاطئ، الدمام
@@ -45,6 +45,64 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 510
   م² – حي الشاطئ، الدمام
 TRIGGER;VALUE=DATE-TIME:20270105T153000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-3201cfef-4904-4cbb-98f4-1ada6e6635df@alwahhabi.com
+DTSTAMP:20261231T191800Z
+LAST-MODIFIED:20261231T191800Z
+DTSTART;TZID=Asia/Riyadh:20270112T100000
+DTEND;TZID=Asia/Riyadh:20270114T170000
+SUMMARY:فيلا – المنار، الدمام
+LOCATION:الدمام، المنار
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الد
+ مام، المنار\nالمنطقة: المنطقة الشرقية\nال
+ افتتاح: 2027-01-12 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2027-01-14 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ شركة: شركة المحافظ العقارية للعقارات\nال
+ مزاد: رواسي الشرق\nسعر الافتتاح: 1\,750\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3201cfe
+ f-4904-4cbb-98f4-1ada6e6635df\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/3201cfef-4904-4cbb-98f4-1ada6e6
+ 635df
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  المنار، الدمام
+TRIGGER;VALUE=DATE-TIME:20270114T130000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-d52f429c-cafd-4d34-a9e6-aca2a0c8b15a@alwahhabi.com
+DTSTAMP:20261231T191800Z
+LAST-MODIFIED:20261231T191800Z
+DTSTART;TZID=Asia/Riyadh:20270112T100000
+DTEND;TZID=Asia/Riyadh:20270114T165000
+SUMMARY:فيلا – حي طيبة، الدمام
+LOCATION:الدمام، حي طيبة
+DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الد
+ مام، حي طيبة\nالمنطقة: المنطقة الشرقية\nا
+ لافتتاح: 2027-01-12 10:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-14 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لشركة: شركة المحافظ العقارية للعقارات\nا
+ لمزاد: رواسي الشرق\nسعر الافتتاح: 780\,000 ر.س
+ \nصفحة المزاد: https://auctions.infath.gov.sa/auctions/d52f429c-
+ cafd-4d34-a9e6-aca2a0c8b15a\nمرصد المزادات: https://alwahhabi.
+ com/mazadat-live/\nالأسعار ليست لحظية. تأكد من صف
+ حة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/d52f429c-cafd-4d34-a9e6-aca2a0c
+ 8b15a
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
+  حي طيبة، الدمام
+TRIGGER;VALUE=DATE-TIME:20270114T125000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

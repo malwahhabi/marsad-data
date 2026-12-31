@@ -21,17 +21,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-10e12cd9-5b50-40dd-8e4c-035d5a2b8cdd@alwahhabi.com
-DTSTAMP:20261231T171400Z
-LAST-MODIFIED:20261231T171400Z
+DTSTAMP:20261231T191800Z
+LAST-MODIFIED:20261231T191800Z
 DTSTART;TZID=Asia/Riyadh:20270117T100000
 DTEND;TZID=Asia/Riyadh:20270119T160000
-SUMMARY:أرض سكنية 600 م² – حي الورود، الخرج
-LOCATION:الخرج، حي الورود
+SUMMARY:أرض سكنية 600 م² – الورود، الخرج
+LOCATION:الخرج، الورود
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
- ²\nالموقع: الخرج، حي الورود\nالمنطقة: الري
- اض\nالافتتاح: 2027-01-17 10:00 (توقيت الرياض)\nالإ
- غلاق: 2027-01-19 16:00 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالمزاد: نوادر الخرج\nسعر الافتتاح: 310\,0
+ ²\nالموقع: الخرج، الورود\nالمنطقة: الرياض\
+ nالافتتاح: 2027-01-17 10:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-19 16:00 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: مكتب أسس الريادة للخدمات العقار
+ ية\nالمزاد: نوادر الخرج\nسعر الافتتاح: 310\,0
  00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/1
  0e12cd9-5b50-40dd-8e4c-035d5a2b8cdd\nمرصد المزادات: https://al
  wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
@@ -43,7 +44,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 600 م² – حي الورود، الخرج
+ نية 600 م² – الورود، الخرج
 TRIGGER;VALUE=DATE-TIME:20270119T120000Z
 END:VALARM
 END:VEVENT

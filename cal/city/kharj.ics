@@ -20,17 +20,18 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-10e12cd9-5b50-40dd-8e4c-035d5a2b8cdd@alwahhabi.com
-DTSTAMP:20261231T171400Z
-LAST-MODIFIED:20261231T171400Z
+DTSTAMP:20261231T191800Z
+LAST-MODIFIED:20261231T191800Z
 DTSTART;TZID=Asia/Riyadh:20270117T100000
 DTEND;TZID=Asia/Riyadh:20270119T160000
-SUMMARY:أرض سكنية 600 م² – حي الورود، الخرج
-LOCATION:الخرج، حي الورود
+SUMMARY:أرض سكنية 600 م² – الورود، الخرج
+LOCATION:الخرج، الورود
 DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 600 م
- ²\nالموقع: الخرج، حي الورود\nالمنطقة: الري
- اض\nالافتتاح: 2027-01-17 10:00 (توقيت الرياض)\nالإ
- غلاق: 2027-01-19 16:00 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالمزاد: نوادر الخرج\nسعر الافتتاح: 310\,0
+ ²\nالموقع: الخرج، الورود\nالمنطقة: الرياض\
+ nالافتتاح: 2027-01-17 10:00 (توقيت الرياض)\nالإغل
+ اق: 2027-01-19 16:00 (توقيت الرياض)\nالمنصة: إنفاذ
+ \nالشركة: مكتب أسس الريادة للخدمات العقار
+ ية\nالمزاد: نوادر الخرج\nسعر الافتتاح: 310\,0
  00 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/1
  0e12cd9-5b50-40dd-8e4c-035d5a2b8cdd\nمرصد المزادات: https://al
  wahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
@@ -42,14 +43,14 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 600 م² – حي الورود، الخرج
+ نية 600 م² – الورود، الخرج
 TRIGGER;VALUE=DATE-TIME:20270119T120000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-765abb94-3834-470b-8357-6c28f689c635@alwahhabi.com
-DTSTAMP:20261231T171400Z
-LAST-MODIFIED:20261231T171400Z
+DTSTAMP:20261231T191800Z
+LAST-MODIFIED:20261231T191800Z
 DTSTART;TZID=Asia/Riyadh:20270117T100000
 DTEND;TZID=Asia/Riyadh:20270119T162000
 SUMMARY:أرض تجارية 739 م² – الفيصلية، الخرج
@@ -58,11 +59,12 @@ DESCRIPTION:نوع العقار: أرض تجارية سكنية\nالمسا
  حة: 739 م²\nالموقع: الخرج، الفيصلية\nالمنطق
  ة: الرياض\nالافتتاح: 2027-01-17 10:00 (توقيت الري
  اض)\nالإغلاق: 2027-01-19 16:20 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالمزاد: نوادر الخرج\nسعر الافت
- تاح: 1\,200\,000 ر.س\nصفحة المزاد: https://auctions.infath.
- gov.sa/auctions/765abb94-3834-470b-8357-6c28f689c635\nمرصد المزا
- دات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست لح
- ظية. تأكد من صفحة المزاد قبل أي قرار.
+ نصة: إنفاذ\nالشركة: مكتب أسس الريادة للخد
+ مات العقارية\nالمزاد: نوادر الخرج\nسعر ال
+ افتتاح: 1\,200\,000 ر.س\nصفحة المزاد: https://auctions.i
+ nfath.gov.sa/auctions/765abb94-3834-470b-8357-6c28f689c635\nمرصد ال
+ مزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليست
+  لحظية. تأكد من صفحة المزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/765abb94-3834-470b-8357-6c28f68
  9c635
 STATUS:CONFIRMED
@@ -76,20 +78,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-ca14c1c8-4fbc-4a3d-9aa8-ef5df755b6c3@alwahhabi.com
-DTSTAMP:20261231T171400Z
-LAST-MODIFIED:20261231T171400Z
+DTSTAMP:20261231T191800Z
+LAST-MODIFIED:20261231T191800Z
 DTSTART;TZID=Asia/Riyadh:20270117T100000
 DTEND;TZID=Asia/Riyadh:20270119T164000
-SUMMARY:أرض زراعية ومزارع – الخرج
+SUMMARY:أرض زراعية ومزارع 122\,500 م² – الخرج
 LOCATION:الخرج
-DESCRIPTION:نوع العقار: مزرعة\nالموقع: الخرج\nال
- منطقة: الرياض\nالافتتاح: 2027-01-17 10:00 (توقيت 
- الرياض)\nالإغلاق: 2027-01-19 16:40 (توقيت الرياض)\
- nالمنصة: إنفاذ\nالمزاد: نوادر الخرج\nسعر ا
- لافتتاح: 19\,500\,000 ر.س\nصفحة المزاد: https://auction
- s.infath.gov.sa/auctions/ca14c1c8-4fbc-4a3d-9aa8-ef5df755b6c3\nمرصد ا
- لمزادات: https://alwahhabi.com/mazadat-live/\nالأسعار ليس
- ت لحظية. تأكد من صفحة المزاد قبل أي قرار.
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 122\,500 م²\
+ nالموقع: الخرج\nالمنطقة: الرياض\nالافتتاح:
+  2027-01-17 10:00 (توقيت الرياض)\nالإغلاق: 2027-01-19 16
+ :40 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: م
+ كتب أسس الريادة للخدمات العقارية\nالمزاد
+ : نوادر الخرج\nسعر الافتتاح: 19\,500\,000 ر.س\nصف
+ حة المزاد: https://auctions.infath.gov.sa/auctions/ca14c1c8-4fbc-4
+ a3d-9aa8-ef5df755b6c3\nمرصد المزادات: https://alwahhabi.com/ma
+ zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
+ لمزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/ca14c1c8-4fbc-4a3d-9aa8-ef5df75
  5b6c3
 STATUS:CONFIRMED
@@ -97,14 +101,14 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع – الخرج
+ اعية ومزارع 122\,500 م² – الخرج
 TRIGGER;VALUE=DATE-TIME:20270119T124000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-3d087b7c-841b-4199-a3e3-e09d40a53106@alwahhabi.com
-DTSTAMP:20261231T171400Z
-LAST-MODIFIED:20261231T171400Z
+DTSTAMP:20261231T191800Z
+LAST-MODIFIED:20261231T191800Z
 DTSTART;TZID=Asia/Riyadh:20270117T120000
 DTEND;TZID=Asia/Riyadh:20270119T180000
 SUMMARY:أرض زراعية ومزارع 454\,233 م² – الخرج
@@ -131,8 +135,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-6ce71450-5fef-41c0-9476-99923deadc17@alwahhabi.com
-DTSTAMP:20261231T171400Z
-LAST-MODIFIED:20261231T171400Z
+DTSTAMP:20261231T191800Z
+LAST-MODIFIED:20261231T191800Z
 DTSTART;TZID=Asia/Riyadh:20270117T120000
 DTEND;TZID=Asia/Riyadh:20270119T181500
 SUMMARY:فيلا 526 م² – حي طويق، الخرج
@@ -159,8 +163,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e0d782c4-5905-4ae3-9651-e648f644d11e@alwahhabi.com
-DTSTAMP:20261231T171400Z
-LAST-MODIFIED:20261231T171400Z
+DTSTAMP:20261231T191800Z
+LAST-MODIFIED:20261231T191800Z
 DTSTART;TZID=Asia/Riyadh:20270117T120000
 DTEND;TZID=Asia/Riyadh:20270119T180500
 SUMMARY:أرض زراعية ومزارع 350\,450 م² – الريف، ا

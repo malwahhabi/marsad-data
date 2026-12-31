@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-203ff397-0075-4546-8f2d-ea33cc1793d1@alwahhabi.com
-DTSTAMP:20261231T171400Z
-LAST-MODIFIED:20261231T171400Z
+DTSTAMP:20261231T191800Z
+LAST-MODIFIED:20261231T191800Z
 DTSTART;TZID=Asia/Riyadh:20270105T120000
 DTEND;TZID=Asia/Riyadh:20270107T170700
 SUMMARY:فيلا 420 م² – الطائف
@@ -50,21 +50,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-c175bf28-6732-4762-a717-5da935df235c@alwahhabi.com
-DTSTAMP:20261231T171400Z
-LAST-MODIFIED:20261231T171400Z
+DTSTAMP:20261231T191800Z
+LAST-MODIFIED:20261231T191800Z
 DTSTART;TZID=Asia/Riyadh:20270116T100000
 DTEND;TZID=Asia/Riyadh:20270118T174000
-SUMMARY:فيلا 556 م² – حي أم العراد، الطائف
-LOCATION:الطائف، حي أم العراد
+SUMMARY:فيلا 556 م² – أم العراد، الطائف
+LOCATION:الطائف، أم العراد
 DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 556 
- م²\nالموقع: الطائف، حي أم العراد\nالمنطقة:
-  مكة المكرمة\nالافتتاح: 2027-01-16 10:00 (توقيت ا
- لرياض)\nالإغلاق: 2027-01-18 17:40 (توقيت الرياض)\n
- المنصة: إنفاذ\nالمزاد: شواهق\nصفحة المزاد:
-  https://auctions.infath.gov.sa/auctions/c175bf28-6732-4762-a717-5da935df2
- 35c\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
- أسعار ليست لحظية. تأكد من صفحة المزاد قبل
-  أي قرار.
+ م²\nالموقع: الطائف، أم العراد\nالمنطقة: مك
+ ة المكرمة\nالافتتاح: 2027-01-16 10:00 (توقيت الري
+ اض)\nالإغلاق: 2027-01-18 17:40 (توقيت الرياض)\nالم
+ نصة: إنفاذ\nالشركة: شركة صدى الهوية للخدم
+ ات العقارية\nالمزاد: شواهق\nصفحة المزاد: ht
+ tps://auctions.infath.gov.sa/auctions/c175bf28-6732-4762-a717-5da935df235c
+ \nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأس
+ عار ليست لحظية. تأكد من صفحة المزاد قبل أ
+ ي قرار.
 URL:https://auctions.infath.gov.sa/auctions/c175bf28-6732-4762-a717-5da935d
  f235c
 STATUS:CONFIRMED
@@ -72,7 +73,7 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 556
-  م² – حي أم العراد، الطائف
+  م² – أم العراد، الطائف
 TRIGGER;VALUE=DATE-TIME:20270118T134000Z
 END:VALARM
 END:VEVENT

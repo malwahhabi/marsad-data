@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-66680@alwahhabi.com
-DTSTAMP:20261231T171400Z
-LAST-MODIFIED:20261231T171400Z
+DTSTAMP:20261231T191800Z
+LAST-MODIFIED:20261231T191800Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T194500
 SUMMARY:فيلا 846 م² – حي التحلية، الخبر
@@ -49,8 +49,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saudiauctions-48776@alwahhabi.com
-DTSTAMP:20261231T171400Z
-LAST-MODIFIED:20261231T171400Z
+DTSTAMP:20261231T191800Z
+LAST-MODIFIED:20261231T191800Z
 DTSTART;TZID=Asia/Riyadh:20270110T110000
 DTEND;TZID=Asia/Riyadh:20270114T200000
 SUMMARY:فيلا 260 م² – حي الخزامى، الخبر
@@ -76,37 +76,9 @@ TRIGGER;VALUE=DATE-TIME:20270114T160000Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-3201cfef-4904-4cbb-98f4-1ada6e6635df@alwahhabi.com
-DTSTAMP:20261231T171400Z
-LAST-MODIFIED:20261231T171400Z
-DTSTART;TZID=Asia/Riyadh:20270112T100000
-DTEND;TZID=Asia/Riyadh:20270114T170000
-SUMMARY:فيلا – حي المنار، الخبر
-LOCATION:الخبر، حي المنار
-DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الخ
- بر، حي المنار\nالمنطقة: المنطقة الشرقية\n
- الافتتاح: 2027-01-12 10:00 (توقيت الرياض)\nالإغلا
- ق: 2027-01-14 17:00 (توقيت الرياض)\nالمنصة: إنفاذ\n
- المزاد: رواسي الشرق\nسعر الافتتاح: 1\,750\,000 
- ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3201
- cfef-4904-4cbb-98f4-1ada6e6635df\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/3201cfef-4904-4cbb-98f4-1ada6e6
- 635df
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
-  حي المنار، الخبر
-TRIGGER;VALUE=DATE-TIME:20270114T130000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-49e8a64b-f096-4068-b967-1fed0b460ef2@alwahhabi.com
-DTSTAMP:20261231T171400Z
-LAST-MODIFIED:20261231T171400Z
+DTSTAMP:20261231T191800Z
+LAST-MODIFIED:20261231T191800Z
 DTSTART;TZID=Asia/Riyadh:20270112T100000
 DTEND;TZID=Asia/Riyadh:20270114T171000
 SUMMARY:فيلا – حي العقيق، الخبر
@@ -115,6 +87,7 @@ DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الخ
  بر، حي العقيق\nالمنطقة: المنطقة الشرقية\n
  الافتتاح: 2027-01-12 10:00 (توقيت الرياض)\nالإغلا
  ق: 2027-01-14 17:10 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: شركة المحافظ العقارية للعقارات\n
  المزاد: رواسي الشرق\nسعر الافتتاح: 690\,000 ر.
  س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/49e8a64
  b-f096-4068-b967-1fed0b460ef2\nمرصد المزادات: https://alwahhab
@@ -133,8 +106,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-74b4934a-a471-43e4-882a-0767adc5b315@alwahhabi.com
-DTSTAMP:20261231T171400Z
-LAST-MODIFIED:20261231T171400Z
+DTSTAMP:20261231T191800Z
+LAST-MODIFIED:20261231T191800Z
 DTSTART;TZID=Asia/Riyadh:20270112T100000
 DTEND;TZID=Asia/Riyadh:20270114T172000
 SUMMARY:فيلا – حي اللؤلؤ، الخبر
@@ -143,6 +116,7 @@ DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الخ
  بر، حي اللؤلؤ\nالمنطقة: المنطقة الشرقية\n
  الافتتاح: 2027-01-12 10:00 (توقيت الرياض)\nالإغلا
  ق: 2027-01-14 17:20 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ الشركة: شركة المحافظ العقارية للعقارات\n
  المزاد: رواسي الشرق\nسعر الافتتاح: 670\,000 ر.
  س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/74b4934
  a-a471-43e4-882a-0767adc5b315\nمرصد المزادات: https://alwahhab
@@ -157,34 +131,6 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
   حي اللؤلؤ، الخبر
 TRIGGER;VALUE=DATE-TIME:20270114T132000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-d52f429c-cafd-4d34-a9e6-aca2a0c8b15a@alwahhabi.com
-DTSTAMP:20261231T171400Z
-LAST-MODIFIED:20261231T171400Z
-DTSTART;TZID=Asia/Riyadh:20270112T100000
-DTEND;TZID=Asia/Riyadh:20270114T165000
-SUMMARY:فيلا – حي طيبة، الخبر
-LOCATION:الخبر، حي طيبة
-DESCRIPTION:نوع العقار: فيلا سكنية\nالموقع: الخ
- بر، حي طيبة\nالمنطقة: المنطقة الشرقية\nال
- افتتاح: 2027-01-12 10:00 (توقيت الرياض)\nالإغلاق: 
- 2027-01-14 16:50 (توقيت الرياض)\nالمنصة: إنفاذ\nال
- مزاد: رواسي الشرق\nسعر الافتتاح: 780\,000 ر.س\n
- صفحة المزاد: https://auctions.infath.gov.sa/auctions/d52f429c-ca
- fd-4d34-a9e6-aca2a0c8b15a\nمرصد المزادات: https://alwahhabi.co
- m/mazadat-live/\nالأسعار ليست لحظية. تأكد من صفح
- ة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d52f429c-cafd-4d34-a9e6-aca2a0c
- 8b15a
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا –
-  حي طيبة، الخبر
-TRIGGER;VALUE=DATE-TIME:20270114T125000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR
