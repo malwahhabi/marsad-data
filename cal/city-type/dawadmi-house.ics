@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات بيت في الدوادمي - محمد الوه
  ابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات بيت الجارية والقادمة في ال
- دوادمي.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,32 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-60d8d40a-1fbb-47ea-a9ca-04c2b2d030c4@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
-DTSTART;TZID=Asia/Riyadh:20261228T090000
-DTEND;TZID=Asia/Riyadh:20261231T153000
-SUMMARY:بيت – الديرة، الدوادمي
-LOCATION:الدوادمي، الديرة
-DESCRIPTION:نوع العقار: بيت شعبي\nالموقع: الدوا
- دمي، الديرة\nالمنطقة: الرياض\nالافتتاح: 202
- 6-12-28 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 15:30 
- (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤس
- سة منصة سمح العقارية\nالمزاد: مشارق نجد\nس
- عر الافتتاح: 91\,500 ر.س\nصفحة المزاد: https://aucti
- ons.infath.gov.sa/auctions/60d8d40a-1fbb-47ea-a9ca-04c2b2d030c4\nمرصد 
- المزادات: https://alwahhabi.com/mazadat-live/\nالأسعار لي
- ست لحظية. تأكد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/60d8d40a-1fbb-47ea-a9ca-04c2b2d
- 030c4
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت – 
- الديرة، الدوادمي
-TRIGGER;VALUE=DATE-TIME:20261231T113000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

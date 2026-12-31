@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-895975b5-beb1-4eb1-849e-6f09d696a9fd@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
+DTSTAMP:20261231T130700Z
+LAST-MODIFIED:20261231T130700Z
 DTSTART;TZID=Asia/Riyadh:20261229T120000
 DTEND;TZID=Asia/Riyadh:20261231T163000
 SUMMARY:أرض زراعية ومزارع 3\,324\,400 م² – الدلم
@@ -41,46 +41,11 @@ URL:https://auctions.infath.gov.sa/auctions/895975b5-beb1-4eb1-849e-6f09d69
  6a9fd
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 3\,324\,400 م² – الدلم
-TRIGGER;VALUE=DATE-TIME:20261231T123000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-b1bfccf6-6e30-46af-9452-020be278cf90@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
-DTSTART;TZID=Asia/Riyadh:20261229T120000
-DTEND;TZID=Asia/Riyadh:20261231T160000
-SUMMARY:أرض زراعية ومزارع 512\,775 م² – الدلم
-LOCATION:الدلم
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 512\,775 م²\
- nالموقع: الدلم\nالمنطقة: الرياض\nالافتتاح:
-  2026-12-29 12:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 16
- :00 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: م
- ؤسسة مكان المستثمر للتجارة\nالمزاد: مزار
- ع الخرج\nسعر الافتتاح: 3\,400\,000 ر.س\nصفحة الم
- زاد: https://auctions.infath.gov.sa/auctions/b1bfccf6-6e30-46af-9452-02
- 0be278cf90\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/b1bfccf6-6e30-46af-9452-020be27
- 8cf90
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 512\,775 م² – الدلم
-TRIGGER;VALUE=DATE-TIME:20261231T120000Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-4cf31cb2-1ffa-4347-8033-4816a40463bf@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
+DTSTAMP:20261231T130700Z
+LAST-MODIFIED:20261231T130700Z
 DTSTART;TZID=Asia/Riyadh:20270117T120000
 DTEND;TZID=Asia/Riyadh:20270119T181000
 SUMMARY:أرض زراعية ومزارع 104\,000 م² – الدلم

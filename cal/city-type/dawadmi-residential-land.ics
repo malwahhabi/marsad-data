@@ -20,68 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-0c897c65-aa42-4df1-a4a8-caf8963e53c9@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
-DTSTART;TZID=Asia/Riyadh:20261228T090000
-DTEND;TZID=Asia/Riyadh:20261231T151000
-SUMMARY:أرض سكنية – حي السنبلة، الدوادمي
-LOCATION:الدوادمي، حي السنبلة
-DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: الدو
- ادمي، حي السنبلة\nالمنطقة: الرياض\nالافتت
- اح: 2026-12-28 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-
- 31 15:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
- : مؤسسة منصة سمح العقارية\nالمزاد: مشارق ن
- جد\nسعر الافتتاح: 143\,000 ر.س\nصفحة المزاد: http
- s://auctions.infath.gov.sa/auctions/0c897c65-aa42-4df1-a4a8-caf8963e53c9\n
- مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
- ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
- قرار.
-URL:https://auctions.infath.gov.sa/auctions/0c897c65-aa42-4df1-a4a8-caf8963
- e53c9
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية – حي السنبلة، الدوادمي
-TRIGGER;VALUE=DATE-TIME:20261231T111000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-6727e084-3631-46cd-b73b-189ae554658a@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
-DTSTART;TZID=Asia/Riyadh:20261228T090000
-DTEND;TZID=Asia/Riyadh:20261231T152000
-SUMMARY:أرض سكنية 1\,199 م² – حي الفيصلية، الدو
- ادمي
-LOCATION:الدوادمي، حي الفيصلية
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 1\,199 
- م²\nالموقع: الدوادمي، حي الفيصلية\nالمنطق
- ة: الرياض\nالافتتاح: 2026-12-28 09:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 15:20 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة منصة سمح العقار
- ية\nالمزاد: مشارق نجد\nسعر الافتتاح: 274\,000 
- ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/6727
- e084-3631-46cd-b73b-189ae554658a\nمرصد المزادات: https://alwah
- habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
- صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/6727e084-3631-46cd-b73b-189ae55
- 4658a
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 1\,199 م² – حي الفيصلية، الدوادمي
-TRIGGER;VALUE=DATE-TIME:20261231T112000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-ba2d76c9-b2c0-4a6a-a422-7eef414d59b2@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
+DTSTAMP:20261231T130700Z
+LAST-MODIFIED:20261231T130700Z
 DTSTART;TZID=Asia/Riyadh:20261228T090000
 DTEND;TZID=Asia/Riyadh:20261231T184000
 SUMMARY:أرض سكنية 365 م² – حي مصدة، الدوادمي
@@ -109,8 +50,8 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-e69f86f7-4305-4d3b-8479-8b63b15a136b@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
+DTSTAMP:20261231T130700Z
+LAST-MODIFIED:20261231T130700Z
 DTSTART;TZID=Asia/Riyadh:20261228T090000
 DTEND;TZID=Asia/Riyadh:20261231T163000
 SUMMARY:أرض سكنية 665 م² – حي مصدة، الدوادمي
@@ -129,11 +70,5 @@ URL:https://auctions.infath.gov.sa/auctions/e69f86f7-4305-4d3b-8479-8b63b15
  a136b
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 665 م² – حي مصدة، الدوادمي
-TRIGGER;VALUE=DATE-TIME:20261231T123000Z
-END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في سكاكا - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
- سكاكا.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-ca8b74f1-795b-4ab6-b2d0-d04e5baa383b@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T141500
-SUMMARY:عمارة 420 م² – الرحمانية، سكاكا
-LOCATION:سكاكا، الرحمانية
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 420
-  م²\nالموقع: سكاكا، الرحمانية\nالمنطقة: ال
- جوف\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-31 14:15 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة تاج المهارة للخدمات الع
- قارية\nالمزاد: فرص الشمال\nسعر الافتتاح: 41
- 5\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
- ns/ca8b74f1-795b-4ab6-b2d0-d04e5baa383b\nمرصد المزادات: https:
- //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
- د من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/ca8b74f1-795b-4ab6-b2d0-d04e5ba
- a383b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

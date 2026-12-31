@@ -19,67 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-0a8ef805-d5ee-40cb-b651-77f16824863b@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T151500
-SUMMARY:بيت 1\,183 م² – العزيزية، القريات
-LOCATION:القريات، العزيزية
-DESCRIPTION:نوع العقار: بيت شعبي\nالمساحة: 1\,183 م
- ²\nالموقع: القريات، العزيزية\nالمنطقة: ال
- جوف\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-31 15:15 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة تاج المهارة للخدمات الع
- قارية\nالمزاد: فرص الشمال\nسعر الافتتاح: 33
- 4\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctio
- ns/0a8ef805-d5ee-40cb-b651-77f16824863b\nمرصد المزادات: https:
- //alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأك
- د من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/0a8ef805-d5ee-40cb-b651-77f1682
- 4863b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: بيت 1\,18
- 3 م² – العزيزية، القريات
-TRIGGER;VALUE=DATE-TIME:20261231T111500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-3c12d17b-c637-4bd8-8123-0da9cbd4c4ba@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T154500
-SUMMARY:دور 320 م² – حصيدة، القريات
-LOCATION:القريات، حصيدة
-DESCRIPTION:نوع العقار: دور سكني\nالمساحة: 320 م²\
- nالموقع: القريات، حصيدة\nالمنطقة: الجوف\nا
- لافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق
- : 2026-12-31 15:45 (توقيت الرياض)\nالمنصة: إنفاذ\nا
- لشركة: شركة تاج المهارة للخدمات العقارية
- \nالمزاد: فرص الشمال\nسعر الافتتاح: 129\,000 ر.
- س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/3c12d17
- b-c637-4bd8-8123-0da9cbd4c4ba\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/3c12d17b-c637-4bd8-8123-0da9cbd
- 4c4ba
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: دور 320 
- م² – حصيدة، القريات
-TRIGGER;VALUE=DATE-TIME:20261231T114500Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-49aa476d-bbca-486f-aa52-2bb630d6bfbd@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
+DTSTAMP:20261231T130700Z
+LAST-MODIFIED:20261231T130700Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T161500
 SUMMARY:أرض زراعية ومزارع 715\,220 م² – الفيصلية
@@ -99,17 +41,11 @@ URL:https://auctions.infath.gov.sa/auctions/49aa476d-bbca-486f-aa52-2bb630d
  6bfbd
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 715\,220 م² – الفيصلية، القريات
-TRIGGER;VALUE=DATE-TIME:20261231T121500Z
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-69d56d3b-11d6-4b6f-a820-bf0df01e39cf@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
+DTSTAMP:20261231T130700Z
+LAST-MODIFIED:20261231T130700Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T174500
 SUMMARY:دور 660 م² – الخزامى، القريات
@@ -136,38 +72,9 @@ TRIGGER;VALUE=DATE-TIME:20261231T134500Z
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:infath-6d74105f-17cb-4e2a-b49b-3a7a84d1e5bd@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T160000
-SUMMARY:أرض سكنية 660 م² – الخزامى، القريات
-LOCATION:القريات، الخزامى
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 660 م
- ²\nالموقع: القريات، الخزامى\nالمنطقة: الج
- وف\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإ
- غلاق: 2026-12-31 16:00 (توقيت الرياض)\nالمنصة: إنف
- اذ\nالشركة: شركة تاج المهارة للخدمات العق
- ارية\nالمزاد: فرص الشمال\nسعر الافتتاح: 113\
- ,500 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions
- /6d74105f-17cb-4e2a-b49b-3a7a84d1e5bd\nمرصد المزادات: https://
- alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/6d74105f-17cb-4e2a-b49b-3a7a84d
- 1e5bd
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 660 م² – الخزامى، القريات
-TRIGGER;VALUE=DATE-TIME:20261231T120000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-71dcf369-370b-430b-97a8-63f1b4c8f653@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
+DTSTAMP:20261231T130700Z
+LAST-MODIFIED:20261231T130700Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T170000
 SUMMARY:فيلا 625 م² – الفيصلية، القريات
@@ -186,43 +93,11 @@ URL:https://auctions.infath.gov.sa/auctions/71dcf369-370b-430b-97a8-63f1b4c
  8f653
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 625
-  م² – الفيصلية، القريات
-TRIGGER;VALUE=DATE-TIME:20261231T130000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-72d6327b-65f7-48a4-aa72-53a92fd219a0@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T150000
-SUMMARY:فيلا 660 م² – الامير عبدالاله بن عبدال
- عزيز، القريات
-LOCATION:القريات، الامير عبدالاله بن عبدالعز
- يز
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 660 
- م²\nالموقع: القريات، الامير عبدالاله بن ع
- بدالعزيز\nالمنطقة: الجوف\nالافتتاح: 2026-12-29
-  10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 15:00 (توق
- يت الرياض)\nالمنصة: إنفاذ\nالشركة: شركة تا
- ج المهارة للخدمات العقارية\nالمزاد: فرص ا
- لشمال\nسعر الافتتاح: 400\,000 ر.س\nصفحة المزاد
- : https://auctions.infath.gov.sa/auctions/72d6327b-65f7-48a4-aa72-53a92fd2
- 19a0\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
- أسعار ليست لحظية. تأكد من صفحة المزاد قبل
-  أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/72d6327b-65f7-48a4-aa72-53a92fd
- 219a0
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:infath-8593af48-adf4-42bc-bd07-0b64ba247e3a@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
+DTSTAMP:20261231T130700Z
+LAST-MODIFIED:20261231T130700Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T180000
 SUMMARY:فيلا 700 م² – النزهة، القريات
@@ -246,35 +121,6 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 700
   م² – النزهة، القريات
 TRIGGER;VALUE=DATE-TIME:20261231T140000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-b3f98b9f-149d-41d1-be90-ec1bd7ba8672@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T153000
-SUMMARY:عمارة 400 م² – العزيزية، القريات
-LOCATION:القريات، العزيزية
-DESCRIPTION:نوع العقار: عمارة سكنية\nالمساحة: 400
-  م²\nالموقع: القريات، العزيزية\nالمنطقة: ا
- لجوف\nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-31 15:30 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: شركة تاج المهارة للخدمات ال
- عقارية\nالمزاد: فرص الشمال\nسعر الافتتاح: 
- 276\,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auct
- ions/b3f98b9f-149d-41d1-be90-ec1bd7ba8672\nمرصد المزادات: http
- s://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
- كد من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/b3f98b9f-149d-41d1-be90-ec1bd7b
- a8672
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: عمارة 4
- 00 م² – العزيزية، القريات
-TRIGGER;VALUE=DATE-TIME:20261231T113000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

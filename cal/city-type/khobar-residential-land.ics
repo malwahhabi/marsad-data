@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:mobasher-66682@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
+DTSTAMP:20261231T130700Z
+LAST-MODIFIED:20261231T130700Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T201500
 SUMMARY:أرض سكنية 400 م² – حي الشراع، الخبر
@@ -45,6 +45,90 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
  نية 400 م² – حي الشراع، الخبر
 TRIGGER;VALUE=DATE-TIME:20270105T161500Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-a9aee022-61f6-4de4-999d-d014735c7ea2@alwahhabi.com
+DTSTAMP:20261231T130700Z
+LAST-MODIFIED:20261231T130700Z
+DTSTART;TZID=Asia/Riyadh:20270112T100000
+DTEND;TZID=Asia/Riyadh:20270114T175000
+SUMMARY:أرض سكنية – حي البحر، الخبر
+LOCATION:الخبر، حي البحر
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: الخب
+ ر، حي البحر\nالمنطقة: المنطقة الشرقية\nال
+ افتتاح: 2027-01-12 10:00 (توقيت الرياض)\nالإغلاق: 
+ 2027-01-14 17:50 (توقيت الرياض)\nالمنصة: إنفاذ\nال
+ مزاد: رواسي الشرق\nسعر الافتتاح: 9\,600\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/a9aee02
+ 2-61f6-4de4-999d-d014735c7ea2\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/a9aee022-61f6-4de4-999d-d014735
+ c7ea2
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – حي البحر، الخبر
+TRIGGER;VALUE=DATE-TIME:20270114T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ac907a5e-28ca-425e-83aa-8295ec6ef16f@alwahhabi.com
+DTSTAMP:20261231T130700Z
+LAST-MODIFIED:20261231T130700Z
+DTSTART;TZID=Asia/Riyadh:20270112T100000
+DTEND;TZID=Asia/Riyadh:20270114T174000
+SUMMARY:أرض سكنية – حي العقربية، الخبر
+LOCATION:الخبر، حي العقربية
+DESCRIPTION:نوع العقار: أرض\nالموقع: الخبر، حي ا
+ لعقربية\nالمنطقة: المنطقة الشرقية\nالافت
+ تاح: 2027-01-12 10:00 (توقيت الرياض)\nالإغلاق: 2027-0
+ 1-14 17:40 (توقيت الرياض)\nالمنصة: إنفاذ\nالمزا
+ د: رواسي الشرق\nسعر الافتتاح: 1\,250\,000 ر.س\nص
+ فحة المزاد: https://auctions.infath.gov.sa/auctions/ac907a5e-28ca
+ -425e-83aa-8295ec6ef16f\nمرصد المزادات: https://alwahhabi.com/
+ mazadat-live/\nالأسعار ليست لحظية. تأكد من صفحة 
+ المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ac907a5e-28ca-425e-83aa-8295ec6
+ ef16f
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – حي العقربية، الخبر
+TRIGGER;VALUE=DATE-TIME:20270114T134000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-ed0c4628-5842-47f3-8483-040bdfcc86ae@alwahhabi.com
+DTSTAMP:20261231T130700Z
+LAST-MODIFIED:20261231T130700Z
+DTSTART;TZID=Asia/Riyadh:20270112T100000
+DTEND;TZID=Asia/Riyadh:20270114T173000
+SUMMARY:أرض سكنية – حي الخزامى، الخبر
+LOCATION:الخبر، حي الخزامى
+DESCRIPTION:نوع العقار: أرض سكنية\nالموقع: الخب
+ ر، حي الخزامى\nالمنطقة: المنطقة الشرقية\n
+ الافتتاح: 2027-01-12 10:00 (توقيت الرياض)\nالإغلا
+ ق: 2027-01-14 17:30 (توقيت الرياض)\nالمنصة: إنفاذ\n
+ المزاد: رواسي الشرق\nسعر الافتتاح: 780\,000 ر.
+ س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/ed0c462
+ 8-5842-47f3-8483-040bdfcc86ae\nمرصد المزادات: https://alwahhab
+ i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
+ فحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/ed0c4628-5842-47f3-8483-040bdfc
+ c86ae
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
+ نية – حي الخزامى، الخبر
+TRIGGER;VALUE=DATE-TIME:20270114T133000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

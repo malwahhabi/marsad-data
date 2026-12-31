@@ -6,9 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض تجارية في الخبر - محمد ا
  لوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
- الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
- ول ما تنزل.
+X-WR-CALDESC:مزادات أرض تجارية الجارية والقادم
+ ة في الخبر.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -20,4 +19,32 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-25e22a6a-105f-473f-b6f2-13f70a46c0c9@alwahhabi.com
+DTSTAMP:20261231T130700Z
+LAST-MODIFIED:20261231T130700Z
+DTSTART;TZID=Asia/Riyadh:20270112T100000
+DTEND;TZID=Asia/Riyadh:20270114T180000
+SUMMARY:أرض تجارية – حي البحر، الخبر
+LOCATION:الخبر، حي البحر
+DESCRIPTION:نوع العقار: أرض تجارية\nالموقع: الخ
+ بر، حي البحر\nالمنطقة: المنطقة الشرقية\nا
+ لافتتاح: 2027-01-12 10:00 (توقيت الرياض)\nالإغلاق
+ : 2027-01-14 18:00 (توقيت الرياض)\nالمنصة: إنفاذ\nا
+ لمزاد: رواسي الشرق\nسعر الافتتاح: 21\,500\,000 
+ ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/25e2
+ 2a6a-105f-473f-b6f2-13f70a46c0c9\nمرصد المزادات: https://alwah
+ habi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من 
+ صفحة المزاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/25e22a6a-105f-473f-b6f2-13f70a4
+ 6c0c9
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض تج
+ ارية – حي البحر، الخبر
+TRIGGER;VALUE=DATE-TIME:20270114T140000Z
+END:VALARM
+END:VEVENT
 END:VCALENDAR

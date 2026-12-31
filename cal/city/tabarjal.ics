@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات طبرجل - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في طبرجل.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,27 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-1fc78372-068d-4c42-a9a0-ce01af9adab2@alwahhabi.com
-DTSTAMP:20261231T110400Z
-LAST-MODIFIED:20261231T110400Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T143000
-SUMMARY:فيلا 600 م² – الورود، طبرجل
-LOCATION:طبرجل، الورود
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 600 
- م²\nالموقع: طبرجل، الورود\nالمنطقة: الجوف\
- nالافتتاح: 2026-12-29 10:00 (توقيت الرياض)\nالإغل
- اق: 2026-12-31 14:30 (توقيت الرياض)\nالمنصة: إنفاذ
- \nالشركة: شركة تاج المهارة للخدمات العقار
- ية\nالمزاد: فرص الشمال\nسعر الافتتاح: 345\,000
-  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/1fc
- 78372-068d-4c42-a9a0-ce01af9adab2\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/1fc78372-068d-4c42-a9a0-ce01af9
- adab2
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
