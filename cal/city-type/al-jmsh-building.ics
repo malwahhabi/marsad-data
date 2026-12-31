@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات عمارة في الجمش - محمد الوها
  بي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات عمارة الجارية والقادمة في 
- الجمش.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-95246224-7260-4943-a3ae-966c71609ed4@alwahhabi.com
-DTSTAMP:20261231T151100Z
-LAST-MODIFIED:20261231T151100Z
-DTSTART;TZID=Asia/Riyadh:20261228T090000
-DTEND;TZID=Asia/Riyadh:20261231T182000
-SUMMARY:عمارة 5\,160 م² – حي نجخ، الجمش
-LOCATION:الجمش، حي نجخ
-DESCRIPTION:نوع العقار: عمارة سكنية تجارية\nالم
- ساحة: 5\,160 م²\nالموقع: الجمش، حي نجخ\nالمنط
- قة: الرياض\nالافتتاح: 2026-12-28 09:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-31 18:20 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: مؤسسة منصة سمح العقا
- رية\nالمزاد: مشارق نجد\nسعر الافتتاح: 343\,000
-  ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/952
- 46224-7260-4943-a3ae-966c71609ed4\nمرصد المزادات: https://alwa
- hhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من
-  صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/95246224-7260-4943-a3ae-966c716
- 09ed4
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

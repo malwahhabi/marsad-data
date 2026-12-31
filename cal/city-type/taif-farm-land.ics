@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في الطائ
  ف - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في الطائف.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,29 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-d9d9a034-3803-42e4-bb95-a05457bb8f3a@alwahhabi.com
-DTSTAMP:20261231T151100Z
-LAST-MODIFIED:20261231T151100Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T185500
-SUMMARY:أرض زراعية ومزارع 14\,317 م² – حي الشفا،
-  الطائف
-LOCATION:الطائف، حي الشفا
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 14\,3
- 17 م²\nالموقع: الطائف، حي الشفا\nالمنطقة: م
- كة المكرمة\nالافتتاح: 2026-12-29 10:00 (توقيت الر
- ياض)\nالإغلاق: 2026-12-31 18:55 (توقيت الرياض)\nال
- منصة: إنفاذ\nالشركة: مؤسسة رمال الجزيرة ا
- لذهبية للخدمات التجارية\nالمزاد: سيام ال
- غربية\nسعر الافتتاح: 7\,250\,000 ر.س\nصفحة المز
- اد: https://auctions.infath.gov.sa/auctions/d9d9a034-3803-42e4-bb95-a054
- 57bb8f3a\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\n
- الأسعار ليست لحظية. تأكد من صفحة المزاد ق
- بل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/d9d9a034-3803-42e4-bb95-a05457b
- b8f3a
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

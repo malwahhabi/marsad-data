@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في المذنب - محمد ا
  لوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في المذنب.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-a808186a-a574-4df0-8eeb-3ca74b4af690@alwahhabi.com
-DTSTAMP:20261231T151100Z
-LAST-MODIFIED:20261231T151100Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T191000
-SUMMARY:أرض سكنية 765 م² – المذنب
-LOCATION:المذنب
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 765 م
- ²\nالموقع: المذنب\nالمنطقة: القصيم\nالافتت
- اح: 2026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-
- 31 19:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
- : مؤسسة نافذة الريادة العقارية\nالمزاد: د
- رب القصيم\nسعر الافتتاح: 47\,000 ر.س\nصفحة الم
- زاد: https://auctions.infath.gov.sa/auctions/a808186a-a574-4df0-8eeb-3c
- a74b4af690\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/a808186a-a574-4df0-8eeb-3ca74b4
- af690
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

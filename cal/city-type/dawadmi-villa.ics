@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات فيلا في الدوادمي - محمد الو
  هابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ا
- لدوادمي.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-1d756300-0047-4955-9394-5ea2dc12da90@alwahhabi.com
-DTSTAMP:20261231T151100Z
-LAST-MODIFIED:20261231T151100Z
-DTSTART;TZID=Asia/Riyadh:20261228T090000
-DTEND;TZID=Asia/Riyadh:20261231T185000
-SUMMARY:فيلا 625 م² – السلام، الدوادمي
-LOCATION:الدوادمي، السلام
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 625 
- م²\nالموقع: الدوادمي، السلام\nالمنطقة: ال
- رياض\nالافتتاح: 2026-12-28 09:00 (توقيت الرياض)\nا
- لإغلاق: 2026-12-31 18:50 (توقيت الرياض)\nالمنصة: إ
- نفاذ\nالشركة: مؤسسة منصة سمح العقارية\nال
- مزاد: مشارق نجد\nسعر الافتتاح: 272\,000 ر.س\nصف
- حة المزاد: https://auctions.infath.gov.sa/auctions/1d756300-0047-4
- 955-9394-5ea2dc12da90\nمرصد المزادات: https://alwahhabi.com/ma
- zadat-live/\nالأسعار ليست لحظية. تأكد من صفحة ا
- لمزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/1d756300-0047-4955-9394-5ea2dc1
- 2da90
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR

@@ -1,0 +1,51 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//alwahhabi.com//Mazadat Calendar//AR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:مزادات فيلا في رنية بمساحة 420م2(مزا
+ د شواهق) - محمد الوهابي
+X-WR-TIMEZONE:Asia/Riyadh
+X-WR-CALDESC:مزادات فيلا الجارية والقادمة في ر
+ نية بمساحة 420م2(مزاد شواهق).
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VTIMEZONE
+TZID:Asia/Riyadh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0300
+TZOFFSETTO:+0300
+TZNAME:+03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:infath-6597cf54-6246-4de2-93b9-4e0d91d697c5@alwahhabi.com
+DTSTAMP:20261231T171400Z
+LAST-MODIFIED:20261231T171400Z
+DTSTART;TZID=Asia/Riyadh:20270116T100000
+DTEND;TZID=Asia/Riyadh:20270118T165000
+SUMMARY:فيلا 420 م² – رنية بمساحة 420م2(مزاد شوا
+ هق)
+LOCATION:رنية بمساحة 420م2(مزاد شواهق)
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 420 
+ م²\nالموقع: رنية بمساحة 420م2(مزاد شواهق)\nا
+ لمنطقة: مكة المكرمة\nالافتتاح: 2027-01-16 10:00 (
+ توقيت الرياض)\nالإغلاق: 2027-01-18 16:50 (توقيت ا
+ لرياض)\nالمنصة: إنفاذ\nالمزاد: شواهق\nصفحة 
+ المزاد: https://auctions.infath.gov.sa/auctions/6597cf54-6246-4de2-9
+ 3b9-4e0d91d697c5\nمرصد المزادات: https://alwahhabi.com/mazadat
+ -live/\nالأسعار ليست لحظية. تأكد من صفحة الم
+ زاد قبل أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/6597cf54-6246-4de2-93b9-4e0d91d
+ 697c5
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 420
+  م² – رنية بمساحة 420م2(مزاد شواهق)
+TRIGGER;VALUE=DATE-TIME:20270118T125000Z
+END:VALARM
+END:VEVENT
+END:VCALENDAR

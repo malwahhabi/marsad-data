@@ -20,33 +20,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:infath-e33d3eee-64f2-4a8f-a0cd-2a6bf8a1756c@alwahhabi.com
-DTSTAMP:20261231T151100Z
-LAST-MODIFIED:20261231T151100Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T185000
-SUMMARY:فيلا 554 م² – حي الوسام، الطائف
-LOCATION:الطائف، حي الوسام
-DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 554 
- م²\nالموقع: الطائف، حي الوسام\nالمنطقة: مك
- ة المكرمة\nالافتتاح: 2026-12-29 10:00 (توقيت الري
- اض)\nالإغلاق: 2026-12-31 18:50 (توقيت الرياض)\nالم
- نصة: إنفاذ\nالشركة: مؤسسة رمال الجزيرة ال
- ذهبية للخدمات التجارية\nالمزاد: سيام الغ
- ربية\nسعر الافتتاح: 1\,250\,000 ر.س\nصفحة المزا
- د: https://auctions.infath.gov.sa/auctions/e33d3eee-64f2-4a8f-a0cd-2a6bf8
- a1756c\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nا
- لأسعار ليست لحظية. تأكد من صفحة المزاد قب
- ل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e33d3eee-64f2-4a8f-a0cd-2a6bf8a
- 1756c
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-203ff397-0075-4546-8f2d-ea33cc1793d1@alwahhabi.com
-DTSTAMP:20261231T151100Z
-LAST-MODIFIED:20261231T151100Z
+DTSTAMP:20261231T171400Z
+LAST-MODIFIED:20261231T171400Z
 DTSTART;TZID=Asia/Riyadh:20270105T120000
 DTEND;TZID=Asia/Riyadh:20270107T170700
 SUMMARY:فيلا 420 م² – الطائف
@@ -70,6 +46,34 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 420
   م² – الطائف
 TRIGGER;VALUE=DATE-TIME:20270107T130700Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-c175bf28-6732-4762-a717-5da935df235c@alwahhabi.com
+DTSTAMP:20261231T171400Z
+LAST-MODIFIED:20261231T171400Z
+DTSTART;TZID=Asia/Riyadh:20270116T100000
+DTEND;TZID=Asia/Riyadh:20270118T174000
+SUMMARY:فيلا 556 م² – حي أم العراد، الطائف
+LOCATION:الطائف، حي أم العراد
+DESCRIPTION:نوع العقار: فيلا سكنية\nالمساحة: 556 
+ م²\nالموقع: الطائف، حي أم العراد\nالمنطقة:
+  مكة المكرمة\nالافتتاح: 2027-01-16 10:00 (توقيت ا
+ لرياض)\nالإغلاق: 2027-01-18 17:40 (توقيت الرياض)\n
+ المنصة: إنفاذ\nالمزاد: شواهق\nصفحة المزاد:
+  https://auctions.infath.gov.sa/auctions/c175bf28-6732-4762-a717-5da935df2
+ 35c\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nال
+ أسعار ليست لحظية. تأكد من صفحة المزاد قبل
+  أي قرار.
+URL:https://auctions.infath.gov.sa/auctions/c175bf28-6732-4762-a717-5da935d
+ f235c
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: فيلا 556
+  م² – حي أم العراد، الطائف
+TRIGGER;VALUE=DATE-TIME:20270118T134000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

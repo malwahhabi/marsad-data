@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض سكنية في الدوادمي - محم
  د الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض سكنية الجارية والقادمة
-  في الدوادمي.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,27 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-ba2d76c9-b2c0-4a6a-a422-7eef414d59b2@alwahhabi.com
-DTSTAMP:20261231T151100Z
-LAST-MODIFIED:20261231T151100Z
-DTSTART;TZID=Asia/Riyadh:20261228T090000
-DTEND;TZID=Asia/Riyadh:20261231T184000
-SUMMARY:أرض سكنية 365 م² – حي مصدة، الدوادمي
-LOCATION:الدوادمي، حي مصدة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 365 م
- ²\nالموقع: الدوادمي، حي مصدة\nالمنطقة: الر
- ياض\nالافتتاح: 2026-12-28 09:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-31 18:40 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: مؤسسة منصة سمح العقارية\nالم
- زاد: مشارق نجد\nسعر الافتتاح: 34\,000 ر.س\nصفح
- ة المزاد: https://auctions.infath.gov.sa/auctions/ba2d76c9-b2c0-4a6
- a-a422-7eef414d59b2\nمرصد المزادات: https://alwahhabi.com/maza
- dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
- مزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/ba2d76c9-b2c0-4a6a-a422-7eef414
- d59b2
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
