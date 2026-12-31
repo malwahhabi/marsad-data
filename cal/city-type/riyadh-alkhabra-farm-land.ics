@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات أرض زراعية ومزارع في رياض ا
  لخبراء - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات أرض زراعية ومزارع الجارية 
- والقادمة في رياض الخبراء.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,106 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-810b5bb3-6dda-4a5c-b9d9-7dd905c0c855@alwahhabi.com
-DTSTAMP:20261231T191800Z
-LAST-MODIFIED:20261231T191800Z
-DTSTART;TZID=Asia/Riyadh:20261229T130000
-DTEND;TZID=Asia/Riyadh:20261231T230000
-SUMMARY:أرض زراعية ومزارع 13\,639 م² – رياض الخب
- راء
-LOCATION:رياض الخبراء
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 13\,6
- 39 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
- م\nالافتتاح: 2026-12-29 13:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 23:00 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: شركة سعود سليمان الغسلان العقا
- رية\nالمزاد: ريف رياض الخبراء المجموعة ال
- سادسة\nسعر الافتتاح: 118\,000 ر.س\nعدد المزايد
- ين: 2\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/81
- 0b5bb3-6dda-4a5c-b9d9-7dd905c0c855\nمرصد المزادات: https://alw
- ahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/810b5bb3-6dda-4a5c-b9d9-7dd905c
- 0c855
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-bf2ff323-9c17-4972-9a4a-6fc55b981735@alwahhabi.com
-DTSTAMP:20261231T191800Z
-LAST-MODIFIED:20261231T191800Z
-DTSTART;TZID=Asia/Riyadh:20261229T130000
-DTEND;TZID=Asia/Riyadh:20261231T224000
-SUMMARY:أرض زراعية ومزارع 13\,623 م² – رياض الخب
- راء
-LOCATION:رياض الخبراء
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 13\,6
- 23 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
- م\nالافتتاح: 2026-12-29 13:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 22:40 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: شركة سعود سليمان الغسلان العقا
- رية\nالمزاد: ريف رياض الخبراء المجموعة ال
- سادسة\nسعر الافتتاح: 120\,500 ر.س\nعدد المزايد
- ات: 7\nعدد المزايدين: 3\nأعلى مزايدة: 126\,500 ر.
- س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/bf2ff32
- 3-9c17-4972-9a4a-6fc55b981735\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/bf2ff323-9c17-4972-9a4a-6fc55b9
- 81735
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-cfe1be0a-bb57-402f-b01d-114aaa9de2d8@alwahhabi.com
-DTSTAMP:20261231T191800Z
-LAST-MODIFIED:20261231T191800Z
-DTSTART;TZID=Asia/Riyadh:20261229T130000
-DTEND;TZID=Asia/Riyadh:20261231T223000
-SUMMARY:أرض زراعية ومزارع 11\,215 م² – رياض الخب
- راء
-LOCATION:رياض الخبراء
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 11\,2
- 15 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
- م\nالافتتاح: 2026-12-29 13:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 22:30 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: شركة سعود سليمان الغسلان العقا
- رية\nالمزاد: ريف رياض الخبراء المجموعة ال
- سادسة\nسعر الافتتاح: 93\,500 ر.س\nعدد المزايد
- ات: 1\nعدد المزايدين: 8\nأعلى مزايدة: 94\,500 ر.
- س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/cfe1be0
- a-bb57-402f-b01d-114aaa9de2d8\nمرصد المزادات: https://alwahhab
- i.com/mazadat-live/\nالأسعار ليست لحظية. تأكد من ص
- فحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/cfe1be0a-bb57-402f-b01d-114aaa9
- de2d8
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-f1ea39fd-7f73-4183-ae15-0b7156b00470@alwahhabi.com
-DTSTAMP:20261231T191800Z
-LAST-MODIFIED:20261231T191800Z
-DTSTART;TZID=Asia/Riyadh:20261229T130000
-DTEND;TZID=Asia/Riyadh:20261231T225000
-SUMMARY:أرض زراعية ومزارع 18\,497 م² – رياض الخب
- راء
-LOCATION:رياض الخبراء
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 18\,4
- 97 م²\nالموقع: رياض الخبراء\nالمنطقة: القصي
- م\nالافتتاح: 2026-12-29 13:00 (توقيت الرياض)\nالإغ
- لاق: 2026-12-31 22:50 (توقيت الرياض)\nالمنصة: إنفا
- ذ\nالشركة: شركة سعود سليمان الغسلان العقا
- رية\nالمزاد: ريف رياض الخبراء المجموعة ال
- سادسة\nسعر الافتتاح: 186\,500 ر.س\nعدد المزايد
- ين: 3\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/f1
- ea39fd-7f73-4183-ae15-0b7156b00470\nمرصد المزادات: https://alw
- ahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد م
- ن صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f1ea39fd-7f73-4183-ae15-0b7156b
- 00470
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
 END:VCALENDAR
