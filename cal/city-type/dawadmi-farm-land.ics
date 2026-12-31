@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-20accc62-f8c5-4756-b0a3-ea9915dca5b4@alwahhabi.com
-DTSTAMP:20261231T130700Z
-LAST-MODIFIED:20261231T130700Z
+DTSTAMP:20261231T151100Z
+LAST-MODIFIED:20261231T151100Z
 DTSTART;TZID=Asia/Riyadh:20261228T090000
 DTEND;TZID=Asia/Riyadh:20261231T183000
 SUMMARY:أرض زراعية ومزارع 57\,930 م² – الدوادمي
@@ -41,40 +41,5 @@ URL:https://auctions.infath.gov.sa/auctions/20accc62-f8c5-4756-b0a3-ea9915d
  ca5b4
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 57\,930 م² – الدوادمي
-TRIGGER;VALUE=DATE-TIME:20261231T143000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-96873ab2-18cd-4cc3-aa8f-689f7af75c05@alwahhabi.com
-DTSTAMP:20261231T130700Z
-LAST-MODIFIED:20261231T130700Z
-DTSTART;TZID=Asia/Riyadh:20261228T090000
-DTEND;TZID=Asia/Riyadh:20261231T181000
-SUMMARY:أرض زراعية ومزارع 346\,875 م² – الدوادمي
-LOCATION:الدوادمي
-DESCRIPTION:نوع العقار: محطة\nالمساحة: 346\,875 م²\n
- الموقع: الدوادمي\nالمنطقة: الرياض\nالافتت
- اح: 2026-12-28 09:00 (توقيت الرياض)\nالإغلاق: 2026-12-
- 31 18:10 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة
- : مؤسسة منصة سمح العقارية\nالمزاد: مشارق ن
- جد\nسعر الافتتاح: 12\,500\,000 ر.س\nصفحة المزاد: 
- https://auctions.infath.gov.sa/auctions/96873ab2-18cd-4cc3-aa8f-689f7af75c
- 05\nمرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأ
- سعار ليست لحظية. تأكد من صفحة المزاد قبل 
- أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/96873ab2-18cd-4cc3-aa8f-689f7af
- 75c05
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 346\,875 م² – الدوادمي
-TRIGGER;VALUE=DATE-TIME:20261231T141000Z
-END:VALARM
 END:VEVENT
 END:VCALENDAR

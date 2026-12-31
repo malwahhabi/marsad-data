@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-ba2d76c9-b2c0-4a6a-a422-7eef414d59b2@alwahhabi.com
-DTSTAMP:20261231T130700Z
-LAST-MODIFIED:20261231T130700Z
+DTSTAMP:20261231T151100Z
+LAST-MODIFIED:20261231T151100Z
 DTSTART;TZID=Asia/Riyadh:20261228T090000
 DTEND;TZID=Asia/Riyadh:20261231T184000
 SUMMARY:أرض سكنية 365 م² – حي مصدة، الدوادمي
@@ -39,35 +39,6 @@ DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 365 م
  مزاد قبل أي قرار.
 URL:https://auctions.infath.gov.sa/auctions/ba2d76c9-b2c0-4a6a-a422-7eef414
  d59b2
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض سك
- نية 365 م² – حي مصدة، الدوادمي
-TRIGGER;VALUE=DATE-TIME:20261231T144000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-e69f86f7-4305-4d3b-8479-8b63b15a136b@alwahhabi.com
-DTSTAMP:20261231T130700Z
-LAST-MODIFIED:20261231T130700Z
-DTSTART;TZID=Asia/Riyadh:20261228T090000
-DTEND;TZID=Asia/Riyadh:20261231T163000
-SUMMARY:أرض سكنية 665 م² – حي مصدة، الدوادمي
-LOCATION:الدوادمي، حي مصدة
-DESCRIPTION:نوع العقار: أرض سكنية\nالمساحة: 665 م
- ²\nالموقع: الدوادمي، حي مصدة\nالمنطقة: الر
- ياض\nالافتتاح: 2026-12-28 09:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-31 16:30 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: مؤسسة منصة سمح العقارية\nالم
- زاد: مشارق نجد\nسعر الافتتاح: 186\,500 ر.س\nصفح
- ة المزاد: https://auctions.infath.gov.sa/auctions/e69f86f7-4305-4d3
- b-8479-8b63b15a136b\nمرصد المزادات: https://alwahhabi.com/maza
- dat-live/\nالأسعار ليست لحظية. تأكد من صفحة ال
- مزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e69f86f7-4305-4d3b-8479-8b63b15
- a136b
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
 END:VEVENT

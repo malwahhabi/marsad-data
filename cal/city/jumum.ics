@@ -19,37 +19,9 @@ TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:dar-1387@alwahhabi.com
-DTSTAMP:20261231T130700Z
-LAST-MODIFIED:20261231T130700Z
-DTSTART;TZID=Asia/Riyadh:20261227T100000
-DTEND;TZID=Asia/Riyadh:20261231T180000
-SUMMARY:أرض زراعية ومزارع 157\,775 م² – حي الصفا
- ء، الجموم
-LOCATION:الجموم، حي الصفاء
-DESCRIPTION:نوع العقار: أرض زراعية\nالمساحة: 157\,
- 775 م²\nالموقع: الجموم، حي الصفاء\nالافتتاح
- : 2026-12-27 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 1
- 8:00 (توقيت الرياض)\nالمنصة: دار المزادات\nا
- لشركة: شركة دار المزادات\nالمزاد: مزاد ال
- فرص\nسعر الافتتاح: 28\,090\,000 ر.س\nصفحة المزاد
- : https://www.darauction.com/auctions/1387\nمرصد المزادات: htt
- ps://alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأ
- كد من صفحة المزاد قبل أي قرار.
-URL:https://www.darauction.com/auctions/1387
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 157\,775 م² – حي الصفاء، الجموم
-TRIGGER;VALUE=DATE-TIME:20261231T140000Z
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:infath-25bda936-678f-4138-979a-8d3146711f83@alwahhabi.com
-DTSTAMP:20261231T130700Z
-LAST-MODIFIED:20261231T130700Z
+DTSTAMP:20261231T151100Z
+LAST-MODIFIED:20261231T151100Z
 DTSTART;TZID=Asia/Riyadh:20261229T100000
 DTEND;TZID=Asia/Riyadh:20261231T190000
 SUMMARY:أرض زراعية ومزارع 44\,706 م² – الجموم
@@ -68,11 +40,5 @@ URL:https://auctions.infath.gov.sa/auctions/25bda936-678f-4138-979a-8d31467
  11f83
 STATUS:CONFIRMED
 TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 44\,706 م² – الجموم
-TRIGGER;VALUE=DATE-TIME:20261231T150000Z
-END:VALARM
 END:VEVENT
 END:VCALENDAR

@@ -21,8 +21,8 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:infath-c92e1be8-c996-4197-9b02-f98048c2e656@alwahhabi.com
-DTSTAMP:20261231T130700Z
-LAST-MODIFIED:20261231T130700Z
+DTSTAMP:20261231T151100Z
+LAST-MODIFIED:20261231T151100Z
 DTSTART;TZID=Asia/Riyadh:20270103T100000
 DTEND;TZID=Asia/Riyadh:20270105T175000
 SUMMARY:أرض زراعية ومزارع 40\,896 م² – نمار، الر
@@ -47,6 +47,35 @@ ACTION:DISPLAY
 DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
  اعية ومزارع 40\,896 م² – نمار، الرياض
 TRIGGER;VALUE=DATE-TIME:20270105T135000Z
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:infath-4eb3ebe3-5f59-48cb-b366-b59f5e77ef4d@alwahhabi.com
+DTSTAMP:20261231T151100Z
+LAST-MODIFIED:20261231T151100Z
+DTSTART;TZID=Asia/Riyadh:20270114T100000
+DTEND;TZID=Asia/Riyadh:20270118T163000
+SUMMARY:أرض زراعية ومزارع 305\,180 م² – حي الوصي
+ ل، الرياض
+LOCATION:الرياض، حي الوصيل
+DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 305\,180 م²\
+ nالموقع: الرياض، حي الوصيل\nالمنطقة: الري
+ اض\nالافتتاح: 2027-01-14 10:00 (توقيت الرياض)\nالإ
+ غلاق: 2027-01-18 16:30 (توقيت الرياض)\nالمنصة: إنف
+ اذ\nالمزاد: أمجاد العاصمة\nصفحة المزاد: http
+ s://auctions.infath.gov.sa/auctions/4eb3ebe3-5f59-48cb-b366-b59f5e77ef4d\n
+ مرصد المزادات: https://alwahhabi.com/mazadat-live/\nالأسع
+ ار ليست لحظية. تأكد من صفحة المزاد قبل أي 
+ قرار.
+URL:https://auctions.infath.gov.sa/auctions/4eb3ebe3-5f59-48cb-b366-b59f5e7
+ 7ef4d
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
+ اعية ومزارع 305\,180 م² – حي الوصيل، الرياض
+TRIGGER;VALUE=DATE-TIME:20270118T123000Z
 END:VALARM
 END:VEVENT
 END:VCALENDAR

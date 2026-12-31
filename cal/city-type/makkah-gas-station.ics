@@ -6,8 +6,9 @@ METHOD:PUBLISH
 X-WR-CALNAME:مزادات محطة وقود في مكة المكرمة - م
  حمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:مزادات محطة وقود الجارية والقادمة
-  في مكة المكرمة.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -19,33 +20,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-dbded2eb-4c20-4aac-b8de-136929f1ad6b@alwahhabi.com
-DTSTAMP:20261231T130700Z
-LAST-MODIFIED:20261231T130700Z
-DTSTART;TZID=Asia/Riyadh:20261229T120000
-DTEND;TZID=Asia/Riyadh:20261231T172000
-SUMMARY:محطة وقود 5\,119 م² – مكة المكرمة
-LOCATION:مكة المكرمة
-DESCRIPTION:نوع العقار: محطة وقود\nالمساحة: 5\,119 
- م²\nالموقع: مكة المكرمة\nالمنطقة: مكة المك
- رمة\nالافتتاح: 2026-12-29 12:00 (توقيت الرياض)\nال
- إغلاق: 2026-12-31 17:20 (توقيت الرياض)\nالمنصة: إن
- فاذ\nالشركة: شركة تعاضد العقارية\nالمزاد: 
- واجهات\nسعر الافتتاح: 3\,400\,000 ر.س\nصفحة الم
- زاد: https://auctions.infath.gov.sa/auctions/dbded2eb-4c20-4aac-b8de-13
- 6929f1ad6b\nمرصد المزادات: https://alwahhabi.com/mazadat-live/
- \nالأسعار ليست لحظية. تأكد من صفحة المزاد 
- قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/dbded2eb-4c20-4aac-b8de-136929f
- 1ad6b
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: محطة و
- قود 5\,119 م² – مكة المكرمة
-TRIGGER;VALUE=DATE-TIME:20261231T132000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR

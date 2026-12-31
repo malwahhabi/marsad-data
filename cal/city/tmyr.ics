@@ -5,8 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:مزادات تمير - محمد الوهابي
 X-WR-TIMEZONE:Asia/Riyadh
-X-WR-CALDESC:المزادات العقارية الجارية والقاد
- مة في تمير.
+X-WR-CALDESC:ما فيه مزادات جارية أو قادمة بهذا 
+ الفلتر حاليًا. يتحدّث التقويم تلقائيًا أ
+ ول ما تنزل.
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VTIMEZONE
@@ -18,79 +19,4 @@ TZOFFSETTO:+0300
 TZNAME:+03
 END:STANDARD
 END:VTIMEZONE
-BEGIN:VEVENT
-UID:infath-26188952-2930-4021-b484-a602bdc18a8d@alwahhabi.com
-DTSTAMP:20261231T130700Z
-LAST-MODIFIED:20261231T130700Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T164000
-SUMMARY:أرض زراعية ومزارع 69\,800 م² – تمير
-LOCATION:تمير
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 69\,800 م²\n
- الموقع: تمير\nالمنطقة: الرياض\nالافتتاح: 20
- 26-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 16:40
-  (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤس
- سة فائز محمد سلمان المطرفى للخدمات العقا
- رية\nالمزاد: مغانم نجد\nسعر الافتتاح: 1\,100\,
- 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
- 26188952-2930-4021-b484-a602bdc18a8d\nمرصد المزادات: https://a
- lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/26188952-2930-4021-b484-a602bdc
- 18a8d
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-e6f31f17-9071-4932-a4a3-5815b7021413@alwahhabi.com
-DTSTAMP:20261231T130700Z
-LAST-MODIFIED:20261231T130700Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T163000
-SUMMARY:أرض زراعية ومزارع 100\,000 م² – تمير
-LOCATION:تمير
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 100\,000 م²\
- nالموقع: تمير\nالمنطقة: الرياض\nالافتتاح: 2
- 026-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 16:3
- 0 (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤ
- سسة فائز محمد سلمان المطرفى للخدمات العق
- ارية\nالمزاد: مغانم نجد\nسعر الافتتاح: 2\,550
- \,000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auction
- s/e6f31f17-9071-4932-a4a3-5815b7021413\nمرصد المزادات: https:/
- /alwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد
-  من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/e6f31f17-9071-4932-a4a3-5815b70
- 21413
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:infath-f14906fe-9b29-4e46-982b-fd24f00ed4f3@alwahhabi.com
-DTSTAMP:20261231T130700Z
-LAST-MODIFIED:20261231T130700Z
-DTSTART;TZID=Asia/Riyadh:20261229T100000
-DTEND;TZID=Asia/Riyadh:20261231T174000
-SUMMARY:أرض زراعية ومزارع 50\,000 م² – تمير
-LOCATION:تمير
-DESCRIPTION:نوع العقار: مزرعة\nالمساحة: 50\,000 م²\n
- الموقع: تمير\nالمنطقة: الرياض\nالافتتاح: 20
- 26-12-29 10:00 (توقيت الرياض)\nالإغلاق: 2026-12-31 17:40
-  (توقيت الرياض)\nالمنصة: إنفاذ\nالشركة: مؤس
- سة فائز محمد سلمان المطرفى للخدمات العقا
- رية\nالمزاد: مغانم نجد\nسعر الافتتاح: 1\,350\,
- 000 ر.س\nصفحة المزاد: https://auctions.infath.gov.sa/auctions/
- f14906fe-9b29-4e46-982b-fd24f00ed4f3\nمرصد المزادات: https://a
- lwahhabi.com/mazadat-live/\nالأسعار ليست لحظية. تأكد 
- من صفحة المزاد قبل أي قرار.
-URL:https://auctions.infath.gov.sa/auctions/f14906fe-9b29-4e46-982b-fd24f00
- ed4f3
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:تذكير: يغلق المزاد بعد ساعة: أرض زر
- اعية ومزارع 50\,000 م² – تمير
-TRIGGER;VALUE=DATE-TIME:20261231T134000Z
-END:VALARM
-END:VEVENT
 END:VCALENDAR
