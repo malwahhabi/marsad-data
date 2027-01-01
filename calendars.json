@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:46+03:00",
+  "generated_at": "2027-01-01T21:50+03:00",
   "base": "https://malwahhabi.github.io/marsad-data/",
   "all": "auctions.ics",
   "feeds": [
@@ -7,8 +7,8 @@
       "id": "all",
       "path": "auctions.ics",
       "name": "مزادات العقار - محمد الوهابي",
-      "n": 668,
-      "bytes": 928548
+      "n": 664,
+      "bytes": 922688
     },
     {
       "id": "city:الرياض",
@@ -23,8 +23,8 @@
       "city": "المدينة المنورة",
       "path": "cal/city/madinah.ics",
       "name": "مزادات المدينة المنورة - محمد الوهابي",
-      "n": 66,
-      "bytes": 102224
+      "n": 62,
+      "bytes": 96364
     },
     {
       "id": "city:تثليث",
@@ -695,8 +695,8 @@
       "type": "أرض تجارية",
       "path": "cal/type/commercial-land.ics",
       "name": "مزادات أرض تجارية - محمد الوهابي",
-      "n": 40,
-      "bytes": 58133
+      "n": 39,
+      "bytes": 56670
     },
     {
       "id": "type:شقة",
@@ -715,14 +715,6 @@
       "bytes": 23776
     },
     {
-      "id": "type:محل ومعرض",
-      "type": "محل ومعرض",
-      "path": "cal/type/shop.ics",
-      "name": "مزادات محل ومعرض - محمد الوهابي",
-      "n": 15,
-      "bytes": 21681
-    },
-    {
       "id": "type:بيت",
       "type": "بيت",
       "path": "cal/type/house.ics",
@@ -737,6 +729,14 @@
       "name": "مزادات مبنى - محمد الوهابي",
       "n": 13,
       "bytes": 18195
+    },
+    {
+      "id": "type:محل ومعرض",
+      "type": "محل ومعرض",
+      "path": "cal/type/shop.ics",
+      "name": "مزادات محل ومعرض - محمد الوهابي",
+      "n": 12,
+      "bytes": 17284
     },
     {
       "id": "type:استراحة",
@@ -783,16 +783,16 @@
       "type": "__land",
       "path": "cal/type/all-lands.ics",
       "name": "مزادات الأراضي - محمد الوهابي",
-      "n": 307,
-      "bytes": 433957
+      "n": 306,
+      "bytes": 432494
     },
     {
       "id": "type:__bld",
       "type": "__bld",
       "path": "cal/type/buildings.ics",
       "name": "مزادات المباني والوحدات - محمد الوهابي",
-      "n": 359,
-      "bytes": 492366
+      "n": 356,
+      "bytes": 487969
     },
     {
       "id": "city-type:حوطة بني تميم|أرض سكنية",
@@ -975,15 +975,6 @@
       "bytes": 9246
     },
     {
-      "id": "city-type:المدينة المنورة|أرض تجارية",
-      "city": "المدينة المنورة",
-      "type": "أرض تجارية",
-      "path": "cal/city-type/madinah-commercial-land.ics",
-      "name": "مزادات أرض تجارية في المدينة المنورة - محمد الوهابي",
-      "n": 7,
-      "bytes": 11296
-    },
-    {
       "id": "city-type:المزاحمية|أرض زراعية ومزارع",
       "city": "المزاحمية",
       "type": "أرض زراعية ومزارع",
@@ -1009,6 +1000,15 @@
       "name": "مزادات استراحة في الرياض - محمد الوهابي",
       "n": 6,
       "bytes": 9006
+    },
+    {
+      "id": "city-type:المدينة المنورة|أرض تجارية",
+      "city": "المدينة المنورة",
+      "type": "أرض تجارية",
+      "path": "cal/city-type/madinah-commercial-land.ics",
+      "name": "مزادات أرض تجارية في المدينة المنورة - محمد الوهابي",
+      "n": 6,
+      "bytes": 9833
     },
     {
       "id": "city-type:المدينة المنورة|بيت",
@@ -1072,15 +1072,6 @@
       "name": "مزادات فيلا في المدينة المنورة - محمد الوهابي",
       "n": 5,
       "bytes": 7993
-    },
-    {
-      "id": "city-type:المدينة المنورة|محل ومعرض",
-      "city": "المدينة المنورة",
-      "type": "محل ومعرض",
-      "path": "cal/city-type/madinah-shop.ics",
-      "name": "مزادات محل ومعرض في المدينة المنورة - محمد الوهابي",
-      "n": 5,
-      "bytes": 7999
     },
     {
       "id": "city-type:تثليث|دور",
@@ -1441,6 +1432,15 @@
       "name": "مزادات شقة في المدينة المنورة - محمد الوهابي",
       "n": 2,
       "bytes": 3600
+    },
+    {
+      "id": "city-type:المدينة المنورة|محل ومعرض",
+      "city": "المدينة المنورة",
+      "type": "محل ومعرض",
+      "path": "cal/city-type/madinah-shop.ics",
+      "name": "مزادات محل ومعرض في المدينة المنورة - محمد الوهابي",
+      "n": 2,
+      "bytes": 3602
     },
     {
       "id": "city-type:المزاحمية|أرض سكنية",
@@ -2572,8 +2572,8 @@
       "src": "infath",
       "path": "cal/src/infath.ics",
       "name": "مزادات إنفاذ - محمد الوهابي",
-      "n": 589,
-      "bytes": 825970
+      "n": 585,
+      "bytes": 820110
     },
     {
       "id": "src:soum",
@@ -6324,7 +6324,6 @@
     "بيشة|أرض زراعية ومزارع": "cal/city-type/bisha-farm-land.ics",
     "بيشة|فيلا": "cal/city-type/bisha-villa.ics",
     "المدينة المنورة|بيت": "cal/city-type/madinah-house.ics",
-    "المدينة المنورة|محل ومعرض": "cal/city-type/madinah-shop.ics",
     "القويعية|فيلا": "cal/city-type/al-qwyaya-villa.ics",
     "بيشة|عمارة": "cal/city-type/bisha-building.ics",
     "تثليث|دور": "cal/city-type/tathlith-floor.ics",
@@ -6336,6 +6335,7 @@
     "المزاحمية|أرض سكنية": "cal/city-type/muzahmiyah-residential-land.ics",
     "تثليث|فيلا": "cal/city-type/tathlith-villa.ics",
     "المدينة المنورة|استراحة": "cal/city-type/madinah-resthouse.ics",
+    "المدينة المنورة|محل ومعرض": "cal/city-type/madinah-shop.ics",
     "الثنية|فيلا": "cal/city-type/al-thnya-villa.ics",
     "طريب|فيلا": "cal/city-type/tryb-villa.ics",
     "النعيرية|فيلا": "cal/city-type/nuayriyah-villa.ics",
